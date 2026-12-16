@@ -26,7 +26,7 @@ TARGETS = [
 def is_document_link(url: str) -> bool:
     value = url.lower().split("?", 1)[0]
     return bool(
-        re.search(r"\\.(pdf|docx?|xlsx?|pptx?|odt|ods|rtf|zip)$", value)
+        re.search(r"\.(pdf|docx?|xlsx?|pptx?|odt|ods|rtf|zip)$", value)
         or "download.dat" in url.lower()
         or "/download" in url.lower()
     )
@@ -88,7 +88,7 @@ def main():
 
                 try:
                     item["page_text_preview"] = re.sub(
-                        r"\\s+", " ", page.locator("body").inner_text(timeout=10000)
+                        r"\s+", " ", page.locator("body").inner_text(timeout=10000)
                     )[:3000]
                 except Exception as exc:
                     item["page_text_preview"] = ""
@@ -109,7 +109,7 @@ def main():
                     if not href:
                         continue
                     unique[href] = {
-                        "text": re.sub(r"\\s+", " ", link.get("text", "")).strip()[:300],
+                        "text": re.sub(r"\s+", " ", link.get("text", "")).strip()[:300],
                         "url": href,
                     }
 
