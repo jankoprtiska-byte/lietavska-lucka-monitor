@@ -62,7 +62,7 @@ def main():
             for link in archive["links"]:
                 if not internal(link["url"]) or is_doc(link["url"]):
                     continue
-                if re.search(r"2026-\\d{2}-\\d{2}-zasadnutie|/zasadanie/", urlparse(link["url"]).path) and "2026" in link["url"] + link["text"]:
+                if re.search(r"2026-\d{2}-\d{2}-zasadnutie|/zasadanie/", urlparse(link["url"]).path) and "2026" in link["url"] + link["text"]:
                     meeting_links.setdefault(link["url"], link["text"])
             if not meeting_links:
                 report["errors"].append({"url": ARCHIVE, "error": "Na archívnej stránke sa nenašli odkazy na zasadnutia 2026."})
