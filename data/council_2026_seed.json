@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "dataset": "lietavska_lucka_council_meetings",
+  "year": 2026,
+  "source": {
+    "archive_url": "https://www.lietavskalucka.sk/zasadnutie.html",
+    "year_archive_url": "https://www.lietavskalucka.sk/zasadnutie/mid/191663/ma0/2026/.html",
+    "note": "The official archive exposes eight 2026 meeting dates. GitHub Actions access to individual pages is blocked by hCaptcha, so this is a manually verified seed manifest, not a complete document archive."
+  },
+  "status": "partial_seed_not_baseline",
+  "complete": false,
+  "baseline_created": false,
+  "meetings": [
+    {
+      "date": "2026-02-09",
+      "archive_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma0/2026/.html",
+      "items": [],
+      "mapping_status": "date_verified_items_not_yet_mapped"
+    },
+    {
+      "date": "2026-04-13",
+      "archive_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma0/2026/.html",
+      "items": [
+        {
+          "type": "pozvanka",
+          "title": "Pozvánka na XXIV. riadne zasadnutie OZ",
+          "published_date": "2026-04-08",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
+          "source_verified": true
+        }
+      ],
+      "mapping_status": "partial"
+    },
+    {
+      "date": "2026-04-27",
+      "archive_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma0/2026/.html",
+      "items": [
+        {
+          "type": "pozvanka",
+          "title": "Pozvánka na XXV. riadne zasadnutie OZ",
+          "published_date": "2026-04-21",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
+          "source_verified": true
+        }
+      ],
+      "mapping_status": "partial"
+    },
+    {
+      "date": "2026-06-29",
+      "archive_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma0/2026/.html",
+      "items": [
+        {
+          "type": "pozvanka",
+          "title": "Pozvánka na XXVI. riadne zasadnutie OZ",
+          "published_date": "2026-06-23",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2428599",
+          "source_verified": true
+        }
+      ],
+      "mapping_status": "partial"
+    },
+    {
+      "date": "2026-09-07",
+      "archive_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma0/2026/.html",
+      "items": [],
+      "mapping_status": "date_verified_items_not_yet_mapped"
+    },
+    {
+      "date": "2026-10-12",
+      "archive_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma0/2026/.html",
+      "items": [
+        {
+          "type": "pozvanka",
+          "title": "Pozvánka na XXVIII. zasadnutie OZ",
+          "published_date": "2026-10-06",
+          "filename": "pozvanka_20261012.pdf",
+          "url": null,
+          "source_verified": true,
+          "note": "Official archive page search result exposes title, filename and publication date; direct download URL not yet captured."
+        }
+      ],
+      "mapping_status": "partial"
+    },
+    {
+      "date": "2026-11-17",
+      "archive_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma0/2026/.html",
+      "items": [
+        {
+          "type": "pozvanka",
+          "title": "Pozvánka na ustanovujúce zasadnutie OZ",
+          "published_date": "2026-11-10",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
+          "source_verified": true
+        }
+      ],
+      "mapping_status": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "archive_page": "https://www.lietavskalucka.sk/2026-12-14-zasadnutie/mid/191663/ma0/2026/.html",
+      "canonical_page": "https://www.lietavskalucka.sk/zasadanie/2026-12-14-zasadnutie.html",
+      "items": [
+        {
+          "type": "pozvanka",
+          "title": "Pozvánka na II. zasadnutie poslancov OZ",
+          "published_date": "2026-12-11",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2513359",
+          "source_verified": true
+        },
+        {
+          "type": "uznesenia",
+          "title": "Uznesenia z II. zasadnutia OZ",
+          "published_date": "2026-12-15",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515741",
+          "pages": 16,
+          "source_verified": true
+        },
+        {
+          "type": "dochadzka",
+          "title": "Dochádzka / attendance item",
+          "url": null,
+          "source_page": "https://www.lietavskalucka.sk/zasadanie-polozka/snem-apums--187392-0.html",
+          "source_verified": true,
+          "note": "Item page exists; downloadable attachment not confirmed yet."
+        }
+      ],
+      "mapping_status": "partial"
+    }
+  ],
+  "limitations": [
+    "Only directly verified documents are included; missing items are not assumed absent.",
+    "No meeting has been marked fully mapped because all item pages and attachments have not yet been exhaustively checked.",
+    "No meeting minutes or attendance file has been presumed to exist unless its attachment is verified.",
+    "This file is a research seed only and must not be used as the change-detection baseline."
+  ]
+}
