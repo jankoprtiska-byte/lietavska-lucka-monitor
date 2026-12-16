@@ -94,7 +94,7 @@ def main():
                                 "url": item_page["url"], "label": item_label,
                                 "title": item_page["title"], "http_status": item_page["status"],
                                 "challenge_detected": item_challenge,
-                                "published_date": (re.search(r"Zverejnen[eé]\\s*(?:dňa)?\\s*(\\d{1,2}\\.\\d{1,2}\\.\\d{4})", item_page["text"], re.I) or [None, None])[1],
+                                "published_date": (re.search(r"Zverejnen[eé]\s*(?:dňa)?\s*(\d{1,2}\.\d{1,2}\.\d{4})", item_page["text"], re.I) or [None, None])[1],
                                 "text": item_page["text"][:12000],
                                 "documents": docs, "document_count": len(docs)
                             }
