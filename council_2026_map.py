@@ -1,70 +1,119 @@
 import json, re
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
 BASE = "https://www.lietavskalucka.sk"
-STARTS = [
-    f"{BASE}/zasadnutie/mid/191663/ma0/2026/.html",
-    f"{BASE}/zasadnutie/mid/191663/ma2/2/.html",
-    f"{BASE}/dokumenty-0.html",
-]
+ARCHIVE = f"{BASE}/zasadnutie.html"
 OUT = Path("diagnostics")
 OUT.mkdir(exist_ok=True)
 DOC_EXT = (".pdf",".doc",".docx",".xls",".xlsx",".ppt",".pptx",".odt",".ods",".rtf",".zip",".jpg",".jpeg",".png",".tif",".tiff")
-DATE_RE = re.compile(r"2026[-./](?:0[1-9]|1[0-2])[-./](?:0[1-9]|[12]\d|3[01])|(?:0?[1-9]|[12]\d|3[01])[./](?:0?[1-9]|1[0-2])[./]2026")
 
-def clean(s): return re.sub(r"\s+"," ",s or "").strip()
-def same_host(u): return urlparse(u).netloc.lower().endswith("lietavskalucka.sk")
-def is_doc(u):
-    p=urlparse(u).path.lower()
-    return p.endswith(DOC_EXT) or "download_file" in p or "download" in p
+def clean(s):
+    return re.sub(r"\\s+", " ", s or "").strip()
 
-def read_page(browser,url):
-    page=browser.new_page()
+def internal(url):
+    return urlparse(url).netloc.lower().endswith("lietavskalucka.sk")
+
+def is_doc(url):
+    path = urlparse(url).path.lower()
+    return path.endswith(DOC_EXT) or "download_file" in path or "download" in path
+
+def read_page(browser, url):
+    page = browser.new_page()
     try:
-        resp=page.goto(url,wait_until="domcontentloaded",timeout=60000)
-        page.wait_for_timeout(500)
-        data=page.locator("body").inner_text(timeout=15000)
-        links=page.locator("a[href]").evaluate_all("""els => els.map(a => ({text:(a.innerText||a.getAttribute('aria-label')||'').trim(),href:a.href}))""")
-        return {"url":page.url,"status":resp.status if resp else None,"title":clean(page.title()),"text":clean(data),
-                "links":[{"text":clean(x["text"]),"url":x["href"]} for x in links if x.get("href")]}
-    finally: page.close()
+        response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(400)
+        links = page.locator("a[href]").evaluate_all("""els => els.map(a => ({
+            text: (a.innerText || a.getAttribute('aria-label') || '').trim(),
+            url: a.href
+        }))""")
+        return {
+            "url": page.url,
+            "status": response.status if response else None,
+            "title": clean(page.title()),
+            "text": clean(page.locator("body").inner_text(timeout=15000)),
+            "links": [{"text": clean(x["text"]), "url": x["url"]} for x in links if x.get("url")]
+        }
+    finally:
+        page.close()
 
 def main():
-    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"year":2026,"scope":"official municipality council meeting archive 2026",
-            "start_pages":[],"meetings":[],"errors":[],"complete":False}
+    report = {
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+        "year": 2026,
+        "scope": "Oficialny archiv zasadnuti obecneho zastupitelstva za rok 2026; zasadnutia a vsetky ich polozky/dokumenty.",
+        "archive_url": ARCHIVE,
+        "archive": None,
+        "meetings": [],
+        "errors": [],
+        "complete": False
+    }
     with sync_playwright() as p:
-        browser=p.chromium.launch(headless=True)
-        seen={}
-        for u in STARTS:
-            try:
-                d=read_page(browser,u)
-                report["start_pages"].append({"url":d["url"],"status":d["status"],"title":d["title"],"text_excerpt":d["text"][:6000],
-                  "link_count":len(d["links"])})
-                for a in d["links"]:
-                    if not same_host(a["url"]): continue
-                    if is_doc(a["url"]): continue
-                    if DATE_RE.search(a["url"]+" "+a["text"]) or ("zasad" in (a["url"]+" "+a["text"]).lower() and "2026" in (a["url"]+" "+a["text"])):
-                        seen.setdefault(a["url"],a["text"])
-            except Exception as e: report["errors"].append({"url":u,"error":str(e)})
-        # Follow candidate 2026 meeting pages; capture every document/file link and page text.
-        for url,label in list(seen.items()):
-            try:
-                d=read_page(browser,url)
-                docs=[a for a in d["links"] if is_doc(a["url"])]
-                report["meetings"].append({"url":d["url"],"label":label,"status":d["status"],"title":d["title"],
-                    "text_excerpt":d["text"][:12000],"document_count":len(docs),"documents":docs,
-                    "other_internal_links":[a for a in d["links"] if same_host(a["url"]) and not is_doc(a["url"])][:100]})
-            except Exception as e: report["errors"].append({"url":url,"error":str(e)})
-        browser.close()
-    report["meeting_count"]=len(report["meetings"])
-    report["document_link_count"]=sum(x["document_count"] for x in report["meetings"])
-    # A successful HTTP response from at least one archive entry point is not enough to claim completeness;
-    # all discovered candidate meeting pages must also load without errors.
-    report["complete"]=bool(report["start_pages"]) and not report["errors"] and bool(report["meetings"])
-    (OUT/"council_2026_map.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
-    print(json.dumps({k:report[k] for k in ["complete","start_pages","meeting_count","document_link_count","errors"]},ensure_ascii=False,indent=2))
-    if not report["complete"]: raise SystemExit("Mapovanie 2026 nie je úplné; skontroluj report.")
-if __name__=="__main__": main()
+        browser = p.chromium.launch(headless=True)
+        try:
+            archive = read_page(browser, ARCHIVE)
+            report["archive"] = {
+                "url": archive["url"], "status": archive["status"], "title": archive["title"],
+                "year_heading_found": "Aktuálny rok 2026" in archive["text"] or "Aktualny rok 2026" in archive["text"]
+            }
+            meeting_links = {}
+            for link in archive["links"]:
+                if not internal(link["url"]) or is_doc(link["url"]):
+                    continue
+                if "/zasadanie/" in urlparse(link["url"]).path and "2026" in link["url"] + link["text"]:
+                    meeting_links.setdefault(link["url"], link["text"])
+            if not meeting_links:
+                report["errors"].append({"url": ARCHIVE, "error": "Na archívnej stránke sa nenašli odkazy na zasadnutia 2026."})
+
+            for meeting_url, meeting_label in meeting_links.items():
+                try:
+                    meeting_page = read_page(browser, meeting_url)
+                    item_links = {}
+                    direct_docs = [x for x in meeting_page["links"] if is_doc(x["url"])]
+                    for link in meeting_page["links"]:
+                        if internal(link["url"]) and "/zasadanie-polozka/" in urlparse(link["url"]).path:
+                            item_links.setdefault(link["url"], link["text"])
+                    meeting = {
+                        "url": meeting_page["url"], "label": meeting_label,
+                        "title": meeting_page["title"], "http_status": meeting_page["status"],
+                        "text": meeting_page["text"][:15000],
+                        "item_pages": [], "direct_documents": direct_docs, "errors": []
+                    }
+                    for item_url, item_label in item_links.items():
+                        try:
+                            item_page = read_page(browser, item_url)
+                            docs = [x for x in item_page["links"] if is_doc(x["url"])]
+                            meeting["item_pages"].append({
+                                "url": item_page["url"], "label": item_label,
+                                "title": item_page["title"], "http_status": item_page["status"],
+                                "published_date": (re.search(r"Zverejnen[eé]\\s*(?:dňa)?\\s*(\\d{1,2}\\.\\d{1,2}\\.\\d{4})", item_page["text"], re.I) or [None, None])[1],
+                                "text": item_page["text"][:12000],
+                                "documents": docs, "document_count": len(docs)
+                            })
+                        except Exception as exc:
+                            meeting["errors"].append({"url": item_url, "error": str(exc)})
+                    meeting["document_count"] = len(direct_docs) + sum(x["document_count"] for x in meeting["item_pages"])
+                    meeting["item_page_count"] = len(meeting["item_pages"])
+                    report["meetings"].append(meeting)
+                except Exception as exc:
+                    report["errors"].append({"url": meeting_url, "error": str(exc)})
+        finally:
+            browser.close()
+
+    report["meeting_count"] = len(report["meetings"])
+    report["item_page_count"] = sum(x["item_page_count"] for x in report["meetings"])
+    report["document_link_count"] = sum(x["document_count"] for x in report["meetings"])
+    report["failed_meeting_pages"] = sum(1 for x in report["meetings"] if x["http_status"] != 200)
+    report["failed_item_pages"] = sum(len(x["errors"]) for x in report["meetings"])
+    report["complete"] = bool(report["archive"] and report["archive"]["status"] == 200 and report["meeting_count"] > 0 and not report["errors"] and report["failed_meeting_pages"] == 0 and report["failed_item_pages"] == 0)
+    (OUT / "council_2026_map.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    summary = {k: report[k] for k in ["complete", "archive", "meeting_count", "item_page_count", "document_link_count", "failed_meeting_pages", "failed_item_pages", "errors"]}
+    summary["meetings"] = [{"title": x["title"], "url": x["url"], "items": x["item_page_count"], "documents": x["document_count"]} for x in report["meetings"]]
+    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    if not report["complete"]:
+        raise SystemExit("Mapovanie zasadnuti 2026 nie je uplne; skontroluj report.")
+
+if __name__ == "__main__":
+    main()
