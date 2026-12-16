@@ -222,25 +222,42 @@
         {
           "type": "pozvanka",
           "title": "Pozvánka na ustanovujúce zasadnutie OZ",
-          "published_date": "2026-11-10",
+          "filename": "pozvanka_20261117.pdf",
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
-          "source_verified": true,
-          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/1/.html"
+          "pages": 1,
+          "published_date": "2026-11-10",
+          "source_verified": true
         },
         {
           "type": "uznesenia",
-          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/2/.html"
+          "title": "Uznesenia z ustanovujúceho zasadnutia poslancov OZ",
+          "filename": "uznesenia_20261117.pdf",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
+          "pages": 11,
+          "published_date": "2026-11-18",
+          "source_verified": true
         },
         {
           "type": "dochadzka",
-          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/4/.html"
+          "title": "Dochádzka poslancov OZ – volebné obdobie 2026–2030",
+          "filename": "dochadzka_poslancov_2026_2030.pdf",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
+          "pages": 1,
+          "published_date": "2026-11-19",
+          "source_verified": true,
+          "note": "Tabuľka eviduje účasť aj pre nasledujúce zasadnutia; zatiaľ obsahuje iba 17.11.2026."
         },
         {
           "type": "zapisnica",
-          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/5/.html"
+          "title": "Zápisnica z ustanovujúceho zasadnutia poslancov OZ – 17.11.2026",
+          "filename": "zapisnica_OZ_20261117.pdf",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
+          "pages": 12,
+          "published_date": "2026-11-18",
+          "source_verified": true
         }
       ],
-      "mapping_status": "item_pages_mapped_documents_pending"
+      "mapping_status": "all_four_primary_documents_linked"
     },
     {
       "date": "2026-12-14",
@@ -286,6 +303,7 @@
     "No meeting minutes or attendance file has been presumed to exist unless its attachment is verified.",
     "This file is a research seed only and must not be used as the change-detection baseline.",
     "The official meeting pages list item pages: three for six regular meetings, four for 17 November, and three for 14 December. The downloadable files linked from these item pages still require full capture and audit.",
-    "All invitation, resolutions and minutes PDF links are now directly verified for meetings on 09.02, 13.04, 27.04, 29.06, 07.09 and 12.10.2026. The 17.11 and 14.12 meetings, supplementary items and document content audit remain to be completed."
+    "All invitation, resolutions and minutes PDF links are now directly verified for meetings on 09.02, 13.04, 27.04, 29.06, 07.09 and 12.10.2026. The 17.11 and 14.12 meetings, supplementary items and document content audit remain to be completed.",
+    "The 17.11.2026 meeting now has all four linked documents verified, including the attendance sheet. The 14.12.2026 meeting has its three currently listed items verified. Full download, text extraction and content audit for all council PDFs are still pending."
   ]
 }
