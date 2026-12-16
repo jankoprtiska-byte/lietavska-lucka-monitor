@@ -1,0 +1,33 @@
+name: Council 2026 document download and audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install audit dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests==2.32.5 PyMuPDF==1.26.7
+      - name: Download and audit council documents
+        run: python council_document_audit.py
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: council-2026-document-audit
+          path: diagnostics/council_2026_document_audit.json
+          if-no-files-found: warn
+          retention-days: 14
