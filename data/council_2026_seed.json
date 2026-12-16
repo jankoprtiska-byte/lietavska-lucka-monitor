@@ -5,10 +5,10 @@
   "source": {
     "archive_url": "https://www.lietavskalucka.sk/zasadnutie.html",
     "year_archive_url": "https://www.lietavskalucka.sk/zasadnutie/mid/191663/ma0/2026/.html",
-    "note": "All 8 meeting dates and all 25 listed document links were opened from the official 2026 archive and verified as PDFs. This is a verified link manifest; it does not yet contain downloaded PDF binaries or extracted full text."
+    "note": "The 2026 link manifest is complete: all 8 meeting dates and all 25 listed document links were opened from the official archive and verified as PDFs. PDF binaries and full extracted text are not yet stored in this repository."
   },
   "status": "verified_direct_document_links",
-  "complete": true,
+  "complete": false,
   "baseline_created": false,
   "meetings": [
     {
@@ -323,9 +323,11 @@
     }
   ],
   "limitations": [
+    "The link manifest is complete for the 8 meetings and 25 documents listed in the official 2026 archive.",
+    "PDF binaries and extracted full text have not yet been archived in this repository.",
     "GitHub Actions direct access to the municipality website is blocked by hCaptcha, so automated PDF downloading from Actions is not currently available.",
-    "All 25 official PDF links are verified from the official archive and resolve to PDF documents when accessed through the web browsing session.",
-    "PDF contents have not yet been downloaded into this repository or fully archived as text.",
     "No baseline has been created and no schedule is enabled."
-  ]
+  ],
+  "link_manifest_complete": true,
+  "content_archive_complete": false
 }
