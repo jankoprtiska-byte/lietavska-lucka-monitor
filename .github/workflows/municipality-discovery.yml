@@ -1,4 +1,4 @@
-name: Municipality discovery test
+name: Municipality discovery and document audit
 
 on:
   workflow_dispatch:
@@ -7,9 +7,9 @@ permissions:
   contents: read
 
 jobs:
-  discover:
+  discover-and-audit:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,11 +28,14 @@ jobs:
       - name: Crawl municipality listings and details
         run: python municipality_crawl.py
 
-      - name: Upload discovery report
+      - name: Download attachments and audit PDF text
+        run: python municipality_documents.py
+
+      - name: Upload discovery and document reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: municipality-discovery
-          path: diagnostics/municipality_discovery.json
+          name: municipality-discovery-and-documents
+          path: diagnostics/
           if-no-files-found: warn
           retention-days: 14
