@@ -7,7 +7,7 @@
     "year_archive_url": "https://www.lietavskalucka.sk/zasadnutie/mid/191663/ma0/2026/.html",
     "note": "The official archive exposes eight 2026 meeting dates. GitHub Actions access to individual pages is blocked by hCaptcha, so this is a manually verified seed manifest, not a complete document archive."
   },
-  "status": "partial_seed_primary_documents_linked",
+  "status": "partial_seed_verified_links_only",
   "complete": false,
   "baseline_created": false,
   "meetings": [
@@ -19,28 +19,31 @@
           "type": "pozvanka",
           "title": "Pozvánka na XXIII. zasadnutie OZ",
           "filename": "pozvanka_20260209.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
           "pages": 1,
           "published_date": "2026-02-04",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "uznesenia",
           "title": "Uznesenia z XXIII. zasadnutia OZ",
           "filename": "uznesenia_20260209.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
           "pages": 8,
           "published_date": "2026-02-10",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
           "title": "Zápisnica zo XXIII. rokovania OZ",
           "filename": "zapisnica_OZ_20260209.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
           "pages": 8,
           "published_date": "2026-02-13",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_three_primary_documents_linked"
@@ -62,19 +65,21 @@
           "type": "uznesenia",
           "title": "Uznesenia z XXIV. zasadnutia OZ",
           "filename": "uznesenia_20260413.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
           "pages": 12,
           "published_date": "2026-04-15",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
           "title": "Zápisnica zo XXIV. rokovania OZ",
           "filename": "zapisnica_OZ_20260413.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
           "pages": 9,
           "published_date": "2026-04-17",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_three_primary_documents_linked"
@@ -96,19 +101,21 @@
           "type": "uznesenia",
           "title": "Uznesenia z XXV. zasadnutia OZ",
           "filename": "uznesenia_20260427.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
           "pages": 7,
           "published_date": "2026-04-28",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
           "title": "Zápisnica z XXV. rokovania OZ",
           "filename": "zapisnica_OZ_20260427.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
           "pages": 5,
           "published_date": "2026-04-28",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_three_primary_documents_linked"
@@ -130,19 +137,21 @@
           "type": "uznesenia",
           "title": "Uznesenia z XXVI. zasadnutia OZ",
           "filename": "uznesenia_20260629.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
           "pages": 8,
           "published_date": "2026-06-30",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
           "title": "Zápisnica z XXVI. rokovania OZ",
           "filename": "zapisnica_OZ_20260629.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
           "pages": 8,
           "published_date": "2026-07-06",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_three_primary_documents_linked"
@@ -155,28 +164,31 @@
           "type": "pozvanka",
           "title": "Pozvánka na XXVII. zasadnutie OZ",
           "filename": "pozvanka_20260907.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
           "pages": 1,
           "published_date": "2026-09-01",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "uznesenia",
           "title": "Uznesenia z XXVII. zasadnutia OZ",
           "filename": "uznesenia_20260907.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
           "pages": 15,
           "published_date": "2026-09-08",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
           "title": "Zápisnica z XXVII. rokovania OZ",
           "filename": "zapisnica_OZ_20260907.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
           "pages": 12,
           "published_date": "2026-09-11",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_three_primary_documents_linked"
@@ -189,28 +201,31 @@
           "type": "pozvanka",
           "title": "Pozvánka na XXVIII. zasadnutie OZ",
           "filename": "pozvanka_20261012.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
           "pages": 1,
           "published_date": "2026-10-06",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "uznesenia",
           "title": "Uznesenia z XXVIII. zasadnutia OZ",
           "filename": "uznesenia_20261012.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
           "pages": 12,
           "published_date": "2026-10-13",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
           "title": "Zápisnica z XXVIII. rokovania OZ",
           "filename": "zapisnica_OZ_20261012.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
           "pages": 8,
           "published_date": "2026-10-23",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_three_primary_documents_linked"
@@ -232,29 +247,32 @@
           "type": "uznesenia",
           "title": "Uznesenia z ustanovujúceho zasadnutia poslancov OZ",
           "filename": "uznesenia_20261117.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
           "pages": 11,
           "published_date": "2026-11-18",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "dochadzka",
           "title": "Dochádzka poslancov OZ – volebné obdobie 2026–2030",
           "filename": "dochadzka_poslancov_2026_2030.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
           "pages": 1,
           "published_date": "2026-11-19",
-          "source_verified": true,
-          "note": "Tabuľka eviduje účasť aj pre nasledujúce zasadnutia; zatiaľ obsahuje iba 17.11.2026."
+          "source_verified": false,
+          "note": "Tabuľka eviduje účasť aj pre nasledujúce zasadnutia; zatiaľ obsahuje iba 17.11.2026.",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
           "title": "Zápisnica z ustanovujúceho zasadnutia poslancov OZ – 17.11.2026",
           "filename": "zapisnica_OZ_20261117.pdf",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
           "pages": 12,
           "published_date": "2026-11-18",
-          "source_verified": true
+          "source_verified": false,
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_four_primary_documents_linked"
@@ -298,12 +316,10 @@
     }
   ],
   "limitations": [
-    "Only directly verified documents are included; missing items are not assumed absent.",
-    "No meeting has been marked fully mapped because all item pages and attachments have not yet been exhaustively checked.",
-    "No meeting minutes or attendance file has been presumed to exist unless its attachment is verified.",
-    "This file is a research seed only and must not be used as the change-detection baseline.",
-    "The official meeting pages list item pages: three for six regular meetings, four for 17 November, and three for 14 December. The downloadable files linked from these item pages still require full capture and audit.",
-    "All invitation, resolutions and minutes PDF links are now directly verified for meetings on 09.02, 13.04, 27.04, 29.06, 07.09 and 12.10.2026. The 17.11 and 14.12 meetings, supplementary items and document content audit remain to be completed.",
-    "The 17.11.2026 meeting now has all four linked documents verified, including the attendance sheet. The 14.12.2026 meeting has its three currently listed items verified. Full download, text extraction and content audit for all council PDFs are still pending."
+    "Only direct PDF URLs confirmed from the official archive are retained in the url field.",
+    "Unverified direct file IDs were removed from active download fields and preserved as unverified_url.",
+    "GitHub Actions download audit was blocked: all 25 attempted requests returned the same 11,005-byte hCaptcha/security response instead of PDF files.",
+    "Remaining item-page links require direct verification and a way to retrieve documents without triggering the site's hCaptcha.",
+    "No baseline has been created and no schedule is enabled."
   ]
 }
