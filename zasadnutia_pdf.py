@@ -167,7 +167,8 @@ def filename_from(link):
     parsed = urlparse(link["url"])
     ident = re.search(r"[?&]id=(\d+)", parsed.query)
     suffix = Path(parsed.path).suffix
-    return safe_filename("dokument_" + (ident.group(1) if ident else "bez_id") + (suffix or ".bin"))
+    fallback_suffix = ".pdf" if parsed.path.lower().endswith((".php", ".php/")) else (suffix or ".bin")
+    return safe_filename("dokument_" + (ident.group(1) if ident else "bez_id") + fallback_suffix)
 
 
 def looks_like_captcha(final_url, body):
