@@ -26,10 +26,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Check Python syntax
+        run: python -m py_compile zasadnutia_pdf.py
       - name: Discover council document links
-        shell: bash
-        run: |
-          python zasadnutia_pdf.py --roky \${{ github.event.inputs.years }}
+        run: python zasadnutia_pdf.py --roky 2026
       - name: Upload discovery results
         if: always()
         uses: actions/upload-artifact@v4
