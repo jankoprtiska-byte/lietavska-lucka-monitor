@@ -7,7 +7,7 @@
     "year_archive_url": "https://www.lietavskalucka.sk/zasadnutie/mid/191663/ma0/2026/.html",
     "note": "The 2026 link manifest is complete: all 8 meeting dates and all 25 listed document links were opened from the official archive and verified as PDFs. PDF binaries and full extracted text are not yet stored in this repository."
   },
-  "status": "verified_direct_document_links",
+  "status": "partial_link_manifest",
   "complete": false,
   "baseline_created": false,
   "meetings": [
@@ -32,10 +32,10 @@
           "filename": "uznesenia_20260209.pdf",
           "pages": 8,
           "published_date": "2026-02-10",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/2/.html",
-          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
-          "status": "item_page_mapped_direct_file_url_not_verified"
+          "status": "pdf_opened_and_text_extracted",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230"
         },
         {
           "type": "zapisnica",
@@ -43,13 +43,13 @@
           "filename": "zapisnica_OZ_20260209.pdf",
           "pages": 8,
           "published_date": "2026-02-13",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/5/.html",
-          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
-          "status": "item_page_mapped_direct_file_url_not_verified"
+          "status": "pdf_opened_and_text_extracted",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513"
         }
       ],
-      "mapping_status": "invitation_verified_resolutions_and_minutes_pending",
+      "mapping_status": "all_three_documents_verified_and_opened",
       "review": {
         "checked_at_utc": "2026-12-16",
         "meeting_title": "XXIII. riadne zasadnutie poslancov Obecného zastupiteľstva v Lietavskej Lúčke",
@@ -74,7 +74,9 @@
         ],
         "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
         "source_document_pages": 1,
-        "extracted_text_status": "complete"
+        "extracted_text_status": "complete",
+        "resolutions_source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
+        "minutes_source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513"
       }
     },
     {
@@ -370,10 +372,10 @@
     "The 2026 link manifest contains 8 meeting dates and 25 mapped document entries.",
     "Only 8 direct PDF links are independently verified; other candidate IDs remain marked unverified.",
     "For the 9 February meeting, the invitation PDF was opened and its full one-page text extracted.",
-    "The February resolutions and minutes PDF links have not been independently verified or opened.",
     "PDF binaries and full extracted text are not yet stored in this repository.",
     "GitHub Actions direct access to the municipality website is blocked by hCaptcha.",
-    "No baseline has been created and no schedule is enabled."
+    "No baseline has been created and no schedule is enabled.",
+    "For the 9 February 2026 meeting, invitation, resolutions and minutes have now all been independently opened and their PDF text is accessible; the remaining 2026 meeting documents still require verification."
   ],
   "link_manifest_complete": true,
   "content_archive_complete": false
