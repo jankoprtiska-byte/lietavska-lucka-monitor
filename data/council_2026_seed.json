@@ -32,9 +32,10 @@
           "filename": "uznesenia_20260209.pdf",
           "pages": 8,
           "published_date": "2026-02-10",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
-          "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/2/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/2/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
@@ -42,12 +43,13 @@
           "filename": "zapisnica_OZ_20260209.pdf",
           "pages": 8,
           "published_date": "2026-02-13",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
-          "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/5/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/5/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
-      "mapping_status": "invitation_verified_other_documents_pending",
+      "mapping_status": "invitation_verified_resolutions_and_minutes_pending",
       "review": {
         "checked_at_utc": "2026-12-16",
         "meeting_title": "XXIII. riadne zasadnutie poslancov Obecného zastupiteľstva v Lietavskej Lúčke",
@@ -95,9 +97,10 @@
           "filename": "uznesenia_20260413.pdf",
           "pages": 12,
           "published_date": "2026-04-15",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
-          "item_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma2/2/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma2/2/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
@@ -105,9 +108,10 @@
           "filename": "zapisnica_OZ_20260413.pdf",
           "pages": 9,
           "published_date": "2026-04-17",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
-          "item_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma2/5/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma2/5/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_listed_documents_direct_links_verified"
@@ -132,9 +136,10 @@
           "filename": "uznesenia_20260427.pdf",
           "pages": 7,
           "published_date": "2026-04-28",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
-          "item_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma2/2/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma2/2/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
@@ -142,9 +147,10 @@
           "filename": "zapisnica_OZ_20260427.pdf",
           "pages": 5,
           "published_date": "2026-04-28",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
-          "item_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma2/5/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma2/5/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_listed_documents_direct_links_verified"
@@ -169,9 +175,10 @@
           "filename": "uznesenia_20260629.pdf",
           "pages": 8,
           "published_date": "2026-06-30",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
-          "item_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma2/2/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma2/2/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
@@ -179,9 +186,10 @@
           "filename": "zapisnica_OZ_20260629.pdf",
           "pages": 8,
           "published_date": "2026-07-06",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
-          "item_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma2/5/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma2/5/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_listed_documents_direct_links_verified"
@@ -196,9 +204,10 @@
           "filename": "pozvanka_20260907.pdf",
           "pages": 1,
           "published_date": "2026-09-01",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
-          "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/1/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/1/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "uznesenia",
@@ -206,9 +215,10 @@
           "filename": "uznesenia_20260907.pdf",
           "pages": 15,
           "published_date": "2026-09-08",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
-          "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/2/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/2/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
@@ -216,9 +226,10 @@
           "filename": "zapisnica_OZ_20260907.pdf",
           "pages": 12,
           "published_date": "2026-09-11",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
-          "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/5/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/5/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_listed_documents_direct_links_verified"
@@ -233,9 +244,10 @@
           "filename": "pozvanka_20261012.pdf",
           "pages": 1,
           "published_date": "2026-10-06",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
-          "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/1/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/1/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "uznesenia",
@@ -243,9 +255,10 @@
           "filename": "uznesenia_20261012.pdf",
           "pages": 12,
           "published_date": "2026-10-13",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
-          "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/2/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/2/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
@@ -253,9 +266,10 @@
           "filename": "zapisnica_OZ_20261012.pdf",
           "pages": 8,
           "published_date": "2026-10-23",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
-          "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/5/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/5/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_listed_documents_direct_links_verified"
@@ -280,9 +294,10 @@
           "filename": "uznesenia_20261117.pdf",
           "pages": 11,
           "published_date": "2026-11-18",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
-          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/2/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/2/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "dochadzka",
@@ -290,10 +305,11 @@
           "filename": "dochadzka_poslancov_2026_2030.pdf",
           "pages": 1,
           "published_date": "2026-11-19",
-          "source_verified": true,
+          "source_verified": false,
           "note": "Tabuľka eviduje účasť aj pre nasledujúce zasadnutia; zatiaľ obsahuje iba 17.11.2026.",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
-          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/4/.html"
+          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/4/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         },
         {
           "type": "zapisnica",
@@ -301,9 +317,10 @@
           "filename": "zapisnica_OZ_20261117.pdf",
           "pages": 12,
           "published_date": "2026-11-18",
-          "source_verified": true,
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
-          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/5/.html"
+          "source_verified": false,
+          "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/5/.html",
+          "unverified_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
+          "status": "item_page_mapped_direct_file_url_not_verified"
         }
       ],
       "mapping_status": "all_listed_documents_direct_links_verified"
@@ -350,10 +367,11 @@
     }
   ],
   "limitations": [
-    "The 2026 link manifest contains all 8 meeting dates and 25 mapped document entries.",
+    "The 2026 link manifest contains 8 meeting dates and 25 mapped document entries.",
+    "Only 8 direct PDF links are independently verified; other candidate IDs remain marked unverified.",
     "For the 9 February meeting, the invitation PDF was opened and its full one-page text extracted.",
-    "The February resolutions and minutes PDF links have not been independently verified or opened; earlier candidate file IDs remain explicitly unverified.",
-    "The remaining 2026 PDF binaries and full extracted text are not yet stored in this repository.",
+    "The February resolutions and minutes PDF links have not been independently verified or opened.",
+    "PDF binaries and full extracted text are not yet stored in this repository.",
     "GitHub Actions direct access to the municipality website is blocked by hCaptcha.",
     "No baseline has been created and no schedule is enabled."
   ],
