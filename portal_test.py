@@ -2,7 +2,6 @@ import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
 
 from playwright.sync_api import sync_playwright
 
@@ -27,7 +26,7 @@ TARGETS = [
 def is_document_link(url: str) -> bool:
     value = url.lower().split("?", 1)[0]
     return bool(
-        re.search(r"\.(pdf|docx?|xlsx?|pptx?|odt|ods|rtf|zip)$", value)
+        re.search(r"\\.(pdf|docx?|xlsx?|pptx?|odt|ods|rtf|zip)$", value)
         or "download.dat" in url.lower()
         or "/download" in url.lower()
     )
@@ -57,28 +56,45 @@ def main():
                 "errors": [],
             }
             page = context.new_page()
+            response = None
 
             try:
+                # "commit" separates basic server response from a page whose
+                # scripts/resources delay DOMContentLoaded.
                 response = page.goto(
                     target["url"],
-                    wait_until="domcontentloaded",
-                    timeout=60000,
+                    wait_until="commit",
+                    timeout=45000,
                 )
                 try:
-                    page.wait_for_load_state("networkidle", timeout=15000)
-                except Exception:
+                    page.wait_for_load_state("domcontentloaded", timeout=20000)
+                except Exception as exc:
                     item["errors"].append(
-                        "Stránka nedosiahla networkidle v limite; pokračujem po DOM."
+                        f"DOM sa nenačítal v limite 20 s: {type(exc).__name__}: {exc}"
                     )
 
-                page.wait_for_timeout(2500)
+                try:
+                    page.wait_for_load_state("networkidle", timeout=10000)
+                except Exception:
+                    item["errors"].append(
+                        "Stránka nedosiahla networkidle v limite; pokračujem s dostupným obsahom."
+                    )
+
+                page.wait_for_timeout(1500)
 
                 item["http_status"] = response.status if response else None
                 item["final_url"] = page.url
                 item["title"] = page.title()
-                item["page_text_preview"] = re.sub(
-                    r"\s+", " ", page.locator("body").inner_text(timeout=15000)
-                )[:3000]
+
+                try:
+                    item["page_text_preview"] = re.sub(
+                        r"\\s+", " ", page.locator("body").inner_text(timeout=10000)
+                    )[:3000]
+                except Exception as exc:
+                    item["page_text_preview"] = ""
+                    item["errors"].append(
+                        f"Nepodarilo sa prečítať text stránky: {type(exc).__name__}: {exc}"
+                    )
 
                 links = page.locator("a[href]").evaluate_all(
                     """els => els.map(a => ({
@@ -93,7 +109,7 @@ def main():
                     if not href:
                         continue
                     unique[href] = {
-                        "text": re.sub(r"\s+", " ", link.get("text", "")).strip()[:300],
+                        "text": re.sub(r"\\s+", " ", link.get("text", "")).strip()[:300],
                         "url": href,
                     }
 
@@ -126,7 +142,14 @@ def main():
 
             except Exception as exc:
                 item["errors"].append(f"{type(exc).__name__}: {exc}")
+                if response:
+                    item["http_status"] = response.status
                 try:
+                    item["final_url"] = page.url
+                    item["title"] = page.title()
+                    (OUT / f"{target['name']}_partial.html").write_text(
+                        page.content(), encoding="utf-8"
+                    )
                     page.screenshot(
                         path=str(OUT / f"{target['name']}_error.png"),
                         full_page=True,
