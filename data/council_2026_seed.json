@@ -118,10 +118,13 @@
         {
           "type": "dochadzka",
           "title": "Dochádzka / attendance item",
-          "url": null,
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515216",
           "source_page": "https://www.lietavskalucka.sk/zasadanie-polozka/snem-apums--187392-0.html",
           "source_verified": true,
-          "note": "Item page exists; downloadable attachment not confirmed yet."
+          "note": "PDF obsahuje dochádzku poslancov na 1. a 2. zasadnutí (17.11. a 14.12.2026), nie samostatnú zápisnicu.",
+          "filename": "dochadzka_poslancov_2026_2027.pdf",
+          "pages": 1,
+          "published_date": "2026-12-15"
         }
       ],
       "mapping_status": "partial"
