@@ -23,7 +23,8 @@
           "published_date": "2026-02-04",
           "source_verified": true,
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
-          "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/1/.html"
+          "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/1/.html",
+          "status": "pdf_opened_and_text_extracted"
         },
         {
           "type": "uznesenia",
@@ -46,7 +47,33 @@
           "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/5/.html"
         }
       ],
-      "mapping_status": "all_listed_documents_direct_links_verified"
+      "mapping_status": "invitation_verified_other_documents_pending",
+      "review": {
+        "checked_at_utc": "2026-12-16",
+        "meeting_title": "XXIII. riadne zasadnutie poslancov Obecného zastupiteľstva v Lietavskej Lúčke",
+        "meeting_date": "2026-02-09",
+        "meeting_time": "17:00",
+        "venue": "zasadačka Obecného úradu Lietavská Lúčka",
+        "agenda": [
+          "Otvorenie",
+          "Schválenie programu rokovania",
+          "Určenie zapisovateľa a overovateľov zápisnice",
+          "Kontrola uznesení OZ",
+          "Správa o kontrolnej činnosti hlavného kontrolóra obce Lietavská Lúčka za rok 2025",
+          "Správy hlavného kontrolóra obce z vykonaných kontrol",
+          "Žiadosti organizácií o poskytnutie dotácií z rozpočtu obce",
+          "Nadobudnutie majetku do vlastníctva obce, parcela E KN č. 104/3",
+          "Zámer na priamy predaj pozemku, parcela C KN č. 689",
+          "Investície",
+          "Zmena rozpočtu ZŠ a obce",
+          "Rôzne",
+          "Diskusia",
+          "Záver"
+        ],
+        "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
+        "source_document_pages": 1,
+        "extracted_text_status": "complete"
+      }
     },
     {
       "date": "2026-04-13",
@@ -323,9 +350,11 @@
     }
   ],
   "limitations": [
-    "The link manifest is complete for the 8 meetings and 25 documents listed in the official 2026 archive.",
-    "PDF binaries and extracted full text have not yet been archived in this repository.",
-    "GitHub Actions direct access to the municipality website is blocked by hCaptcha, so automated PDF downloading from Actions is not currently available.",
+    "The 2026 link manifest contains all 8 meeting dates and 25 mapped document entries.",
+    "For the 9 February meeting, the invitation PDF was opened and its full one-page text extracted.",
+    "The February resolutions and minutes PDF links have not been independently verified or opened; earlier candidate file IDs remain explicitly unverified.",
+    "The remaining 2026 PDF binaries and full extracted text are not yet stored in this repository.",
+    "GitHub Actions direct access to the municipality website is blocked by hCaptcha.",
     "No baseline has been created and no schedule is enabled."
   ],
   "link_manifest_complete": true,
