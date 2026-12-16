@@ -6,7 +6,7 @@ from pathlib import Path
 import fitz
 import numpy as np
 import requests
-from rapidocr import RapidOCR
+from rapidocr import EngineType, ModelType, OCRVersion, RapidOCR
 
 URL = "https://lietavskalucka.esmao.sk/download.dat?id=3AF9E6CC556D4A0A91A678140C3F20D5-AB1A869DA12F0385BC313AEA8BBD8C4F"
 NAME = "Rozhodnutie.pdf"
@@ -24,14 +24,14 @@ def main():
 
     print("Inicializujem RapidOCR (PP-OCRv6, slovenčina, ONNX Runtime).", flush=True)
     engine = RapidOCR(params={
-        "Det.engine_type": "onnxruntime",
+        "Det.engine_type": EngineType.ONNXRUNTIME,
         "Det.lang_type": "sk",
-        "Det.model_type": "small",
-        "Det.ocr_version": "PP-OCRv6",
-        "Rec.engine_type": "onnxruntime",
+        "Det.model_type": ModelType.SMALL,
+        "Det.ocr_version": OCRVersion.PPOCRV6,
+        "Rec.engine_type": EngineType.ONNXRUNTIME,
         "Rec.lang_type": "sk",
-        "Rec.model_type": "small",
-        "Rec.ocr_version": "PP-OCRv6",
+        "Rec.model_type": ModelType.SMALL,
+        "Rec.ocr_version": OCRVersion.PPOCRV6,
     })
 
     pages = []
