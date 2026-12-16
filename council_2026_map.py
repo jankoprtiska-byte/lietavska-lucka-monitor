@@ -5,7 +5,7 @@ from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
 BASE = "https://www.lietavskalucka.sk"
-ARCHIVE = f"{BASE}/zasadnutie.html"
+ARCHIVE = f"{BASE}/zasadnutie/mid/191663/ma0/2026/.html"
 OUT = Path("diagnostics")
 OUT.mkdir(exist_ok=True)
 DOC_EXT = (".pdf",".doc",".docx",".xls",".xlsx",".ppt",".pptx",".odt",".ods",".rtf",".zip",".jpg",".jpeg",".png",".tif",".tiff")
@@ -43,7 +43,7 @@ def main():
     report = {
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "year": 2026,
-        "scope": "Oficialny archiv zasadnuti obecneho zastupitelstva za rok 2026; zasadnutia a vsetky ich polozky/dokumenty.",
+        "scope": "Priamy rocny archiv zasadnuti obecneho zastupitelstva za rok 2026; zasadnutia a vsetky ich polozky/dokumenty.",
         "archive_url": ARCHIVE,
         "archive": None,
         "meetings": [],
@@ -56,7 +56,8 @@ def main():
             archive = read_page(browser, ARCHIVE)
             report["archive"] = {
                 "url": archive["url"], "status": archive["status"], "title": archive["title"],
-                "year_heading_found": "Aktuálny rok 2026" in archive["text"] or "Aktualny rok 2026" in archive["text"]
+                "year_heading_found": "Aktuálny rok 2026" in archive["text"] or "Aktualny rok 2026" in archive["text"],
+                "challenge_detected": "hcaptcha" in (archive["title"] + " " + archive["text"]).lower() or "/verify" in archive["url"]
             }
             meeting_links = {}
             for link in archive["links"]:
@@ -65,7 +66,8 @@ def main():
                 if re.search(r"2026-\d{2}-\d{2}-zasadnutie|/zasadanie/", urlparse(link["url"]).path) and "2026" in link["url"] + link["text"]:
                     meeting_links.setdefault(link["url"], link["text"])
             if not meeting_links:
-                report["errors"].append({"url": ARCHIVE, "error": "Na archívnej stránke sa nenašli odkazy na zasadnutia 2026."})
+                reason = "Stránka vrátila bezpečnostné overenie hCaptcha." if report["archive"]["challenge_detected"] else "Na ročnej archívnej stránke sa nenašli odkazy na zasadnutia 2026."
+                report["errors"].append({"url": ARCHIVE, "error": reason})
 
             for meeting_url, meeting_label in meeting_links.items():
                 try:
