@@ -14,12 +14,17 @@ LISTINGS = [
     {
         "name": "aktuality",
         "url": f"{BASE}/cms/novinky/zoznam?CompanyOwnerID=1323",
-        "detail_pattern": re.compile(r"/cms/news/\d+"),
+        "detail_pattern": re.compile(r"/cms/news/\\d+"),
     },
     {
         "name": "uradna_tabula",
         "url": f"{BASE}/edem/uradna-tabula/zoznam",
-        "detail_pattern": re.compile(r"/edem/noticeboard/notice/\d+"),
+        "detail_pattern": re.compile(r"/edem/noticeboard/notice/\\d+"),
+    },
+    {
+        "name": "zasadnutia_zastupitelstva",
+        "url": f"{BASE}/session/zoznam",
+        "detail_pattern": re.compile(r"/session/\\d+"),
     },
 ]
 DOCUMENT_EXTENSIONS = (
@@ -28,7 +33,7 @@ DOCUMENT_EXTENSIONS = (
 )
 
 def clean(value):
-    return re.sub(r"\s+", " ", value or "").strip()
+    return re.sub(r"\\s+", " ", value or "").strip()
 
 def is_document(url):
     path = urlparse(url).path.lower()
@@ -72,12 +77,13 @@ def crawl_listing(browser, listing):
                 raise RuntimeError(f"HTTP {response.status if response else 'no response'}")
             page.wait_for_timeout(700)
             links = absolute_links(page, page.url)
-            title = clean(page.title())
+            body = clean(page.locator("body").inner_text(timeout=15000))
             page_summaries.append({
                 "url": page.url,
-                "title": title,
+                "title": clean(page.title()),
                 "http_status": response.status,
                 "link_count": len(links),
+                "empty_state": "Neboli nájdené žiadne záznamy" in body,
             })
 
             for link in links:
@@ -91,25 +97,11 @@ def crawl_listing(browser, listing):
                             "section": listing["name"],
                         }
 
-                # Follow pagination links belonging to this listing path.
                 if parsed.netloc == urlparse(BASE).netloc:
                     base_path = urlparse(listing["url"]).path
                     if parsed.path == base_path and "page" in parse_qs(parsed.query):
                         if link["url"] not in visited_pages and link["url"] not in queue:
                             queue.append(link["url"])
-
-            # The news archive may expose a next-page link under a different
-            # route/query format; all links matching its own path are followed.
-            for link in links:
-                parsed = urlparse(link["url"])
-                if (
-                    parsed.netloc == urlparse(BASE).netloc
-                    and parsed.path == urlparse(listing["url"]).path
-                    and link["url"] not in visited_pages
-                    and link["url"] not in queue
-                    and ("page=" in parsed.query or "Page=" in parsed.query)
-                ):
-                    queue.append(link["url"])
 
         except Exception as exc:
             page_errors.append({"url": url, "error": f"{type(exc).__name__}: {exc}"})
@@ -130,6 +122,7 @@ def crawl_detail(browser, item):
         **item,
         "success": False,
         "title": None,
+        "page_heading": None,
         "published_date": None,
         "updated_date": None,
         "body_text": "",
@@ -144,15 +137,18 @@ def crawl_detail(browser, item):
         page.wait_for_timeout(500)
         result["final_url"] = page.url
         result["http_status"] = response.status
-        result["title"] = clean(page.locator("h1").first.inner_text(timeout=10000)) if page.locator("h1").count() else clean(page.title())
+        result["page_heading"] = clean(page.locator("h1").first.inner_text(timeout=10000)) if page.locator("h1").count() else clean(page.title())
+        # The portal's H1 is only a generic section label; the listing link
+        # contains the actual notice title and is therefore the canonical title.
+        result["title"] = item.get("list_title") or result["page_heading"]
         result["body_text"] = clean(page.locator("body").inner_text(timeout=15000))
         result["all_links"] = absolute_links(page, page.url)
         result["attachments"] = [
             link for link in result["all_links"] if is_document(link["url"])
         ]
 
-        published = re.search(r"Zverejnen[eé]:\s*(\d{1,2}\.\d{1,2}\.\d{4})", result["body_text"], re.I)
-        updated = re.search(r"Aktualizovan[eé]:\s*(\d{1,2}\.\d{1,2}\.\d{4})", result["body_text"], re.I)
+        published = re.search(r"Zverejnen[eé]:\\s*(\\d{1,2}\\.\\d{1,2}\\.\\d{4})", result["body_text"], re.I)
+        updated = re.search(r"Aktualizovan[eé]:\\s*(\\d{1,2}\\.\\d{1,2}\\.\\d{4})", result["body_text"], re.I)
         result["published_date"] = published.group(1) if published else None
         result["updated_date"] = updated.group(1) if updated else None
         result["success"] = bool(result["title"] and result["body_text"])
@@ -164,14 +160,14 @@ def crawl_detail(browser, item):
 
 def main():
     report = {
-        "schema_version": 1,
+        "schema_version": 2,
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
-        "scope": "Obec Lietavská Lúčka – archív aktualít a úradná tabuľa",
+        "scope": "Obec Lietavská Lúčka – aktuality, úradná tabuľa a zasadnutia zastupiteľstva",
         "complete": False,
         "listings": [],
         "items": [],
         "errors": [],
-        "note": "Toto je diagnostický zber metadát a odkazov. Baseline ani denný plánovač sa nevytvárajú.",
+        "note": "Diagnostický zber metadát a odkazov. Prílohy sa spracujú v samostatnom kroku. Baseline ani denný plánovač sa nevytvárajú.",
     }
 
     with sync_playwright() as p:
@@ -210,6 +206,7 @@ def main():
                 "name": section["name"],
                 "pages_crawled": len(section["pages"]),
                 "detail_items": section["detail_count"],
+                "empty_state": any(p.get("empty_state") for p in section["pages"]),
                 "errors": len(section["errors"]),
             }
             for section in report["listings"]
