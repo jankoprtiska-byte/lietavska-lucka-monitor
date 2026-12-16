@@ -2,6 +2,7 @@ import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
+import socket
 from urllib.request import Request, urlopen
 from urllib.error import URLError, HTTPError
 
@@ -64,6 +65,11 @@ def main():
             # server/network response problem from a Chromium-specific issue.
             if target["name"] == "zilinsky_samospravny_kraj":
                 try:
+                    item["dns_probe"] = sorted({
+                        result[4][0] for result in socket.getaddrinfo(
+                            "zilinskazupa.sk", 443, type=socket.SOCK_STREAM
+                        )
+                    })
                     request = Request(
                         target["url"],
                         headers={"User-Agent": "Mozilla/5.0 (compatible; PortalDiagnostics/1.0)"},
@@ -82,7 +88,7 @@ def main():
                             "final_url": probe.geturl(),
                             "content_type": probe.headers.get("Content-Type"),
                             "bytes_read": len(raw),
-                            "title": re.sub(r"\\s+", " ", title_match.group(1)).strip()
+                            "title": re.sub(r"\s+", " ", title_match.group(1)).strip()
                                 if title_match else None,
                         }
                 except HTTPError as exc:
@@ -230,6 +236,8 @@ def main():
                     "title": t.get("title"),
                     "links": len(t["links"]),
                     "documents": len(t["document_links"]),
+                    "http_probe": t.get("http_probe"),
+                    "dns_probe": t.get("dns_probe"),
                     "errors": t["errors"],
                 }
                 for t in report["targets"]
