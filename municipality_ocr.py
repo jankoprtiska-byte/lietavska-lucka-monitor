@@ -18,9 +18,11 @@ CHECKPOINT = Path("diagnostics/municipality_ocr_checkpoint.json")
 HEADERS = {"User-Agent": "LietavskaLuckaMunicipalityMonitor/0.1"}
 
 # OCR je záťažovo náročný; nižšie DPI výrazne skracuje čas a znižuje pamäť.
-MAX_WORKERS = 4
-OCR_DPI = 160
-TESSERACT_TIMEOUT_SECONDS = 180
+MAX_WORKERS = 2
+OCR_DPI = 120
+MAX_IMAGE_SIDE = 1800
+TESSERACT_TIMEOUT_SECONDS = 90
+FALLBACK_TIMEOUT_SECONDS = 60
 
 
 def atomic_write_json(path, data):
@@ -44,16 +46,39 @@ def ocr_pdf(content):
     try:
         for index, page in enumerate(pdf):
             try:
-                pix = page.get_pixmap(dpi=OCR_DPI, alpha=False)
-                image = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
-                text = pytesseract.image_to_string(
-                    image,
-                    lang="slk+eng",
-                    config="--psm 3",
-                    timeout=TESSERACT_TIMEOUT_SECONDS,
-                )
+                # Renderovať priamo v sivej škále a obmedziť rozmery.
+                # Niektoré obecné výkresy majú extrémne veľké skenované strany.
+                pix = page.get_pixmap(dpi=OCR_DPI, colorspace=fitz.csGRAY, alpha=False)
+                image = Image.frombytes("L", [pix.width, pix.height], pix.samples)
+                image.thumbnail((MAX_IMAGE_SIDE, MAX_IMAGE_SIDE), Image.Resampling.LANCZOS)
+
+                # Prvý pokus: rýchlejšia segmentácia bežného dokumentu.
+                try:
+                    text = pytesseract.image_to_string(
+                        image,
+                        lang="slk+eng",
+                        config="--oem 1 --psm 6",
+                        timeout=TESSERACT_TIMEOUT_SECONDS,
+                    )
+                    method = "psm6"
+                except RuntimeError:
+                    # Záložný režim pre riedky text, formuláre a výkresy.
+                    text = pytesseract.image_to_string(
+                        image,
+                        lang="slk+eng",
+                        config="--oem 1 --psm 11",
+                        timeout=FALLBACK_TIMEOUT_SECONDS,
+                    )
+                    method = "psm11_fallback"
+
                 cleaned = text.strip()
-                pages.append({"page": index + 1, "text": cleaned, "chars": len(cleaned)})
+                pages.append({
+                    "page": index + 1,
+                    "text": cleaned,
+                    "chars": len(cleaned),
+                    "ocr_method": method,
+                    "image_size": [image.width, image.height],
+                })
             except Exception as exc:
                 errors.append({
                     "page": index + 1,
@@ -124,7 +149,7 @@ def build_report(source, targets, results, in_progress=False):
     failed = [item for item in results if item["status"] == "failed"]
     partial = [item for item in results if item["status"] == "ocr_partial"]
     report = {
-        "schema_version": 2,
+        "schema_version": 3,
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "source_documents_checked_at_utc": source.get("checked_at_utc"),
         "complete": (
@@ -162,8 +187,11 @@ def build_report(source, targets, results, in_progress=False):
         "documents": results,
         "settings": {
             "ocr_dpi": OCR_DPI,
+            "max_image_side_px": MAX_IMAGE_SIDE,
             "max_workers": MAX_WORKERS,
             "tesseract_timeout_seconds_per_page": TESSERACT_TIMEOUT_SECONDS,
+            "fallback_timeout_seconds_per_page": FALLBACK_TIMEOUT_SECONDS,
+            "ocr_configs": ["--oem 1 --psm 6", "--oem 1 --psm 11 (fallback)"],
         },
         "note": (
             "Výsledok sa zapisuje priebežne po každom dokončenom dokumente. "
