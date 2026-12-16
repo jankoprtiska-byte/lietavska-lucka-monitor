@@ -1,6 +1,10 @@
 name: Council archive links test
 
 on:
+  push:
+    paths:
+      - "zasadnutia_pdf.py"
+      - ".github/workflows/council-archive-links-test.yml"
   workflow_dispatch:
     inputs:
       years:
