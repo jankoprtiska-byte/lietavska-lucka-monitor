@@ -14,17 +14,17 @@ LISTINGS = [
     {
         "name": "aktuality",
         "url": f"{BASE}/cms/novinky/zoznam?CompanyOwnerID=1323",
-        "detail_pattern": re.compile(r"/cms/news/\\d+"),
+        "detail_pattern": re.compile(r"/cms/news/\d+"),
     },
     {
         "name": "uradna_tabula",
         "url": f"{BASE}/edem/uradna-tabula/zoznam",
-        "detail_pattern": re.compile(r"/edem/noticeboard/notice/\\d+"),
+        "detail_pattern": re.compile(r"/edem/noticeboard/notice/\d+"),
     },
     {
         "name": "zasadnutia_zastupitelstva",
         "url": f"{BASE}/session/zoznam",
-        "detail_pattern": re.compile(r"/session/\\d+"),
+        "detail_pattern": re.compile(r"/session/\d+"),
     },
 ]
 DOCUMENT_EXTENSIONS = (
@@ -33,7 +33,7 @@ DOCUMENT_EXTENSIONS = (
 )
 
 def clean(value):
-    return re.sub(r"\\s+", " ", value or "").strip()
+    return re.sub(r"\s+", " ", value or "").strip()
 
 def is_document(url):
     path = urlparse(url).path.lower()
@@ -147,8 +147,8 @@ def crawl_detail(browser, item):
             link for link in result["all_links"] if is_document(link["url"])
         ]
 
-        published = re.search(r"Zverejnen[eé]:\\s*(\\d{1,2}\\.\\d{1,2}\\.\\d{4})", result["body_text"], re.I)
-        updated = re.search(r"Aktualizovan[eé]:\\s*(\\d{1,2}\\.\\d{1,2}\\.\\d{4})", result["body_text"], re.I)
+        published = re.search(r"Zverejnen[eé]:\s*(\d{1,2}\.\d{1,2}\.\d{4})", result["body_text"], re.I)
+        updated = re.search(r"Aktualizovan[eé]:\s*(\d{1,2}\.\d{1,2}\.\d{4})", result["body_text"], re.I)
         result["published_date"] = published.group(1) if published else None
         result["updated_date"] = updated.group(1) if updated else None
         result["success"] = bool(result["title"] and result["body_text"])
