@@ -2,6 +2,8 @@ import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import URLError, HTTPError
 
 from playwright.sync_api import sync_playwright
 
@@ -57,6 +59,53 @@ def main():
             }
             page = context.new_page()
             response = None
+
+            # Independent HTTP probe for the ŽSK host. This distinguishes a
+            # server/network response problem from a Chromium-specific issue.
+            if target["name"] == "zilinsky_samospravny_kraj":
+                try:
+                    request = Request(
+                        target["url"],
+                        headers={"User-Agent": "Mozilla/5.0 (compatible; PortalDiagnostics/1.0)"},
+                    )
+                    with urlopen(request, timeout=20) as probe:
+                        raw = probe.read(200000)
+                        probe_text = raw.decode("utf-8", errors="replace")
+                        title_match = re.search(
+                            r"<title[^>]*>(.*?)</title>",
+                            probe_text,
+                            flags=re.IGNORECASE | re.DOTALL,
+                        )
+                        item["http_probe"] = {
+                            "success": 200 <= probe.status < 400,
+                            "status": probe.status,
+                            "final_url": probe.geturl(),
+                            "content_type": probe.headers.get("Content-Type"),
+                            "bytes_read": len(raw),
+                            "title": re.sub(r"\\s+", " ", title_match.group(1)).strip()
+                                if title_match else None,
+                        }
+                except HTTPError as exc:
+                    item["http_probe"] = {
+                        "success": False,
+                        "status": exc.code,
+                        "error": str(exc),
+                    }
+                except Exception as exc:
+                    item["http_probe"] = {
+                        "success": False,
+                        "error": f"{type(exc).__name__}: {exc}",
+                    }
+
+                if not item["http_probe"]["success"]:
+                    item["errors"].append(
+                        "Samostatný HTTP test ŽSK zlyhal: "
+                        + item["http_probe"].get("error", f"HTTP {item['http_probe'].get('status')}")
+                    )
+                    page.close()
+                    report["overall_success"] = False
+                    report["targets"].append(item)
+                    continue
 
             try:
                 # "commit" separates basic server response from a page whose
