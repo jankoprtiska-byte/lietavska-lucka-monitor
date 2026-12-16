@@ -1,0 +1,30 @@
+name: Council RSS diagnostic
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "council_rss_test.py"
+      - ".github/workflows/council-rss-test.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test-rss:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test official council RSS feed
+        run: python council_rss_test.py
+      - name: Upload RSS diagnostic
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: council-rss-diagnostic
+          path: diagnostics/
+          retention-days: 14
