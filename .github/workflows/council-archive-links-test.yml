@@ -6,11 +6,6 @@ on:
       - "zasadnutia_pdf.py"
       - ".github/workflows/council-archive-links-test.yml"
   workflow_dispatch:
-    inputs:
-      years:
-        description: "Roky na kontrolu, oddelené medzerou"
-        required: true
-        default: "2026"
 
 permissions:
   contents: read
