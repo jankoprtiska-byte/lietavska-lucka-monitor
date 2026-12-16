@@ -100,7 +100,7 @@ def main():
                                 "final_url": probe.geturl(),
                                 "content_type": probe.headers.get("Content-Type"),
                                 "bytes_read": len(raw),
-                                "title": re.sub(r"\\s+", " ", title_match.group(1)).strip()
+                                "title": re.sub(r"\s+", " ", title_match.group(1)).strip()
                                     if title_match else None,
                             }
                             if probe_item["http"]["success"] and selected_url is None:
@@ -261,6 +261,7 @@ def main():
                     "title": t.get("title"),
                     "links": len(t["links"]),
                     "documents": len(t["document_links"]),
+                    "host_probes": t.get("host_probes"),
                     "http_probe": t.get("http_probe"),
                     "dns_probe": t.get("dns_probe"),
                     "errors": t["errors"],
