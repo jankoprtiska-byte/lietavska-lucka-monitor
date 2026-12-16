@@ -1,0 +1,39 @@
+name: Council archive links test
+
+on:
+  workflow_dispatch:
+    inputs:
+      years:
+        description: "Roky na kontrolu, oddelené medzerou"
+        required: true
+        default: "2026"
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Discover council document links
+        shell: bash
+        run: |
+          python zasadnutia_pdf.py --roky \${{ github.event.inputs.years }}
+      - name: Upload discovery results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: council-archive-links
+          path: |
+            odkazy.csv
+            odkazy.txt
+            zasadnutia_stav.json
+          if-no-files-found: warn
+          retention-days: 14
