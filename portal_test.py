@@ -22,7 +22,7 @@ TARGETS = [
     },
     {
         "name": "zilinsky_samospravny_kraj",
-        "url": "https://zilinskazupa.sk/",
+        "url": "https://www.zilinskazupa.sk/",
     },
 ]
 
@@ -61,57 +61,82 @@ def main():
             page = context.new_page()
             response = None
 
-            # Independent HTTP probe for the ŽSK host. This distinguishes a
-            # server/network response problem from a Chromium-specific issue.
+            # Probe both host variants. Prefer www, but fall back to the
+            # bare domain if only that endpoint is reachable.
             if target["name"] == "zilinsky_samospravny_kraj":
-                try:
-                    item["dns_probe"] = sorted({
-                        result[4][0] for result in socket.getaddrinfo(
-                            "zilinskazupa.sk", 443, type=socket.SOCK_STREAM
-                        )
-                    })
-                    request = Request(
-                        target["url"],
-                        headers={"User-Agent": "Mozilla/5.0 (compatible; PortalDiagnostics/1.0)"},
-                    )
-                    with urlopen(request, timeout=20) as probe:
-                        raw = probe.read(200000)
-                        probe_text = raw.decode("utf-8", errors="replace")
-                        title_match = re.search(
-                            r"<title[^>]*>(.*?)</title>",
-                            probe_text,
-                            flags=re.IGNORECASE | re.DOTALL,
-                        )
-                        item["http_probe"] = {
-                            "success": 200 <= probe.status < 400,
-                            "status": probe.status,
-                            "final_url": probe.geturl(),
-                            "content_type": probe.headers.get("Content-Type"),
-                            "bytes_read": len(raw),
-                            "title": re.sub(r"\s+", " ", title_match.group(1)).strip()
-                                if title_match else None,
-                        }
-                except HTTPError as exc:
-                    item["http_probe"] = {
-                        "success": False,
-                        "status": exc.code,
-                        "error": str(exc),
-                    }
-                except Exception as exc:
-                    item["http_probe"] = {
-                        "success": False,
-                        "error": f"{type(exc).__name__}: {exc}",
-                    }
+                host_probes = []
+                selected_url = None
+                for candidate_url in (
+                    "https://www.zilinskazupa.sk/",
+                    "https://zilinskazupa.sk/",
+                ):
+                    host = candidate_url.split("/")[2]
+                    probe_item = {"url": candidate_url}
+                    try:
+                        probe_item["dns"] = sorted({
+                            result[4][0] for result in socket.getaddrinfo(
+                                host, 443, type=socket.SOCK_STREAM
+                            )
+                        })
+                    except Exception as exc:
+                        probe_item["dns_error"] = f"{type(exc).__name__}: {exc}"
 
-                if not item["http_probe"]["success"]:
+                    try:
+                        request = Request(
+                            candidate_url,
+                            headers={"User-Agent": "Mozilla/5.0 (compatible; PortalDiagnostics/1.0)"},
+                        )
+                        with urlopen(request, timeout=20) as probe:
+                            raw = probe.read(200000)
+                            probe_text = raw.decode("utf-8", errors="replace")
+                            title_match = re.search(
+                                r"<title[^>]*>(.*?)</title>",
+                                probe_text,
+                                flags=re.IGNORECASE | re.DOTALL,
+                            )
+                            probe_item["http"] = {
+                                "success": 200 <= probe.status < 400,
+                                "status": probe.status,
+                                "final_url": probe.geturl(),
+                                "content_type": probe.headers.get("Content-Type"),
+                                "bytes_read": len(raw),
+                                "title": re.sub(r"\\s+", " ", title_match.group(1)).strip()
+                                    if title_match else None,
+                            }
+                            if probe_item["http"]["success"] and selected_url is None:
+                                selected_url = candidate_url
+                    except HTTPError as exc:
+                        probe_item["http"] = {
+                            "success": False,
+                            "status": exc.code,
+                            "error": str(exc),
+                        }
+                    except Exception as exc:
+                        probe_item["http"] = {
+                            "success": False,
+                            "error": f"{type(exc).__name__}: {exc}",
+                        }
+                    host_probes.append(probe_item)
+
+                item["host_probes"] = host_probes
+                item["dns_probe"] = {
+                    p["url"]: p.get("dns", p.get("dns_error")) for p in host_probes
+                }
+                item["http_probe"] = {
+                    p["url"]: p.get("http") for p in host_probes
+                }
+
+                if selected_url is None:
                     item["errors"].append(
-                        "Samostatný HTTP test ŽSK zlyhal: "
-                        + item["http_probe"].get("error", f"HTTP {item['http_probe'].get('status')}")
+                        "HTTP test zlyhal pre www aj základnú doménu ŽSK."
                     )
                     page.close()
                     report["overall_success"] = False
                     report["targets"].append(item)
                     continue
+
+                target["url"] = selected_url
+                item["selected_url"] = selected_url
 
             try:
                 # "commit" separates basic server response from a page whose
