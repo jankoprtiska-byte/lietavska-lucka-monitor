@@ -1,0 +1,33 @@
+name: ZSK Access Probe
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run ZSK access probe
+        run: python zsk_access_probe.py
+
+      - name: Upload probe report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zsk-access-probe-report
+          path: diagnostics/zsk_access_probe.json
+          retention-days: 14
