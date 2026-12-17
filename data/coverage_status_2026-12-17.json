@@ -161,7 +161,73 @@
       "procurement": "UVO/CRZ-derived summary available; no 2026 result listed in the profile snapshot, but this is not a complete substitute for the municipality's own pages"
     },
     "eSMAO_live_status_note": "Full crawl and OCR audit on the canonical host succeeded in workflow run 50020015080; the 16.12.2026 snapshot remains valid.",
-    "official_news_not_found_in_current_esmao_snapshot_minimum": 14
+    "official_news_not_found_in_current_esmao_snapshot_minimum": 14,
+    "page_inventory": {
+      "discovered_pages": 100,
+      "content_returned": 25,
+      "hcaptcha_challenged": 75,
+      "inventory_file": "data/official_site_page_inventory_2026-12-17.json",
+      "complete_sitemap_retrieval": false
+    },
+    "additional_accessible_sections": [
+      {
+        "section": "Starosta",
+        "url": "https://www.lietavskalucka.sk/starosta.html",
+        "content_returned": true
+      },
+      {
+        "section": "Hlavná kontrolórka",
+        "url": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
+        "content_returned": true
+      },
+      {
+        "section": "Tlačivá",
+        "url": "https://www.lietavskalucka.sk/tlaciva.html",
+        "content_returned": true,
+        "links": 153
+      },
+      {
+        "section": "Projekty",
+        "url": "https://www.lietavskalucka.sk/projekty.html",
+        "content_returned": true,
+        "links": 25
+      },
+      {
+        "section": "Referendum 2026",
+        "url": "https://www.lietavskalucka.sk/referendum-2026.html",
+        "content_returned": true
+      },
+      {
+        "section": "Faktúry Domu kultúry",
+        "url": "https://www.lietavskalucka.sk/faktury-dom-kultury.html",
+        "content_returned": true,
+        "links": 97
+      },
+      {
+        "section": "Podlimitné zákazky",
+        "url": "https://www.lietavskalucka.sk/podlimitne-zakazky-0.html",
+        "content_returned": true,
+        "links": 118
+      },
+      {
+        "section": "Štatút obce",
+        "url": "https://www.lietavskalucka.sk/statut-obce-lietavska-lucka.html",
+        "content_returned": true,
+        "links": 1
+      },
+      {
+        "section": "Spravodaj obce",
+        "url": "https://www.lietavskalucka.sk/spravodaj-obce.html",
+        "content_returned": true,
+        "archived_issues": 34
+      },
+      {
+        "section": "Úradná tabuľa",
+        "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
+        "content_returned": true,
+        "links": 39
+      }
+    ]
   },
   "official_noticeboard_documents": {
     "pdf_links": 26,
