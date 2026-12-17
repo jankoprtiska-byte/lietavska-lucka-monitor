@@ -1,0 +1,756 @@
+{
+  "checked_at": "2026-12-17",
+  "sitemap_urls": 93,
+  "tested": 93,
+  "fetched": 18,
+  "hcaptcha": 75,
+  "empty": 0,
+  "errors": 0,
+  "total_chars": 328273,
+  "pages": [
+    {
+      "url": "https://www.lietavskalucka.sk/",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/poslanci.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/rokovaci-poriadok-oz.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/komisie.html",
+      "title": "Komisie | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 575,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/zasadnutie.html",
+      "title": "Zasadnutie | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 3377,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/dokumenty-0.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
+      "title": "Rozpočet obce | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 11373,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/dokumenty-obce.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/informacie.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/stavebny-urad.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/sprava-domu-kultury.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/kniznica.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/multimedialne-centrum.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/velka-spolocenska-sala.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/kaviaren-zrnko.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/divadelny-subor.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/faktury-dom-kultury.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/objednavky-dom-kultury.html",
+      "title": "Objednávky - dom kultúry | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 31301,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/tlaciva.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/uradne-tlaciva-a-ich-podanie.html",
+      "title": "Úradné tlačivá a ich podanie | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 3725,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/kontakt-a-sv-omse.html",
+      "title": "Kontakt a sv. omše | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 1543,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/farska-charita.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/historia-0.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/sucasnost.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/farsky-list.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/fotogaleria.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/osvedcovanie.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/prihlasenie-sa-k-trvalemu-pobytu.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/vyrub-drevin.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/socialne-sluzby.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/samostatne-hospodariaci-rolnik.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/ochrana-ovzdusia.html",
+      "title": "Ochrana ovzdušia | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 3889,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/preskumanie-sposobilosti-stavby-na-uzivanie.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/zaujimave-odkazy.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/sadzobnik-spravnych-poplatkov.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/sadzobnik-uhrad-za-spristupnovanie-informacii.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/bezplatne-poradenstvo.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/krizove-situacie-0.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/kampan.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/informacna-kampan.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/prednasky-pre-verejnost.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/komunalny-a-separovany-odpad.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/uroven-vytriedenia-odpadu.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/zberny-dvor.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/dom-sluzieb.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/zdravotnictvo.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/urbar-haj-lietavska-lucka-ps.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/urbar-dubravy-lietavska-lucka-p-s.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/urbar-patuch-pozemkove-spolocenstvo.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/urbar-ilove-pozemkove-spolocenstvo.html",
+      "title": "Urbar Ilové - Pozemkové spoločenstvo | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 3939,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/dychova-hudba.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/2-.html",
+      "title": "2% | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 7805,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/poloha-obce.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/historia.html",
+      "title": "História | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 983,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/symboly-obce.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/statut-obce-lietavska-lucka.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/obec-v-cislach.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/spravodaj-obce.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/navrh-uzemneho-planu-obce.html",
+      "title": "Návrh Územného plánu obce | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 13227,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/fotogaleria-0.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/vzn-0.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/objednavky.html",
+      "title": "Objednávky | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 12869,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/slobodny-pristup-k-informaciam.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/faktury.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/zmluvy.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/profil-verejneho-obstaravatela-1.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/podlimitne-zakazky-0.html",
+      "title": "Podlimitné zákazky | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 25373,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/zakazky-s-nizkymi-hodnotami.html",
+      "title": "Zákazky s nízkymi hodnotami | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 49919,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/zverejnenie-zameru-predaja-a-prenajatia-majetku-obce.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/sprava-hrobovych-miest.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/projekty.html",
+      "title": "Projekty | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 13744,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-organov-samospravy-obci-a-volby-do-organov-samospravnych-krajov-2026.html",
+      "title": "Voľby do orgánov samosprávy obcí a voľby do orgánov samosprávnych krajov 2026 | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 7459,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/referendum-2026.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-europskeho-parlamentu-2024.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-prezidenta-slovenskej-republiky-2024.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-nr-sr-2023.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/referendum-2023.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-organov-samospravy-obci-a-volby-do-organov-samospravnych-krajov-2022.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-nr-sr-2020.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-europskeho-parlamentu-2019.html",
+      "title": "Voľby do Európskeho parlamentu 2019 | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 13295,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-prezidenta-slovenskej-republiky-2019.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-organov-samospravy-obci-2018.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-organov-samospravnych-krajov-2017.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-nr-sr-2016.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/vysledky.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/referendum-2015.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/volby-do-organov-samospravy-obci-2014.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/kontakt-0.html",
+      "title": "Kontakt | Lietavská Lúčka",
+      "status": "fetched",
+      "chars": 2182,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/pristupnost.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "links": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/ochrana-osobnych-udajov.html",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 359,
+      "links": 0,
+      "error": null
+    }
+  ]
+}
