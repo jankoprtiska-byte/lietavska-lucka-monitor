@@ -77,3 +77,5 @@ def main():
  if summary["downloaded_pdfs"]!=3: raise SystemExit(2)
 
 if __name__=="__main__": main()
+
+# Trigger first official archive chain download test.
