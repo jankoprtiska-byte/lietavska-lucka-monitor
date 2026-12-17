@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-17",
+  "feeds": [
+    {
+      "id": "2_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=2_atom",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Security Verification - hCaptcha</title>\n    <link rel=\"stylesheet\" href=\"https://www.lietavskalucka.sk/styles.css\">\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=en\" async=\"\" defer=\"\"></script>\n</head>\n<body>\n    <div class=\"container\">\n        <!-- Language Switcher -->\n        <div class=\"language-switcher\">\n            <button class=\"lang-btn \" title=\"Prepnúť na slovenčinu\">\n               ",
+      "error": null
+    },
+    {
+      "id": "4_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=4_atom",
+      "status": "feed_with_items",
+      "chars": 961,
+      "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n\r\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n\r\n\r\t<title>Lietavská Lúčka Feed</title>\r\n\t<subtitle>VZN</subtitle>\r\n\t<link href=\"https://www.lietavskalucka.sk/get_rss.php?id=4_atom\" type=\"application/atom+rss\" rel=\"alternate\" />\r\n\t<id>https://www.lietavskalucka.sk/get_rss.php?id=4_atom</id>\r\n\t<updated>2026-12-17T09:35:04+02:00</updated>\r\n\t<author>\n\t\t<name>Lietavská Lúčka</name>\n\t</author>\n\n\t<entry>\n\r\t\t<id>https://www.lietavskalucka.sk/vzn/vseobecne-zavazne-nariadenie-c--1-2026-obce-lietavska-lucka-o-miestnych-daniach-a-o-miestnom-poplatku-za-komunalne-odpad",
+      "error": null
+    },
+    {
+      "id": "6_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=6_atom",
+      "status": "hcaptcha",
+      "chars": 457,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Security Verification - hCaptcha</title>\n    <link rel=\"stylesheet\" href=\"https://www.lietavskalucka.sk/styles.css\">\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=en\" async=\"\" defer=\"\"></script>\n</head>\n<body>\n    <div class=\"container\">\n        <!-- Language Switcher -->\n        <div class=\"language-switcher\">\n            <button class=\"lang-btn \" title=\"Prepnúť na slovenčinu\">\n               ",
+      "error": null
+    },
+    {
+      "id": "8_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=8_atom",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Security Verification - hCaptcha</title>\n    <link rel=\"stylesheet\" href=\"https://www.lietavskalucka.sk/styles.css\">\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=en\" async=\"\" defer=\"\"></script>\n</head>\n<body>\n    <div class=\"container\">\n        <!-- Language Switcher -->\n        <div class=\"language-switcher\">\n            <button class=\"lang-btn \" title=\"Prepnúť na slovenčinu\">\n               ",
+      "error": null
+    },
+    {
+      "id": "11_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=11_atom",
+      "status": "hcaptcha",
+      "chars": 457,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Security Verification - hCaptcha</title>\n    <link rel=\"stylesheet\" href=\"https://www.lietavskalucka.sk/styles.css\">\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=en\" async=\"\" defer=\"\"></script>\n</head>\n<body>\n    <div class=\"container\">\n        <!-- Language Switcher -->\n        <div class=\"language-switcher\">\n            <button class=\"lang-btn \" title=\"Prepnúť na slovenčinu\">\n               ",
+      "error": null
+    },
+    {
+      "id": "14_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=14_atom",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "preview": "<!DOCTYPE html><html lang=\"en\"><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Security Verification - hCaptcha</title>\n    <link rel=\"stylesheet\" href=\"https://www.lietavskalucka.sk/styles.css\">\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=en\" async=\"\" defer=\"\"></script>\n</head>\n<body>\n    <div class=\"container\">\n        <!-- Language Switcher -->\n        <div class=\"language-switcher\">\n            <button class=\"lang-btn \" title=\"Prepnúť na slovenčinu\">\n               ",
+      "error": null
+    }
+  ]
+}
