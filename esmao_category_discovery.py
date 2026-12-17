@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 import xml.etree.ElementTree as ET
 
 BASE="https://lietavska-lucka.esmao.sk"
-URLS=[BASE+"/",BASE+"/robots.txt",BASE+"/sitemap.xml"]
+URLS=[BASE+"/",BASE+"/robots.txt",BASE+"/sitemap.xml",BASE+"/cms/novinky",BASE+"/edem/uradna-tabula/zoznam",BASE+"/rss/news/1323?slug=obec-lietavska-lucka",BASE+"/rss/noticeboard/1323?slug=obec-lietavska-lucka",BASE+"/session/zoznam"]
 s=requests.Session()
 s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; LietavskaLuckaMonitor/1.0)"})
 results=[]
@@ -25,6 +25,8 @@ for url in URLS:
   elif url.endswith("robots.txt"):
    item["text"]=r.text[:5000]
   else:
+   item["looks_xml"]=r.content.lstrip().startswith(b"<?xml") or b"<feed" in r.content[:1000].lower() or b"<rss" in r.content[:1000].lower()
+   item["hcaptcha"]="hcaptcha" in r.text.lower() or "verify?redirect" in r.url.lower()
    soup=BeautifulSoup(r.text,"html.parser")
    item["title"]=soup.title.get_text(" ",strip=True) if soup.title else None
    links=[]
