@@ -1,0 +1,33 @@
+{
+  "meeting_date": "2026-12-14",
+  "tested_at_utc": "2026-12-17T06:20:02Z",
+  "method": "Playwright Chromium headless opened the official item pages and attempted to click each PDF link.",
+  "tested": 3,
+  "downloaded_pdfs": 0,
+  "outcome": "blocked_by_hcaptcha",
+  "results": [
+    {
+      "type": "pozvanka",
+      "item_page": "https://www.lietavskalucka.sk/zasadanie-polozka/mestske-zastupitelstvo-pozvanka-na-ii--zasadnutie-poslancov-oz-187209-0.html",
+      "item_page_status": 200,
+      "final_url": "https://www.lietavskalucka.sk/verify?redirect=/zasadanie-polozka/mestske-zastupitelstvo-pozvanka-na-ii--zasadnutie-poslancov-oz-187209-0.html",
+      "status": "hcaptcha_verification_page"
+    },
+    {
+      "type": "uznesenia",
+      "item_page": "https://www.lietavskalucka.sk/zasadanie-polozka/mestska-rada-uznesenia-z-ii--zasadnutia-oz-187390-0.html",
+      "item_page_status": 200,
+      "final_url": "https://www.lietavskalucka.sk/verify?redirect=/zasadanie-polozka/mestska-rada-uznesenia-z-ii--zasadnutia-oz-187390-0.html",
+      "status": "hcaptcha_verification_page"
+    },
+    {
+      "type": "dochadzka",
+      "item_page": "https://www.lietavskalucka.sk/zasadanie-polozka/snem-apums--187392-0.html",
+      "item_page_status": 200,
+      "final_url": "https://www.lietavskalucka.sk/verify?redirect=/zasadanie-polozka/snem-apums--187392-0.html",
+      "status": "hcaptcha_verification_page"
+    }
+  ],
+  "conclusion": "Using headless Chromium in GitHub Actions does not avoid the site's hCaptcha protection. No PDF bytes were downloaded. Do not mark the PDF links as download-verified.",
+  "next_viable_route": "Use a normal user-controlled browser session after the user completes the hCaptcha challenge, then export the PDFs for OCR. Do not attempt to bypass the CAPTCHA."
+}
