@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install requests pymupdf
+      - run: python -m pip install requests pymupdf numpy pillow onnxruntime==1.32.0 rapidocr==3.10.1
       - run: python wayback_document_extract.py
       - name: Commit extracted text
         run: |
