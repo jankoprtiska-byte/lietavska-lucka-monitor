@@ -1,7 +1,87 @@
 {
-  "checked_at": "2026-12-17T10:43:17.233523+00:00",
+  "checked_at": "2026-12-17T10:51:04.415848+00:00",
   "source": "Internet Archive Wayback Machine CDX snapshots",
   "documents": [
+    {
+      "id": "1817571",
+      "name": "Štandardy kvality dodávky tepla 2022",
+      "timestamp": "20231130165611",
+      "original": "https://www.lietavskalucka.sk/download_file_f.php?id=1817571",
+      "category": "static_document",
+      "archive_attempts": [],
+      "selected_archive_url": "https://web.archive.org/web/20231130165611id_/https://www.lietavskalucka.sk/download_file_f.php?id=1817571",
+      "http_status": 200,
+      "bytes": 175892,
+      "pdf_pages": 4,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 578,
+          "used_ocr": true,
+          "needs_review": false
+        },
+        {
+          "page": 2,
+          "chars": 230,
+          "used_ocr": true,
+          "needs_review": false
+        },
+        {
+          "page": 3,
+          "chars": 1160,
+          "used_ocr": true,
+          "needs_review": false
+        },
+        {
+          "page": 4,
+          "chars": 869,
+          "used_ocr": true,
+          "needs_review": false
+        }
+      ],
+      "text_pages": 0,
+      "ocr_pages": 4,
+      "pages_with_text": 4,
+      "text_file": "data/wayback_extractions/1817571.txt",
+      "status": "text_and_ocr_extracted"
+    },
+    {
+      "id": "1160502",
+      "name": "Zásady odmeňovania poslancov obecného zastupiteľstva 2019",
+      "timestamp": "20190917085619",
+      "original": "https://www.lietavskalucka.sk/download_file_f.php?id=1160502",
+      "category": "static_document",
+      "archive_attempts": [],
+      "selected_archive_url": "https://web.archive.org/web/20190917085619id_/https://www.lietavskalucka.sk/download_file_f.php?id=1160502",
+      "http_status": 200,
+      "bytes": 290636,
+      "pdf_pages": 3,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1766,
+          "used_ocr": false,
+          "needs_review": false
+        },
+        {
+          "page": 2,
+          "chars": 2304,
+          "used_ocr": false,
+          "needs_review": false
+        },
+        {
+          "page": 3,
+          "chars": 1175,
+          "used_ocr": false,
+          "needs_review": false
+        }
+      ],
+      "text_pages": 3,
+      "ocr_pages": 0,
+      "pages_with_text": 3,
+      "text_file": "data/wayback_extractions/1160502.txt",
+      "status": "text_and_ocr_extracted"
+    },
     {
       "id": "1763889",
       "name": "Štandardy kvality dodávky tepla 2021",
@@ -51,17 +131,8 @@
       "timestamp": "20231130134951",
       "original": "https://www.lietavskalucka.sk/download_file_f.php?id=1903166",
       "category": "static_document",
-      "archive_attempts": [
-        {
-          "url": "https://web.archive.org/web/20231130134951id_/https://www.lietavskalucka.sk/download_file_f.php?id=1903166",
-          "status": 503,
-          "final_url": "https://web.archive.org/web/20231130134951id_/https://www.lietavskalucka.sk/download_file_f.php?id=1903166",
-          "content_type": "text/html",
-          "bytes": 11832,
-          "pdf_signature": false
-        }
-      ],
-      "selected_archive_url": "https://web.archive.org/web/20231130134951/https://www.lietavskalucka.sk/download_file_f.php?id=1903166",
+      "archive_attempts": [],
+      "selected_archive_url": "https://web.archive.org/web/20231130134951id_/https://www.lietavskalucka.sk/download_file_f.php?id=1903166",
       "http_status": 200,
       "bytes": 257209,
       "pdf_pages": 3,
@@ -97,8 +168,17 @@
       "timestamp": "20231130141639",
       "original": "https://www.lietavskalucka.sk/download_file_f.php?id=1712341",
       "category": "static_document",
-      "archive_attempts": [],
-      "selected_archive_url": "https://web.archive.org/web/20231130141639id_/https://www.lietavskalucka.sk/download_file_f.php?id=1712341",
+      "archive_attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130141639id_/https://www.lietavskalucka.sk/download_file_f.php?id=1712341",
+          "status": 503,
+          "final_url": "https://web.archive.org/web/20231130141639id_/https://www.lietavskalucka.sk/download_file_f.php?id=1712341",
+          "content_type": "text/html",
+          "bytes": 11832,
+          "pdf_signature": false
+        }
+      ],
+      "selected_archive_url": "https://web.archive.org/web/20231130141639/https://www.lietavskalucka.sk/download_file_f.php?id=1712341",
       "http_status": 200,
       "bytes": 812184,
       "pdf_pages": 15,
@@ -256,17 +336,8 @@
       "timestamp": "20260421225615",
       "original": "https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
       "category": "council",
-      "archive_attempts": [
-        {
-          "url": "https://web.archive.org/web/20260421225615id_/https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
-          "status": 503,
-          "final_url": "https://web.archive.org/web/20260421225615id_/https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
-          "content_type": "text/html",
-          "bytes": 11832,
-          "pdf_signature": false
-        }
-      ],
-      "selected_archive_url": "https://web.archive.org/web/20260421225615/https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
+      "archive_attempts": [],
+      "selected_archive_url": "https://web.archive.org/web/20260421225615id_/https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
       "http_status": 200,
       "bytes": 191208,
       "pdf_pages": 1,

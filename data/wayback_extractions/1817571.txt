@@ -1,0 +1,301 @@
+===== STRANA 1 =====
+TEPLO-ŠK
+https://data.urso.gov.sk/dohladSk.nsf/formSKTeplo?OpenForm&Seq=2
+Domov (http://www.urso.gov.sk)
+Úrad pre reguláciu siet'ových odvetví
+Evidencia štandardov kvality za oblast' TEPLO
+Úrad pre reguláciu siet'ových odvetví
+Číslo transakcie: PTSR-CP8FB9-122022
+Dátum vytvorenia záznamu: 20.02.2023
+Obchodné meno:*
+Obec Lietavská Lúčka
+Sídlo (miesto podnikania):*
+Cementárenská 3
+IčO:*
+00648981
+Číslo povolenia:*
+2006T 0206
+Počet OM:*
+3
+Priezvisko a meno:
+Šimalová Viera
+:po
+01.01.2022
+Do:
+31.12.2022
+Inštalovaný výkon v MW:
+0,150
+Druh paliva:
+zemný plyn
+1z4
+20.02.2023, 12:36
+
+===== STRANA 2 =====
+TEPLO - ŠK
+https://data.urso.gov.sk/dohladSk.nsf/formSKTeplo?OpenForm&Seq=2
+DÍžka zariadení na rozvod tepla (km):
+Ročná dodávka v MWh:
+169,099
+Telefónne číslo:
+041 222 50 44
+E-mail:
+podatelna@lietavskalucka.sk
+2z4
+20.02.2023,12:36
+
+===== STRANA 3 =====
+TEPLO-ŠK
+https://data.urso.gov.sk/dohladSk.nsf/formSKTeplo?OpenForm&Seq=2
+Hlásenie o sumárnom ročnom vyhodnotení štandardov kvality:
+§ 2a
+§2b
+§2c
+§2d
+§2e
+§ 3a
+§ 3b
+§3c
+ε
+§ 3e
+§ 3f
+§ 3g
+§3h
+A
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[počet]
+B
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[počet]
+C
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[počet]
+D
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[počet]
+E [%]
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+0,0
+F [%]
+12
+11
+22
+10
+9
+6
+7
+8
+1
+2
+3
+5
+4
+G [%]
+12,00
+11,00
+22,00
+10,00
+9,00
+6,00
+7,00
+8,00
+1,00
+2,00
+3,00
+5,00
+4,00
+Výsledná hodnota dosiahnutej úrovne kvality
+100
+[SG]
+Požadovaná hodnota
+90
+Prehľ'ad o výške kompenzačných platieb:
+Druh nedodržaného štandardu kvality
+POČET nedodržaných
+SUMA vyplatených
+štandardov kvality
+kompenzačných platieb
+ş
+písm.
+Stručný popis štandardu kvality
+CELKOM
+z toho
+CELKOM
+z toho
+domácnosti
+(eur)
+domácnosti
+(eur)
+§2
+a)
+Zabezpečenie maximálneho
+0
+0
+0
+0
+ods.1
+tepelného príkonu na
+odbernom mieste.
+b)
+Dodržanie určeného času
+0
+0
+0
+0
+dodávky tepla na vykurovanie.
+c)
+Obnovenie dodávky tepla po
+0
+0
+0
+0
+obmedzení alebo prerušení
+dodávky tepla z dôvodov
+technickej poruchy.
+d)
+Dodržanie vykurovacej krivky
+0
+0
+0
+0
+alebo odberového diagramu.
+3z4
+20.02.2023, 12:36
+
+===== STRANA 4 =====
+TEPLO - ŠK
+https://data.urso.gov.sk/dohladSk.nsf/formSKTeplo?OpenForni&Seq=2
+e)
+Dodržanie teploty teplej
+0
+0
+0
+0
+úžitkovej vody.
+§3
+a)
+Oznámenie dátumu začiatku
+0
+0
+0
+0
+a skončenia plánovaného
+obmedzenia alebo
+plánovaného prerušenia
+dodávky tepla.
+b)
+Dodržanie začiatku
+0
+0
+0
+0
+plánovaného obmedzenia
+alebo plánovaného prerušenia
+dodávky tepla.
+c)
+Dodržanie skončenia
+0
+0
+0
+0
+plánovaného obmedzenia
+alebo plánovaného prerušenia
+dodávky tepla.
+d)
+Oznámenie výzvy na
+0
+0
+0
+0
+uhradenie omeškanej platby za
+dodané teplo.
+e)
+Písomné určenie a doručenie
+0
+0
+0
+0
+technických podmienok
+žiadateľovi o pripojenie.
+f)
+Zabezpečenie preskúšania
+0
+0
+0
+0
+určeného meradla a
+oznámenie výsledku
+preskúšania žiadateľovi.
+(6
+Overenie správnosti
+0
+0
+0
+0
+vyúčtovania platby za dodané
+teplo.
+h)
+Písomné oznámenie
+0
+0
+0
+0
+preverenia kvality dodávky
+tepla.
+Spolu:
+0
+0
+0
+0
+4z4
+20.02.2023, 12:36
