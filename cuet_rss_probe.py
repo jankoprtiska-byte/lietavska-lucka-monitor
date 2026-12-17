@@ -37,6 +37,11 @@ def get(session,url):
             out["document_result_fragments"]=re.findall(r".{0,180}(?:Zverejňovateľ|Zverejnené od|Názov dokumentu|metadataDocumentName|Žiaden dokument|Zobrazených).{0,260}",r.text,re.I|re.S)[:40]
             # capture RSS-related fragments, form actions and hidden identifiers
             out["rss_fragments"]=re.findall(r".{0,100}(?:RSS|rss|PublisherName|PublisherId|Zverejňovateľ).{0,180}",r.text,re.I)[:30]
+            cards=re.findall(r'<div class="resultItem">(.*?)</div>\\s*</div>',r.text,re.I|re.S)
+            out["result_card_count"]=len(re.findall(r'class="resultItem"',r.text,re.I))
+            out["result_cards"]=[re.sub(r"\\s+"," ",re.sub(r"<[^>]+>"," ",x)).strip()[:1500] for x in cards[:100]]
+            out["document_detail_links"]=re.findall(r'href="(/sk/dokument/[^"]+)"',r.text,re.I)[:100]
+            out["pagination_links"]=re.findall(r'href="([^"]*(?:page|strana|offset)[^"]*)"',r.text,re.I)[:50]
     except Exception as e: out["error"]=repr(e)
     return out
 
@@ -124,17 +129,26 @@ def main():
     search_base=[
       BASE+"/?PublisherName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
       BASE+"/?PublisherName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka%20(OVM)",
+      BASE+"/?PublisherName=Technick%C3%A1%20schr%C3%A1nka%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
       BASE+"/?PublisherName=00648981",
       BASE+"/?AuthorName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
       BASE+"/?DocumentName=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
       BASE+"/?FullText=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+      BASE+"/?FullText=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka&PublishedFrom=01.01.2026&PublishedTo=31.12.2026",
     ]
     for su in search_base:
       search_checks.append(get(s,su))
-    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"rss_action":rss_action,"feed_checks":feed_checks,"script_checks":script_checks,"search_checks":search_checks,"results":results}
+    # Generate and test a second RSS feed for the technical mailbox publisher.
+    tech_name="Technická schránka Lietavská Lúčka"
+    tech_search=get(s,BASE+"/?PublisherName="+requests.utils.quote(tech_name))
+    tech_cards=tech_search.get("document_detail_links",[])
+    tech_feed_url=BASE+"/sk/Rss/RssFeed?PublisherName="+requests.utils.quote(tech_name)+"&PublisherId="
+    tech_feed=get(s,tech_feed_url)
+    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"rss_action":rss_action,"technical_mailbox_search":tech_search,"technical_mailbox_feed":tech_feed,"feed_checks":feed_checks,"script_checks":script_checks,"search_checks":search_checks,"results":results}
     import os
     os.makedirs("diagnostics",exist_ok=True)
     with open("diagnostics/cuet_probe.json","w",encoding="utf-8") as f: json.dump(report,f,ensure_ascii=False,indent=2)
+    print("TECHNICAL MAILBOX:",json.dumps({"search":tech_search,"feed":tech_feed},ensure_ascii=False,indent=2))
     print("SCRIPT CHECKS:", json.dumps(script_checks,ensure_ascii=False,indent=2))
     print("SEARCH CHECKS:", json.dumps([{k:x.get(k) for k in ("url","status","final_url","content_type","bytes","error","document_result_fragments","links")} for x in search_checks],ensure_ascii=False,indent=2))
     print("RSS ACTION:", rss_action)
