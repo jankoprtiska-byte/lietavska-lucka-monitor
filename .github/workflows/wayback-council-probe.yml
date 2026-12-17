@@ -1,0 +1,25 @@
+name: Wayback council PDF availability audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "wayback_council_probe.py"
+      - ".github/workflows/wayback-council-probe.yml"
+      - "data/council_2026_seed.json"
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install requests
+      - run: python wayback_council_probe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wayback-council-probe
+          path: wayback_council_probe.json
+          retention-days: 30
