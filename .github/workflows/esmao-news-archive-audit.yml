@@ -6,7 +6,7 @@ on:
       - "esmao_news_archive_audit.py"
       - ".github/workflows/esmao-news-archive-audit.yml"
 permissions:
-  contents: read
+  contents: write
 jobs:
   audit:
     runs-on: ubuntu-24.04
@@ -17,8 +17,19 @@ jobs:
           python-version: "3.11"
       - run: python -m pip install requests beautifulsoup4
       - run: python esmao_news_archive_audit.py
+      - name: Commit verified 2026 archive inventory
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/esmao_news_archive_inventory_2026.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive eSMAO 2026 news inventory"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: esmao-news-archive-date-range-audit
-          path: esmao_news_archive_audit.json
+          path: data/esmao_news_archive_inventory_2026.json
           retention-days: 30
