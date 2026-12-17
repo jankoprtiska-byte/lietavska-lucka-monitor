@@ -26,3 +26,5 @@ for t in TARGETS:
 out={"checked_at":datetime.now(timezone.utc).isoformat(),"results":results,"conclusion":"Probe only; no document content is saved."}
 Path("auxiliary_document_access_probe.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps(results,ensure_ascii=False,indent=2))
+
+# Trigger one-time access probe after workflow registration.
