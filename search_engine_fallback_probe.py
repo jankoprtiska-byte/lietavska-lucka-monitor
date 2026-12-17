@@ -15,6 +15,8 @@ ENGINES={
  "duckduckgo_lite":lambda q:"https://lite.duckduckgo.com/lite/?q="+quote_plus(q),
  "yahoo":lambda q:"https://search.yahoo.com/search?p="+quote_plus(q),
  "google":lambda q:"https://www.google.com/search?q="+quote_plus(q),
+ "brave":lambda q:"https://search.brave.com/search?q="+quote_plus(q),
+ "startpage":lambda q:"https://www.startpage.com/sp/search?query="+quote_plus(q),
 }
 s=requests.Session()
 s.headers.update({"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36"})
