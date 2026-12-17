@@ -155,3 +155,5 @@ if __name__ == "__main__":
 # Archive run trigger: verified 25 published PDF links across all 2026 meetings.
 
 # Trigger archive extraction after workflow activation.
+
+# Retry after fixing pip's shell parsing of the NumPy version constraint.
