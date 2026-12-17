@@ -1,0 +1,90 @@
+{
+  "checked_at": "2026-12-17",
+  "source_page": "https://www.lietavskalucka.sk/oznamy-0.html",
+  "announcement_count": 14,
+  "attachment_count": 11,
+  "pdf_page_count": 27,
+  "all_attachments_opened": true,
+  "all_pages_text_reviewed": true,
+  "binaries_saved_to_repository": false,
+  "documents": [
+    {
+      "title": "Prerušenie distribúcie elektriny 14.01.2027",
+      "date": "13.12.2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515733",
+      "pages": 3,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "Prerušenie distribúcie elektriny 12.01.2027",
+      "date": "13.12.2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2514753",
+      "pages": 3,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "Prerušenie distribúcie elektriny 13.01.2027",
+      "date": "13.12.2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2514067",
+      "pages": 4,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "Oznámenie o zmene ceny vodného a stočného",
+      "date": "10.12.2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2512381",
+      "pages": 1,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "Informácie o odpočte vodomeru",
+      "date": "10.12.2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2512380",
+      "pages": 1,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "List otázok – Lietavská Lúčka (cementáreň)",
+      "date": "27.04.2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
+      "pages": 2,
+      "text_status": "visual_ocr_from_pdf_page_images"
+    },
+    {
+      "title": "Prašnosť – stanovisko Cementárne Lietavská Lúčka",
+      "date": "27.04.2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399173",
+      "pages": 1,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "Registračný formulár SMS hlásnika",
+      "date": "14.12.2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1362320",
+      "pages": 1,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "Orange – optické pripojenie v obci",
+      "date": "11.03.2025",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2196121",
+      "pages": 2,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "Znižovanie administratívnej záťaže – potvrdenia a výpisy",
+      "date": "06.03.2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1294663",
+      "pages": 1,
+      "text_status": "text_extracted"
+    },
+    {
+      "title": "Informácie o dotáciách na stravu",
+      "date": "06.09.2021",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1560646",
+      "pages": 8,
+      "text_status": "visual_ocr_from_pdf_page_images"
+    }
+  ],
+  "note": "Diagnostic manifest only, not a monitoring baseline. The two scanned PDFs (List otázok and Informácie o dotáciách na stravu) were visually read from all page images. All other PDFs exposed text through the ChatGPT web reader."
+}
