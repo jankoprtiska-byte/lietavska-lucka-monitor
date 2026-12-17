@@ -7,6 +7,11 @@ BASE="https://verejnystat.sk"
 URLS=[
  ("subject",f"{BASE}/api/v1/subjekt/00648981"),
  ("contracts_2026",f"{BASE}/api/v1/subjekt/00648981/zmluvy?rola=objednavatel&rok=2026&strana=1&na_stranu=100"),
+ ("contracts_2026_page2",f"{BASE}/api/v1/subjekt/00648981/zmluvy?rola=objednavatel&rok=2026&strana=2&na_stranu=100"),
+ ("contracts_as_supplier_2026",f"{BASE}/api/v1/subjekt/00648981/zmluvy?rola=dodavatel&rok=2026&strana=1&na_stranu=100"),
+ ("invoices_2026_guess",f"{BASE}/api/v1/subjekt/00648981/faktury?rok=2026&strana=1&na_stranu=100"),
+ ("orders_2026_guess",f"{BASE}/api/v1/subjekt/00648981/objednavky?rok=2026&strana=1&na_stranu=100"),
+ ("procurement_2026_guess",f"{BASE}/api/v1/subjekt/00648981/zakazky?rok=2026&strana=1&na_stranu=100"),
  ("search",f"{BASE}/api/v1/hladat?q=00648981&limit=10"),
 ]
 s=requests.Session()
