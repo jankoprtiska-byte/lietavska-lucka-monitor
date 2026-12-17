@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-17T11:28:28.244776+00:00",
+  "checked_at": "2026-12-17T11:32:28.566042+00:00",
   "samples_tested": 14,
   "raw_downloads_success": 13,
-  "text_extracted": 11,
+  "text_extracted": 13,
   "results": [
     {
       "section": "Faktúry - dom kultúry",
@@ -11,6 +11,15 @@
       "timestamp": "20220319222855",
       "ext": "pdf",
       "url": "https://web.archive.org/web/20220319222855id_/https://www.lietavskalucka.sk/download_file_f.php?id=534781",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20220319222855id_/https://www.lietavskalucka.sk/download_file_f.php?id=534781",
+          "status": 200,
+          "content_type": "application/pdf;charset=windows-1250",
+          "bytes": 95131,
+          "signature_valid": true
+        }
+      ],
       "status": 200,
       "content_type": "application/pdf;charset=windows-1250",
       "bytes": 95131,
@@ -28,6 +37,15 @@
       "timestamp": "20231130143321",
       "ext": "pdf",
       "url": "https://web.archive.org/web/20231130143321id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166190",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130143321id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166190",
+          "status": 200,
+          "content_type": "application/pdf;charset=utf-8",
+          "bytes": 263322,
+          "signature_valid": true
+        }
+      ],
       "status": 200,
       "content_type": "application/pdf;charset=utf-8",
       "bytes": 263322,
@@ -45,10 +63,33 @@
       "timestamp": "20231130171837",
       "ext": "docx",
       "url": "https://web.archive.org/web/20231130171837id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166188",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130171837id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166188",
+          "status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+          "bytes": 13955,
+          "signature_valid": false
+        },
+        {
+          "url": "https://web.archive.org/web/20231130171837/https://www.lietavskalucka.sk/download_file_f.php?id=1166188",
+          "status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+          "bytes": 13955,
+          "signature_valid": false
+        },
+        {
+          "url": "http://web.archive.org/web/20231130171837id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166188",
+          "status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+          "bytes": 13955,
+          "signature_valid": false
+        }
+      ],
       "status": 200,
       "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
       "bytes": 13955,
-      "final_url": "https://web.archive.org/web/20231130171837id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166188",
+      "final_url": "http://web.archive.org/web/20231130171837id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166188",
       "signature_valid": true,
       "text_chars": 444,
       "text_preview": "(Meno, priezvisko, adresa /názov a sídlo organizácie, IČO, tel. kontakt žiadateľa)\n\n\n\nObec Lietavská Lúčka\nCementárenská 3\n013 11  Lietavská Lúčka\n\n\nV\t,\tdňa\t\n\n\nŽiadosť o vydanie stanoviska k napojeniu stavby na dopravný systém obce\n\nStavebník: \t\n\t\nStavba: \t\n\t\n\nParcelné čísla, druh pozemku:\n-  parcelné čísla: \t\n-  druh pozemku: \t\n\nNapojenie stavby z komunikácie:\n parcelné čísla: \t\n\n\n\n\n\n\t\t\n\tpodpis žiadateľa, splnomocneného\n\tzástupcu, pečiatka",
@@ -61,12 +102,37 @@
       "timestamp": "20231130175635",
       "ext": "odt",
       "url": "https://web.archive.org/web/20231130175635id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166189",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130175635id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166189",
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.text;charset=utf-8",
+          "bytes": 8202,
+          "signature_valid": false
+        },
+        {
+          "url": "https://web.archive.org/web/20231130175635/https://www.lietavskalucka.sk/download_file_f.php?id=1166189",
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.text;charset=utf-8",
+          "bytes": 8202,
+          "signature_valid": false
+        },
+        {
+          "url": "http://web.archive.org/web/20231130175635id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166189",
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.text;charset=utf-8",
+          "bytes": 8202,
+          "signature_valid": false
+        }
+      ],
       "status": 200,
       "content_type": "application/vnd.oasis.opendocument.text;charset=utf-8",
       "bytes": 8202,
-      "final_url": "https://web.archive.org/web/20231130175635id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166189",
+      "final_url": "http://web.archive.org/web/20231130175635id_/https://www.lietavskalucka.sk/download_file_f.php?id=1166189",
       "signature_valid": true,
-      "exception": "AttributeError(\"'OpenDocument' object has no attribute 'childNodes'\")"
+      "text_chars": 415,
+      "text_preview": "(Meno, priezvisko, adresa /názov a sídlo organizácie, IČO, tel. kontakt žiadateľa)\\nObec Lietavská Lúčka\\nCementárenská 3\\n013 11 Lietavská Lúčka\\nV,dňa\\nŽiadosť o vydanie stanoviskak napojeniu stavby na dopravný systémobce\\nStavebník:\\nStavba:\\nParcelné čísla, druh pozemku:\\n- parcelné čísla:\\n- druh pozemku:\\nNapojenie stavby z komunikácie:\\nparcelné čísla:\\npodpis žiadateľa, splnomocneného\\nzástupcu, pečiatka",
+      "extraction": "odt-content-xml"
     },
     {
       "section": "Projekty",
@@ -75,6 +141,15 @@
       "timestamp": "20220320052602",
       "ext": "pdf",
       "url": "https://web.archive.org/web/20220320052602id_/https://www.lietavskalucka.sk/download_file_f.php?id=582706",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20220320052602id_/https://www.lietavskalucka.sk/download_file_f.php?id=582706",
+          "status": 200,
+          "content_type": "application/pdf;charset=windows-1250",
+          "bytes": 137226,
+          "signature_valid": true
+        }
+      ],
       "status": 200,
       "content_type": "application/pdf;charset=windows-1250",
       "bytes": 137226,
@@ -92,6 +167,15 @@
       "timestamp": "20250610191735",
       "ext": "pdf",
       "url": "https://web.archive.org/web/20250610191735id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248236",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20250610191735id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248236",
+          "status": 200,
+          "content_type": "application/pdf;charset=utf-8",
+          "bytes": 205051,
+          "signature_valid": true
+        }
+      ],
       "status": 200,
       "content_type": "application/pdf;charset=utf-8",
       "bytes": 205051,
@@ -109,10 +193,33 @@
       "timestamp": "20250610182832",
       "ext": "docx",
       "url": "https://web.archive.org/web/20250610182832id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248255",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20250610182832id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248255",
+          "status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+          "bytes": 19539,
+          "signature_valid": false
+        },
+        {
+          "url": "https://web.archive.org/web/20250610182832/https://www.lietavskalucka.sk/download_file_f.php?id=2248255",
+          "status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+          "bytes": 19539,
+          "signature_valid": false
+        },
+        {
+          "url": "http://web.archive.org/web/20250610182832id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248255",
+          "status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+          "bytes": 19539,
+          "signature_valid": false
+        }
+      ],
       "status": 200,
       "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
       "bytes": 19539,
-      "final_url": "https://web.archive.org/web/20250610182832id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248255",
+      "final_url": "http://web.archive.org/web/20250610182832id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248255",
       "signature_valid": true,
       "text_chars": 2206,
       "text_preview": "Spoločný obecný úrad Višňové\nFramborská 253/21\n010 01  Žilina\n\n\nV\t,\tdňa\t\n\n\nŽiadosť o preskúmanie spôsobilosti stavby na užívanie podľa§ 140d zákona č. 50/1976 Zb. zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení neskorších  predpisov\n\nMeno, priezvisko (názov), adresa (sídlo) stavebníka, tel. kontakt/email:\t\n\t\nStavba: (názov, druh) \t\n\t\n\t\nÚčel stavby , na ktorý je užívaná: \t\n\t\nMiesto stavby:\nMesto, obce \t, \tparcela číslo \t\nkatastrálne územie \t, \tdruh pozemku podľa výpisu z KN (kultúra),\nna ktorom je stavba realizovaná \t\n\t\nRok dokončenia stavby: \t\nK stavebnému pozemku má stavebník:\nvlastnícke právo podľa LV č. \t\niné právo (uviesť aké) \t\nÚdaje o spracovateľovi projektovej dokumentácie:\nProjekt stavby vypracoval: \t\nadresa \t\nZákladné údaje o stavbe, jej členení, technickom alebo výrobnom zariadení, budúcej prevádzke a jej vplyve na životné prostredie (môže byť aj v prílohe):\n\n\n\n\n\n\n\t\t\n\tpodpis(v) žiadateľa(ov), pri právnickej osobe\n\tpodpis oprávnenej osoby, meno, funkcia a razítko\nPrílohy:  (podľa § 140d zákona č. 50/1976 Zb. stavebný zákon)\nprojektová dokumentácia skutočného vyhotovenia stavby v 2 vyhotoveniach\ndoklad o inom vzťahu k stavebnému pozemku (ak žiadateľ nie je vlastníkom stavebného pozemku a na liste vlastníctva uvedeného pozemku nie je evidované žiadne jeho právo - § 139, ods. 1 stav. zákona  - nájomná zmluva, vecné bremeno, zmluva o budúcej zmluve a  pod.),\ngeometrický plán zamerania stavby/porealizačné zameranie stavby,\ndoklady  o rokovaní  s orgánmi štátnej správy , stanoviská a posúdenia podľa osobitných predpisov, podľa upresnenia stavebného úradu,\ndoklady o výsledkoch predpísaných skúšok a meraní, najmä:\npotvrdenie o preskúšaní komína, uvedenie malého zdroja znečisťovania ovzdušia do prevádzky (ak je súčasťou stavby),\nrevízne správy elektroinštalácie, plynu, bleskozvodu,\nskúšky  o nepriepustnosti  žumpy,  resp.  kolaudačné  rozhodnutie  na  ČOV, zmluva  so správcom kanalizácie,\nstudňa, cesta - kolaudačné rozhodnutie,\nenergetický ce",
@@ -125,12 +232,37 @@
       "timestamp": "20250610183700",
       "ext": "odt",
       "url": "https://web.archive.org/web/20250610183700id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248256",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20250610183700id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248256",
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.text;charset=utf-8",
+          "bytes": 19432,
+          "signature_valid": false
+        },
+        {
+          "url": "https://web.archive.org/web/20250610183700/https://www.lietavskalucka.sk/download_file_f.php?id=2248256",
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.text;charset=utf-8",
+          "bytes": 19432,
+          "signature_valid": false
+        },
+        {
+          "url": "http://web.archive.org/web/20250610183700id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248256",
+          "status": 200,
+          "content_type": "application/vnd.oasis.opendocument.text;charset=utf-8",
+          "bytes": 19432,
+          "signature_valid": false
+        }
+      ],
       "status": 200,
       "content_type": "application/vnd.oasis.opendocument.text;charset=utf-8",
       "bytes": 19432,
-      "final_url": "https://web.archive.org/web/20250610183700id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248256",
+      "final_url": "http://web.archive.org/web/20250610183700id_/https://www.lietavskalucka.sk/download_file_f.php?id=2248256",
       "signature_valid": true,
-      "exception": "AttributeError(\"'OpenDocument' object has no attribute 'childNodes'\")"
+      "text_chars": 1983,
+      "text_preview": "Spoločný obecný úrad Višňové\\nFramborská 253/21\\n010 01 Žilina\\nV,dňa\\nŽiadosťopreskúmaniespôsobilostistavbynaužívaniepodľa§140d zákonač.50/1976Zb.zákonoúzemnomplánovaníastavebnomporiadku(stavebnýzákon)vzneníneskoršíchpredpisov\\nMeno, priezvisko(názov), adresa (sídlo) stavebníka, tel. kontakt/email:\\nStavba:(názov,druh)\\nÚčelstavby , na ktorý je užívaná:\\nMiesto stavby:\\nMesto, obce,parcela číslo\\nkatastrálne územie,druh pozemku podľa výpisu z KN (kultúra),\\nna ktorom je stavba realizovaná\\nRok dokončenia stavby:\\nK stavebnému pozemku má stavebník:\\nvlastnícke právo podľa LV č.\\niné právo (uviesť aké)\\nÚdaje o spracovateľovi projektovej dokumentácie:\\nProjekt stavby vypracoval:\\nadresa\\nZákladné údaje o stavbe, jej členení, technickom alebo výrobnom zariadení, budúcej prevádzke a jej vplyve na životné prostredie(môže byť aj v prílohe):\\npodpis(v)žiadateľa(ov),priprávnickejosobe\\npodpisoprávnenejosoby,meno,funkciaarazítko\\nPrílohy:(podľa§140dzákonač.50/1976Zb.stavebnýzákon)\\nprojektovádokumentáciaskutočnéhovyhotoveniastavbyv2vyhotoveniach\\ndokladoinomvzťahukstavebnémupozemku(akžiadateľniejevlastníkomstavebnéhopozemkuanalistevlastníctvauvedenéhopozemkuniejeevidovanéžiadnejehoprávo- §139,ods.1stav.zákona-nájomnázmluva,vecnébremeno,zmluvaobudúcejzmluveapod.),\\ngeometrickýplánzameraniastavby/porealizačnézameraniestavby,\\ndokladyorokovanísorgánmištátnejsprávy,stanoviskáaposúdeniapodľaosobitnýchpredpisov,podľaupresneniastavebnéhoúradu,\\ndokladyovýsledkochpredpísanýchskúšokameraní,najmä:\\npotvrdenieopreskúšaníkomína,uvedeniemaléhozdrojaznečisťovaniaovzdušiadoprevádzky(akjesúčasťoustavby),\\nrevíznesprávyelektroinštalácie,plynu,bleskozvodu,\\nskúškyonepriepustnostižumpy,resp.kolaudačnérozhodnutienaČOV,zmluvasosprávcomkanalizácie,\\nstudňa,cesta- kolaudačnérozhodnutie,\\nenergetickýcertifikát,\\nzápisoprevzatíaodovzdanístavby,resp.prehláseniestavebnéhodozoru,žejestavbazrealizovanávzmysleprojektovejdokumentácie(PD),\\ndokladyozneškodneníodpadov(prijednoduchejstavbe)",
+      "extraction": "odt-content-xml"
     },
     {
       "section": "Úradná tabuľa",
@@ -139,10 +271,33 @@
       "timestamp": "20261014215556",
       "ext": "pdf",
       "url": "https://web.archive.org/web/20261014215556id_/https://www.lietavskalucka.sk/download_file_f.php?id=2482633",
-      "status": 404,
-      "content_type": "text/html",
-      "bytes": 4635,
-      "final_url": "https://web.archive.org/web/20261014215556id_/https://www.lietavskalucka.sk/download_file_f.php?id=2482633",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20261014215556id_/https://www.lietavskalucka.sk/download_file_f.php?id=2482633",
+          "status": 404,
+          "content_type": "text/html",
+          "bytes": 4635,
+          "signature_valid": false
+        },
+        {
+          "url": "https://web.archive.org/web/20261014215556/https://www.lietavskalucka.sk/download_file_f.php?id=2482633",
+          "status": 404,
+          "content_type": "text/html",
+          "bytes": 4635,
+          "signature_valid": false
+        },
+        {
+          "url": "http://web.archive.org/web/20261014215556id_/https://www.lietavskalucka.sk/download_file_f.php?id=2482633",
+          "status": 404,
+          "content_type": "text/html",
+          "bytes": 4634,
+          "signature_valid": false
+        }
+      ],
+      "status": null,
+      "content_type": null,
+      "bytes": 4634,
+      "final_url": null,
       "signature_valid": false,
       "error": "Downloaded bytes do not match expected file signature."
     },
@@ -153,6 +308,15 @@
       "timestamp": "20231130201017",
       "ext": "pdf",
       "url": "https://web.archive.org/web/20231130201017id_/https://www.lietavskalucka.sk/download_file_f.php?id=923829",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130201017id_/https://www.lietavskalucka.sk/download_file_f.php?id=923829",
+          "status": 200,
+          "content_type": "application/pdf;charset=utf-8",
+          "bytes": 70264,
+          "signature_valid": true
+        }
+      ],
       "status": 200,
       "content_type": "application/pdf;charset=utf-8",
       "bytes": 70264,
@@ -170,6 +334,15 @@
       "timestamp": "20231130200438",
       "ext": "doc",
       "url": "https://web.archive.org/web/20231130200438id_/https://www.lietavskalucka.sk/download_file_f.php?id=923833",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130200438id_/https://www.lietavskalucka.sk/download_file_f.php?id=923833",
+          "status": 200,
+          "content_type": "application/msword;charset=utf-8",
+          "bytes": 608256,
+          "signature_valid": true
+        }
+      ],
       "status": 200,
       "content_type": "application/msword;charset=utf-8",
       "bytes": 608256,
@@ -187,6 +360,15 @@
       "timestamp": "20231130235316",
       "ext": "xls",
       "url": "https://web.archive.org/web/20231130235316id_/https://www.lietavskalucka.sk/download_file_f.php?id=826770",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130235316id_/https://www.lietavskalucka.sk/download_file_f.php?id=826770",
+          "status": 200,
+          "content_type": "application/vnd.ms-excel;charset=utf-8",
+          "bytes": 88064,
+          "signature_valid": true
+        }
+      ],
       "status": 200,
       "content_type": "application/vnd.ms-excel;charset=utf-8",
       "bytes": 88064,
@@ -207,10 +389,33 @@
       "timestamp": "20231130232500",
       "ext": "xlsx",
       "url": "https://web.archive.org/web/20231130232500id_/https://www.lietavskalucka.sk/download_file_f.php?id=923841",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130232500id_/https://www.lietavskalucka.sk/download_file_f.php?id=923841",
+          "status": 503,
+          "content_type": "text/html",
+          "bytes": 11832,
+          "signature_valid": false
+        },
+        {
+          "url": "https://web.archive.org/web/20231130232500/https://www.lietavskalucka.sk/download_file_f.php?id=923841",
+          "status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8",
+          "bytes": 324906,
+          "signature_valid": false
+        },
+        {
+          "url": "http://web.archive.org/web/20231130232500id_/https://www.lietavskalucka.sk/download_file_f.php?id=923841",
+          "status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8",
+          "bytes": 324906,
+          "signature_valid": false
+        }
+      ],
       "status": 200,
       "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8",
       "bytes": 324906,
-      "final_url": "https://web.archive.org/web/20231130232500id_/https://www.lietavskalucka.sk/download_file_f.php?id=923841",
+      "final_url": "http://web.archive.org/web/20231130232500id_/https://www.lietavskalucka.sk/download_file_f.php?id=923841",
       "signature_valid": true,
       "sheets": [
         "Rekapitulácia stavby",
@@ -229,6 +434,15 @@
       "timestamp": "20231130181815",
       "ext": "pdf",
       "url": "https://web.archive.org/web/20231130181815id_/https://www.lietavskalucka.sk/download_file_f.php?id=1229517",
+      "attempts": [
+        {
+          "url": "https://web.archive.org/web/20231130181815id_/https://www.lietavskalucka.sk/download_file_f.php?id=1229517",
+          "status": 200,
+          "content_type": "application/pdf;charset=utf-8",
+          "bytes": 1420557,
+          "signature_valid": true
+        }
+      ],
       "status": 200,
       "content_type": "application/pdf;charset=utf-8",
       "bytes": 1420557,
