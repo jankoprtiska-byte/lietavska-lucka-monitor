@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-12-17T10:10:10Z",
+  "workflow_run_id": 50028316474,
+  "artifact_id": 17103856230,
+  "tests": 8,
+  "results": [
+    {
+      "url": "https://lietavskalucka.sk/dokumenty-obce.html",
+      "status_code": 200,
+      "final_url": "http://lietavskalucka.sk/verify?redirect=/dokumenty-obce.html",
+      "result": "redirected_to_verify",
+      "content_type": "text/html; charset=UTF-8",
+      "pdf_or_xml": false
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/dokumenty-obce.html",
+      "status_code": 200,
+      "final_url": "http://www.lietavskalucka.sk/verify?redirect=/dokumenty-obce.html",
+      "result": "redirected_to_verify",
+      "content_type": "text/html; charset=UTF-8",
+      "pdf_or_xml": false
+    },
+    {
+      "url": "https://lietavskalucka.sk/download_file_f.php?id=2117111",
+      "status_code": 200,
+      "final_url": "http://lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2117111",
+      "result": "redirected_to_verify",
+      "content_type": "text/html; charset=UTF-8",
+      "pdf_or_xml": false
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2117111",
+      "status_code": 200,
+      "final_url": "http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2117111",
+      "result": "redirected_to_verify",
+      "content_type": "text/html; charset=UTF-8",
+      "pdf_or_xml": false
+    },
+    {
+      "url": "https://lietavskalucka.sk/download_file_f.php?id=2399172",
+      "status_code": 200,
+      "final_url": "http://lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2399172",
+      "result": "redirected_to_verify",
+      "content_type": "text/html; charset=UTF-8",
+      "pdf_or_xml": false
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
+      "status_code": 200,
+      "final_url": "http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2399172",
+      "result": "redirected_to_verify",
+      "content_type": "text/html; charset=UTF-8",
+      "pdf_or_xml": false
+    },
+    {
+      "url": "https://lietavskalucka.sk/get_rss.php?id=4_atom",
+      "status_code": 200,
+      "final_url": "http://lietavskalucka.sk/verify?redirect=/get_rss.php?id=4_atom",
+      "result": "redirected_to_verify",
+      "content_type": "text/html; charset=UTF-8",
+      "pdf_or_xml": false
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=4_atom",
+      "status_code": 200,
+      "final_url": "http://www.lietavskalucka.sk/verify?redirect=/get_rss.php?id=4_atom",
+      "result": "redirected_to_verify",
+      "content_type": "text/html; charset=UTF-8",
+      "pdf_or_xml": false
+    }
+  ],
+  "conclusion": "Changing between www and non-www hostnames does not solve the automated GitHub Actions access restriction. All tested pages, PDFs and RSS endpoints redirect to /verify?redirect=... . Firecrawl returned a one-off successful extraction for the non-www PHSR URL earlier, but that route is not reproducible from GitHub Actions and Firecrawl credits are currently exhausted; do not treat it as a stable integration."
+}
