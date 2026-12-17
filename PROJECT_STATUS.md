@@ -76,9 +76,10 @@ Diagnostika inventára webu z 17. 12. 2026:
 ### 4.3 Zasadnutia obecného zastupiteľstva
 
 - Pre rok 2026 bolo namapovaných 25 PDF dokumentov.
-- Textová kontrola a úplnosť spracovania nie sú pri všetkých dokumentoch uzavreté.
-- Evidencia obsahuje 25 pokusov o spracovanie; úplné textové výstupy zatiaľ neboli spoľahlivo potvrdené pre celý súbor dokumentov.
-- V predchádzajúcich kontrolách bolo 8 dokumentov označených ako textovo overené a 17 ako neoverené. Tento údaj treba pri ďalšom audite zjednotiť s definíciou „kompletný textový výstup“.
+- Pre rok 2026 je namapovaných 8 zasadnutí a 25 dokumentových položiek.
+- Priamy archivačný beh council_2026_archive.py zaznamenal 25 neúspešných stiahnutí: server vrátil bezpečnostné overenie hCaptcha namiesto PDF. Súbor data/council_2026_text.json preto eviduje 25 zlyhaných položiek, 0 strán a 25 chýb; nejde o úspešný textový archív.
+- Súhrnný inventár coverage_status_2026-12-17.json samostatne uvádza 8/25 textovo overených dokumentov: 5 cez oficiálne vyhľadávacie indexy a 3 pozvánky získané z Wayback. Zvyšných 17 dokumentov zostáva bez potvrdeného textu.
+- data/wayback_extractions_manifest.json obsahuje 8 ďalších historických dokumentov, z ktorých 3 sú uvedené pozvánky OZ a 5 sú iné statické obecné dokumenty. Tieto počty sa nesmú zamieňať s úplným spracovaním 25 položiek zasadnutí.
 - Východiskový obsahový baseline zasadnutí ešte nie je vytvorený.
 
 **Ďalší cieľ:** dokončiť spracovanie dokumentov za rok 2026, vyhodnotiť kvalitu textu/OCR, označiť neúplné strany a až potom vytvoriť baseline.
@@ -111,10 +112,35 @@ Pri čistení repozitára bolo odstránených 28 jednorazových diagnostických 
 - `wayback-auxiliary-format-probe.yml`
 - `wayback-document-extract.yml`
 
-Pri poslednej kontrole nemal žiadny z týchto workflow nastavené denné plánované spúšťanie (`schedule`). Niektoré môžu byť stále len diagnostické. Pred ich odstránením treba skontrolovať obsah, výstupy a závislosti.
+Pri poslednej kontrole nemal žiadny z týchto workflow nastavené denné plánované spúšťanie (schedule). Všetkých 12 workflow a ich hlavných Python skriptov bolo následne obsahovo skontrolovaných (17. 12. 2026).
 
-**Záver:** GitHub Actions zatiaľ nepredstavujú hotový denný monitorovací systém.
+### 5.1 Výsledok auditu všetkých 12 workflow
 
+| Workflow | Skutočný účel a zistenie | Odporúčané naloženie |
+|---|---|---|
+| council-2026-archive.yml | Sťahuje 25 PDF zo zasadnutí a robí extrakciu/OCR. Priamy beh skončil na hCaptcha pri všetkých 25 položkách; výsledok je v data/council_2026_text.json. | Ponechať do uzavretia archívu, ale nepoužívať ako denný monitor. |
+| council-2026-map.yml | Mapuje pevne zadaných 8 zasadnutí v roku 2026; výstup je iba diagnostický artifact. | Dočasne ponechať ako archívny nástroj; po stabilizácii manifestu možno odstrániť. |
+| council-document-audit.yml | Opakovane testuje priame stiahnutie a text PDF; baseline nevytvára a výsledok ukladá iba ako artifact. | Diagnostická/QA úloha, nie produkčný monitor. Čiastočne sa prekrýva s archivačným workflow. |
+| council-wayback-availability.yml | Overuje historické snímky 25 PDF cez Wayback a dopĺňa archívny manifest. | Jednorazová archívna úloha; ponechať výsledky, nespúšťať denne. |
+| esmao-news-archive-audit.yml | Rekonštruuje historický archív eSMAO za rok 2026; inventár obsahuje 113 záznamov z 16 dátumových dotazov. | Zachovať historický inventár; skript nie je denný prírastkový monitor. |
+| municipality-discovery.yml | Najpoužiteľnejší základ pre obec: prechádza eSMAO aktuality, úradnú tabuľu a zasadnutia, následne sťahuje prílohy a spúšťa OCR. Nejde o crawler oficiálneho webu lietavskalucka.sk. Výstupy sú v artifacts s retenciou 14 dní, nie v trvalom dátovom registri. | Znovu použiť časť logiky, ale rozdeliť na ľahký denný zber metadát a spracovanie iba nových príloh. |
+| portal-test.yml | Diagnostikuje dostupnosť a odkazy na eSMAO novinkách, úradnej tabuli a hlavnej stránke ŽSK. Nevyhľadáva obsah o cementárni. Výstupy sú iba artifacts. | Ponechať dočasne na testovanie prístupu; nenazývať ho monitorom ŽSK. |
+| pravenec-forms-mirror-audit.yml | Porovnáva formuláre obce s verejným zrkadlom v Pravenci; 20 súborov nájdených, 19 s textom. Výstup sa zapisuje do dát. | Vedľajší výskumný nástroj; mimo jadra denného monitoringu. |
+| tuzina-forms-mirror-audit.yml | Skúma zrkadlový zdroj v Tužine, ale posledný výstup uvádza 0 odkazov a 0 súborov. | Bez preukázaného praktického prínosu; kandidát na odstránenie po archivovaní výsledku. |
+| wayback-auxiliary-documents-probe.yml | Kontroluje dostupnosť historických snímok pomocných dokumentov; výsledok je artifact, nie trvalý register. | Jednorazová archívna diagnostika. |
+| wayback-auxiliary-format-probe.yml | Testuje získanie a extrakciu 14 vzoriek rôznych formátov; 13 bolo stiahnutých a textovo spracovaných. | Zachovať výsledný report a poznatky o formátoch; samotný test už nie je dennou úlohou. |
+| wayback-document-extract.yml | Má pevne zadaných 8 historických dokumentov; vytvára textové súbory a manifest v data/wayback_extractions/. | Jednorazová archívna úloha; výstupy sú trvalé v repozitári. |
+
+### 5.2 Spoločné technické zistenia
+
+- Žiadny z 12 workflow nemá schedule; automatické denné spúšťanie zatiaľ neexistuje.
+- municipality-discovery.yml je najbližší existujúci základ pre monitoring obce, ale kontroluje eSMAO, nie celý oficiálny web obce.
+- portal-test.yml overuje iba technickú dostupnosť ŽSK a odkazy na hlavnej stránke; chýba extrakcia nových príspevkov a filtrovanie témou „cementáreň Lietavská Lúčka“.
+- Viaceré workflow ukladajú výsledky len ako dočasné GitHub Actions artifacts (retencia 14 alebo 30 dní). Takéto výstupy nie sú trvalým dátovým registrom.
+- Historické/archívne workflow sa nesmú zamieňať s denným monitoringom. OCR a sťahovanie všetkých príloh pri každom dennom behu by bolo zbytočne nákladné a pomalé.
+- Niektoré workflow zapisujú do main; pred produkčným plánovaním treba zjednotiť spôsob zápisu a ochranu pred posunutím baseline pri neúplnom behu.
+
+**Záver:** Audit 12 workflow je dokončený. Zatiaľ nič nebolo odstránené. Pre denný monitor sa oplatí znovu použiť časť municipality-discovery, ale potrebujeme nový ľahký prírastkový monitor, trvalý JSON výstup a samostatné tematické sledovanie ŽSK.
 ## 6. Firecrawl – rozhodnutie
 
 Firecrawl sa nemá používať ako hlavný produkčný crawler tohto projektu.
@@ -169,9 +195,9 @@ Preferovaný smer:
 
 ### Priorita 4 – upratať zostávajúce workflow
 
-- [ ] Skontrolovať všetkých 12 zostávajúcich workflow.
-- [ ] Roztriediť ich na potrebné archivačné úlohy, jednorazové diagnostiky a zastarané experimenty.
-- [ ] Odstrániť len tie, pri ktorých je potvrdené, že už nie sú potrebné.
+- [x] Skontrolovať všetkých 12 zostávajúcich workflow a súvisiace hlavné skripty (17. 12. 2026).
+- [x] Roztriediť ich na znovupoužiteľné časti, archivačné úlohy a diagnostické experimenty.
+- [ ] Až po vytvorení nového denného monitora odstrániť potvrdene nepotrebné workflow; zatiaľ sa nič nemaže.
 - [ ] Zjednotiť názvy, popisy a spôsob ukladania výstupov.
 
 ## 9. Pravidlá pre vytváranie baseline a vyhodnocovanie zmien
@@ -203,6 +229,8 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 17. 12. 2026 | Odstránený diagnostický JSON obsahujúci reťazec rozpoznaný ako Google API key z aktuálnej vetvy; historická Git verzia zostáva. |
 | 17. 12. 2026 | Rozhodnutie nepoužívať Firecrawl ako hlavný produkčný crawler pre vysokú spotrebu kreditov a blokovanie hCaptcha. |
 | 17. 12. 2026 | Vytvorený tento priebežný odovzdávací dokument. |
+| 17. 12. 2026 | Dokončený obsahový audit všetkých 12 zostávajúcich GitHub Actions workflow a hlavných skriptov; potvrdené, že žiadny nemá denný schedule. Nič nebolo odstránené. |
+| 17. 12. 2026 | Spresnený stav archívu zasadnutí OZ: priamy beh zlyhal na hCaptcha pri 25/25 PDF; 8/25 textových overení pochádza z oddelených alternatívnych zdrojov (5 vyhľadávací index, 3 Wayback). |
 | 17. 12. 2026 | Doplnené pravidlo priebežnej aktualizácie projektového statusu a odložený plán na vytvorenie CONTRIBUTING.md pri začatí spolupráce alebo po stabilizácii postupov. |
 
 ## 12. Plán spolupráce a dokument CONTRIBUTING.md
