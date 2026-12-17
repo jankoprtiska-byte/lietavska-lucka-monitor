@@ -7,9 +7,11 @@
     "alternative_official_copy_text_extracted": 1,
     "transient_firecrawl_extraction_observed_not_archived": 3,
     "official_pdf_text_extracted_via_web_search": 21,
-    "not_found_in_alternative_sources": 4
+    "not_found_in_alternative_sources": 1,
+    "wayback_pdf_text_extracted_with_ocr": 1,
+    "wayback_pdf_text_extracted": 2
   },
-  "known_exact_official_pdf_pages": 61,
+  "known_exact_official_pdf_pages": 83,
   "documents": [
     {
       "id": "2410346",
@@ -101,8 +103,9 @@
     {
       "id": "1763889",
       "title": "Štandardy kvality dodávky tepla 2021",
-      "status": "not_found_in_alternative_sources",
-      "pages": null
+      "status": "wayback_pdf_text_extracted_with_ocr",
+      "pages": 4,
+      "note": "Four-page scanned PDF recovered from Wayback and OCR processed. Tables should receive manual numeric review."
     },
     {
       "id": "1471683",
@@ -156,8 +159,9 @@
     {
       "id": "1903166",
       "title": "Príloha č. 6 k Všeobecným podmienkam Domu kultúry",
-      "status": "not_found_in_alternative_sources",
-      "pages": null
+      "status": "wayback_pdf_text_extracted",
+      "pages": 3,
+      "note": "Three-page PDF recovered from Wayback replay and text extracted."
     },
     {
       "id": "1903167",
@@ -193,9 +197,10 @@
     {
       "id": "1712341",
       "title": "Smernica o oznamovaní protispoločenskej činnosti",
-      "status": "not_found_in_alternative_sources",
-      "pages": null
+      "status": "wayback_pdf_text_extracted",
+      "pages": 15,
+      "note": "Fifteen-page PDF recovered from Wayback and text extracted."
     }
   ],
-  "conclusion": "21 of 30 documents have full text available through official-site PDF indexing or an alternative official copy; 3 more were successfully extracted transiently by Firecrawl but were not archived; 4 remain unresolved; the Statute PDF has an official HTML text alternative. The 307-page PHSR alternative copy is not yet confirmed byte-identical to the municipality's PDF."
+  "conclusion": "21 exact PDFs have full text via official search-indexed PDF sources; 3 additional exact PDFs were recovered from Wayback and text-extracted (including one OCR-scanned 4-page PDF); one 307-page alternative official PHSR copy is available but not byte-verified; 3 Firecrawl extractions remain transient and need archiving; one PDF remains unresolved; the Statute PDF has an official HTML text alternative."
 }
