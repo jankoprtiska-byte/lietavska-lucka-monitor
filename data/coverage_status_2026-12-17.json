@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-12-17",
+  "municipality_eSMAO": {
+    "discovery_complete": true,
+    "news_items": 9,
+    "noticeboard_items": 197,
+    "session_items": 0,
+    "total_detail_items": 206,
+    "attachments": 227,
+    "downloaded": 227,
+    "failed": 0,
+    "pdf_count": 226,
+    "ocr": {
+      "targets": 41,
+      "pdf_targets": 40,
+      "docx_targets": 1,
+      "completed": 41,
+      "failed": 0,
+      "partial": 0,
+      "manual_review": 0,
+      "pages": 99,
+      "pages_with_text": 99,
+      "pages_without_text": 0,
+      "page_errors": 0
+    },
+    "workflow_run_id": 50020015080,
+    "artifact_id": 17101411191
+  },
+  "official_site": {
+    "sitemap_crawl": {
+      "discovered": 100,
+      "accessible": 25,
+      "hcaptcha": 75
+    },
+    "homepage_map": {
+      "links": 335,
+      "non_captcha_links": 137,
+      "captcha_redirects": 198
+    },
+    "priority_pages_tested": 12,
+    "priority_pages_directly_accessible": 1,
+    "documents_obce": {
+      "page_accessible": true,
+      "pdf_links": 30,
+      "pdf_text_extracted": 8,
+      "hcaptcha": 22
+    },
+    "rss": {
+      "ids_tested": 24,
+      "stable_usable_feeds": 0,
+      "intermittent_vzn_feed_id": "4_atom",
+      "empty_video_feed_id": "15_atom",
+      "note": "Feed 4_atom yielded a valid VZN Atom entry in one probe, but subsequent fetch was blocked by hCaptcha; not stable enough for unattended monitoring."
+    }
+  },
+  "official_noticeboard_documents": {
+    "pdf_links": 26,
+    "non_poster_documents": 10,
+    "non_poster_exact_filename_matches_in_eSMAO": 10,
+    "non_poster_downloaded_and_text_extracted_in_eSMAO": 10,
+    "civil_protection_posters": 16,
+    "civil_protection_alternative_copies_text_extracted": 16,
+    "note": "Official original download URLs remain protected by hCaptcha; content was retrieved from exact-name eSMAO mirrors or matching public copies hosted by other Slovak municipalities."
+  },
+  "council_archive": {
+    "year": 2026,
+    "meetings_mapped": 8,
+    "document_items_mapped": 25,
+    "directly_text_verified_documents": 3,
+    "directly_text_verified_pages": 19,
+    "remaining_unverified_documents": 22,
+    "complete": false
+  },
+  "status": "partial_not_ready_for_daily_monitoring",
+  "baseline_created": false,
+  "daily_schedule_enabled": false,
+  "note": "eSMAO noticeboard/news and attachment/OCR pipeline is complete for the current crawl. The official main site is not fully covered because hCaptcha blocks many pages and static document downloads; council archive and several static pages still require alternative-source reconciliation. Do not claim full coverage or create a monitoring baseline yet."
+}
