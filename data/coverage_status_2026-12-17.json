@@ -116,10 +116,12 @@
     "year": 2026,
     "meetings_mapped": 8,
     "document_items_mapped": 25,
-    "directly_text_verified_documents": 3,
+    "directly_text_verified_documents": 5,
     "directly_text_verified_pages": 19,
-    "remaining_unverified_documents": 22,
-    "complete": false
+    "remaining_unverified_documents": 20,
+    "complete": false,
+    "secondary_reference_documents": 1,
+    "note": "Three 14.12.2026 PDFs and invitations from 29.06.2026 and 17.11.2026 have text verified via official search-indexed PDF content. The 07.09.2026 minutes have a secondary public reference but the official PDF itself is not text-extracted. Twenty other PDFs remain unverified."
   },
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
