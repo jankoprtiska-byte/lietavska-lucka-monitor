@@ -3,8 +3,8 @@ name: eSMAO daily monitor
 on:
   workflow_dispatch:
   # Denné spúšťanie zapnúť (odkomentovať) až po úspešných ručných testoch.
-  # schedule:
-  #   - cron: '30 3 * * *'   # 03:30 UTC
+  schedule:
+   - cron: '30 3 * * *'   # 03:30 UTC
 
 permissions:
   contents: write
