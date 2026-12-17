@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-12-17",
+  "entity": {
+    "name": "Obec Lietavská Lúčka",
+    "ico": "00648981"
+  },
+  "contracts": {
+    "source": "Centrálny register zmlúv via verejnystat.sk open API",
+    "api": "https://verejnystat.sk/api/v1/subjekt/00648981/zmluvy?rola=objednavatel&rok=2026&strana=1&na_stranu=100",
+    "http_status": 200,
+    "buyer_contracts_2026": 166,
+    "buyer_pages": 2,
+    "buyer_page_counts": [
+      100,
+      66
+    ],
+    "supplier_contracts_2026": 9,
+    "latest_buyer_record": {
+      "published": "2026-12-16",
+      "subject": "Dodatok č. 6 k zmluve o poskytnutí NFP",
+      "id": "13228468",
+      "is_amendment": true,
+      "amount_eur": 0
+    },
+    "monitoring_candidate": true,
+    "baseline_created": false
+  },
+  "invoices": {
+    "source": "verejnystat.sk, open data from municipal websites and institutions",
+    "url": "https://verejnystat.sk/faktury?platitel=00648981",
+    "http_status": 200,
+    "municipality_filter_parameter": "platitel=00648981",
+    "invoices_2015_2026_reported": 5495,
+    "reported_total_eur": 6400000,
+    "latest_visible_invoice_date": "2026-11-26",
+    "latest_visible_invoice_ids": [
+      "DF2026/321516",
+      "DF2026/321513",
+      "DF2026/321515",
+      "DF2026/321509"
+    ],
+    "refresh_claim": "weekly",
+    "completeness": "not guaranteed; the portal states only some institutions publish invoices and the dataset is not complete",
+    "monitoring_candidate": "supplementary_only_until_completeness_and_freshness_verified",
+    "baseline_created": false
+  },
+  "orders": {
+    "source": "official municipality page only currently identified",
+    "official_url": "https://www.lietavskalucka.sk/objednavky.html",
+    "alternate_source_found": false,
+    "verejnystat_api_guess_status": 404,
+    "status": "unresolved"
+  },
+  "other_api_tests": {
+    "/api/v1/subjekt/00648981/faktury": 404,
+    "/api/v1/subjekt/00648981/objednavky": 404,
+    "/api/v1/subjekt/00648981/zakazky": 404
+  },
+  "conclusion": "CRZ contracts are accessible through a reliable public API and are suitable for monitoring. Invoices are accessible through a filtered public HTML page, but the data is explicitly incomplete and currently shows records only through 26.11.2026. A separate complete orders source has not yet been found."
+}
