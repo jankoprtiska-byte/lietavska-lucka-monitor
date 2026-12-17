@@ -60,6 +60,15 @@ Podľa diagnostických výstupov z 17. 12. 2026:
 
 **Interpretácia:** eSMAO je zatiaľ najlepšie pokrytý a najpraktickejší zdroj. Pred produkčným nasadením treba ešte zabezpečiť opakovateľný denný beh, kontrolu zmien a stabilný archívny register.
 
+**Trvalý eSMAO baseline vytvorený (17. 12. 2026):**
+
+- Súbor `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64` bol uložený do repozitára. Obsahuje komprimovaný JSON s 197 jedinečnými položkami úradnej tabule: URL, názov, dátum zverejnenia a dátum aktualizácie.
+- Súbor je gzip komprimovaný a následne Base64 kódovaný. Na načítanie v Pythone: `json.loads(gzip.decompress(base64.b64decode(Path(path).read_text())).decode("utf-8"))`.
+- SHA-256 rozbaleného JSON: `d9060e06368e8f6c30ee7120ed738e0f950b256c87609d2351602249cafa5239`. Počet záznamov 197; všetky detailové URL sú jedinečné.
+- Zdrojový audit obsahuje 219 odkazov na prílohy. Kompaktný baseline ich zámerne neobsahuje, pretože slúži na identifikáciu už známych položiek a zabránenie opakovanému hláseniu. Prílohy nových položiek bude denný monitor spracúvať až po objavení nového záznamu.
+- Všetkých 9 aktuálnych aktualít je už pokrytých existujúcim historickým inventárom `data/esmao_news_archive_inventory_2026.json` (113 záznamov). Ten zostáva samostatným baseline pre aktuality.
+- Pripravil som aj jednorazový importný skript `scripts/import_esmao_baseline.py` a workflow `.github/workflows/esmao-baseline-import.yml` na prípadnú obnovu plného baseline vrátane príloh z pôvodného Actions artefaktu. Tento workflow zatiaľ nemá potvrdený úspešný beh; kompaktný baseline bol uložený priamo do repozitára.
+
 **Overenie reálneho behu a dostupných dát (17. 12. 2026):**
 
 - GitHub Actions run `50020015080` skončil úspešne; artifact `municipality-full-document-audit` (ID `17101411191`) obsahuje kompletné výstupy zberu, sťahovania príloh a OCR. Artifact je dočasný a jeho uvedená expirácia je 31. 12. 2026.
@@ -243,6 +252,7 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 17. 12. 2026 | Vytvorený tento priebežný odovzdávací dokument. |
 | 17. 12. 2026 | Dokončený obsahový audit všetkých 12 zostávajúcich GitHub Actions workflow a hlavných skriptov; potvrdené, že žiadny nemá denný schedule. Nič nebolo odstránené. |
 | 17. 12. 2026 | Otvorený a skontrolovaný plný artifact úspešného eSMAO behu: 9 aktualít, 197 položiek úradnej tabule, 227 stiahnutých príloh a 41 úspešných OCR/extrakčných cieľov; artifact expirovaný 31. 12. 2026. |
+| 17. 12. 2026 | Vytvorený a uložený trvalý kompaktný baseline 197 položiek eSMAO úradnej tabule; 9 aktualít už pokrýva existujúci 113-položkový historický inventár. |
 | 17. 12. 2026 | Spresnený stav archívu zasadnutí OZ: priamy beh zlyhal na hCaptcha pri 25/25 PDF; 8/25 textových overení pochádza z oddelených alternatívnych zdrojov (5 vyhľadávací index, 3 Wayback). |
 | 17. 12. 2026 | Doplnené pravidlo priebežnej aktualizácie projektového statusu a odložený plán na vytvorenie CONTRIBUTING.md pri začatí spolupráce alebo po stabilizácii postupov. |
 
