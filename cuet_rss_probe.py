@@ -12,15 +12,25 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; LietavskaLuckaMonitor/1.0)"}
 
 class Parser(HTMLParser):
     def __init__(self):
-        super().__init__(); self.links=[]; self.forms=[]; self.scripts=[]; self.inputs=[]
+        super().__init__(); self.links=[]; self.forms=[]; self.scripts=[]; self.inputs=[]; self.cards=[]; self._card_depth=0; self._card_text=""
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
-        if tag == "a" and a.get("href"): self.links.append({"text":"","href":a["href"]})
+        if tag == "div" and "resultItem" in a.get("class","").split():
+            if self._card_depth==0: self._card_text=""
+            self._card_depth+=1
+        if tag == "a" and a.get("href"):
+            self.links.append({"text":"","href":a["href"]})
+            if self._card_depth: self._card_text+=" [LINK:"+a["href"]+"]"
         if tag == "script" and a.get("src"): self.scripts.append(a["src"])
         if tag == "form": self.forms.append(a)
         if tag == "input": self.inputs.append({k:a.get(k) for k in ("name","id","type","value","placeholder") if a.get(k) is not None})
+    def handle_endtag(self, tag):
+        if tag=="div" and self._card_depth:
+            self._card_depth-=1
+            if self._card_depth==0 and self._card_text.strip(): self.cards.append(re.sub(r"\\s+"," ",self._card_text).strip())
     def handle_data(self, data):
         if self.links and not self.links[-1]["text"]: self.links[-1]["text"]=data.strip()
+        if self._card_depth: self._card_text+=data+" "
 
 def get(session,url):
     out={"url":url}
@@ -39,7 +49,7 @@ def get(session,url):
             out["rss_fragments"]=re.findall(r".{0,100}(?:RSS|rss|PublisherName|PublisherId|Zverejňovateľ).{0,180}",r.text,re.I)[:30]
             cards=re.findall(r'<div class="resultItem">(.*?)</div>\\s*</div>',r.text,re.I|re.S)
             out["result_card_count"]=len(re.findall(r'class="resultItem"',r.text,re.I))
-            out["result_cards"]=[re.sub(r"\\s+"," ",re.sub(r"<[^>]+>"," ",x)).strip()[:1500] for x in cards[:100]]
+            out["result_cards"]=p.cards[:100]
             out["document_detail_links"]=re.findall(r'href="(/sk/dokument/[^"]+)"',r.text,re.I)[:100]
             out["pagination_links"]=re.findall(r'href="([^"]*(?:page|strana|offset)[^"]*)"',r.text,re.I)[:50]
     except Exception as e: out["error"]=repr(e)
