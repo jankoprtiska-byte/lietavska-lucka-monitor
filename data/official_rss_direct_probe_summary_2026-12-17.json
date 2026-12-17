@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-17T10:14:34Z",
+  "workflow_run_id": 50029089170,
+  "artifact_id": 17104056054,
+  "endpoints_tested": 30,
+  "valid_xml_feeds": 0,
+  "feeds_with_entries": 0,
+  "redirected_to_verify": 30,
+  "conclusion": "All 30 get_rss.php?id=N_atom endpoints redirect to /verify?redirect=... when requested from GitHub Actions. None returns XML, so no official RSS endpoint can currently be used as an unattended source from the monitor."
+}
