@@ -185,7 +185,7 @@ def main():
     ]:
       q=get(s,query_url)
       sample=[]
-      for rel in q.get("document_detail_links",[])[:10]:
+      for rel in q.get("document_detail_links",[])[:5]:
         du=urljoin(BASE,rel); item={"url":du}
         try:
           dr=s.get(du,headers=HEADERS,timeout=(15,60))
@@ -197,7 +197,7 @@ def main():
           pdfs=[urljoin(BASE,x) for x in links if re.search(r"\\.pdf(?:$|[?#])",x,re.I)]
           item["pdf_urls"]=pdfs[:10]
           item["pdf_text_matches"]=[]
-          for pu in pdfs[:3]:
+          for pu in pdfs[:1]:
             pr=s.get(pu,headers=HEADERS,timeout=(15,60))
             if pr.content.startswith(b"%PDF-"):
               try:
