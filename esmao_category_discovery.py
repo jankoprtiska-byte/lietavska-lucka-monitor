@@ -26,6 +26,11 @@ for url in URLS:
    item["text"]=r.text[:5000]
   else:
    item["looks_xml"]=r.content.lstrip().startswith(b"<?xml") or b"<feed" in r.content[:1000].lower() or b"<rss" in r.content[:1000].lower()
+   if item["looks_xml"]:
+    try:
+     root=ET.fromstring(r.content)
+     item["rss_items"]=[{"title":x.findtext("title"),"link":x.findtext("link"),"pubDate":x.findtext("pubDate"),"description":(x.findtext("description") or "")[:500]} for x in root.findall(".//item")]
+    except Exception as e:item["xml_parse_error"]=repr(e)
    item["hcaptcha"]="hcaptcha" in r.text.lower() or "verify?redirect" in r.url.lower()
    soup=BeautifulSoup(r.text,"html.parser")
    item["title"]=soup.title.get_text(" ",strip=True) if soup.title else None
@@ -45,4 +50,4 @@ for url in URLS:
  results.append(item)
 out={"checked_at":datetime.now(timezone.utc).isoformat(),"results":results}
 Path("esmao_category_discovery.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print(json.dumps([{"url":x["url"],"status":x.get("status"),"title":x.get("title"),"url_count":x.get("url_count"),"links":len(x.get("links",[])),"keyword_links":x.get("keyword_links",[]),"error":x.get("error")} for x in results],ensure_ascii=False,indent=2))
+print(json.dumps([{"url":x["url"],"status":x.get("status"),"title":x.get("title"),"url_count":x.get("url_count"),"links":len(x.get("links",[])),"news_items":x.get("news_items",[]),"rss_items":x.get("rss_items",[]),"forms":x.get("forms",[]),"pager_text":x.get("pager_text",[]),"pagination_hints":x.get("html_pagination_hints",[]),"error":x.get("error")} for x in results],ensure_ascii=False,indent=2))
