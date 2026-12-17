@@ -103,7 +103,26 @@
     "financial_disclosures": {
       "contracts": "verejnystat API works; 166 buyer contracts and 9 supplier contracts in 2026; latest buyer record 16.12.2026",
       "invoices": "verejnystat filtered page works; 5,495 reported for 2015-2026; latest visible invoice 26.11.2026; source is incomplete and freshness must be checked",
-      "orders": "no stable alternative source found; official page remains blocked",
+      "orders": {
+        "official_url": "https://www.lietavskalucka.sk/objednavky.html",
+        "official_web_reader_accessible": true,
+        "records_reported": 1939,
+        "pages_reported": 78,
+        "page_size": 25,
+        "visible_fields": [
+          "order_number",
+          "supplier",
+          "subject",
+          "issue_date",
+          "amount"
+        ],
+        "sample_latest_visible_date": "2026-06-18",
+        "automated_github_actions_test": "pending",
+        "export_url": "https://www.lietavskalucka.sk/export_others_pdf.php?idm=420994&lim=0%2C25",
+        "export_access": "not_verified",
+        "monitoring_candidate": "yes_if_automated_access_or_export_is_reliable",
+        "note": "The official page is readable through ChatGPT web reader. Direct automated access from GitHub Actions has not yet been verified; the attempted probe workflow was created but no run was returned, so no success/failure conclusion is recorded."
+      },
       "procurement": "UVO/CRZ-derived summary available; no 2026 result listed in the profile snapshot, but this is not a complete substitute for the municipality's own pages"
     },
     "eSMAO_live_status_note": "Full crawl and OCR audit on the canonical host succeeded in workflow run 50020015080; the 16.12.2026 snapshot remains valid.",
@@ -137,5 +156,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "eSMAO canonical host and full current noticeboard/OCR crawl are working. Official main site still has at least 14 2026 news entries not found in the current eSMAO discovery snapshot; the older eSMAO news archive is not fully mapped. Static documents: 26 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified. Orders register still has no stable alternative. No baseline and no daily schedule."
+  "note": "The official main site remains partially blocked for direct automated crawling by hCaptcha. eSMAO provides a complete snapshot of 197 noticeboard records and OCR audit, but its news listing only exposes nine recent records and older archive completeness is unverified. At least 14 official 2026 news entries are not found in the current eSMAO snapshot. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified. Orders register is readable in ChatGPT web reader (1,939 records/78 pages) but automated retrieval is still unverified. No baseline and no daily schedule."
 }
