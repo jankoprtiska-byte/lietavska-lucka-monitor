@@ -37,7 +37,18 @@
           "archive_pdf_pages": 1,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 1
+          "wayback_snapshot_count": 1,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": true,
+          "wayback_snapshot_url": "http://web.archive.org/web/20260204140857/https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
+          "wayback_snapshot_timestamp": "20260204140857",
+          "wayback_pdf_binary_verified": true,
+          "wayback_pdf_pages": 1,
+          "wayback_text_chars": 967,
+          "wayback_text_pages": 1,
+          "wayback_text_extraction_status": "extracted",
+          "wayback_verified": true
         },
         {
           "type": "uznesenia",
@@ -53,7 +64,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "zapisnica",
@@ -69,7 +83,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified",
@@ -126,7 +143,18 @@
           "archive_pdf_pages": 1,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 1
+          "wayback_snapshot_count": 1,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": true,
+          "wayback_snapshot_url": "http://web.archive.org/web/20260409074556/https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
+          "wayback_snapshot_timestamp": "20260409074556",
+          "wayback_pdf_binary_verified": true,
+          "wayback_pdf_pages": 1,
+          "wayback_text_chars": 1152,
+          "wayback_text_pages": 1,
+          "wayback_text_extraction_status": "extracted",
+          "wayback_verified": true
         },
         {
           "type": "uznesenia",
@@ -142,7 +170,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "zapisnica",
@@ -158,7 +189,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -186,7 +220,18 @@
           "archive_pdf_pages": 1,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 1
+          "wayback_snapshot_count": 1,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": true,
+          "wayback_snapshot_url": "http://web.archive.org/web/20260421225615/https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
+          "wayback_snapshot_timestamp": "20260421225615",
+          "wayback_pdf_binary_verified": true,
+          "wayback_pdf_pages": 1,
+          "wayback_text_chars": 803,
+          "wayback_text_pages": 1,
+          "wayback_text_extraction_status": "extracted",
+          "wayback_verified": true
         },
         {
           "type": "uznesenia",
@@ -202,7 +247,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "zapisnica",
@@ -218,7 +266,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -242,7 +293,10 @@
           "verification_note": "Full PDF text was returned by web search from the official municipal PDF source; binary file is not archived in the repository.",
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": null
+          "wayback_snapshot_count": null,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "uznesenia",
@@ -258,7 +312,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "zapisnica",
@@ -274,7 +331,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -297,7 +357,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "uznesenia",
@@ -313,7 +376,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "zapisnica",
@@ -332,7 +398,10 @@
           "secondary_reference_note": "The independent public page cites this exact official PDF URL (id 2468115) as containing resolution 13/XXVII/2026, which cancelled the temporary air-quality commission. The official PDF text itself is still not extracted.",
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -355,7 +424,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "uznesenia",
@@ -371,7 +443,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "zapisnica",
@@ -387,7 +462,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -411,7 +489,10 @@
           "verification_note": "Full PDF text was returned by web search from the official municipal PDF source; binary file is not archived in the repository.",
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": null
+          "wayback_snapshot_count": null,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "uznesenia",
@@ -427,7 +508,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "dochadzka",
@@ -444,7 +528,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "zapisnica",
@@ -460,7 +547,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": 0
+          "wayback_snapshot_count": 0,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -485,7 +575,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": null
+          "wayback_snapshot_count": null,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "uznesenia",
@@ -502,7 +595,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": null
+          "wayback_snapshot_count": null,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         },
         {
           "type": "dochadzka",
@@ -521,7 +617,10 @@
           "search_index_verified": false,
           "wayback_probe_checked": true,
           "wayback_checked_at": "2026-12-17",
-          "wayback_snapshot_count": null
+          "wayback_snapshot_count": null,
+          "wayback_availability_checked": true,
+          "wayback_availability_status": 200,
+          "wayback_snapshot_found": false
         }
       ],
       "mapping_status": "3_documents_text_verified_via_official_archive",
@@ -558,7 +657,7 @@
   "pdf_links_directly_verified": 8,
   "pdf_text_extracted": 8,
   "pdf_pages_text_extracted": 22,
-  "correction_note": "Eight of 25 council PDFs now have verified text extraction: three 14.12.2026 PDFs and two invitations (29.06.2026, 17.11.2026) via official search-indexed PDF text; three additional invitations (09.02.2026, 13.04.2026, 27.04.2026) were recovered and text-extracted from Wayback snapshots. The 07.09.2026 resolutions PDF has a secondary reference but its official PDF text is still not extracted. Seventeen PDFs remain unverified.",
+  "correction_note": "Current audit distinguishes directly web-indexed PDF text and Wayback archived PDF text. Documents are only counted verified when a PDF binary was retrieved and its text extracted; search-result snippets or secondary references alone do not count.",
   "wayback_verified_documents": 3,
   "wayback_verified_pages": 3,
   "wayback_probe_summary": {
@@ -571,5 +670,13 @@
       "2395320"
     ],
     "result": "No additional Wayback snapshots found for the 17 remaining unverified council PDFs; direct PDF access remains hCaptcha-blocked."
+  },
+  "wayback_availability_audit": {
+    "checked_at_utc": "2026-12-17T11:23:18.981031+00:00",
+    "documents_tested": 25,
+    "snapshots_found": 3,
+    "pdf_binaries_retrieved": 3,
+    "text_extracted": 3,
+    "report_file": "data/council_2026_wayback_availability_2026-12-17.json"
   }
 }

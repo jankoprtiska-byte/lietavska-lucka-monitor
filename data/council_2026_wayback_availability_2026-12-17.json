@@ -1,0 +1,308 @@
+{
+  "checked_at": "2026-12-17T11:23:18.980400+00:00",
+  "api": "https://archive.org/wayback/available",
+  "documents_tested": 25,
+  "snapshots_found": 3,
+  "pdf_binaries_retrieved": 3,
+  "text_extracted": 3,
+  "results": [
+    {
+      "meeting_date": "2026-02-09",
+      "type": "pozvanka",
+      "title": "Pozvánka na XXIII. zasadnutie OZ",
+      "filename": "pozvanka_20260209.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
+      "already_verified": true,
+      "availability_status": 200,
+      "snapshot_found": true,
+      "snapshot_url": "http://web.archive.org/web/20260204140857/https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
+      "timestamp": "20260204140857",
+      "snapshot_status": "200",
+      "raw_download": {
+        "status": 200,
+        "final_url": "https://web.archive.org/web/20260204140857id_/https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
+        "content_type": "application/pdf;charset=utf-8",
+        "bytes": 190406,
+        "pdf_signature": true
+      },
+      "pdf_pages": 1,
+      "text_chars": 967,
+      "text_pages": 1,
+      "text_preview": "P O Z V Á N K A \n \n \nV zmysle § 13 ods. 4 písm. a) zákona SNR č. 369/1990 Zb. o obecnom zriadení \nv znení neskorších zmien a doplnkov \n \n \nz v o l á v a m \n \nXXIII. riadne zasadnutie poslancov Obecného zastupiteľstva v Lietavskej Lúčke, ktoré sa \nuskutoční dňa 9. februára 2026 zasadačke Obecného úradu Lietavská Lúčka o 17.00 h. \n \n \nProgram: \n \n1. Otvorenie  \n2. Schválenie programu rokovania  \n3. Určenie zapisovateľa a overovateľov zápisnice \n4. Kontrola uznesení OZ \n5. Správa o kontrolnej činnosti hlavného kontrolóra obce Lietavská Lúčka za rok 2025 \n6. Správy hlavného kontrolóra obce z vykonaných kontrol \n7. Žiadosti organizácií o poskytnutie dotácií z rozpočtu obce \n8. Nadobudnutie majetku do vlastníctva obce parc. E KN č. 104/3 \n9. Zámer na priamy predaj pozemku parcela C KN č. 689 \n10. Investície \n11. Zmena rozpočtu ZŠ a obce \n12. Rôzne \n13. Diskusia \n14. Záver \n \n \nLietavská Lúčka, dňa 04.02.2026 \n \n \n \n \n \n \n \n \nMgr. Ján Čerňan \n \nstarosta obce \n",
+      "text_extraction_status": "extracted",
+      "pdf_base64_saved": false
+    },
+    {
+      "meeting_date": "2026-02-09",
+      "type": "uznesenia",
+      "title": "Uznesenia z XXIII. zasadnutia OZ",
+      "filename": "uznesenia_20260209.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-02-09",
+      "type": "zapisnica",
+      "title": "Zápisnica zo XXIII. rokovania OZ",
+      "filename": "zapisnica_OZ_20260209.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-04-13",
+      "type": "pozvanka",
+      "title": "Pozvánka na XXIV. zasadnutie OZ",
+      "filename": "pozvanka_20260413.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
+      "already_verified": true,
+      "availability_status": 200,
+      "snapshot_found": true,
+      "snapshot_url": "http://web.archive.org/web/20260409074556/https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
+      "timestamp": "20260409074556",
+      "snapshot_status": "200",
+      "raw_download": {
+        "status": 200,
+        "final_url": "https://web.archive.org/web/20260409074556id_/https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
+        "content_type": "application/pdf;charset=utf-8",
+        "bytes": 194189,
+        "pdf_signature": true
+      },
+      "pdf_pages": 1,
+      "text_chars": 1152,
+      "text_pages": 1,
+      "text_preview": "P O Z V Á N K A \n \n \nV zmysle § 13 ods. 4 písm. a) zákona SNR č. 369/1990 Zb. o obecnom zriadení \nv znení neskorších zmien a doplnkov \n \n \nz v o l á v a m \n \nXXIV. riadne zasadnutie poslancov Obecného zastupiteľstva v Lietavskej Lúčke, ktoré sa \nuskutoční dňa 13. apríla 2026 zasadačke Obecného úradu Lietavská Lúčka o 17.00 h. \n \n \nProgram: \n \n1. Otvorenie  \n2. Schválenie programu rokovania  \n3. Určenie zapisovateľa a overovateľov zápisnice \n4. Kontrola uznesení OZ \n5. Stanovisko hlavného kontrolóra k návrhu záverečného účtu obce za rok 2025 \n6. Záverečný účet obce za rok 2025 \n7. Zásady hospodárenia s majetkom obce – Príloha č. 5 – úprava  \n8. Projekt „Športový areál“ \n9. Projekt „Rekonštrukcia a modernizácia športovej infraštruktúry – telocvičňa pri ZŠ \nLietavská Lúčka“ \n10. Predaj pozemku parcela C KN č. 689 \n11. Schválenie obstarávania investícií \n12. Zmena rozpočtu MŠ, ZŠ a obce \n13. Pridelenie 1-izbového bytu č.10 Lúčanská 505/48 \n14. Členské príspevky ZMOS, MAS Rajecká dolina a Združenie obcí Rajecká cyklotrasa \nna 2026 \n15. Rôzne \n16. Záver \n \n \nLietavská Lúčka, dňa 08.04.2026 \n \n \n \n \n \n \n \n \nMgr. Ján Čerňan \n \nstarosta obce \n",
+      "text_extraction_status": "extracted",
+      "pdf_base64_saved": false
+    },
+    {
+      "meeting_date": "2026-04-13",
+      "type": "uznesenia",
+      "title": "Uznesenia z XXIV. zasadnutia OZ",
+      "filename": "uznesenia_20260413.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-04-13",
+      "type": "zapisnica",
+      "title": "Zápisnica zo XXIV. rokovania OZ",
+      "filename": "zapisnica_OZ_20260413.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-04-27",
+      "type": "pozvanka",
+      "title": "Pozvánka na XXV. zasadnutie OZ",
+      "filename": "pozvanka_20260427.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
+      "already_verified": true,
+      "availability_status": 200,
+      "snapshot_found": true,
+      "snapshot_url": "http://web.archive.org/web/20260421225615/https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
+      "timestamp": "20260421225615",
+      "snapshot_status": "200",
+      "raw_download": {
+        "status": 200,
+        "final_url": "https://web.archive.org/web/20260421225615id_/https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
+        "content_type": "application/pdf;charset=utf-8",
+        "bytes": 191208,
+        "pdf_signature": true
+      },
+      "pdf_pages": 1,
+      "text_chars": 803,
+      "text_pages": 1,
+      "text_preview": "P O Z V Á N K A \n \n \nV zmysle § 13 ods. 4 písm. a) zákona SNR č. 369/1990 Zb. o obecnom zriadení \nv znení neskorších zmien a doplnkov \n \n \nz v o l á v a m \n \nXXV. riadne zasadnutie poslancov Obecného zastupiteľstva v Lietavskej Lúčke, ktoré sa \nuskutoční dňa 27. apríla 2026 zasadačke Obecného úradu Lietavská Lúčka o 17.00 h. \n \n \nProgram: \n \n1. Otvorenie  \n2. Schválenie programu rokovania  \n3. Určenie zapisovateľa a overovateľov zápisnice \n4. Projekt „Rekonštrukcia a modernizácia športovej infraštruktúry – telocvičňa pri ZŠ \nLietavská Lúčka“ \n5. Schválenie obstarávania investícií \n6. Schválenie výšky príspevku pre CVČ \n7. Žiadosť o poskytnutie dotácie z rozpočtu obce \n8. Členský príspevok RZMOHP \n9. Záver \n \n \nLietavská Lúčka, dňa 21.04.2026 \n \n \n \n \n \n \n \n \nMgr. Ján Čerňan \n \nstarosta obce \n",
+      "text_extraction_status": "extracted",
+      "pdf_base64_saved": false
+    },
+    {
+      "meeting_date": "2026-04-27",
+      "type": "uznesenia",
+      "title": "Uznesenia z XXV. zasadnutia OZ",
+      "filename": "uznesenia_20260427.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-04-27",
+      "type": "zapisnica",
+      "title": "Zápisnica z XXV. rokovania OZ",
+      "filename": "zapisnica_OZ_20260427.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-06-29",
+      "type": "pozvanka",
+      "title": "Pozvánka na XXVI. zasadnutie OZ",
+      "filename": "pozvanka_20260629.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2428599",
+      "already_verified": true,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-06-29",
+      "type": "uznesenia",
+      "title": "Uznesenia z XXVI. zasadnutia OZ",
+      "filename": "uznesenia_20260629.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-06-29",
+      "type": "zapisnica",
+      "title": "Zápisnica z XXVI. rokovania OZ",
+      "filename": "zapisnica_OZ_20260629.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-09-07",
+      "type": "pozvanka",
+      "title": "Pozvánka na XXVII. zasadnutie OZ",
+      "filename": "pozvanka_20260907.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-09-07",
+      "type": "uznesenia",
+      "title": "Uznesenia z XXVII. zasadnutia OZ",
+      "filename": "uznesenia_20260907.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-09-07",
+      "type": "zapisnica",
+      "title": "Zápisnica z XXVII. rokovania OZ",
+      "filename": "zapisnica_OZ_20260907.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-10-12",
+      "type": "pozvanka",
+      "title": "Pozvánka na XXVIII. zasadnutie OZ",
+      "filename": "pozvanka_20261012.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-10-12",
+      "type": "uznesenia",
+      "title": "Uznesenia z XXVIII. zasadnutia OZ",
+      "filename": "uznesenia_20261012.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-10-12",
+      "type": "zapisnica",
+      "title": "Zápisnica z XXVIII. rokovania OZ",
+      "filename": "zapisnica_OZ_20261012.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "type": "pozvanka",
+      "title": "Pozvánka na ustanovujúce zasadnutie OZ",
+      "filename": "pozvanka_20261117.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
+      "already_verified": true,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "type": "uznesenia",
+      "title": "Uznesenia z ustanovujúceho zasadnutia poslancov OZ",
+      "filename": "uznesenia_20261117.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "type": "dochadzka",
+      "title": "Dochádzka poslancov OZ – volebné obdobie 2026–2030",
+      "filename": "dochadzka_poslancov_2026_2030.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "type": "zapisnica",
+      "title": "Zápisnica z ustanovujúceho zasadnutia poslancov OZ – 17.11.2026",
+      "filename": "zapisnica_OZ_20261117.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
+      "already_verified": false,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-12-14",
+      "type": "pozvanka",
+      "title": "Pozvánka na II. zasadnutie poslancov OZ",
+      "filename": "pozvanka_20261214.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2513359",
+      "already_verified": true,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-12-14",
+      "type": "uznesenia",
+      "title": "Uznesenia z II. zasadnutia OZ",
+      "filename": "uznesenia_20261214.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515741",
+      "already_verified": true,
+      "availability_status": 200,
+      "snapshot_found": false
+    },
+    {
+      "meeting_date": "2026-12-14",
+      "type": "dochadzka",
+      "title": "Dochádzka / attendance item",
+      "filename": "dochadzka_poslancov_2026_2027.pdf",
+      "original_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515216",
+      "already_verified": true,
+      "availability_status": 200,
+      "snapshot_found": false
+    }
+  ]
+}
