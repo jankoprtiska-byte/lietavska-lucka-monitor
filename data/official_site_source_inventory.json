@@ -58,14 +58,14 @@
       "url": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The page lists control activity plans for both halves of 2026. Reports and new plans should be checked."
+      "notes": "The page lists control activity plans for both halves of 2026; both PDF plans were opened and text-parsed."
     },
     {
       "name": "Rozpočet obce",
       "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The page lists the 2026 budget timetable and approved budget documents (income and expenditure). Not yet reconciled with the noticeboard archive."
+      "notes": "The page lists the 2026 budget timetable and approved budget income/expenditure PDFs; all three current documents were opened and text-parsed."
     },
     {
       "name": "Dokumenty obce",
@@ -90,7 +90,7 @@
       "url": "https://www.lietavskalucka.sk/vzn-0.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The page contains VZN 2/2026, approved 14.12.2026, published 15.12.2026 and effective 1.1.2027. The VZN stream must be monitored separately from the noticeboard."
+      "notes": "The page has 109 records with pagination. Current records include VZN 2/2026 (approved 14.12.2026, published 15.12.2026, effective 1.1.2027) and a VZN 1/2026 proposal (published 27.11.2026) on local taxes and waste fees. Both VZN documents and related attachments were opened and text-parsed."
     },
     {
       "name": "Objednávky",
@@ -138,7 +138,7 @@
       "url": "https://www.lietavskalucka.sk/zverejnenie-zameru-predaja-a-prenajatia-majetku-obce.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The page contains 2026 property-intention notices; a record dated 23.9.2026 was found."
+      "notes": "The page contains 2026 property-intention notices; a record dated 23.9.2026 and its PDF were opened and text-parsed."
     },
     {
       "name": "Projekty",
@@ -158,6 +158,15 @@
       "coverage": "current_page_and_attachments_text_reviewed",
       "notes": "The main-site page contains older announcements not represented in the 9-item eSMAO news feed. All 11 linked PDFs were opened; scanned PDFs were read from page images.",
       "pdf_pages": 27
+    },
+    {
+      "name": "2026 dynamic document audit",
+      "url": "https://www.lietavskalucka.sk/vzn-0.html",
+      "web_reader_access": "accessible_via_page_links",
+      "documents_seen": 11,
+      "pdf_pages": 37,
+      "coverage": "current_2026_vzn_budget_control_and_property_documents_text_reviewed",
+      "notes": "Includes VZN 1/2026 draft, VZN 2/2026 final and attachments, both 2026 chief auditor plans, budget timetable and approved budget documents, and one property-intention PDF."
     }
   ],
   "official_rss_audit": {
