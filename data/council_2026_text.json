@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "dataset": "lietavska_lucka_council_2026_full_text",
-  "checked_at_utc": "2026-12-17T06:10:40Z",
+  "checked_at_utc": "2026-12-17T06:14:00Z",
   "complete": false,
   "expected_documents": 25,
   "processed_documents": 25,
@@ -15,175 +15,175 @@
       "document_type": "pozvanka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2359093 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-02-09",
       "document_type": "uznesenia",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2362230 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-02-09",
       "document_type": "zapisnica",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2364513 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-04-13",
       "document_type": "pozvanka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2388985 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-04-13",
       "document_type": "uznesenia",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2392179 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-04-13",
       "document_type": "zapisnica",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2393317 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-04-27",
       "document_type": "pozvanka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2395320 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-04-27",
       "document_type": "uznesenia",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2399536 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-04-27",
       "document_type": "zapisnica",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2399537 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-06-29",
       "document_type": "pozvanka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2428599",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2428599 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-06-29",
       "document_type": "uznesenia",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2432724 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-06-29",
       "document_type": "zapisnica",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2436286 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-09-07",
       "document_type": "pozvanka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2462070 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-09-07",
       "document_type": "uznesenia",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2465529 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-09-07",
       "document_type": "zapisnica",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2468115 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-10-12",
       "document_type": "pozvanka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2479047 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-10-12",
       "document_type": "uznesenia",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2482206 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-10-12",
       "document_type": "zapisnica",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2486199 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-11-17",
       "document_type": "pozvanka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2496203 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-11-17",
       "document_type": "uznesenia",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2500045 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-11-17",
       "document_type": "dochadzka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2500618 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-11-17",
       "document_type": "zapisnica",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2500050 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-12-14",
       "document_type": "pozvanka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2513359",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2513359 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-12-14",
       "document_type": "uznesenia",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515741",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2515741 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "meeting_date": "2026-12-14",
       "document_type": "dochadzka",
       "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515216",
       "extraction_status": "failed",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2515216 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     }
   ],
   "errors": [
@@ -191,151 +191,151 @@
       "date": "2026-02-09",
       "type": "pozvanka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2359093 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-02-09",
       "type": "uznesenia",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2362230 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-02-09",
       "type": "zapisnica",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2364513 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-04-13",
       "type": "pozvanka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2388985 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-04-13",
       "type": "uznesenia",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2392179 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-04-13",
       "type": "zapisnica",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2393317 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-04-27",
       "type": "pozvanka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2395320 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-04-27",
       "type": "uznesenia",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2399536 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-04-27",
       "type": "zapisnica",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2399537 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-06-29",
       "type": "pozvanka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2428599",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2428599 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-06-29",
       "type": "uznesenia",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2432724 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-06-29",
       "type": "zapisnica",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2436286 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-09-07",
       "type": "pozvanka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2462070 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-09-07",
       "type": "uznesenia",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2465529 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-09-07",
       "type": "zapisnica",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2468115 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-10-12",
       "type": "pozvanka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2479047 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-10-12",
       "type": "uznesenia",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2482206 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-10-12",
       "type": "zapisnica",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2486199 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-11-17",
       "type": "pozvanka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2496203 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-11-17",
       "type": "uznesenia",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2500045 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-11-17",
       "type": "dochadzka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2500618 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-11-17",
       "type": "zapisnica",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2500050 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-12-14",
       "type": "pozvanka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2513359",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2513359 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-12-14",
       "type": "uznesenia",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515741",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2515741 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     },
     {
       "date": "2026-12-14",
       "type": "dochadzka",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515216",
-      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+      "error": "not_pdf: status=200 final_url=http://www.lietavskalucka.sk/verify?redirect=/download_file_f.php?id=2515216 content-type=text/html; charset=UTF-8 bytes=11005 body_start='<!DOCTYPE html>\\n<html lang=\"sk\">\\n<head>\\n    <meta charset=\"UTF-8\">\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n    <title>Bezpečnostné overenie - hCaptcha</title>\\n    <link rel=\"stylesheet\" href=\"/styles.css\">\\n    <script src=\"https://js.hcaptcha.com/1/api.js?hl=sk\" async defer></script>\\n</head>\\n<body>\\n    <div class=\"container\">\\n        <!-- Language Switcher -->\\n        <div class=\"language-switcher\">\\n            <button class=\"lang-btn active\" \\n               '"
     }
   ]
 }
