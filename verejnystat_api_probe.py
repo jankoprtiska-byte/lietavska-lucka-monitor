@@ -13,6 +13,7 @@ URLS=[
  ("orders_2026_guess",f"{BASE}/api/v1/subjekt/00648981/objednavky?rok=2026&strana=1&na_stranu=100"),
  ("procurement_2026_guess",f"{BASE}/api/v1/subjekt/00648981/zakazky?rok=2026&strana=1&na_stranu=100"),
  ("search",f"{BASE}/api/v1/hladat?q=00648981&limit=10"),
+ ("invoices_page",f"{BASE}/faktury"),
 ]
 s=requests.Session()
 s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; LietavskaLuckaMonitor/1.0)","Accept":"application/json"})
@@ -22,6 +23,17 @@ for name,url in URLS:
  try:
   r=s.get(url,timeout=45)
   item.update({"status_code":r.status_code,"final_url":r.url,"content_type":r.headers.get("Content-Type",""),"bytes":len(r.content)})
+  if name=="invoices_page":
+   from bs4 import BeautifulSoup
+   soup=BeautifulSoup(r.text,"html.parser")
+   item["title"]=soup.title.get_text(" ",strip=True) if soup.title else None
+   item["inputs"]=[{"name":x.get("name"),"id":x.get("id"),"placeholder":x.get("placeholder"),"type":x.get("type")} for x in soup.find_all("input")]
+   item["selects"]=[{"name":x.get("name"),"id":x.get("id")} for x in soup.find_all("select")]
+   item["api_paths"]=list(dict.fromkeys(__import__("re").findall(r"/api/v1/[A-Za-z0-9_/?=&.-]+",r.text)))[:30]
+   item["has_ico"]="00648981" in r.text
+   item["preview"]=r.text[:1000]
+   results.append(item)
+   continue
   try:
    data=r.json()
    item["json_valid"]=True
