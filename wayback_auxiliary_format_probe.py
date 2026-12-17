@@ -80,3 +80,5 @@ for d in SAMPLES:
  print(json.dumps({"id":rec["id"],"ext":rec["ext"],"status":rec.get("status"),"signature":rec.get("signature_valid"),"text_chars":rec.get("text_chars"),"exception":rec.get("exception"),"error":rec.get("error")},ensure_ascii=False),flush=True)
 out={"checked_at":datetime.now(timezone.utc).isoformat(),"samples_tested":len(results),"raw_downloads_success":sum(1 for x in results if x.get("signature_valid")),"text_extracted":sum(1 for x in results if x.get("text_chars",0)>0),"results":results}
 Path("data/wayback_auxiliary_format_probe_2026-12-17.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+
+# Trigger one-time multi-format archive extraction test.
