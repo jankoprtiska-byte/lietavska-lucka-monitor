@@ -341,7 +341,32 @@
           "Tlačivá": 35,
           "Zberný dvor": 1
         },
-        "note": "All seven official noticeboard PDFs without a Wayback snapshot have a matching eSMAO copy and are text-extracted in the eSMAO current noticeboard audit. Remaining 36 no-snapshot files are static forms and one recycling-centre document."
+        "note": "Seven official noticeboard PDFs had no Wayback snapshot and one had a snapshot record but raw replay returned 404. All eight have matching eSMAO copies, and all eight are text-extracted in the eSMAO noticeboard audit.",
+        "total_problematic_noticeboard_documents": 8,
+        "recovered_via_esmao": 8
+      },
+      "format_probe": {
+        "report_file": "data/wayback_auxiliary_format_probe_2026-12-17.json",
+        "samples_tested": 14,
+        "raw_archive_files_retrieved": 13,
+        "text_extracted": 13,
+        "formats_verified": [
+          "PDF",
+          "DOCX",
+          "ODT",
+          "DOC",
+          "XLS",
+          "XLSX"
+        ],
+        "odt_extraction_fixed": true,
+        "one_wayback_raw_404": {
+          "file_id": "2482633",
+          "filename": "zverejnenie_zameru_nebusova.pdf",
+          "alternative_source": "eSMAO",
+          "alternative_url": "https://lietavskalucka.esmao.sk/download.dat?id=9D78651BC99D46E69234BE63BDE4B6C3-9674C1523EF4F273FB85436CB1B190A7",
+          "text_chars": 1871
+        },
+        "note": "All six major document formats were successfully text-extracted in the sample. The only Wayback raw-replay 404 sample was recovered from eSMAO and its text was extracted there."
       }
     }
   },
@@ -373,5 +398,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "The official main site remains partially blocked for direct automated crawling by hCaptcha. eSMAO provides 197 noticeboard records and 113 date-filtered 2026 news records. Comparison with 14 known official-site posts found 8 exact matches, 2 probable matches, 2 similar titles on other dates and 2 not found. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified; Wayback API found only 3 snapshots among the 25 council PDFs. Financial registers: official search index shows 1,177 contracts, 5,975 invoices and 2,006 orders; direct automated retrieval is hCaptcha-blocked. Auxiliary site inventory: 100 discovered pages (25 content returned, 75 hCaptcha); 359 file links across 8 accessible sections; 315/358 have Wayback snapshots, and 10/10 first raw replay tests were valid PDFs. Multi-format extraction is still being validated. No baseline and no daily schedule."
+  "note": "The official main site remains partially blocked for direct automated crawling by hCaptcha. eSMAO provides 197 noticeboard records and 113 date-filtered 2026 news records. Comparison with 14 known official-site posts found 8 exact matches, 2 probable matches, 2 similar titles on other dates and 2 not found. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified; Wayback API found only 3 snapshots among the 25 council PDFs. Financial registers: official search index shows 1,177 contracts, 5,975 invoices and 2,006 orders; direct automated retrieval is hCaptcha-blocked. Auxiliary site inventory: 100 discovered pages (25 content returned, 75 hCaptcha); 359 file links across 8 accessible sections; 315/358 have Wayback snapshots. Sample extraction verified PDF, DOCX, ODT, DOC, XLS and XLSX. All eight problematic official noticeboard PDFs are recovered and text-extracted through eSMAO. Bulk auxiliary document extraction remains in progress. No baseline and no daily schedule."
 }
