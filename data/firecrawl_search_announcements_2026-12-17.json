@@ -1,0 +1,198 @@
+{
+  "query": "site:lietavskalucka.sk/mid/522914/",
+  "conversationId": "f4fcfc74-0ea8-866a-9c85-49ccc01c7fde",
+  "results": [
+    {
+      "url": "https://www.lietavskalucka.sk/mid/522914/ma0/all/.html",
+      "title": "Oznamy | Oficiálne stránky Lietavská Lúčka",
+      "description": "Oznamy · Informujeme · Oznámenie o prerušení dodávky elektrickej energie 12.01. · Informujeme. Oznámenie o zmene vodného a stočného · Informujeme · Stanovisko ...",
+      "position": 1,
+      "source": "web"
+    },
+    {
+      "url": "https://www.lietavskalucka.sk/mid/522914/ma0/all/module_page/522914/2/.html",
+      "title": "Oznamy | Oficiálne stránky Lietavská Lúčka",
+      "description": "Obec Lietavská Lúčka · Oznamy · Úradná tabuľa · Portál elktronických služieb obec Lietavská Lúčka.",
+      "position": 2,
+      "source": "web"
+    }
+  ],
+  "raw": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "https://www.lietavskalucka.sk/mid/522914/ma0/all/.html",
+          "title": "Oznamy | Oficiálne stránky Lietavská Lúčka",
+          "description": "Oznamy · Informujeme · Oznámenie o prerušení dodávky elektrickej energie 12.01. · Informujeme. Oznámenie o zmene vodného a stočného · Informujeme · Stanovisko ...",
+          "position": 1,
+          "source": "web"
+        },
+        {
+          "url": "https://www.lietavskalucka.sk/mid/522914/ma0/all/module_page/522914/2/.html",
+          "title": "Oznamy | Oficiálne stránky Lietavská Lúčka",
+          "description": "Obec Lietavská Lúčka · Oznamy · Úradná tabuľa · Portál elktronických služieb obec Lietavská Lúčka.",
+          "position": 2,
+          "source": "web"
+        }
+      ],
+      "tools": [
+        {
+          "provider": "mzv-gov-cz",
+          "capability": "foreign-affairs/list_press_releases",
+          "description": "Monitoring Czech foreign policy statements, diplomatic visits, bilateral trade delegations, and consular notices."
+        },
+        {
+          "provider": "mzv-gov-cz",
+          "capability": "foreign-affairs/get_article",
+          "description": "Reading full visa/residence requirements, consular guidance, or press release text from a known mzv.gov.cz URL."
+        },
+        {
+          "provider": "mzv-gov-cz",
+          "capability": "foreign-affairs/list_missions_abroad",
+          "description": "Finding Czech diplomatic missions, embassies, or consular posts by city, country, or mission name."
+        },
+        {
+          "provider": "sportovniobchod-cz",
+          "capability": "sports-equipment-retail/delivery_terms",
+          "description": "Answer 'how much is shipping / which carriers / is there free shipping' for an order; pair with `product.stock` for the delivery date of a specific item."
+        },
+        {
+          "provider": "eshop-avlka-cz",
+          "capability": "products/list_category",
+          "description": "Browse a known category slug (`obuv` shoes, `mice` balls, `doplnky` accessories, `obleceni` clothing, `chranice`, `ponozky`, `funsport`, ...). Use `list_catalog` with kind `pages` to discover slugs."
+        },
+        {
+          "provider": "eshop-avlka-cz",
+          "capability": "products/list_catalog",
+          "description": "Discovery without a query: list every product slug (about 260), brand slug (13) or category/page slug, then call `get_product`, `list_brand` or `list_category`."
+        },
+        {
+          "provider": "gpai-net",
+          "capability": "auctions/get_announcement",
+          "description": "Reading the terms of an announced auction event."
+        },
+        {
+          "provider": "rakety-online-cz",
+          "capability": "products/search_products",
+          "description": "Find products by keyword, brand or model (Czech or brand names work best: 'volejbalový míč', 'babolat', 'pumpa'). Matching is broad substring matching on name and description, so results can be noisy. Pass a card's slug to get_product for full prices and specifications."
+        },
+        {
+          "provider": "eshop-avlka-cz",
+          "capability": "products/search_products",
+          "description": "Start here when you know a product name, model code or keyword (e.g. `mikasa`, `pumpa`, `V200W`). Take `slug` into `get_product` and `product_id` into `get_stock`."
+        },
+        {
+          "provider": "sportovniobchod-cz",
+          "capability": "sports-equipment-retail/search",
+          "description": "Find products by keyword (Czech works best: `volejbalový míč`, `pumpička`; brand names work too). Chain a card's `product_id` into `product`. Use `category_products` to browse a known category instead. An empty result is a success with `total_found` 0, not an error."
+        },
+        {
+          "provider": "sportovniobchod-cz",
+          "capability": "sports-equipment-retail/category_products",
+          "description": "Browse a category by its slug (from `categories`, a breadcrumb or a pasted URL such as `/volejbalove-mice/`). Page 1 of a parent category lists its subcategories; leaf categories carry the products. An unknown slug is `not_found` (the site answers 200 with `Hledaná kategorie nenalezena`)."
+        },
+        {
+          "provider": "rakety-online-cz",
+          "capability": "products/list_products",
+          "description": "Browse a leaf category found with list_categories (e.g. 'ostatni-sporty/volejbal/mice-na-vojebal/volejbalove-mice' or 'tenis/tenisove-rakety'). The shop keeps the category in a PHP session cookie, so both requests happen inside one call. Pass a card's slug to get_product."
+        },
+        {
+          "provider": "rakety-online-cz",
+          "capability": "products/list_categories",
+          "description": "Discover category paths for list_products. Call without category_path for the four top-level sections (tenis, badminton, padel, ostatni-sporty) and their children, then with a path to go deeper."
+        },
+        {
+          "provider": "sportovniobchod-cz",
+          "capability": "sports-equipment-retail/categories",
+          "description": "Discover valid `category_slug` values before calling `category_products`. Deeper levels (e.g. `soutezni-volejbalove-mice`) appear as `subcategories` of a `category_products` page."
+        },
+        {
+          "provider": "gpai-net",
+          "capability": "auctions/list_announcements",
+          "description": "Upcoming auction events across houses; the announcement_id feeds get_announcement."
+        },
+        {
+          "provider": "eshop-avlka-cz",
+          "capability": "products/list_brand",
+          "description": "List everything the shop sells from one brand. Brand slugs come from `list_catalog` (kind `brands`) or from `search_products.related_brands`. Note the site's own quirk: `/znacka/mizuno/` is titled Mikasa and Mizuno lives at `mizuno-2`."
+        },
+        {
+          "provider": "sportovniobchod-cz",
+          "capability": "sports-equipment-retail/product",
+          "description": "Get full details for a `product_id` from `search`, `category_products` or `suggest`, or for a pasted product URL (`https://www.sportovniobchod.cz/{slug}-z{id}.html`; the slug is ignored by the site). An unknown id is `not_found` (the site answers 200 with `Zboží nenalezeno`). Stock quantity is only printed for single products; variant products say `dle varianty`."
+        },
+        {
+          "provider": "sportovniobchod-cz",
+          "capability": "sports-equipment-retail/suggest",
+          "description": "Quickly resolve a product name or model number to product ids (3+ characters). For a full result list with pagination use `search`."
+        },
+        {
+          "provider": "rakety-online-cz",
+          "capability": "products/suggest_products",
+          "description": "Quick lookup of product names and slugs for a term of at least 3 characters before calling get_product. Returns the shop's own suggestion list, not a full search; use search_products for the complete hit list."
+        },
+        {
+          "provider": "eshop-avlka-cz",
+          "capability": "products/get_product",
+          "description": "Read the full record of a product by its slug (`mikasa-v200w`) or pasted URL. Slugs come from `search_products`, `list_category`, `list_brand` or `list_catalog`."
+        },
+        {
+          "provider": "rakety-online-cz",
+          "capability": "products/get_delivery_terms",
+          "description": "Delivery terms, carriers, shipping cost and payment options of the shop. Static page; no input."
+        },
+        {
+          "provider": "lulu1314-com-tw",
+          "capability": "articles/list_sections",
+          "description": "Start here to discover section nodes for list_articles and cities for list_venues. The list is small (about 17 nodes) and changes rarely."
+        },
+        {
+          "provider": "rakety-online-cz",
+          "capability": "products/get_product",
+          "description": "Full detail for a product found by search_products, suggest_products or list_products, or for a pasted rakety-online.cz product URL. An unknown slug is not_found (the shop itself answers 200 with an empty template)."
+        },
+        {
+          "provider": "leskovac-biz",
+          "capability": "classifieds/get_advert",
+          "description": "After search_adverts, for the price, location, advertiser and images of one advert."
+        },
+        {
+          "provider": "lulu1314-com-tw",
+          "capability": "articles/list_venues",
+          "description": "Omit `city` for every venue (about 50), or pass taipei, taichung, hsinchu, taoyuan, tainan or kaohsiung. Addresses are as written by the site, often a district and road with the business area in parentheses."
+        },
+        {
+          "provider": "lulu1314-com-tw",
+          "capability": "articles/list_articles",
+          "description": "Browse a section before get_article. `section` is a node from list_sections: understand (深入了解, largest), understand/interview, understand/popular-current-affairs, understand-newcomer (新成員), understand-eight-major-industries (八大行業知識+), understand-sincere-words (我與她) or introduction (職缺介紹, job types). `limit` caps the returned cards for a small answer."
+        },
+        {
+          "provider": "eshop-avlka-cz",
+          "capability": "products/get_stock",
+          "description": "Freshness check for product ids from listings or `get_product` (HTML pages are cached by the site for up to an hour; this endpoint is not). All ids must exist: the site rejects the whole request when one id is unknown."
+        }
+      ]
+    },
+    "id": "01a28344-c75b-7693-9c56-b63ed1cfc6b3",
+    "creditsUsed": 2,
+    "feedbackTool": {
+      "name": "firecrawl_feedback",
+      "when": "Optional, right after reading these results: say which helped and what you needed that was missing. Firecrawl uses it to improve what later searches return.",
+      "arguments": {
+        "endpoint": "search",
+        "jobId": "01a28344-c75b-7693-9c56-b63ed1cfc6b3",
+        "rating": "<good | partial | bad>",
+        "valuableResults": "<[{source, position}] of the results that helped>",
+        "missingContent": "<[{topic}] you needed and did not get>"
+      }
+    },
+    "lane": "ultra",
+    "maxCredits": 20,
+    "maxCreditsReached": false,
+    "agent_hints": [
+      "All 2 web results are excerpts only (#1 \"https://www.lietavskalucka.sk/mid/522914/ma0/all/.html\", #2 \"https://www.lietavskalucka.sk/mid/522914/ma0/all/module_page/522914/2/.html\"). If you need more than an excerpt, use firecrawl_scrape with {\"url\":\"<one of these URLs>\",\"formats\":[\"markdown\"]}. Retrieve only needed pages; do not re-scrape results that already contain the required content."
+    ],
+    "conversationId": "f4fcfc74-0ea8-866a-9c85-49ccc01c7fde"
+  }
+}
