@@ -1,0 +1,171 @@
+{
+  "checked_at": "2026-12-17T11:38:22.686797+00:00",
+  "source_page": "https://www.tuzina.sk/stavebny-urad.html",
+  "files_tested": 9,
+  "downloaded_docx": 9,
+  "text_extracted": 9,
+  "results": [
+    {
+      "form": "F01",
+      "file_id": "2350584",
+      "filename": "F01_Zavazne-stanovisko-10 (1).docx",
+      "official_ids": [
+        "2257255"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350584",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350584",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 205732,
+      "sha256": "d05f4ad013735e9201802cf2ae52fae3e8686d82af9239d80320ec96259cfcfa",
+      "docx_signature": true,
+      "text_chars": 13281,
+      "text_preview": "\n\n\n\nČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu\nDotknutý orgán alebo dotknutá právnická osoba | Dotknutý orgán alebo dotknutá právnická osoba | Dotknutý orgán alebo dotknutá právnická osoba | Dotknutý orgán alebo dotknutá právnická osoba\nNázov: | Názov: | Názov: | Dátum a odtlačok pečiatky:\nUlica / časť obce: | Ulica / časť obce: | Ulica / časť obce: | Dátum a odtlačok pečiatky:\nČíslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Dátum a odtlačok pečiatky:\nPSČ a obec: | PSČ a obec: | PSČ a obec: | Dátum a odtlačok pečiatky:\nOkres: | Okres: | Okres: | Dátum a odtlačok pečiatky:\nŽiadosť o vydanie záväzného stanoviska dotknutého orgánu alebo záväzného vyjadrenia dotknutej právnickej osoby\npodľa § 21 Stavebného zákona alebo podľa § 22 Stavebného zákona | Žiadosť o vydanie záväzného stanoviska dotknutého orgánu alebo záväzného vyjadrenia dotknutej právnickej osoby\npodľa § 21 Stavebného zákona alebo podľa § 22 Stavebného zákona | Žiadosť o vydanie záväzného stanoviska dotknutého orgánu alebo záväzného vyjadrenia dotknutej právnickej osoby\npodľa § 21 Stavebného zákona alebo podľa § 22 Stavebného zákona | Žiadosť o vydanie záväzného stanoviska dotknutého orgánu alebo záväzného vyjadrenia dotknutej právnickej osoby\npodľa § 21 Stavebného zákona alebo podľa § 22 Stavebného zákona\n |  |  | \nTyp žiadosti | Typ žiadosti | Typ žiadosti | Typ žiadosti\n  Ohlásenie stavby |   Ohlásenie stavby |   Predčasné užívanie stavby |   Predčasné užívanie stavby\n  Ohlásenie stavebných úprav |   Ohlásenie stavebných úprav |   Dočasné užívanie stavby |   Dočasné užívanie stavby\n  Stavebný zámer |   Stavebný zámer |   Kolaudačné osvedčenie |   Kolaudačné osvedčenie\n  Rozhodnutie o zmene stavebného zámeru |   Rozhodnutie o zmene stavebného zámeru |   Zmena v užívaní stavby |   Zmena v užívaní stavby\n |  |  | \nČASŤ B - Identifikačné údaje žiadateľa a stavebníka | ČASŤ B - Identifikačné údaje žiadateľa a stavebníka | ČASŤ B - Identifikačné údaje žiadateľa a stavebníka | ČASŤ B - Identifikačné údaje žiadateľa a stavebníka\nŽiadateľ | Žiadateľ | Žiadateľ | Žiadateľ\n  Fyzická osoba |   Fyzická osoba podnikateľ |   Fyzická osoba podnikateľ |   Právnická osoba\nTitul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, p",
+      "extraction": "python-docx"
+    },
+    {
+      "form": "F02",
+      "file_id": "2350583",
+      "filename": "F02_Stavebny-zamer-10 (1).docx",
+      "official_ids": [
+        "2257258"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350583",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350583",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 685335,
+      "sha256": "5c4f0e1d9e0c0373f34fe1ae94c252608bb2f5272a7371c826e7bd9384ae208b",
+      "docx_signature": true,
+      "text_chars": 34263,
+      "text_preview": "\n\n\n\n\n\n\n\n\n\n\nČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu\nStavebný úrad | Stavebný úrad | Stavebný úrad\nNázov: | Názov: | Dátum a odtlačok pečiatky:\nUlica / časť obce: | Ulica / časť obce: | Dátum a odtlačok pečiatky:\nČíslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Dátum a odtlačok pečiatky:\nPSČ a obec: | PSČ a obec: | Dátum a odtlačok pečiatky:\nOkres: | Okres: | Dátum a odtlačok pečiatky:\nŽiadosť o vydanie rozhodnutia o stavebnom zámere\npodľa § 50 Stavebného zákona | Žiadosť o vydanie rozhodnutia o stavebnom zámere\npodľa § 50 Stavebného zákona | Žiadosť o vydanie rozhodnutia o stavebnom zámere\npodľa § 50 Stavebného zákona\nTyp žiadosti | Typ žiadosti | Typ žiadosti\n  Novostavba |   Zmena v užívaní stavby, podľa § 68 ods. 3 Stavebného zákona |   Zmena v užívaní stavby, podľa § 68 ods. 3 Stavebného zákona\n  Zmena dokončenej stavby |   Odstránenie stavby |   Odstránenie stavby\nČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta | ČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta | ČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta\nŽiadateľ (vyplňte v prípade, ak je iný ako stavebník) | Žiadateľ (vyplňte v prípade, ak je iný ako stavebník) | Žiadateľ (vyplňte v prípade, ak je iný ako stavebník)\n  Fyzická osoba |   Fyzická osoba podnikateľ |   Právnická osoba\nTitul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov:\nAdresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo:\nKorešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo):\nEmailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | IČO:\nTitul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby):\nEmailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | Typ oprávnenia na zastupovanie:\nStavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1) | Stavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1) | Stavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č",
+      "extraction": "python-docx"
+    },
+    {
+      "form": "F03",
+      "file_id": "2350582",
+      "filename": "F03_Zmena-stavebneho-zameru-14.docx",
+      "official_ids": [
+        "2257261"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350582",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350582",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 116569,
+      "sha256": "9dec9d8a4c279d5adc8b503e4c79e6b349df477d5696b035f130682ca1884672",
+      "docx_signature": true,
+      "text_chars": 10896,
+      "text_preview": "\n\n\nČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu\nStavebný úrad | Stavebný úrad | Stavebný úrad\nNázov: | Názov: | Dátum a odtlačok pečiatky:\nUlica / časť obce: | Ulica / časť obce: | Dátum a odtlačok pečiatky:\nČíslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Dátum a odtlačok pečiatky:\nPSČ a obec: | PSČ a obec: | Dátum a odtlačok pečiatky:\nOkres: | Okres: | Dátum a odtlačok pečiatky:\n\nŽiadosť o zmenu rozhodnutia o stavebnom zámere\npodľa § 62 Stavebného zákona | \nŽiadosť o zmenu rozhodnutia o stavebnom zámere\npodľa § 62 Stavebného zákona | \nŽiadosť o zmenu rozhodnutia o stavebnom zámere\npodľa § 62 Stavebného zákona\n |  | \nTyp žiadosti | Typ žiadosti | Typ žiadosti\n  A - Zmena stavebníka |   A - Zmena stavebníka |   A - Zmena stavebníka\n  B - Predĺženie platnosti rozhodnutia o stavebnom zámere |   B - Predĺženie platnosti rozhodnutia o stavebnom zámere |   B - Predĺženie platnosti rozhodnutia o stavebnom zámere\n  C - Zmena lehoty výstavby a lebo zmena času trvania dočasnej stavby |   C - Zmena lehoty výstavby a lebo zmena času trvania dočasnej stavby |   C - Zmena lehoty výstavby a lebo zmena času trvania dočasnej stavby\n D - Doplnenie stavebného zámeru líniovej stavby o podzemné vedenie verejnej elektronickej komunikačnej siete |  D - Doplnenie stavebného zámeru líniovej stavby o podzemné vedenie verejnej elektronickej komunikačnej siete |  D - Doplnenie stavebného zámeru líniovej stavby o podzemné vedenie verejnej elektronickej komunikačnej siete\n |  | \nČASŤ B - Identifikačné údaje žiadateľa a stavebníka | ČASŤ B - Identifikačné údaje žiadateľa a stavebníka | ČASŤ B - Identifikačné údaje žiadateľa a stavebníka\nŽiadateľ | Žiadateľ | Žiadateľ\n  Fyzická osoba |   Fyzická osoba podnikateľ |   Právnická osoba\nTitul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov:\nAdresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo:\nKorešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo):\nEmailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | IČO:\nTitul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titul, meno, priezvisko oprávnenej osoby (v prí",
+      "extraction": "python-docx"
+    },
+    {
+      "form": "F04",
+      "file_id": "2350581",
+      "filename": "F04_Dolozka-suladu-10 (1).docx",
+      "official_ids": [
+        "2257263"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350581",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350581",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 198858,
+      "sha256": "bb22e68f6cba777509d351d81a1d94c407abdae342bc93ebc8ac23fb9736029e",
+      "docx_signature": true,
+      "text_chars": 11656,
+      "text_preview": "\n\n\n\n\nČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu\nDotknutý orgán alebo dotknutá právnická osoba | Dotknutý orgán alebo dotknutá právnická osoba | Dotknutý orgán alebo dotknutá právnická osoba | Dotknutý orgán alebo dotknutá právnická osoba\nNázov: | Názov: | Názov: | Dátum a odtlačok pečiatky:\nUlica / časť obce: | Ulica / časť obce: | Ulica / časť obce: | Dátum a odtlačok pečiatky:\nČíslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Dátum a odtlačok pečiatky:\nPSČ a obec: | PSČ a obec: | PSČ a obec: | Dátum a odtlačok pečiatky:\nOkres: | Okres: | Okres: | Dátum a odtlačok pečiatky:\nŽiadosť o vydanie doložky súladu k projektu stavby dotknutého orgánu alebo dotknutej právnickej osoby\npodľa § 21 Stavebného zákona alebo podľa § 22 Stavebného zákona | Žiadosť o vydanie doložky súladu k projektu stavby dotknutého orgánu alebo dotknutej právnickej osoby\npodľa § 21 Stavebného zákona alebo podľa § 22 Stavebného zákona | Žiadosť o vydanie doložky súladu k projektu stavby dotknutého orgánu alebo dotknutej právnickej osoby\npodľa § 21 Stavebného zákona alebo podľa § 22 Stavebného zákona | Žiadosť o vydanie doložky súladu k projektu stavby dotknutého orgánu alebo dotknutej právnickej osoby\npodľa § 21 Stavebného zákona alebo podľa § 22 Stavebného zákona\nTyp žiadosti | Typ žiadosti | Typ žiadosti | Typ žiadosti\n  Projekt stavby |   Projekt stavby |   Zmena projektu stavby |   Zmena projektu stavby\n |  |  | \nČASŤ B - Identifikačné údaje žiadateľa a stavebníka | ČASŤ B - Identifikačné údaje žiadateľa a stavebníka | ČASŤ B - Identifikačné údaje žiadateľa a stavebníka | ČASŤ B - Identifikačné údaje žiadateľa a stavebníka\nŽiadateľ | Žiadateľ | Žiadateľ | Žiadateľ\n  Fyzická osoba |   Fyzická osoba podnikateľ |   Fyzická osoba podnikateľ |   Právnická osoba\nTitul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov:\nAdresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo:\nKorešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (v",
+      "extraction": "python-docx"
+    },
+    {
+      "form": "F05",
+      "file_id": "2350580",
+      "filename": "F05_Projekt-stavby-9.docx",
+      "official_ids": [
+        "2257265"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350580",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350580",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 676844,
+      "sha256": "86111f43ab8395ae7b13978f380d5d687aa5ba704e1a155735672e4e31ec2822",
+      "docx_signature": true,
+      "text_chars": 36673,
+      "text_preview": "\n\n\n\n\n\n\n\n\nČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu\nStavebný úrad | Stavebný úrad | Stavebný úrad\nNázov: | Názov: | Dátum a odtlačok pečiatky:\nUlica / časť obce: | Ulica / časť obce: | Dátum a odtlačok pečiatky:\nČíslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Dátum a odtlačok pečiatky:\nPSČ a obec: | PSČ a obec: | Dátum a odtlačok pečiatky:\nOkres: | Okres: | Dátum a odtlačok pečiatky:\nŽiadosť o overenie projektu stavby\npodľa § 65 Stavebného zákona | Žiadosť o overenie projektu stavby\npodľa § 65 Stavebného zákona | Žiadosť o overenie projektu stavby\npodľa § 65 Stavebného zákona\nTyp žiadosti | Typ žiadosti | Typ žiadosti\n  Novostavba |   Zmena v užívaní stavby, podľa § 68 ods. 3 Stavebného zákona |   Zmena v užívaní stavby, podľa § 68 ods. 3 Stavebného zákona\n  Zmena dokončenej stavby |   Odstránenie stavby |   Odstránenie stavby\nČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta | ČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta | ČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta\nŽiadateľ (vyplňte v prípade, ak je iný ako stavebník) | Žiadateľ (vyplňte v prípade, ak je iný ako stavebník) | Žiadateľ (vyplňte v prípade, ak je iný ako stavebník)\n  Fyzická osoba |   Fyzická osoba podnikateľ |   Právnická osoba\nTitul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov:\nAdresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo:\nKorešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo):\nEmailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | IČO:\nTitul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby):\nEmailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | Typ oprávnenia na zastupovanie:\nStavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1) | Stavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1) | Stavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1)\n  Fyzická osoba |   Fyzická osoba pod",
+      "extraction": "python-docx"
+    },
+    {
+      "form": "F06",
+      "file_id": "2350579",
+      "filename": "F06_Zmena-projektu-stavby-1.docx",
+      "official_ids": [
+        "2257267"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350579",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350579",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 672730,
+      "sha256": "c0b1959b8c5ba73ce123647b0006636eb247c4b3cf48265a35c4d5575cff54ee",
+      "docx_signature": true,
+      "text_chars": 36727,
+      "text_preview": "\n\n\n\n\n\n\n\n\n\nČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu\nStavebný úrad | Stavebný úrad | Stavebný úrad\nNázov: | Názov: | Dátum a odtlačok pečiatky:\nUlica / časť obce: | Ulica / časť obce: | Dátum a odtlačok pečiatky:\nČíslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Dátum a odtlačok pečiatky:\nPSČ a obec: | PSČ a obec: | Dátum a odtlačok pečiatky:\nOkres: | Okres: | Dátum a odtlačok pečiatky:\n\nŽiadosť o overenie zmeny projektu stavby\npodľa § 43 ods. 3 Stavebného zákona | \nŽiadosť o overenie zmeny projektu stavby\npodľa § 43 ods. 3 Stavebného zákona | \nŽiadosť o overenie zmeny projektu stavby\npodľa § 43 ods. 3 Stavebného zákona\n |  | \nČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta | ČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta | ČASŤ B - Identifikačné údaje žiadateľa, stavebníka a projektanta\nŽiadateľ (vyplňte v prípade, ak je iný ako stavebník) | Žiadateľ (vyplňte v prípade, ak je iný ako stavebník) | Žiadateľ (vyplňte v prípade, ak je iný ako stavebník)\n  Fyzická osoba |   Fyzická osoba podnikateľ |   Právnická osoba\nTitul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov:\nAdresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo:\nKorešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo):\nEmailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | IČO:\nTitul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby):\nEmailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | Typ oprávnenia na zastupovanie:\nStavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1) | Stavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1) | Stavebník (pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1)\n  Fyzická osoba |   Fyzická osoba podnikateľ |   Právnická osoba\nTitul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov:\nAdresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo:\nKore",
+      "extraction": "python-docx"
+    },
+    {
+      "form": "F10",
+      "file_id": "2350578",
+      "filename": "F10_Ina-ziadost_02-1 (1).docx",
+      "official_ids": [
+        "2257269"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350578",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350578",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 109941,
+      "sha256": "aa9b5f00bf112ca834846f6633903a30c4824bcbe7c8aff611e74410839c33d3",
+      "docx_signature": true,
+      "text_chars": 6653,
+      "text_preview": "\n\n\n\nČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu\nSprávny orgán, dotknutý orgán alebo dotknutá právnická osoba | Správny orgán, dotknutý orgán alebo dotknutá právnická osoba | Správny orgán, dotknutý orgán alebo dotknutá právnická osoba | Správny orgán, dotknutý orgán alebo dotknutá právnická osoba\nNázov: | Názov: | Názov: | Dátum a odtlačok pečiatky:\nUlica / časť obce: | Ulica / časť obce: | Ulica / časť obce: | Dátum a odtlačok pečiatky:\nČíslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Dátum a odtlačok pečiatky:\nPSČ a obec: | PSČ a obec: | PSČ a obec: | Dátum a odtlačok pečiatky:\nOkres: | Okres: | Okres: | Dátum a odtlačok pečiatky:\nIná žiadosť\npodľa § 4 ods. 10 vyhlášky č. 60/2025 Z. z. | Iná žiadosť\npodľa § 4 ods. 10 vyhlášky č. 60/2025 Z. z. | Iná žiadosť\npodľa § 4 ods. 10 vyhlášky č. 60/2025 Z. z. | Iná žiadosť\npodľa § 4 ods. 10 vyhlášky č. 60/2025 Z. z.\n |  |  | \nTyp žiadosti | Typ žiadosti | Typ žiadosti | Typ žiadosti\n  Vykonanie kontrolnej prehliadky |   Vykonanie kontrolnej prehliadky |   Spaťvzatie |   Spaťvzatie\n  Určenie stavebného úradu |   Určenie stavebného úradu |   Iná žiadosť |   Iná žiadosť\n |  |  | \nČASŤ B - Identifikačné údaje žiadateľa | ČASŤ B - Identifikačné údaje žiadateľa | ČASŤ B - Identifikačné údaje žiadateľa | ČASŤ B - Identifikačné údaje žiadateľa\nŽiadateľ | Žiadateľ | Žiadateľ | Žiadateľ\n  Fyzická osoba |   Fyzická osoba podnikateľ |   Fyzická osoba podnikateľ |   Právnická osoba\nTitul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov: | Titul, meno, priezvisko alebo názov:\nAdresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo: | Adresa alebo sídlo:\nKorešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo): | Korešpondenčná adresa (vyplňte v prípade, ak je iná ako adresa alebo sídlo):\nEmailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | Emailová adresa a telefónne číslo: | IČO:\nTitul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titul, meno, priezvisko oprávnenej osoby (v prípade právnickej osoby): | Titu",
+      "extraction": "python-docx"
+    },
+    {
+      "form": "F11",
+      "file_id": "2350577",
+      "filename": "F11_Ohlasenie-13 (2).docx",
+      "official_ids": [
+        "2257278"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350577",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350577",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 765638,
+      "sha256": "f67e96241e0b704172ee49722fc3a4f88114583a8cbecd6b8c5dffe97bc457b4",
+      "docx_signature": true,
+      "text_chars": 35721,
+      "text_preview": "\n\n\n\n\n\n\n\n\n\nVYSVETLIVKY – Definícia drobnej stavby podľa § 2 ods. 4 Stavebného zákona\n\n\nDrobná stavba je stavba, ktorá nemôže podstatne ovplyvniť svoje okolie. Drobnými stavbami sú najmä\nprízemné stavby, konštrukcie, zariadenia alebo výrobky dovezené na miesto osadenia alebo výrobky\nzmontované z konštrukčných prvkov na mieste osadenia, (ďalej len „zmontovaný výrobok“) pevne spojené so zemou, ak ich zastavaná plocha nepresahuje 50 m2 a výšku 5 m, najmä kôlne, práčovne, letné kuchyne, prístrešky, zariadenia na nádoby na odpadky, stavby na chov drobných zvierat, sauny, úschovne bicyklov a detských kočíkov, čakárne, stavby športových zariadení a garáže,\npodzemné stavby, ak ich zastavaná plocha nepresahuje 25 m2 a hĺbku 3 m, najmä pivnice, žumpy, retenčné nádrže, bazény,\nstavby na lesných pozemkoch a iných pozemkoch slúžiace na zabezpečovanie lesnej výroby a poľovníctva, ak ich zastavaná plocha nepresahuje 50 m2 a výšku 5 m, najmä sklady krmiva, náradia alebo hnojiva,\noplotenie z pevných nepriehľadných materiálov do výšky 1,6 m alebo oplotenie z ľahkých priehľadných materiálov do výšky 2 m od priľahlého terénu,\nelektrická prípojka pre pripojenie odberného elektrického zariadenia do sústavy podľa osobitného predpisu, telekomunikačná prípojka k elektronickej komunikačnej sieti, pripojovací plynovod pre pripojenie\nodberného plynového zariadenia k distribučnej sieti, vodovodná prípojka alebo kanalizačná prípojka a jej zaústenie do verejnej kanalizácie,\nnástupné ostrovčeky verejnej dopravy, priechody cez chodníky a na susedné pozemky a priepusty,\ninformačná konštrukcia, ktorou je konštrukcia s informačnou plochou, ktorej účelom je verejné šírenie informačných, navigačných, kultúrnych, reklamných, športových a iných informácií bez ohľadu na spôsob osadenia, upevnenia a konštrukčného vyhotovenia a materiálového vyhotovenia, ktorej najväčšia\ninformačná plocha je najviac 20 m2,\nnabíjacia stanica pre elektromobily s celkovým výkonom do 22 kW s jedným alebo viacerými nabíjacími bodmi situovanými v exteriéri vrátane odberných elektrických zariadení pre nabíjacie stanice a ich\ninštalácie,\nzariadenie na výrobu elektriny, tepla a chladu z obnoviteľných zdrojov s celkovým inštalovaným výkonom do 100 kW vrátane.\n\nZa drobné stavby sa nepovažujú stavby skladov horľavín a výbušnín, stavby pre civilnú ochranu, stavby pre\nochranu pred požiarmi, stavby jadrových zariadení a stavby súvisiace s jadrovým zariadením a stavby čerpacích staníc kvapalných palív, skvapalnených plynov alebo stl",
+      "extraction": "python-docx"
+    },
+    {
+      "form": "F13",
+      "file_id": "2350576",
+      "filename": "F13_Vseobecny-formular-1 (1).docx",
+      "official_ids": [
+        "2257270"
+      ],
+      "url": "https://www.tuzina.sk/download_file_f.php?id=2350576",
+      "status": 200,
+      "final_url": "https://www.tuzina.sk/download_file_f.php?id=2350576",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+      "bytes": 94055,
+      "sha256": "43caedb610249874ac8d8fe03f3df907932b5147bb0bac54439af8a45bfe538b",
+      "docx_signature": true,
+      "text_chars": 9962,
+      "text_preview": "\n\n\n\nČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu | ČASŤ A - Typ žiadosti a príslušnosť správneho orgánu\nSprávny orgán, dotknutý orgán alebo dotknutá právnická osoba | Správny orgán, dotknutý orgán alebo dotknutá právnická osoba | Správny orgán, dotknutý orgán alebo dotknutá právnická osoba\nNázov: | Názov: | Dátum a odtlačok pečiatky:\nUlica / časť obce: | Ulica / časť obce: | Dátum a odtlačok pečiatky:\nČíslo súpisné / číslo orientačné: | Číslo súpisné / číslo orientačné: | Dátum a odtlačok pečiatky:\nPSČ a obec: | PSČ a obec: | Dátum a odtlačok pečiatky:\nOkres: | Okres: | Dátum a odtlačok pečiatky:\nPodanie\npodľa § 4 ods. 15 vyhlášky č. 60/2025 Z. z. | Podanie\npodľa § 4 ods. 15 vyhlášky č. 60/2025 Z. z. | Podanie\npodľa § 4 ods. 15 vyhlášky č. 60/2025 Z. z.\n |  | \nTyp žiadosti | Typ žiadosti | Typ žiadosti\n Námietka stavebníka proti obsahu záväzného stanoviska dotknutého orgánu podľa § 21 ods. 13 Stavebného zákona |  Námietka stavebníka proti obsahu záväzného stanoviska dotknutého orgánu podľa § 21 ods. 13 Stavebného zákona |  Námietka stavebníka proti obsahu záväzného stanoviska dotknutého orgánu podľa § 21 ods. 13 Stavebného zákona\n  Námietka stavebníka proti obsahu záväzného stanoviska dotknutého orgánu územného plánovania podľa\n§ 21 ods. 14 Stavebného zákona |   Námietka stavebníka proti obsahu záväzného stanoviska dotknutého orgánu územného plánovania podľa\n§ 21 ods. 14 Stavebného zákona |   Námietka stavebníka proti obsahu záväzného stanoviska dotknutého orgánu územného plánovania podľa\n§ 21 ods. 14 Stavebného zákona\n  Oznámenie |   Oznámenie |   Oznámenie\n  Odvolanie účastníka (iného ako stavebník) proti rozhodnutiu o stavebnom zámere |   Odvolanie účastníka (iného ako stavebník) proti rozhodnutiu o stavebnom zámere |   Odvolanie účastníka (iného ako stavebník) proti rozhodnutiu o stavebnom zámere\n  Odvolanie proti rozhodnutiu o nariadení vypratania stavby podľa § 77 ods. 4 Stavebného zákona |   Odvolanie proti rozhodnutiu o nariadení vypratania stavby podľa § 77 ods. 4 Stavebného zákona |   Odvolanie proti rozhodnutiu o nariadení vypratania stavby podľa § 77 ods. 4 Stavebného zákona\n Podnet na preskúmanie postupu správneho orgánu pri vrátení ohlásenia podľa § 63 ods. 8 Stavebného zákona |  Podnet na preskúmanie postupu správneho orgánu pri vrátení ohlásenia podľa § 63 ods. 8 Stavebného zákona |  Podnet na preskúmanie postupu správneho orgánu pri vrátení ohlásenia podľa § 6",
+      "extraction": "python-docx"
+    }
+  ]
+}
