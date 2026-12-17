@@ -2,6 +2,13 @@ name: Municipality discovery and document audit
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/municipality-discovery.yml'
+      - 'municipality_crawl.py'
+      - 'municipality_documents.py'
+      - 'municipality_ocr.py'
+      - 'requirements.txt'
 
 permissions:
   contents: read
