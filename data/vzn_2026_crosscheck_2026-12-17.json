@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-12-17",
+  "sources": {
+    "official_noticeboard": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
+    "official_vzn_page": "https://www.lietavskalucka.sk/vzn-0.html"
+  },
+  "regulations": [
+    {
+      "number": "1/2026",
+      "subject": "Miestne dane a miestny poplatok za komunálne a drobné stavebné odpady",
+      "official_record_url": "https://www.lietavskalucka.sk/navrh-vseobecne-zavazne-nariadenie-c--1-2026-obce-lietavska-lucka-o-miestnych-daniach-a-o-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odp/mid/440535/.html",
+      "official_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2504812",
+      "published": "2026-11-27",
+      "esmao_record_id": "701403",
+      "esmao_record_url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701403",
+      "esmao_attachments": [
+        "navrh-_VZN-_1_2026.pdf"
+      ],
+      "retrieved_text_status": "document text indexed and readable through public search result",
+      "document_status": "The PDF still carries the heading NÁVRH, but its final provisions state that the council approved it on 14.12.2026 and that it takes effect 1.1.2027. The approval resolution number remains a placeholder (..../XII/2026); verify the signed/final copy before treating as fully promulgated."
+    },
+    {
+      "number": "2/2026",
+      "subject": "Poskytovanie sociálnych služieb a úhrady za ne",
+      "official_record_url": "https://www.lietavskalucka.sk/navrh-vseobecne-zavazne-nariadenie-c--2-2026-obce-lietavska-lucka-o-poskytovani--socialnych--sluzieb-a-o-sume--uhrady--sposobe-jej-urcenia-a-platenia/mid/440535/.html",
+      "official_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2504818",
+      "published": "2026-11-27",
+      "esmao_record_id": "701402",
+      "esmao_record_url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701402",
+      "esmao_attachments": [
+        "navrh_VZN_2_2026.pdf",
+        "priloha_1_cenove_opatrenie_1.pdf"
+      ],
+      "retrieved_text_status": "document text indexed and readable through public search result",
+      "document_status": "Retrieved PDF remains a draft: approval resolution and date are blank placeholders; proposed effective date is 1.1.2027. Do not mark as approved without a later official record."
+    }
+  ],
+  "conclusion": "Both proposals are present on the official noticeboard and mirrored in eSMAO. The two documents have different apparent approval states and must be monitored separately."
+}
