@@ -207,6 +207,38 @@
       "pdf_count": 2,
       "pdf_pages": 4,
       "notes": "Results and referendum information page; two linked PDFs (4 pages total) were opened and text-parsed."
+    },
+    {
+      "name": "Stavebný úrad – kontaktné a úradné informácie",
+      "url": "https://www.lietavskalucka.sk/stavebny-urad.html",
+      "web_reader_access": "accessible",
+      "coverage": "static_information_page_mapped",
+      "notes": "Contains the joint municipal office address, office hours and contact details. Actual construction decisions and public notices are published on the noticeboard."
+    },
+    {
+      "name": "Dokumenty obce – všeobecné dokumenty",
+      "url": "https://www.lietavskalucka.sk/dokumenty-obce.html",
+      "web_reader_access": "accessible",
+      "coverage": "static_document_catalogue_mapped",
+      "notes": "Contains 14 linked governance and operational documents, including development and social-service plans, property-management rules, library and community-centre rules. Monitor page for new or changed links; no full historical PDF extraction has been done."
+    },
+    {
+      "name": "Rokovací poriadok OZ",
+      "url": "https://www.lietavskalucka.sk/rokovaci-poriadok-oz.html",
+      "web_reader_access": "accessible",
+      "coverage": "static_governance_page_mapped"
+    },
+    {
+      "name": "Komisie obecného zastupiteľstva",
+      "url": "https://www.lietavskalucka.sk/komisie.html",
+      "web_reader_access": "accessible",
+      "coverage": "static_governance_page_mapped"
+    },
+    {
+      "name": "Poslanci obecného zastupiteľstva",
+      "url": "https://www.lietavskalucka.sk/poslanci.html",
+      "web_reader_access": "accessible",
+      "coverage": "static_governance_page_mapped"
     }
   ],
   "official_rss_audit": {
