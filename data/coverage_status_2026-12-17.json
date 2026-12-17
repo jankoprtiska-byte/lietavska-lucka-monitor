@@ -307,7 +307,17 @@
         ]
       },
       "text_extracted": 0,
-      "note": "359 auxiliary file links (358 unique IDs) were found on accessible page snapshots. Five representative files across five sections were tested via GitHub Actions; all downloads were redirected to hCaptcha. Inventory is complete only for these 8 content-returned pages, not for the entire site."
+      "note": "359 auxiliary file links (358 unique IDs) were found on accessible page snapshots. Five representative files across five sections were tested via GitHub Actions; all downloads were redirected to hCaptcha. Inventory is complete only for these 8 content-returned pages, not for the entire site.",
+      "wayback_availability": {
+        "documents_tested": 358,
+        "snapshots_found": 315,
+        "no_snapshot": 43,
+        "raw_replay_tests": 10,
+        "raw_replay_pdf_success": 10,
+        "report_run_id": 50040545450,
+        "report_artifact_id": 17109157354,
+        "note": "Availability API confirms 315 archived snapshots. Ten representative raw replays from the initial invoice/PDF group were all valid PDF binaries. Other formats and sections are being tested separately; snapshot availability is not yet equivalent to verified text extraction."
+      }
     }
   },
   "official_noticeboard_documents": {
@@ -338,5 +348,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "The eSMAO canonical host is accessible. Its unfiltered news listing shows only nine current records, but date-filtered queries recovered 113 distinct 2026 news records. Comparison with 14 known official-site posts found 8 exact matches, 2 probable matches, 2 similar titles on other dates and 2 not found. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified. Financial registers are readable in the official search index (2,006 orders; 5,975 invoices) but direct automated retrieval is hCaptcha-blocked. Auxiliary site inventory: 100 discovered pages (25 content returned, 75 hCaptcha); 359 file links across 8 accessible sections, none of 5 representative auxiliary downloads passed hCaptcha. No baseline and no daily schedule."
+  "note": "The official main site remains partially blocked for direct automated crawling by hCaptcha. eSMAO provides 197 noticeboard records and 113 date-filtered 2026 news records. Comparison with 14 known official-site posts found 8 exact matches, 2 probable matches, 2 similar titles on other dates and 2 not found. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified; Wayback API found only 3 snapshots among the 25 council PDFs. Financial registers: official search index shows 1,177 contracts, 5,975 invoices and 2,006 orders; direct automated retrieval is hCaptcha-blocked. Auxiliary site inventory: 100 discovered pages (25 content returned, 75 hCaptcha); 359 file links across 8 accessible sections; 315/358 have Wayback snapshots, and 10/10 first raw replay tests were valid PDFs. Multi-format extraction is still being validated. No baseline and no daily schedule."
 }
