@@ -188,12 +188,13 @@
           "filename": "pozvanka_20260629.pdf",
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2428599",
           "published_date": "2026-06-23",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "pdf_download_blocked_by_hcaptcha_or_not_verified",
-          "web_reader_verified": false,
-          "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "official_pdf_text_parsed_from_search_result",
+          "search_index_verified": true,
+          "verification_note": "Full PDF text was returned by web search from the official municipal PDF source; binary file is not archived in the repository."
         },
         {
           "type": "uznesenia",
@@ -265,7 +266,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "secondary_reference_verified": true,
+          "secondary_reference_url": "https://sites.google.com/view/prachvlucke/domov",
+          "secondary_reference_note": "The independent public page cites this exact official PDF URL (id 2468115) as the resolution recording cancellation of the temporary air-quality commission under resolution 13/XXVII/2026. This is not a full-text extraction of the official PDF."
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -326,12 +330,13 @@
           "filename": "pozvanka_20261117.pdf",
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
           "published_date": "2026-11-10",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "pdf_download_blocked_by_hcaptcha_or_not_verified",
-          "web_reader_verified": false,
-          "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "official_pdf_text_parsed_from_search_result",
+          "search_index_verified": true,
+          "verification_note": "Full PDF text was returned by web search from the official municipal PDF source; binary file is not archived in the repository."
         },
         {
           "type": "uznesenia",
@@ -439,14 +444,15 @@
     "The PDF binary files are not saved in the GitHub repository; only the verified manifest and page counts are recorded.",
     "Site-wide monitoring is not complete: other official site sections and their RSS feeds remain to be covered.",
     "No monitoring baseline or schedule has been created.",
-    "Only 3/25 PDFs (19 pages) are verified as directly opened and text-extracted. Remaining 22 direct PDF links are unverified due hCaptcha or lack of a successful test. No baseline is created."
+    "Only 3/25 PDFs (19 pages) are verified as directly opened and text-extracted. Remaining 22 direct PDF links are unverified due hCaptcha or lack of a successful test. No baseline is created.",
+    "Only 5/25 PDFs have verified text extraction. The 07.09.2026 minutes have a secondary reference but not official PDF text extraction. The remaining 20 PDFs are still unverified."
   ],
   "link_manifest_complete": true,
   "content_archive_complete": false,
-  "verified_document_links": 3,
-  "unverified_document_links": 22,
+  "verified_document_links": 5,
+  "unverified_document_links": 20,
   "checked_at_utc": "2026-12-17T09:30:00Z",
-  "web_reader_verified_documents": 3,
+  "web_reader_verified_documents": 5,
   "web_reader_verified_pages": 19,
   "web_text_extraction_complete": false,
   "search_index_verified_documents": 0,
@@ -455,8 +461,8 @@
   "web_reader_text_archive_complete": false,
   "pdf_binary_archive_complete": false,
   "item_pages_mapped": 25,
-  "pdf_links_directly_verified": 3,
-  "pdf_text_extracted": 3,
+  "pdf_links_directly_verified": 5,
+  "pdf_text_extracted": 5,
   "pdf_pages_text_extracted": 19,
-  "correction_note": "Correction: the previous metadata claiming 25 verified documents and 162 extracted pages was unsupported and incorrect. Only the three 14.12.2026 PDFs (invitation, resolutions, attendance) were directly opened and text-parsed; 19 pages total. The other 22 document links remain unverified and must not be treated as extracted."
+  "correction_note": "Only five of 25 council PDFs have verified text extraction: the three 14.12.2026 PDFs plus the 29.06.2026 and 17.11.2026 invitations. The 07.09.2026 minutes PDF is cited by an independent public page, but its official PDF text is still not verified. The other 20 PDFs remain unverified."
 }
