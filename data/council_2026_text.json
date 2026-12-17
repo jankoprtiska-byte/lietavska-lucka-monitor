@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "dataset": "lietavska_lucka_council_2026_full_text",
-  "checked_at_utc": "2026-12-17T06:10:36Z",
+  "checked_at_utc": "2026-12-17T06:10:40Z",
   "complete": false,
   "expected_documents": 25,
   "processed_documents": 25,
