@@ -14,6 +14,15 @@
       "Úradná tabuľa | Lietavská Lúčka": 26,
       "Podlimitné zákazky | Lietavská Lúčka": 118,
       "Spravodaj obce | Lietavská Lúčka": 36
+    },
+    "file_types": {
+      "pdf": 248,
+      "docx": 57,
+      "odt": 37,
+      "doc": 9,
+      "unknown": 1,
+      "xlsx": 2,
+      "xls": 5
     }
   },
   "limitations": "These are links discovered on accessible page snapshots only. The underlying PDF/DOC files have not yet been downloaded or text-extracted. Main-site download URLs may return hCaptcha in automated requests.",
@@ -3608,5 +3617,19 @@
       "section_index": 99,
       "status": "not_download_tested"
     }
-  ]
+  ],
+  "download_probe": {
+    "run_id": 50039175649,
+    "checked_documents": 5,
+    "downloaded_as_original_files": 0,
+    "hcaptcha_challenges": 5,
+    "sections_tested": [
+      "Tlačivá",
+      "Podlimitné zákazky",
+      "Spravodaj obce",
+      "Projekty",
+      "Úradna tabuľa"
+    ],
+    "result": "All five representative download URLs returned hCaptcha HTML instead of PDF files."
+  }
 }
