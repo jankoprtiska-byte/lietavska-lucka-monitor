@@ -1,0 +1,23 @@
+name: Official RSS endpoint audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "official_rss_direct_probe.py"
+      - ".github/workflows/official-rss-direct-probe.yml"
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python official_rss_direct_probe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: official-rss-direct-probe
+          path: official_rss_direct_probe.json
+          retention-days: 30
