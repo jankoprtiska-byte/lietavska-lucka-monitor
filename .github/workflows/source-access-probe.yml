@@ -1,0 +1,32 @@
+name: Municipality public source access probe
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/source-access-probe.yml'
+      - 'source_access_probe.py'
+
+permissions:
+  contents: read
+
+jobs:
+  source-probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install requests==2.32.5
+      - name: Probe public source endpoints
+        run: python source_access_probe.py
+      - name: Upload diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: municipality-public-source-probe
+          path: diagnostics/source_access_probe.json
+          if-no-files-found: warn
+          retention-days: 14
