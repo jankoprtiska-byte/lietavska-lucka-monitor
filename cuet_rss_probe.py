@@ -108,10 +108,35 @@ def main():
             feed_checks.append(item)
     else:
         feed_checks.append({"error":"No RssFeed form found in the institution search result."})
-    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"rss_action":rss_action,"feed_checks":feed_checks,"results":results}
+    # Inspect the public CUET client-side scripts for search/autocomplete endpoints.
+        script_checks=[]
+        for page in results:
+            for src in page.get("scripts", []):
+                su=urljoin(BASE,src)
+                try:
+                    sr=s.get(su,headers=HEADERS,timeout=(15,45))
+                    js=sr.text
+                    endpoints=sorted(set(re.findall(r"""["']([^"' ]*(?:api|search|rss|publisher|document|autocomplete)[^"' ]*)["']""",js,re.I)))
+                    script_checks.append({"url":su,"status":sr.status_code,"content_type":sr.headers.get("Content-Type",""),"bytes":len(sr.content),"endpoint_strings":endpoints[:150],"keyword_fragments":re.findall(r".{0,100}(?:PublisherName|PublisherId|autocomplete|RssFeed|SearchDocument|SearchDocuments).{0,160}",js,re.I)[:60]})
+                except Exception as e: script_checks.append({"url":su,"error":repr(e)})
+        # Probe the CUET public search page with exact name variants and likely query terms.
+        search_checks=[]
+        search_base=[
+          BASE+"/?PublisherName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+          BASE+"/?PublisherName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka%20(OVM)",
+          BASE+"/?PublisherName=00648981",
+          BASE+"/?AuthorName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+          BASE+"/?DocumentName=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+          BASE+"/?FullText=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+        ]
+        for su in search_base:
+          search_checks.append(get(s,su))
+    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"rss_action":rss_action,"feed_checks":feed_checks,"script_checks":script_checks,"search_checks":search_checks,"results":results}
     import os
     os.makedirs("diagnostics",exist_ok=True)
     with open("diagnostics/cuet_probe.json","w",encoding="utf-8") as f: json.dump(report,f,ensure_ascii=False,indent=2)
+    print("SCRIPT CHECKS:", json.dumps(script_checks,ensure_ascii=False,indent=2))
+    print("SEARCH CHECKS:", json.dumps([{k:x.get(k) for k in ("url","status","final_url","content_type","bytes","error","document_result_fragments","links")} for x in search_checks],ensure_ascii=False,indent=2))
     print("RSS ACTION:", rss_action)
     print("FEED CHECKS:", json.dumps(feed_checks,ensure_ascii=False,indent=2))
     for r in results:
