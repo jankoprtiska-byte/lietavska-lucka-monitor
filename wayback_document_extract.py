@@ -9,6 +9,8 @@ from PIL import Image
 from rapidocr import EngineType, ModelType, OCRVersion, RapidOCR
 
 DOCS=[
+ {"id":"1817571","name":"Štandardy kvality dodávky tepla 2022","timestamp":"20231130165611","original":"https://www.lietavskalucka.sk/download_file_f.php?id=1817571","category":"static_document"},
+ {"id":"1160502","name":"Zásady odmeňovania poslancov obecného zastupiteľstva 2019","timestamp":"20190917085619","original":"https://www.lietavskalucka.sk/download_file_f.php?id=1160502","category":"static_document"},
  {"id":"1763889","name":"Štandardy kvality dodávky tepla 2021","timestamp":"20231201022653","original":"https://www.lietavskalucka.sk/download_file_f.php?id=1763889","category":"static_document"},
  {"id":"1903166","name":"Príloha č. 6 k Všeobecným podmienkam Domu kultúry","timestamp":"20231130134951","original":"https://www.lietavskalucka.sk/download_file_f.php?id=1903166","category":"static_document"},
  {"id":"1712341","name":"Smernica o oznamovaní protispoločenskej činnosti","timestamp":"20231130141639","original":"https://www.lietavskalucka.sk/download_file_f.php?id=1712341","category":"static_document"},
