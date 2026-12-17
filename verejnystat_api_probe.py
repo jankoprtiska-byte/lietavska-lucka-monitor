@@ -14,6 +14,9 @@ URLS=[
  ("procurement_2026_guess",f"{BASE}/api/v1/subjekt/00648981/zakazky?rok=2026&strana=1&na_stranu=100"),
  ("search",f"{BASE}/api/v1/hladat?q=00648981&limit=10"),
  ("invoices_page",f"{BASE}/faktury"),
+ ("invoices_by_payer",f"{BASE}/faktury?platitel=00648981"),
+ ("invoices_q_ico",f"{BASE}/faktury?q=00648981"),
+ ("invoices_q_and_payer",f"{BASE}/faktury?q=00648981&platitel=00648981"),
 ]
 s=requests.Session()
 s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; LietavskaLuckaMonitor/1.0)","Accept":"application/json"})
@@ -31,6 +34,10 @@ for name,url in URLS:
    item["selects"]=[{"name":x.get("name"),"id":x.get("id")} for x in soup.find_all("select")]
    item["api_paths"]=list(dict.fromkeys(__import__("re").findall(r"/api/v1/[A-Za-z0-9_/?=&.-]+",r.text)))[:30]
    item["has_ico"]="00648981" in r.text
+   page_text=soup.get_text(" ",strip=True)
+   item["contains_municipality"]="Lietavská Lúčka" in page_text
+   item["rows"]=[row.get_text(" ",strip=True) for row in soup.find_all("tr") if "Lietavská Lúčka" in row.get_text(" ",strip=True)][:20]
+   item["page_text_preview"]=page_text[:2500]
    item["preview"]=r.text[:1000]
    results.append(item)
    continue
