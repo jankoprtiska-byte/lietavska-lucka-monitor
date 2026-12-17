@@ -78,6 +78,21 @@ def main():
                     item["channel_description"]=root.findtext("./channel/description")
                     item["sample_items"]=[{tag:(node.findtext(tag) or "").strip() for tag in ("title","link","pubDate","description","guid")} for node in entries[:20]]
                     item["is_valid_feed"]=True
+                    item["document_checks"]=[]
+                    for node in entries[:20]:
+                        doc_url=(node.findtext("link") or "").strip()
+                        if not doc_url: continue
+                        doc={"url":doc_url}
+                        try:
+                            dr=s.get(doc_url,headers=HEADERS,timeout=(15,60),allow_redirects=True)
+                            doc.update(status=dr.status_code,final_url=dr.url,content_type=dr.headers.get("Content-Type",""),bytes=len(dr.content))
+                            if "html" in dr.headers.get("Content-Type","").lower():
+                                dp=Parser(); dp.feed(dr.text)
+                                doc["links"]=dp.links[:100]
+                                doc["title_match"]=re.findall(r"<title[^>]*>(.*?)</title>",dr.text,re.I|re.S)[:1]
+                                doc["pdf_links"]=[urljoin(doc_url,x["href"]) for x in dp.links if re.search(r"\\.pdf(?:$|[?#])",x["href"],re.I)]
+                        except Exception as e: doc["error"]=repr(e)
+                        item["document_checks"].append(doc)
                 except Exception as e:
                     item["xml_parse_error"]=str(e)
             except Exception as e: item["error"]=repr(e)
