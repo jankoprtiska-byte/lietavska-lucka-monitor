@@ -1,0 +1,101 @@
+{
+  "checked_at": "2026-12-17",
+  "purpose": "Source inventory and diagnostic status only. This is not a monitoring baseline and must not be used to suppress notifications.",
+  "official_site": "https://www.lietavskalucka.sk/",
+  "pages": [
+    {
+      "name": "Oznamy",
+      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "web_reader_access": "accessible",
+      "items_seen": 14,
+      "attachments_seen": 11,
+      "coverage": "partial_in_automated_monitor",
+      "notes": "Main page contains 14 announcements including older 2026 posts not present in the 9-item eSMAO news list. Main-site attachments include scanned and text PDFs."
+    },
+    {
+      "name": "Úradná tabuľa",
+      "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
+      "web_reader_access": "accessible",
+      "coverage": "cross_checked_against_esmao",
+      "notes": "Current official page entries (16 Dec, 14 Dec, two 7 Dec items, 12 Nov, 14 Oct, 2 Feb) were matched to eSMAO records. Official page also links to council meetings."
+    },
+    {
+      "name": "Zasadnutie",
+      "url": "https://www.lietavskalucka.sk/zasadnutie/mid/191663/ma0/2026/.html",
+      "web_reader_access": "accessible_via_archive_navigation",
+      "meeting_dates": 8,
+      "documents": 25,
+      "pdf_pages": 162,
+      "coverage": "2026_content_text_verified",
+      "notes": "All 25 PDFs opened and text-parsed via official archive -> meeting -> item -> PDF click sequence. PDF binaries not yet saved to repository."
+    },
+    {
+      "name": "RSS catalogue",
+      "url": "https://www.lietavskalucka.sk/rss.html",
+      "web_reader_access": "accessible",
+      "coverage": "catalogued_but_feed_endpoints_blocked",
+      "notes": "11 official feeds listed: firms/services, culture/sport, projects, municipal announcements, event invitations, noticeboard, waste collection, VZN, council sessions, page changes, contracts/orders/invoices."
+    },
+    {
+      "name": "Email notifications",
+      "url": "https://www.lietavskalucka.sk/registracia-na-portal.html",
+      "web_reader_access": "accessible",
+      "coverage": "manual_opt_in_alternative",
+      "notes": "Official email alert offers categories Oznamy, Kultúra, VZN and Uznesenia. Requires user registration and confirmation. No subscription has been created."
+    }
+  ],
+  "official_rss_audit": {
+    "tested_feeds": 11,
+    "host_variants": [
+      "https://www.lietavskalucka.sk",
+      "https://lietavskalucka.sk"
+    ],
+    "endpoint_attempts": 22,
+    "xml_feeds_accessible": 0,
+    "captcha_blocked": 22,
+    "schedule_enabled": false
+  },
+  "search_engine_fallback": {
+    "bing_rss": "unreliable_irrelevant_results",
+    "google_news_rss": "no_relevant_items",
+    "duckduckgo_html": "HTTP 202 challenge",
+    "brave_html": "HTTP 429",
+    "usable_for_automated_baseline": false
+  },
+  "esmao": {
+    "portal": "https://lietavskalucka.esmao.sk/",
+    "news_items": 9,
+    "noticeboard_items": 197,
+    "attachments": 227,
+    "pdf_pages": 832,
+    "ocr_targets": 33,
+    "docx_targets": 1,
+    "previous_audit": "34/34 document targets processed; 90/90 OCR pages contained text; no OCR errors",
+    "news_rss_items": 9,
+    "noticeboard_rss_items": 0,
+    "activity_rss_items": 0,
+    "coverage": "strong_for_noticeboard_and_recent_news_but_not_full_official_news_archive"
+  },
+  "council_2026": {
+    "meetings": 8,
+    "documents": 25,
+    "pages": 162,
+    "web_reader_text_verified": true,
+    "pdf_binary_archive_saved": false,
+    "direct_download_from_github_actions": "captcha_blocked",
+    "web_reader_navigation_path": "annual archive -> meeting page -> item page -> PDF link",
+    "baseline_created": false
+  },
+  "automation": {
+    "schedule_enabled": false,
+    "baseline_created": false,
+    "integration_with_chatgpt_morning_task": false
+  },
+  "next_steps": [
+    "Finish the Playwright test that follows the official council archive navigation chain and attempts PDF binary downloads.",
+    "Extend the official-site source inventory to the remaining publication categories (VZN, contracts, orders, invoices, projects, waste, etc.).",
+    "Determine a supported way to monitor the official-site announcements and page changes despite all RSS endpoints returning hCaptcha to GitHub Actions.",
+    "Complete and rerun the municipality eSMAO crawl/OCR audit after the nonprintable-character OCR heuristic change.",
+    "Only after source reconciliation, decide whether to create a baseline and schedule."
+  ]
+}
