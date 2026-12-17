@@ -42,15 +42,15 @@
     "documents_obce": {
       "page_accessible": true,
       "total_pdf_documents": 30,
-      "official_pdf_text_extracted_via_web_search": 20,
+      "official_pdf_text_extracted_via_web_search": 21,
       "alternative_official_copy_text_extracted": 1,
       "transient_firecrawl_extractions_not_archived": 3,
-      "not_found_in_alternative_sources": 5,
+      "not_found_in_alternative_sources": 4,
       "alternate_official_html_version": 1,
-      "known_exact_official_pdf_pages_extracted": 57,
+      "known_exact_official_pdf_pages_extracted": 61,
       "alternative_phsr_copy_pages": 307,
       "inventory_file": "data/official_static_documents_verification_2026-12-17.json",
-      "note": "The official PDF URLs remain hCaptcha-protected for direct automated downloads, but search-indexed PDF text and alternative official copies allowed extraction of 20 exact PDFs and one alternative PHSR copy. Three further one-off Firecrawl extractions need to be repeated and archived after credits reset. Five documents remain unresolved; the Statute PDF has an official HTML text alternative."
+      "note": "21 exact official PDFs have full text via official search-indexed PDF sources; one 307-page alternative official PHSR copy is available but not byte-verified; three further Firecrawl extractions need to be repeated and archived; four documents remain unresolved; the Statute PDF has an official HTML text alternative."
     },
     "rss": {
       "ids_tested": 30,
