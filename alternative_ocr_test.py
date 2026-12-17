@@ -24,6 +24,11 @@ DOCUMENTS = [
         "url": "https://lietavskalucka.esmao.sk/download.dat?id=8F3F4D8C3AD7464787C5789301545B3C-A092420839724E253FAC716CF99C014D",
         "purpose": "Trojs stranové úradné oznámenie – viacstranový dokument.",
     },
+    {
+        "name": "verejna-vyhlaska-L-Lucka-pokracovanie-v-pracach.pdf",
+        "url": "https://lietavskalucka.esmao.sk/download.dat?id=756929DEF55F4D089AB13054575993A0-4307DFF6CD927A40C8A14A4358FEAA16",
+        "purpose": "Najnovšia verejná vyhláška z úradnej tabule z 16.12.2026; kontrola PDF s nekvalitne mapovanou textovou vrstvou.",
+    },
 ]
 OUT = Path("diagnostics/alternative_ocr_test.json")
 OUT.parent.mkdir(exist_ok=True)
