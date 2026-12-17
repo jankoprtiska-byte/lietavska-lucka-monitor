@@ -227,7 +227,46 @@
         "content_returned": true,
         "links": 39
       }
-    ]
+    ],
+    "auxiliary_documents": {
+      "inventory_file": "data/official_auxiliary_documents_inventory_2026-12-17.json",
+      "document_links": 359,
+      "unique_file_ids": 358,
+      "file_types": {
+        "pdf": 248,
+        "docx": 57,
+        "odt": 37,
+        "doc": 9,
+        "unknown": 1,
+        "xlsx": 2,
+        "xls": 5
+      },
+      "source_sections": {
+        "Faktúry - dom kultúry": 12,
+        "Tlačivá": 153,
+        "Projekty": 9,
+        "Preskúmanie spôsobilosti stavby na užívanie": 4,
+        "Zberný dvor": 1,
+        "Úradna tabuľa": 26,
+        "Podlimitné zákazky": 118,
+        "Spravodaj obce": 36
+      },
+      "representative_access_test": {
+        "run_id": 50039175649,
+        "tested": 5,
+        "downloaded": 0,
+        "hcaptcha": 5,
+        "sections": [
+          "Tlačivá",
+          "Podlimitné zákazky",
+          "Spravodaj obce",
+          "Projekty",
+          "Úradna tabuľa"
+        ]
+      },
+      "text_extracted": 0,
+      "note": "359 auxiliary file links (358 unique IDs) were found on accessible page snapshots. Five representative files across five sections were tested via GitHub Actions; all downloads were redirected to hCaptcha. Inventory is complete only for these 8 content-returned pages, not for the entire site."
+    }
   },
   "official_noticeboard_documents": {
     "pdf_links": 26,
@@ -257,5 +296,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "The official main site remains partially blocked for direct automated crawling by hCaptcha. eSMAO provides a complete snapshot of 197 noticeboard records and OCR audit, but its news listing only exposes nine recent records and older archive completeness is unverified. At least 14 official 2026 news entries are not found in the current eSMAO snapshot. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified. Orders register: latest official search-index snapshot shows 2,006 records and entries to 27.11.2026; all direct automated access routes tested are hCaptcha-blocked. Invoices: latest official search-index snapshot shows 5,975 records; automated access not verified. No baseline and no daily schedule."
+  "note": "The official main site remains partially blocked for direct automated crawling by hCaptcha. eSMAO provides a complete snapshot of 197 noticeboard records and OCR audit, but its news listing only exposes nine recent records and older archive completeness is unverified. At least 14 official 2026 news entries are not found in the current eSMAO snapshot. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified. Financial registers are readable in the official search index (2,006 orders; 5,975 invoices) but direct automated retrieval is hCaptcha-blocked. Auxiliary site inventory: 100 discovered pages (25 content returned, 75 hCaptcha); 359 file links across 8 accessible sections, none of 5 representative auxiliary downloads passed hCaptcha. No baseline and no daily schedule."
 }
