@@ -33,7 +33,7 @@ def get(session,url):
             out["scripts"]=p.scripts
             out["forms"]=p.forms
             out["inputs"]=p.inputs
-            out["body_excerpt"]=re.sub(r"\\s+"," ",r.text)[:1800]
+            out["body_excerpt"]=re.sub(r"\s+"," ",r.text)[:1800]
             out["document_result_fragments"]=re.findall(r".{0,180}(?:Zverejňovateľ|Zverejnené od|Názov dokumentu|metadataDocumentName|Žiaden dokument|Zobrazených).{0,260}",r.text,re.I|re.S)[:40]
             # capture RSS-related fragments, form actions and hidden identifiers
             out["rss_fragments"]=re.findall(r".{0,100}(?:RSS|rss|PublisherName|PublisherId|Zverejňovateľ).{0,180}",r.text,re.I)[:30]
@@ -91,9 +91,9 @@ def main():
                                 dp=Parser(); dp.feed(dr.text)
                                 doc["links"]=dp.links[:100]
                                 doc["title_match"]=re.findall(r"<title[^>]*>(.*?)</title>",dr.text,re.I|re.S)[:1]
-                                doc["pdf_links"]=[urljoin(doc_url,x["href"]) for x in dp.links if re.search(r"\\.pdf(?:$|[?#])",x["href"],re.I)]
+                                doc["pdf_links"]=[urljoin(doc_url,x["href"]) for x in dp.links if re.search(r"\.pdf(?:$|[?#])",x["href"],re.I)]
                                 doc["download_links"]=[urljoin(doc_url,x["href"]) for x in dp.links if x.get("text")=="Stiahnuť"]
-                                doc["visible_text"]=re.sub(r"\\s+"," ",re.sub(r"<[^>]+>"," ",dr.text))[:3500]
+                                doc["visible_text"]=re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",dr.text))[:3500]
                                 doc["attachment_checks"]=[]
                                 for attachment_url in doc["download_links"]:
                                     try:
@@ -109,28 +109,28 @@ def main():
     else:
         feed_checks.append({"error":"No RssFeed form found in the institution search result."})
     # Inspect the public CUET client-side scripts for search/autocomplete endpoints.
-        script_checks=[]
-        for page in results:
-            for src in page.get("scripts", []):
-                su=urljoin(BASE,src)
-                try:
-                    sr=s.get(su,headers=HEADERS,timeout=(15,45))
-                    js=sr.text
-                    endpoints=sorted(set(re.findall(r"""["']([^"' ]*(?:api|search|rss|publisher|document|autocomplete)[^"' ]*)["']""",js,re.I)))
-                    script_checks.append({"url":su,"status":sr.status_code,"content_type":sr.headers.get("Content-Type",""),"bytes":len(sr.content),"endpoint_strings":endpoints[:150],"keyword_fragments":re.findall(r".{0,100}(?:PublisherName|PublisherId|autocomplete|RssFeed|SearchDocument|SearchDocuments).{0,160}",js,re.I)[:60]})
-                except Exception as e: script_checks.append({"url":su,"error":repr(e)})
-        # Probe the CUET public search page with exact name variants and likely query terms.
-        search_checks=[]
-        search_base=[
-          BASE+"/?PublisherName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
-          BASE+"/?PublisherName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka%20(OVM)",
-          BASE+"/?PublisherName=00648981",
-          BASE+"/?AuthorName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
-          BASE+"/?DocumentName=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
-          BASE+"/?FullText=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
-        ]
-        for su in search_base:
-          search_checks.append(get(s,su))
+    script_checks=[]
+    for page in results:
+        for src in page.get("scripts", []):
+            su=urljoin(BASE,src)
+            try:
+                sr=s.get(su,headers=HEADERS,timeout=(15,45))
+                js=sr.text
+                endpoints=sorted(set(re.findall(r"""["']([^"' ]*(?:api|search|rss|publisher|document|autocomplete)[^"' ]*)["']""",js,re.I)))
+                script_checks.append({"url":su,"status":sr.status_code,"content_type":sr.headers.get("Content-Type",""),"bytes":len(sr.content),"endpoint_strings":endpoints[:150],"keyword_fragments":re.findall(r".{0,100}(?:PublisherName|PublisherId|autocomplete|RssFeed|SearchDocument|SearchDocuments).{0,160}",js,re.I)[:60]})
+            except Exception as e: script_checks.append({"url":su,"error":repr(e)})
+    # Probe the CUET public search page with exact name variants and likely query terms.
+    search_checks=[]
+    search_base=[
+      BASE+"/?PublisherName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+      BASE+"/?PublisherName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka%20(OVM)",
+      BASE+"/?PublisherName=00648981",
+      BASE+"/?AuthorName=Obec%20Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+      BASE+"/?DocumentName=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+      BASE+"/?FullText=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
+    ]
+    for su in search_base:
+      search_checks.append(get(s,su))
     report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"rss_action":rss_action,"feed_checks":feed_checks,"script_checks":script_checks,"search_checks":search_checks,"results":results}
     import os
     os.makedirs("diagnostics",exist_ok=True)
