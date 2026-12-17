@@ -41,13 +41,16 @@
     "priority_pages_directly_accessible": 1,
     "documents_obce": {
       "page_accessible": true,
-      "pdf_links": 30,
-      "direct_text_extraction_successes_observed": 8,
-      "full_text_extractions_persisted": 1,
-      "hcaptcha_or_failed": 22,
-      "transient_non_www_successes": 1,
-      "github_actions_alias_probe": "both www and non-www redirected to /verify",
-      "note": "Eight PDFs yielded text in one-off Firecrawl tests; only one result was saved to the repo. One 12.6 MB PHSR PDF was extracted transiently through the non-www URL, but the same route failed from GitHub Actions. Firecrawl daily credits are exhausted; repeat and archive these extractions after credits reset."
+      "total_pdf_documents": 30,
+      "official_pdf_text_extracted_via_web_search": 20,
+      "alternative_official_copy_text_extracted": 1,
+      "transient_firecrawl_extractions_not_archived": 3,
+      "not_found_in_alternative_sources": 5,
+      "alternate_official_html_version": 1,
+      "known_exact_official_pdf_pages_extracted": 57,
+      "alternative_phsr_copy_pages": 307,
+      "inventory_file": "data/official_static_documents_verification_2026-12-17.json",
+      "note": "The official PDF URLs remain hCaptcha-protected for direct automated downloads, but search-indexed PDF text and alternative official copies allowed extraction of 20 exact PDFs and one alternative PHSR copy. Three further one-off Firecrawl extractions need to be repeated and archived after credits reset. Five documents remain unresolved; the Statute PDF has an official HTML text alternative."
     },
     "rss": {
       "ids_tested": 30,
@@ -126,5 +129,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "The eSMAO canonical host is accessible and the core crawler uses it correctly. The official main site remains partially blocked by hCaptcha; at least 14 2026 news entries are not found in the current eSMAO discovery snapshot, but the historical eSMAO archive still needs a pagination/search audit. The official council archive, static documents page and orders register remain incomplete. No baseline and no daily schedule have been created."
+  "note": "eSMAO canonical host and full current noticeboard/OCR crawl are working. Official main site still has at least 14 2026 news entries not found in the current eSMAO discovery snapshot; the older eSMAO news archive is not fully mapped. Static documents: 20 official PDFs text-extracted, 3 transient extractions not archived, 5 unresolved, 1 HTML alternative. Council archive: 5/25 PDFs text-verified. Orders register still has no stable alternative. No baseline and no daily schedule."
 }
