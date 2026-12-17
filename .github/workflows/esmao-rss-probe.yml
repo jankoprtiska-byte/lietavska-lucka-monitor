@@ -2,6 +2,10 @@ name: eSMAO RSS discovery test
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/esmao-rss-probe.yml'
+      - 'esmao_rss_probe.py'
 
 permissions:
   contents: read
