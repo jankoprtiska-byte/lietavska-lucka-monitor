@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-17",
+  "sources": [
+    "https://www.lietavskalucka.sk/volby-do-organov-samospravy-obci-a-volby-do-organov-samospravnych-krajov-2026.html",
+    "https://www.lietavskalucka.sk/referendum-2026.html"
+  ],
+  "pdf_count": 7,
+  "pdf_pages": 12,
+  "all_opened_and_text_parsed": true,
+  "binaries_saved_to_repository": false,
+  "documents": [
+    {
+      "title": "Zoznam kandidátov na starostu obce",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2469762",
+      "pages": 1
+    },
+    {
+      "title": "Zoznam kandidátov do obecného zastupiteľstva",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2469763",
+      "pages": 1
+    },
+    {
+      "title": "Zoznam kandidátov na predsedu ŽSK",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2469744",
+      "pages": 1
+    },
+    {
+      "title": "Zoznam kandidátov do zastupiteľstva ŽSK",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2469743",
+      "pages": 3
+    },
+    {
+      "title": "GDPR informácia – voľby 2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2458219",
+      "pages": 2
+    },
+    {
+      "title": "GDPR informácia – referendum 2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2413961",
+      "pages": 2
+    },
+    {
+      "title": "Rozhodnutie prezidenta o vyhlásení referenda 60/2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2395642",
+      "pages": 2
+    }
+  ],
+  "note": "Diagnostic manifest only, not a monitoring baseline. Candidate names and other personal details are intentionally not copied into the manifest."
+}
