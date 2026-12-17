@@ -2,8 +2,23 @@
   "checked_at": "2026-12-17",
   "official_news_page": "https://www.lietavskalucka.sk/oznamy-0.html",
   "esmao_discovery_dataset": "municipality_discovery.json (206 detail records, 9 news records, 197 noticeboard records)",
-  "official_only_news_count": 12,
+  "official_only_news_count": 14,
   "items": [
+    {
+      "date": "2026-08-10",
+      "title": "Čipovanie smetných nádob",
+      "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "attachment": null,
+      "esmao_match": false
+    },
+    {
+      "date": "2026-08-10",
+      "title": "Oznámenie o výkone trhacích prác (odstrel 11.08.2026)",
+      "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "attachment": null,
+      "esmao_match": false,
+      "note": "The eSMAO news archive contains a separate record dated 08.09.2026, not this 10.08.2026 announcement."
+    },
     {
       "date": "2026-11-22",
       "title": "Oznámenie o výkone trhacích prác",
@@ -102,6 +117,6 @@
       "esmao_match": false
     }
   ],
-  "conclusion": "At least twelve 2026 official-site news entries are not present in the current eSMAO discovery dataset. This is a verified minimum, not an exhaustive total.",
+  "conclusion": "At least fourteen 2026 official-site news entries are not present in the current eSMAO discovery dataset. This is a verified minimum based on the official page snapshot and title checks, not an exhaustive total.",
   "caveat": "This is a verified minimum based on the official news page snapshot and exact-title search against the eSMAO discovery records. It is not asserted to be the exhaustive list of every missing post."
 }
