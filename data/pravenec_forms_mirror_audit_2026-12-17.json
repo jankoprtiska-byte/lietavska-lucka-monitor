@@ -328,8 +328,12 @@
       "text_chars": 4935,
       "text_preview": "ČASŤ   A   -   Typ   žiadosti   a   príslušnosť   správneho   orgánu Dotknutý   orgán   alebo   dotknutá   právnická   osoba Názov: Dátum   a   odtlačok   pečiatky: Ulica   /   časť   obce: Číslo súpisné   / číslo   orientačné: PSČ   a   obec: Okres: Žiadosť   o   vydanie   záväzného   stanoviska   dotknutého   orgánu alebo záväzného vyjadrenia dotknutej právnickej osoby podľa   §   21   Stavebného   zákona   alebo   podľa   §   22   Stavebného  zákona Typ   žiadosti     Ohlásenie  stavby     Predčasné   užívanie   stavby     Ohlásenie   stavebných  úprav     Dočasné užívanie   stavby     Stavebný  zámer     Kolaudačné   osvedčenie     Rozhodnutie   o zmene   stavebného   zámeru     Zmena   v užívaní  stavby ČASŤ   B -   Identifikačné   údaje   žiadateľa   a   stavebníka Žiadateľ     Fyzická   osoba     Fyzická osoba   podnikateľ     Právnická   osoba Titul,   meno, priezvisko   alebo  názov: Adresa   alebo   sídlo: Korešpondenčná   adresa   (vyplňte   v   prípade,   ak   je   iná   ako   adresa   alebo   sídlo) : Emailová   adresa   a   telefónne   číslo: IČO: Titul,   meno,   priezvisko   oprávnenej   osoby   (v   prípade   právnickej   osoby) : Emailová   adresa   a   telefónne   číslo: Typ   oprávnenia   na   zastupovanie: Stavebník   (pri   viacerých   stavebníkoch   uviesť   v   samostatnej   Prílohe   č.   1)     Fyzická   osoba     Fyzická osoba   podnikateľ     Právnická   osoba Titul,   meno, priezvisko   alebo  názov: Adresa   alebo   sídlo: Korešpondenčná   adresa   (vyplňte   v   prípade,   ak   je   iná   ako   adresa   alebo   sídlo) : Emailová   adresa   a   telefónne   číslo: Dátum   narodenia   alebo  IČO: Titul,   meno,   priezvisko   oprávnenej   osoby   (v   prípade   právnickej   osoby) : Emailová   adresa   a   telefónne   číslo: Typ  oprávnenia : ČASŤ   C   -   Základné   údaje   o   stavbe   /   súbore   stavieb Identifikačné   údaje   stavby   /   súboru   stavieb ID   stavby   (ak   bolo   pridelené informačným systémom) :     Samostatná  stavba     Súbor  stavieb Názov   stavby   /   súboru   stavieb: Miesto   stavby / súboru stavieb  (adresa,   ak   je  určená) : Identifikácia   všetkých   pozemkov   stavby   /   súboru   stavieb  (pri   väčšom   počte   parciel   uviesť   na   samost .   Prílohe   č.   3) Okres: Obec: Katastrálne   územie: Parcelné   číslo: List  vlastníctva: Druh  pozemku: Vlastník: Členenie   stavby   /   súboru   stavieb   (pri   väčšom   počte   uviesť   na   samostatnej   Prílohe   č.   4) Identifikačný  kód stavby  (podľa   vyhlášky   č. 59/2025 Z. z. o členení   stavieb) : Číslo   stavby (v   tvare   01) : Číslo   stavebného objektu alebo  prevádzkového  súboru  (v tvare S01   alebo   P01) : Názov   stavby alebo   stavebného   objektu: Identifikácia   predchádzajúcich   dokumentov   k   stavbe   /   súboru  stavieb Číslo   záväzného   stanoviska   a   dátum   vydania, ak   bolo   vydané: Číslo   záväzného   vyjadrenia alebo   iného vyjadrenia   a   dátum   vydania,   ak   bolo ",
       "extraction": "word-xml",
-      "matches_official_form_file_ids": [],
-      "alternative_copy_status": "no_match_assigned"
+      "matches_official_form_file_ids": [
+        "2257255",
+        "2257256"
+      ],
+      "alternative_copy_status": "probable_standard_form_match_not_byte_verified",
+      "form_code": "F01"
     },
     {
       "title": "F02_Stavebný zámer",
@@ -345,8 +349,12 @@
       "text_chars": 11665,
       "text_preview": "ČASŤ   A   -   Typ   žiadosti   a   príslušnosť   správneho   orgánu Stavebný   úrad Názov: Dátum   a   odtlačok   pečiatky: Ulica   /   časť   obce: Číslo súpisné   / číslo   orientačné: PSČ   a   obec: Okres: Žiadosť   o   vydanie   rozhodnutia   o   stavebnom   zámere podľa   §   50   Stavebného   zákona Typ   žiadosti     Novostavba     Zmena   v užívaní   stavby, podľa   § 68   ods. 3   Stavebného  zákona     Zmena   dokončenej  stavby     Odstránenie  stavby ČASŤ   B -   Identifikačné   údaje   žiadateľa,   stavebníka   a   projektanta Žiadateľ   (vyplňte   v   prípade,   ak   je   iný   ako  stavebník)     Fyzická   osoba     Fyzická osoba   podnikateľ     Právnická   osoba Titul,   meno, priezvisko   alebo  názov: Adresa   alebo   sídlo: Korešpondenčná   adresa   (vyplňte   v   prípade,   ak   je   iná   ako   adresa   alebo   sídlo) : Emailová   adresa   a   telefónne   číslo: IČO: Titul,   meno,   priezvisko   oprávnenej   osoby   (v   prípade   právnickej   osoby) : Emailová   adresa   a   telefónne   číslo: Typ   oprávnenia   na   zastupovanie: Stavebník   (pri   viacerých   stavebníkoch   uviesť   v   samostatnej   Prílohe   č.   1)     Fyzická   osoba     Fyzická osoba   podnikateľ     Právnická   osoba Titul,   meno, priezvisko   alebo  názov: Adresa   alebo   sídlo: Korešpondenčná   adresa   (vyplňte   v   prípade,   ak   je   iná   ako   adresa   alebo   sídlo) : Emailová   adresa   a   telefónne   číslo: Dátum   narodenia   alebo   IČO: Titul,   meno,   priezvisko   oprávnenej   osoby   (v   prípade   právnickej   osoby) : Emailová   adresa   a   telefónne   číslo: Typ  oprávnenia: Generálny   projektant   alebo  projektant     Fyzická   osoba     Fyzická osoba   podnikateľ     Právnická   osoba Titul,   meno, priezvisko   alebo  názov: Adresa   alebo   sídlo: Korešpondenčná   adresa   (vyplňte   v   prípade,   ak   je   iná   ako   adresa   alebo   sídlo) : Emailová   adresa   a   telefónne   číslo: IČO: Titul,   meno,   priezvisko   oprávnenej   osoby   (v   prípade   právnickej   osoby) : Registračné   číslo,   číslo   oprávnenia alebo   údaj   o   odbornej   spôsobilosti oprávnenej   osoby: Projektant   alebo   spracovateľ   časti   dokumentácie   (uviesť   v   samostatnej   Prílohe   č.   2) ČASŤ   C   -   Základné   údaje   o   stavbe   /   súbore  stavieb Identifikačné   údaje   stavby   /   súboru   stavieb ID   stavby   (ak   bolo   pridelené informačným systémom) :     Samostatná  stavba     Súbor  stavieb Názov   stavby   /   súboru   stavieb: Miesto   stavby / súboru stavieb  (adresa,   ak   je  určená) : Identifikácia   všetkých   pozemkov   stavby   /   súboru   stavieb  (pri   väčšom   počte   parciel   uviesť   na   samost .   Prílohe   č.   3) Okres: Obec: Katastrálne   územie: Parcelné   číslo: List  vlastníctva: Druh  pozemku: Vlastník: Identifikácia   susedných   pozemkov   a   stavieb   (pri   väčšom   počte   parciel   uviesť   na   samostatnej   Prílohe   č.   3) Okres: Obec: Katastrálne   ú",
       "extraction": "word-xml",
-      "matches_official_form_file_ids": [],
-      "alternative_copy_status": "no_match_assigned"
+      "matches_official_form_file_ids": [
+        "2257258",
+        "2257260"
+      ],
+      "alternative_copy_status": "probable_standard_form_match_not_byte_verified",
+      "form_code": "F02"
     },
     {
       "title": "F03_Zmena stavebného zámeru",
@@ -362,14 +370,24 @@
       "text_chars": 4715,
       "text_preview": "ČASŤ   A   -   Typ   žiadosti   a   príslušnosť   správneho   orgánu Stavebný   úrad Názov: Dátum   a   odtlačok   pečiatky: Ulica   /   časť   obce: Číslo súpisné   / číslo   orientačné: PSČ   a   obec: Okres: Žiadosť   o   zmenu   rozhodnutia   o   stavebnom   zámere podľa   §   62   Stavebného   zákona Typ   žiadosti     A -   Zmena   stavebníka     B -   Predĺženie platnosti rozhodnutia   o   stavebnom  zámere     C -   Zmena   lehoty výstavby   a   lebo   zmena   času   trvania dočasnej  stavby    D   -   Doplnenie   stavebného   zámeru   líniovej   stavby   o   podzemné   vedenie   verejnej   elektronickej komunikačnej siete ČASŤ   B -   Identifikačné   údaje   žiadateľa   a   stavebníka Žiadateľ     Fyzická   osoba     Fyzická osoba   podnikateľ     Právnická   osoba Titul,   meno, priezvisko   alebo  názov: Adresa   alebo   sídlo: Korešpondenčná   adresa   (vyplňte   v   prípade,   ak   je   iná   ako   adresa   alebo   sídlo) : Emailová   adresa   a   telefónne   číslo: IČO: Titul,   meno,   priezvisko   oprávnenej   osoby   (v   prípade   právnickej   osoby) : Emailová   adresa   a   telefónne   číslo: Typ   oprávnenia   na   zastupovanie: Stavebník   (pri   viacerých   stavebníkoch   uviesť   v   samostatnej   Prílohe   č.   1)     Fyzická   osoba     Fyzická osoba   podnikateľ     Právnická   osoba Titul,   meno, priezvisko   alebo  názov: Adresa   alebo   sídlo: Korešpondenčná   adresa   (vyplňte   v   prípade,   ak   je   iná   ako   adresa   alebo   sídlo) : Emailová   adresa   a   telefónne   číslo: Dátum   narodenia   alebo   IČO: Titul,   meno,   priezvisko   oprávnenej   osoby   (v   prípade   právnickej   osoby) : Emailová   adresa   a   telefónne   číslo: Typ  oprávnenia: ČASŤ   C   -   Základné   údaje   o   stavbe   /   súbore  stavieb Identifikačné   údaje   stavby   /   súboru   stavieb ID   stavby   (ak   bolo   pridelené informačným systémom) : Číslo   rozhodnutia   o   stavebnom   zámere a   dátum   vydania: Názov   stavby   /   súboru   stavieb: Miesto   stavby / súboru stavieb  (adresa,   ak   je  určená) : Podrobnejšia   informácia   podľa   druhu   žiadosti Typ   žiadosti   A -   Zmena   stavebníka Identifikačné   údaje   právneho   nástupcu   stavebníka  (pri   viacerých   uviesť   v   samostatnej   Prílohe   č.  1)     Fyzická   osoba     Fyzická osoba   podnikateľ     Právnická   osoba Titul,   meno, priezvisko   alebo  názov: Adresa   alebo   sídlo: Korešpondenčná   adresa   (vyplňte   v   prípade,   ak   je   iná   ako   adresa   alebo   sídlo) : Emailová   adresa   a   telefónne   číslo: Dátum   narodenia   alebo   IČO: Titul,   meno,   priezvisko   oprávnenej   osoby   (v   prípade   právnickej   osoby) : Emailová   adresa   a   telefónne   číslo: Typ  oprávnenia: Typ   žiadosti   B   -   Predĺženie   platnosti   rozhodnutia   o   stavebnom   zámere Číslo   a   dátum   vydania   nového   záväzného   stanoviska   orgánu   územného   plánovania: Číslo   a   dátum   vydania   záväzného   vyjadrenia",
       "extraction": "word-xml",
-      "matches_official_form_file_ids": [],
-      "alternative_copy_status": "no_match_assigned"
+      "matches_official_form_file_ids": [
+        "2257261",
+        "2257262"
+      ],
+      "alternative_copy_status": "probable_standard_form_match_not_byte_verified",
+      "form_code": "F03"
     }
   ],
   "reconciliation": {
-    "official_files_with_probable_alternative_copies": 1,
+    "official_files_with_probable_alternative_copies": 7,
     "matched_original_ids": [
-      "2047209"
+      "2047209",
+      "2257255",
+      "2257256",
+      "2257258",
+      "2257260",
+      "2257261",
+      "2257262"
     ],
     "standard_building_forms_matched": 9,
     "note": "The Pravenec copies appear to be the same standard forms as the municipal files based on form code and title. They are alternate municipal copies; byte-for-byte identity with the inaccessible Lietavská Lúčka files is not verified."
