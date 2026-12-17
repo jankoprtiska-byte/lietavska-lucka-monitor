@@ -1,0 +1,49 @@
+{
+  "documents": [
+    {
+      "url": "https://www.leopoldov.sk/files/documents/co/povodne.pdf",
+      "title": "Ako postupovať v prípade povodní",
+      "status": "extracted",
+      "chars": 767,
+      "markdown": "# Ako postupovať v prípade POVODNE\n\n## ODSTRÁŇTE látky, ktoré môžu\n\nreagovať s vodou \nako jedy, kyseliny \nči žieraviny\n[Image: Im9]\n\n**SLEDUJTE** počasie \na spravodajstvo\n\n**NEJAZDITE** cez zaplavené cesty, \nak nepoznáte hĺbku vody\n\nZ bezpečného miesta\n**ZAVOLAJTE** na číslo **112**\n\nRýchlo **VYSTÚPTE** z auta, ktoré \nzalieva voda\n\nRunning car on water\n\n## Pokiaľ ste v časovej tiesni počas povodne:\n\n## Ak máte viac času:\n\nOkamžite **PRERUŠTE** všetky \nčinnosti a choďte na bezpečné \n[Image: Im12]\nmiesto (kopec, vyvýšený terén)\n[Image: Im10]\n\n**VYPNITE**\nelektrinu, plyn a vodu\n\n**ZATVORTE** všetky okná\n\n**PRIPRAVTE** si \nevakuačnú batožinu\n\n## VYHNITE SA\n\ncestovaniu do rizikových \noblastí\n\n## INFORMUJTE susedov,\n\npomôžte tým, ktorí to \npotrebujú\n[Image: Im13]",
+      "error": null
+    },
+    {
+      "url": "https://www.leopoldov.sk/files/documents/co/teroristicky_utok.pdf",
+      "title": "Ako postupovať ak ste svedkom teroristického útoku",
+      "status": "extracted",
+      "chars": 451,
+      "markdown": "# Ak ste svedkom\n\n## TERORISTICKÉHO ÚTOKU\n\nUrýchlene **OPUSTITE UKRYTE SA** vo vhodnej **VOLAJTE** číslo **158** alebo **112**, ohrozený priestor budove a **ZACHOVAJTE** inak zbytočne netelefonujte pokoj\n\nAk neohrozíte seba, **PLŇTE** pokyny vydané **POSKYTNITE** pomoc tým, oprávnenými osobami ktorí ju potrebujú\n\n**SLEDUJTE** informácie **NEZDIEĽAJTE** obrazové na oficiálnych záznamy na sociálnych sieťach, komunikačných kanáloch môžu byť zneužité\n",
+      "error": null
+    },
+    {
+      "url": "https://www.leopoldov.sk/files/documents/co/strelne%20zbrane.pdf",
+      "title": "Ako postupovat pri neoprávnenom použití strelných zbraní",
+      "status": "extracted",
+      "chars": 757,
+      "markdown": "# Ako postupovať pri\n\n## NEOPRÁVNENOM POUŽITÍ STRELNÝCH\n\n## ZBRANÍ\n\n### UTEČTE\n\nAk máte možnosť Zoberte si iba **VARUJTE** ostatných **POMÔŽTE** využiť únikovú telefón a prepnite pred vstupom do s útekom ostatným cestu, **UTEČTE** ho do **TICHÉHO** nebezpečnej zóny v prípade, že **REŽIMU** tým neohrozíte seba\n\n### SKRYTE SA\n\nPokiaľ nemôžete **ZAMKNITE** dvere **SCHOVAJTE SA NEUTEKAJTE** utiecť, **SCHOVAJTE** a kľúč ponechajte za pevné veľké z bezpečného **SA** do bezpečia v zámke predmety miesta\n\n### BOJUJTE\n\nV prípade bezprostredného Ako zbraň použite **BUĎTE AGRESÍVNI,** ohrozenia života **BOJUJTE PREDMETY** konajte rýchlo, násilne, **VO SVOJOM OKOLÍ** útočte na citlivé miesta ako palica, opasok, kľúče, kanvica, nôž, hasiaci prístroj, vešiak...\n",
+      "error": null
+    },
+    {
+      "url": "https://lipove.sk/wp-content/uploads/2025/02/04_Ako_postupovat-pri-terotistickom-utoku-s-pouzitim-nastrazneho-vybusneho-systemu.pdf",
+      "title": "Ako postupovať pri teroristickom útoku s použitím nástražného výbušného systému - bombový útok",
+      "status": "extracted",
+      "chars": 522,
+      "markdown": "MINISTERSTVO\nVNÚTRA\nSLOVENSKEJ REPUBLIKY\n\nAko postupovat pri\n## TEROTISTICKOM ÚTOKU S POUŽITÍM NÁSTRAŽNÉHO\nVýBUŚNÉHO SYSTÉMU\n## - BOMBOVÝ ÚTOK\n\nV prípade, že ste v budove,\nktorá je ohrozená, urýchlene\na bezpečne ju OPUSTITE.\n\nVOLAJTE číslo 158 alebo 112,\ninak zbytočne netelefonujte.\n\n158\n\nV prípade možnosti\nPOSKYTNITE pomoc\nzraneným, malým detom\nalebo starým ludom\n\nNEPOUZÍVAJTE\notvorený oheň\na nezapínajte\nelektrické spotrebiče\n\nCHRÁNTE SI\ndýchacie cesty\n\nAk je to možné, ODSTAVTE\nhlavné prvody plynu\na elektriny\n\nSTOP!",
+      "error": null
+    },
+    {
+      "url": "https://www.leopoldov.sk/files/documents/co/podozriva_zasielka.pdf",
+      "title": "Ako postupovať pri obdržaní podozrivej zásielky",
+      "status": "extracted",
+      "chars": 236,
+      "markdown": "# Ako postupovať pri\n\n## OBDRŽANÍ PODOZRIVEJ ZÁSIELKY\n\n### NEOTVÁRAJTE\n\na **NETRASTE** ňou\n\n**OPUSTITE** a **ZABEZPEČTE UMYTE SI** ruky miestnosť vodou a mydlom\n\n**VOLAJTE** číslo 158 alebo 112 **RIAĎTE SA POKYNMI** záchranných zložiek\n",
+      "error": null
+    },
+    {
+      "url": "https://www.zilinskazupa.sk/files/co/06_ako_postupovat-oznameni-ulozeni-bomby-ci-trhaviny-budove.pdf",
+      "status": "tool_error",
+      "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: RuntimeException: Error calling MCP tool: [TextContent(type='text', text='Tool \\'firecrawl_scrape\\' execution failed: The URL failed to load in the browser with error code \"ERR_TUNNEL_CONNECTION_FAILED\". Firecrawl encountered an internal proxy error while establishing the tunnel. This is an internal Firecrawl proxy error. Please retry or contact support.', annotations=None, meta=None)]"
+    }
+  ]
+}
