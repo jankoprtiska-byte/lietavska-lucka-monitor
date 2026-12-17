@@ -74,7 +74,9 @@ def main():
                     item["xml_root"]=root.tag
                     entries=root.findall(".//item")+root.findall(".//{http://www.w3.org/2005/Atom}entry")
                     item["items_count"]=len(entries)
-                    item["sample_titles"]=[(n.findtext("title") or n.findtext("{http://www.w3.org/2005/Atom}title") or "").strip() for n in entries[:10]]
+                    item["channel_title"]=root.findtext("./channel/title")
+                    item["channel_description"]=root.findtext("./channel/description")
+                    item["sample_items"]=[{tag:(node.findtext(tag) or "").strip() for tag in ("title","link","pubDate","description","guid")} for node in entries[:20]]
                     item["is_valid_feed"]=True
                 except Exception as e:
                     item["xml_parse_error"]=str(e)
