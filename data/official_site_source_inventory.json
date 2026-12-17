@@ -189,6 +189,24 @@
       "web_reader_access": "accessible",
       "coverage": "dynamic_waste_collection_calendar_mapped",
       "notes": "Contains a live waste-collection calendar (December 2026 visible), filters by waste type and location, and pages for sorting rules and collection yard. The official RSS catalogue also lists a waste-collection feed, but its endpoint is blocked by hCaptcha."
+    },
+    {
+      "name": "Voľby 2026",
+      "url": "https://www.lietavskalucka.sk/volby-do-organov-samospravy-obci-a-volby-do-organov-samospravnych-krajov-2026.html",
+      "web_reader_access": "accessible",
+      "coverage": "2026_page_and_5_pdfs_text_reviewed",
+      "pdf_count": 5,
+      "pdf_pages": 8,
+      "notes": "Current local and regional election page; five linked PDFs (8 pages total) were opened and text-parsed. The manifest stores document metadata only, not candidate personal details."
+    },
+    {
+      "name": "Referendum 2026",
+      "url": "https://www.lietavskalucka.sk/referendum-2026.html",
+      "web_reader_access": "accessible",
+      "coverage": "2026_page_and_2_pdfs_text_reviewed",
+      "pdf_count": 2,
+      "pdf_pages": 4,
+      "notes": "Results and referendum information page; two linked PDFs (4 pages total) were opened and text-parsed."
     }
   ],
   "official_rss_audit": {
