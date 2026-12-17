@@ -44,6 +44,14 @@
       "url": "https://www.zilinskazupa.sk/files/co/06_ako_postupovat-oznameni-ulozeni-bomby-ci-trhaviny-budove.pdf",
       "status": "tool_error",
       "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: RuntimeException: Error calling MCP tool: [TextContent(type='text', text='Tool \\'firecrawl_scrape\\' execution failed: The URL failed to load in the browser with error code \"ERR_TUNNEL_CONNECTION_FAILED\". Firecrawl encountered an internal proxy error while establishing the tunnel. This is an internal Firecrawl proxy error. Please retry or contact support.', annotations=None, meta=None)]"
+    },
+    {
+      "url": "https://www.leopoldov.sk/files/documents/co/bomba.pdf",
+      "title": "Ako postupovať pri oznámení o uložení bomby v budove",
+      "status": "extracted",
+      "chars": 439,
+      "markdown": "# Ako postupovať pri oznámení,\n\n## O ULOŽENÍ BOMBY\n\n## ČI TRHAVINY\n\n## V BUDOVE\n\n!\n\n**VEZMITE SI** so sebou všetky \nosobné veci a doklady\n\n**OPUSTITE** budovu \na **NASLEDUJTE** evakuovaných \nna výzvu oprávnenej osoby\n\nPokiaľ na mieste nie sú záchranné zložky, \n**VOLAJTE** na číslo 158 alebo 112\n\n**OZNÁMTE** ohrozenie štatutárovi \nspoločnosti či riaditeľovi inštitúcie \na aj iným spoločnostiam v budove\n\n**POČKAJTE** na \nďalšie inštrukcie",
+      "error": null
     }
   ]
 }
