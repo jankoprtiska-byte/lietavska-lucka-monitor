@@ -33,3 +33,5 @@ for name,url in TARGETS:
 out={"checked_at":datetime.now(timezone.utc).isoformat(),"results":results}
 Path("orders_access_probe.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps([{"name":x["name"],"status":x.get("status"),"final_url":x.get("final_url"),"content_type":x.get("content_type"),"bytes":x.get("bytes"),"hcaptcha":x.get("hcaptcha"),"title":x.get("title"),"preview":x.get("text_preview","")[:250]} for x in results],ensure_ascii=False,indent=2))
+
+# Trigger probe after workflow registration.
