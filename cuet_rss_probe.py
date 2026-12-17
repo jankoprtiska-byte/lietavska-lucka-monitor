@@ -15,9 +15,12 @@ class Parser(HTMLParser):
         super().__init__(); self.links=[]; self.forms=[]; self.scripts=[]; self.inputs=[]; self.cards=[]; self._card_depth=0; self._card_text=""
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
-        if tag == "div" and "resultItem" in a.get("class","").split():
-            if self._card_depth==0: self._card_text=""
-            self._card_depth+=1
+        if tag == "div":
+            if "resultItem" in a.get("class","").split():
+                if self._card_depth==0: self._card_text=""
+                self._card_depth+=1
+            elif self._card_depth:
+                self._card_depth+=1
         if tag == "a" and a.get("href"):
             self.links.append({"text":"","href":a["href"]})
             if self._card_depth: self._card_text+=" [LINK:"+a["href"]+"]"
