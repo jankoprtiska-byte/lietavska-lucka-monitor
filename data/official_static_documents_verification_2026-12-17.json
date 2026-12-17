@@ -6,10 +6,10 @@
     "alternate_official_html_available_pdf_not_extracted": 1,
     "alternative_official_copy_text_extracted": 1,
     "transient_firecrawl_extraction_observed_not_archived": 3,
-    "official_pdf_text_extracted_via_web_search": 20,
-    "not_found_in_alternative_sources": 5
+    "official_pdf_text_extracted_via_web_search": 21,
+    "not_found_in_alternative_sources": 4
   },
-  "known_exact_official_pdf_pages": 57,
+  "known_exact_official_pdf_pages": 61,
   "documents": [
     {
       "id": "2410346",
@@ -107,8 +107,9 @@
     {
       "id": "1471683",
       "title": "Štandardy kvality dodávky tepla 2020",
-      "status": "not_found_in_alternative_sources",
-      "pages": null
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 4,
+      "note": "Full four-page PDF opened and parsed via official search-indexed PDF result."
     },
     {
       "id": "1394144",
@@ -196,5 +197,5 @@
       "pages": null
     }
   ],
-  "conclusion": "21 of 30 documents have full text available through official-site PDF indexing or an alternative official copy; 3 more were successfully extracted transiently by Firecrawl but were not archived; 6 remain unresolved. The 307-page PHSR alternative copy is not yet confirmed byte-identical to the municipality's PDF."
+  "conclusion": "21 of 30 documents have full text available through official-site PDF indexing or an alternative official copy; 3 more were successfully extracted transiently by Firecrawl but were not archived; 4 remain unresolved; the Statute PDF has an official HTML text alternative. The 307-page PHSR alternative copy is not yet confirmed byte-identical to the municipality's PDF."
 }
