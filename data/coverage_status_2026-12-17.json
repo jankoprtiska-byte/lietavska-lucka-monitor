@@ -65,7 +65,6 @@
       "yahoo": "HTTP 500",
       "google": "200 but no usable parsed results"
     },
-    "official_news_missing_from_esmao_minimum": 14,
     "official_news_missing_file": "data/official_news_missing_from_esmao_2026-12-17.json",
     "eSMAO_live_status": {
       "checked_at": "2026-12-17",
@@ -93,7 +92,7 @@
       "current_listing_items": 9,
       "older_news_record_found_via_search": "Oznámenie o výkone trhacích prác, 08.09.2026, cms/news/36422",
       "archive_completeness": "not_verified",
-      "note": "The current 9-item listing is not proof that the entire historical news archive has been mapped."
+      "note": "The current 9-item listing is not proof that the entire historical news archive has been mapped. Fourteen 2026 official-site posts were not found in the current crawl, but may be in older eSMAO archive pages."
     },
     "financial_disclosures": {
       "contracts": "verejnystat API works; 166 buyer contracts and 9 supplier contracts in 2026; latest buyer record 16.12.2026",
@@ -101,7 +100,8 @@
       "orders": "no stable alternative source found; official page remains blocked",
       "procurement": "UVO/CRZ-derived summary available; no 2026 result listed in the profile snapshot, but this is not a complete substitute for the municipality's own pages"
     },
-    "eSMAO_live_status_note": "Full crawl and OCR audit on the canonical host succeeded in workflow run 50020015080; the 16.12.2026 snapshot remains valid."
+    "eSMAO_live_status_note": "Full crawl and OCR audit on the canonical host succeeded in workflow run 50020015080; the 16.12.2026 snapshot remains valid.",
+    "official_news_not_found_in_current_esmao_snapshot_minimum": 14
   },
   "official_noticeboard_documents": {
     "pdf_links": 26,
@@ -124,5 +124,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "The eSMAO canonical host is accessible and the core crawler uses it correctly. The official main site remains partially blocked by hCaptcha and at least 14 2026 news items are absent from the current eSMAO discovery dataset. The official council archive, static documents page and orders register remain incomplete. No baseline and no daily schedule have been created."
+  "note": "The eSMAO canonical host is accessible and the core crawler uses it correctly. The official main site remains partially blocked by hCaptcha; at least 14 2026 news entries are not found in the current eSMAO discovery snapshot, but the historical eSMAO archive still needs a pagination/search audit. The official council archive, static documents page and orders register remain incomplete. No baseline and no daily schedule have been created."
 }
