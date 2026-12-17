@@ -37,6 +37,7 @@ def extract_pdf(content):
     alnum = sum(ch.isalnum() for ch in text)
     replacement = text.count("\ufffd")
     printable = sum(ch.isprintable() for ch in text)
+    nonprintable = sum(1 for ch in text if not ch.isprintable() and not ch.isspace())
     quality = {
         "page_count": len(pages),
         "text_chars": chars,
@@ -44,11 +45,13 @@ def extract_pdf(content):
         "alphanumeric_ratio": round(alnum / max(1, chars), 3),
         "replacement_char_ratio": round(replacement / max(1, chars), 4),
         "printable_ratio": round(printable / max(1, chars), 3),
+        "nonprintable_char_ratio": round(nonprintable / max(1, chars), 4),
     }
     needs_ocr = (
         quality["avg_chars_per_page"] < 35
         or quality["alphanumeric_ratio"] < 0.30
         or quality["replacement_char_ratio"] > 0.01
+        or quality["nonprintable_char_ratio"] > 0.001
     )
     doc.close()
     return text, quality, needs_ocr
