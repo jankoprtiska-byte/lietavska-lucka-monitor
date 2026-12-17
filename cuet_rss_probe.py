@@ -91,6 +91,14 @@ def main():
                                 doc["links"]=dp.links[:100]
                                 doc["title_match"]=re.findall(r"<title[^>]*>(.*?)</title>",dr.text,re.I|re.S)[:1]
                                 doc["pdf_links"]=[urljoin(doc_url,x["href"]) for x in dp.links if re.search(r"\\.pdf(?:$|[?#])",x["href"],re.I)]
+                                doc["download_links"]=[urljoin(doc_url,x["href"]) for x in dp.links if x.get("text")=="Stiahnuť"]
+                                doc["visible_text"]=re.sub(r"\\s+"," ",re.sub(r"<[^>]+>"," ",dr.text))[:3500]
+                                doc["attachment_checks"]=[]
+                                for attachment_url in doc["download_links"]:
+                                    try:
+                                        ar=s.get(attachment_url,headers=HEADERS,timeout=(15,60),allow_redirects=True)
+                                        doc["attachment_checks"].append({"url":attachment_url,"status":ar.status_code,"final_url":ar.url,"content_type":ar.headers.get("Content-Type",""),"bytes":len(ar.content),"magic":ar.content[:12].hex(),"is_pdf":ar.content.startswith(b"%PDF-")})
+                                    except Exception as ae: doc["attachment_checks"].append({"url":attachment_url,"error":repr(ae)})
                         except Exception as e: doc["error"]=repr(e)
                         item["document_checks"].append(doc)
                 except Exception as e:
