@@ -10,7 +10,7 @@
       "items_seen": 14,
       "attachments_seen": 11,
       "coverage": "partial_in_automated_monitor",
-      "notes": "Main page contains 14 announcements including older 2026 posts not present in the 9-item eSMAO news list. Main-site attachments include scanned and text PDFs."
+      "notes": "Main page has 14 announcements and 11 attachments. Ten attachments were opened or page-count verified via the ChatGPT web reader; one Orange fibre PDF was not accessible. A 2-page scanned cement-industry response was visually OCR-read; an 8-page older scanned subsidy PDF remains to be OCR-reviewed. The 9-item eSMAO news list does not cover the full official announcements page."
     },
     {
       "name": "Úradná tabuľa",
@@ -27,14 +27,14 @@
       "documents": 25,
       "pdf_pages": 162,
       "coverage": "2026_content_text_verified",
-      "notes": "All 25 PDFs opened and text-parsed via official archive -> meeting -> item -> PDF click sequence. PDF binaries not yet saved to repository."
+      "notes": "All 25 PDFs and 162 pages from the 8 actual 2026 meetings were opened and text-parsed via official archive -> meeting -> item -> PDF click sequence. GitHub Actions Playwright still receives hCaptcha at the archive landing page; no PDF binary archive has been saved."
     },
     {
       "name": "RSS catalogue",
       "url": "https://www.lietavskalucka.sk/rss.html",
       "web_reader_access": "accessible",
       "coverage": "catalogued_but_feed_endpoints_blocked",
-      "notes": "11 official feeds listed: firms/services, culture/sport, projects, municipal announcements, event invitations, noticeboard, waste collection, VZN, council sessions, page changes, contracts/orders/invoices."
+      "notes": "11 official feeds listed. All 11 feed IDs were tested on both www and bare domains (22 requests); all redirected to hCaptcha. Public search-engine RSS/HTML fallbacks were tested and were not useful."
     },
     {
       "name": "Email notifications",
@@ -42,6 +42,97 @@
       "web_reader_access": "accessible",
       "coverage": "manual_opt_in_alternative",
       "notes": "Official email alert offers categories Oznamy, Kultúra, VZN and Uznesenia. Requires user registration and confirmation. No subscription has been created."
+    },
+    {
+      "name": "Dokumenty zastupiteľstva",
+      "url": "https://www.lietavskalucka.sk/dokumenty-0.html",
+      "web_reader_access": "accessible",
+      "coverage": "partially_reviewed",
+      "notes": "Contains meeting plans, but the annual meeting archive is authoritative for actual meetings."
+    },
+    {
+      "name": "Hlavná kontrolórka",
+      "url": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Rozpočet obce",
+      "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Dokumenty obce",
+      "url": "https://www.lietavskalucka.sk/dokumenty-obce.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Informácie obecného úradu",
+      "url": "https://www.lietavskalucka.sk/informacie.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Stavebný úrad",
+      "url": "https://www.lietavskalucka.sk/stavebny-urad.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "VZN",
+      "url": "https://www.lietavskalucka.sk/vzn-0.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Objednávky",
+      "url": "https://www.lietavskalucka.sk/objednavky.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Faktúry",
+      "url": "https://www.lietavskalucka.sk/faktury.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Zmluvy",
+      "url": "https://www.lietavskalucka.sk/zmluvy.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Profil verejného obstarávateľa",
+      "url": "https://www.lietavskalucka.sk/profil-verejneho-obstaravatela-1.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Podlimitné zákazky",
+      "url": "https://www.lietavskalucka.sk/podlimitne-zakazky-0.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Zákazky s nízkymi hodnotami",
+      "url": "https://www.lietavskalucka.sk/zakazky-s-nizkymi-hodnotami.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Zverejnenie zámeru predaja a prenájmu majetku",
+      "url": "https://www.lietavskalucka.sk/zverejnenie-zameru-predaja-a-prenajatia-majetku-obce.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Projekty",
+      "url": "https://www.lietavskalucka.sk/projekty.html",
+      "web_reader_access": "accessible",
+      "coverage": "mapped_not_yet_reconciled"
     }
   ],
   "official_rss_audit": {
@@ -92,10 +183,11 @@
     "integration_with_chatgpt_morning_task": false
   },
   "next_steps": [
-    "Finish the Playwright test that follows the official council archive navigation chain and attempts PDF binary downloads.",
-    "Extend the official-site source inventory to the remaining publication categories (VZN, contracts, orders, invoices, projects, waste, etc.).",
-    "Determine a supported way to monitor the official-site announcements and page changes despite all RSS endpoints returning hCaptcha to GitHub Actions.",
-    "Complete and rerun the municipality eSMAO crawl/OCR audit after the nonprintable-character OCR heuristic change.",
+    "Complete eSMAO re-crawl and OCR after the new nonprintable-character heuristic.",
+    "Use the official web-reader archive navigation to keep the 2026 council document manifest accurate; investigate whether binary files can be obtained through an authorized user-provided export.",
+    "Review all 14 official announcements and their 11 attachments; finish the inaccessible Orange PDF and the 8-page scanned legacy PDF only if still within agreed scope.",
+    "Reconcile the remaining dynamic publication sections: VZN, budget, chief auditor, municipal documents, orders, invoices, contracts, public procurement, property-sale notices and projects.",
+    "Determine an approved way to monitor the official-site pages despite all 22 RSS endpoint attempts and GitHub browser navigation being blocked by hCaptcha. The site's opt-in email alerts may be used after the user subscribes.",
     "Only after source reconciliation, decide whether to create a baseline and schedule."
   ]
 }
