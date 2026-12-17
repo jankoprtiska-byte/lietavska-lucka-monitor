@@ -153,3 +153,5 @@ if __name__ == "__main__":
     main()
 
 # Archive run trigger: verified 25 published PDF links across all 2026 meetings.
+
+# Trigger archive extraction after workflow activation.
