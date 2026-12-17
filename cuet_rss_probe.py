@@ -149,6 +149,8 @@ def main():
       BASE+"/?DocumentName=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
       BASE+"/?FullText=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka",
       BASE+"/?FullText=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
+      BASE+"/?FullText=ZZZNORESULTTEST20261217&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
+      BASE+"/?FullText=Dube%C5%88&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
     ]
     for su in search_base:
       search_checks.append(get(s,su))
@@ -172,12 +174,47 @@ def main():
       for page_no in range(1,8):
         page_url=base_url if page_no==1 else base_url+"&page="+str(page_no)
         page_result=get(s,page_url)
-        paginated_checks.append({"url":page_url,"status":page_result.get("status"),"result_card_count":page_result.get("result_card_count"),"document_detail_links":page_result.get("document_detail_links",[]),"pagination_links":page_result.get("pagination_links",[]),"document_result_fragments":page_result.get("document_result_fragments",[])})
+        paginated_checks.append({"url":page_url,"status":page_result.get("status"),"result_card_count":page_result.get("result_card_count"),"document_detail_links":page_result.get("document_detail_links",[]),"pagination_links":page_result.get("pagination_links",[]),"document_result_fragments":page_result.get("document_result_fragments",[]),"result_cards":page_result.get("result_cards",[])})
         if page_no>1 and not page_result.get("result_card_count"): break
-    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"rss_action":rss_action,"technical_mailbox_search":tech_search,"technical_mailbox_feed":tech_feed,"paginated_checks":paginated_checks,"feed_checks":feed_checks,"script_checks":script_checks,"search_checks":search_checks,"results":results}
+    # Verify whether CUET full-text filtering is real and inspect a sample of matching document pages.
+    fulltext_validation=[]
+    for query_url in [
+      BASE+"/?FullText="+requests.utils.quote("Lietavská Lúčka")+"&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
+      BASE+"/?FullText="+requests.utils.quote("ZZZNORESULTTEST20261217")+"&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
+      BASE+"/?FullText="+requests.utils.quote("Dubeň")+"&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026"
+    ]:
+      q=get(s,query_url)
+      sample=[]
+      for rel in q.get("document_detail_links",[])[:10]:
+        du=urljoin(BASE,rel); item={"url":du}
+        try:
+          dr=s.get(du,headers=HEADERS,timeout=(15,60))
+          text_page=re.sub(r"\\s+"," ",re.sub(r"<[^>]+>"," ",dr.text))
+          item["status"]=dr.status_code
+          item["page_text_contains_term"]="lietavsk" in text_page.lower() or "dubeň" in text_page.lower()
+          item["page_excerpt"]=text_page[:1400]
+          links=re.findall(r'href="([^"]+)"',dr.text,re.I)
+          pdfs=[urljoin(BASE,x) for x in links if re.search(r"\\.pdf(?:$|[?#])",x,re.I)]
+          item["pdf_urls"]=pdfs[:10]
+          item["pdf_text_matches"]=[]
+          for pu in pdfs[:3]:
+            pr=s.get(pu,headers=HEADERS,timeout=(15,60))
+            if pr.content.startswith(b"%PDF-"):
+              try:
+                import fitz
+                pd=fitz.open(stream=pr.content,filetype="pdf")
+                pt=" ".join(pg.get_text("text") or "" for pg in pd)
+                item["pdf_text_matches"].append({"url":pu,"pdf_bytes":len(pr.content),"contains_lietavska_lucka":"lietavsk" in pt.lower(),"contains_duben":"dubeň" in pt.lower()})
+                pd.close()
+              except Exception as pe: item["pdf_text_matches"].append({"url":pu,"error":str(pe)})
+        except Exception as e: item["error"]=repr(e)
+        sample.append(item)
+      fulltext_validation.append({"query_url":query_url,"result_count":q.get("result_card_count"),"detail_links_count":len(q.get("document_detail_links",[])),"samples":sample})
+    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"rss_action":rss_action,"technical_mailbox_search":tech_search,"technical_mailbox_feed":tech_feed,"paginated_checks":paginated_checks,"fulltext_validation":fulltext_validation,"feed_checks":feed_checks,"script_checks":script_checks,"search_checks":search_checks,"results":results}
     import os
     os.makedirs("diagnostics",exist_ok=True)
     with open("diagnostics/cuet_probe.json","w",encoding="utf-8") as f: json.dump(report,f,ensure_ascii=False,indent=2)
+    print("FULLTEXT VALIDATION:",json.dumps(fulltext_validation,ensure_ascii=False,indent=2))
     print("TECHNICAL MAILBOX:",json.dumps({"search":tech_search,"feed":tech_feed,"pages":paginated_checks},ensure_ascii=False,indent=2))
     print("SCRIPT CHECKS:", json.dumps(script_checks,ensure_ascii=False,indent=2))
     print("SEARCH CHECKS:", json.dumps([{k:x.get(k) for k in ("url","status","final_url","content_type","bytes","error","document_result_fragments","links")} for x in search_checks],ensure_ascii=False,indent=2))
