@@ -203,8 +203,29 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 17. 12. 2026 | Odstránený diagnostický JSON obsahujúci reťazec rozpoznaný ako Google API key z aktuálnej vetvy; historická Git verzia zostáva. |
 | 17. 12. 2026 | Rozhodnutie nepoužívať Firecrawl ako hlavný produkčný crawler pre vysokú spotrebu kreditov a blokovanie hCaptcha. |
 | 17. 12. 2026 | Vytvorený tento priebežný odovzdávací dokument. |
+| 17. 12. 2026 | Doplnené pravidlo priebežnej aktualizácie projektového statusu a odložený plán na vytvorenie CONTRIBUTING.md pri začatí spolupráce alebo po stabilizácii postupov. |
 
-## 12. Ako tento dokument udržiavať
+## 12. Plán spolupráce a dokument CONTRIBUTING.md
+
+**Stav: odložené – zatiaľ nevytvárať.**
+
+Samostatný súbor `CONTRIBUTING.md` vytvoríme až vtedy, keď bude mať praktický význam pre zapojenie ďalších ľudí. Spúšťacím momentom bude aspoň jedna z týchto situácií:
+
+- rozhodneme sa pozvať prvého externého spolupracovníka,
+- ustáli sa spôsob denného monitorovania, archivácie a spracovania dokumentov,
+- bude potrebné rozdeliť konkrétne úlohy medzi viacerých ľudí.
+
+Vtedy dokument doplníme o:
+- požiadavky na prístup a bezpečnosť (bez zdieľania tokenov a hesiel),
+- štruktúru repozitára a význam dátových súborov,
+- postup spustenia a testovania workflow,
+- pravidlá pridávania zdrojov a spracovania PDF/OCR,
+- pravidlá kontroly kvality, evidencie chýb a aktualizácie baseline,
+- spôsob navrhovania zmien a ich kontroly.
+
+Dovtedy zostáva `PROJECT_STATUS.md` hlavným odovzdávacím dokumentom. Pri dosiahnutí niektorého zo spúšťacích momentov treba vytvorenie `CONTRIBUTING.md` zaradiť medzi najbližšie úlohy.
+
+## 13. Ako tento dokument udržiavať
 
 Po každej významnej pracovnej etape aktualizovať:
 
@@ -212,7 +233,8 @@ Po každej významnej pracovnej etape aktualizovať:
 2. stav projektu jednou až dvoma vetami,
 3. sekciu „Čo je už urobené“ – iba potvrdené výsledky,
 4. pracovný plán – označiť dokončené úlohy a doplniť nové,
-5. históriu významných zmien.
+5. históriu významných zmien,
+6. stav odložených úloh a ich spúšťacie podmienky.
 
 Pri každom číselnom údaji uviesť dátum a zdrojový súbor. Ak je údaj len odhad, čiastočný alebo neoverený, výslovne to označiť. Nevymazávať staršie záznamy z histórie zmien; dopĺňať nové riadky.
 
