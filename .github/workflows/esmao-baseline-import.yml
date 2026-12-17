@@ -1,0 +1,36 @@
+name: Import verified eSMAO noticeboard baseline
+
+on:
+  push:
+    paths:
+      - ".github/workflows/esmao-baseline-import.yml"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  import-baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download verified eSMAO discovery artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: municipality-full-document-audit
+          run-id: 50020015080
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: ${{ github.repository }}
+          path: artifact
+
+      - name: Build and validate compact noticeboard baseline
+        run: python scripts/import_esmao_baseline.py
+
+      - name: Commit baseline to repository
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Add verified eSMAO noticeboard baseline (2026-12-17)"
+          file_pattern: data/esmao_noticeboard_baseline_2026-12-17.json
