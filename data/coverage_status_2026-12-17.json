@@ -317,6 +317,31 @@
         "report_run_id": 50040545450,
         "report_artifact_id": 17109157354,
         "note": "Availability API confirms 315 archived snapshots. Ten representative raw replays from the initial invoice/PDF group were all valid PDF binaries. Other formats and sections are being tested separately; snapshot availability is not yet equivalent to verified text extraction."
+      },
+      "wayback_no_snapshot_reconciliation": {
+        "total_without_wayback": 43,
+        "official_noticeboard_documents_without_wayback": 7,
+        "official_noticeboard_documents_mirrored_in_esmao": 7,
+        "official_noticeboard_documents_text_extracted_in_esmao": 7,
+        "files": [
+          "2517054",
+          "2517053",
+          "2514936",
+          "2510444",
+          "2510442",
+          "2497246",
+          "2497244"
+        ],
+        "esmao_crosscheck_file": "data/esmao_official_pdf_filename_crosscheck_2026-12-17.json",
+        "extraction_files": [
+          "data/esmao_current_noticeboard_pdf_extraction_1-10_2026-12-17.json",
+          "data/esmao_current_noticeboard_pdf_extraction_11-19_2026-12-17.json"
+        ],
+        "remaining_no_wayback_distribution": {
+          "Tlačivá": 35,
+          "Zberný dvor": 1
+        },
+        "note": "All seven official noticeboard PDFs without a Wayback snapshot have a matching eSMAO copy and are text-extracted in the eSMAO current noticeboard audit. Remaining 36 no-snapshot files are static forms and one recycling-centre document."
       }
     }
   },
