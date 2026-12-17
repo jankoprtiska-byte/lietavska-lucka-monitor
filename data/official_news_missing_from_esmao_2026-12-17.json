@@ -9,7 +9,15 @@
       "title": "Čipovanie smetných nádob",
       "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "attachment": null,
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "exact_match",
+        "ids": [
+          "36214"
+        ],
+        "note": "Same title and publication date 10.08.2026."
+      }
     },
     {
       "date": "2026-08-10",
@@ -17,7 +25,15 @@
       "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "attachment": null,
       "note": "The eSMAO news archive contains a separate record dated 08.09.2026, not this 10.08.2026 announcement.",
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "probable_match",
+        "ids": [
+          "36211"
+        ],
+        "note": "Same publication date 10.08.2026 and same general title; eSMAO title omits the blast date."
+      }
     },
     {
       "date": "2026-11-22",
@@ -25,21 +41,41 @@
       "official_url": "https://www.lietavskalucka.sk/oznamenie-o-vykone-trhacich-prac-oznam-8/mid/522914/.html",
       "attachment": null,
       "note": "The eSMAO archive contains a different older record dated 08.09.2026, not this 22.11.2026 announcement.",
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "not_found_same_date",
+        "ids": [],
+        "note": "The 22.11.2026 official-site entry is not present in the 2026 eSMAO date-filtered archive. Many similar blasting notices exist on other dates."
+      }
     },
     {
       "date": "2026-09-22",
       "title": "Zbierka použitého oblečenia, textilu, obuvi a hračiek vždy v stredu",
       "official_url": "https://www.lietavskalucka.sk/zbierka-pouziteho-oblecenia--textilu--obuvi-a-hraciek-vzdy-v-stredu-oznam-0/mid/522914/.html",
       "attachment": "Zbierka-satstva-SEPTEMBER-2025.pdf",
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "not_found",
+        "ids": [],
+        "note": "No same-title entry found in the 2026 eSMAO archive."
+      }
     },
     {
       "date": "2026-08-31",
       "title": "Označovanie smetných nádob",
       "official_url": "https://www.lietavskalucka.sk/oznacovanie-smetnych-nadob-oznam/mid/522914/.html",
       "attachment": null,
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "exact_match",
+        "ids": [
+          "36355"
+        ],
+        "note": "Same title and publication date 31.08.2026."
+      }
     },
     {
       "date": "2026-08-04",
@@ -47,42 +83,90 @@
       "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "attachment": "Vyhlasenie-CZNVP_1_8_2026_ORZA_4.pdf",
       "official_attachment_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2452123",
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "similar_title_other_date",
+        "ids": [
+          "35580"
+        ],
+        "note": "Similar title exists on 26.05.2026, not on the official-site date 04.08.2026."
+      }
     },
     {
       "date": "2026-07-24",
       "title": "Obecné slávnosti v obci Rosina",
       "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "attachment": null,
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "exact_match",
+        "ids": [
+          "36012"
+        ],
+        "note": "Same title and publication date 24.07.2026."
+      }
     },
     {
       "date": "2026-06-05",
       "title": "Výzva – udržiavanie pozemkov",
       "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "attachment": null,
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "exact_match",
+        "ids": [
+          "35677"
+        ],
+        "note": "Same title and publication date 05.06.2026; punctuation differs."
+      }
     },
     {
       "date": "2026-05-27",
       "title": "Odstávka vody",
       "official_url": "https://www.lietavskalucka.sk/odstavka-vody-oznam-0/mid/522914/.html",
       "attachment": null,
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "similar_title_other_date",
+        "ids": [
+          "35132"
+        ],
+        "note": "An item with the same title exists on 02.04.2026, not on the official-site date 27.05.2026."
+      }
     },
     {
       "date": "2026-05-11",
       "title": "Fotografie z behu oslobodenia Lietavskej Lúčky 2026",
       "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "attachment": "Flickr gallery",
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "exact_match",
+        "ids": [
+          "35453"
+        ],
+        "note": "Same title and publication date 11.05.2026."
+      }
     },
     {
       "date": "2026-05-05",
       "title": "Slovenská republika – Regionálne údaje 2024",
       "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "attachment": "external Štatistický úrad SR publication",
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "exact_match",
+        "ids": [
+          "35416"
+        ],
+        "note": "Same title and publication date 05.05.2026; dash character differs."
+      }
     },
     {
       "date": "2026-04-27",
@@ -96,7 +180,15 @@
         "2399172",
         "2399173"
       ],
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "exact_match",
+        "ids": [
+          "35339"
+        ],
+        "note": "Same title and publication date 27.04.2026; punctuation differs."
+      }
     },
     {
       "date": "2026-02-04",
@@ -104,7 +196,15 @@
       "title": "Voľný nebytový priestor v dome služieb",
       "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "attachment": null,
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "probable_match",
+        "ids": [
+          "34683"
+        ],
+        "note": "Same publication date 04.02.2026; eSMAO title contains spelling errors ('Voľné nebytové priestorv')."
+      }
     },
     {
       "date": "2026-01-12",
@@ -114,9 +214,27 @@
         "Oznámenie o zmene ceny",
         "Informácie o odpočte vodomeru"
       ],
-      "found_in_current_esmao_crawl": false
+      "found_in_current_esmao_crawl": false,
+      "found_in_current_esmao_listing": false,
+      "historical_esmao_reconciliation": {
+        "status": "exact_match",
+        "ids": [
+          "34284"
+        ],
+        "note": "Same title and publication date 12.01.2026; dash character differs."
+      }
     }
   ],
-  "conclusion": "At least fourteen 2026 official-site news entries were not found in the current eSMAO discovery snapshot (9 news details + 197 noticeboard details). This does not prove that the entries are absent from every historical eSMAO archive page; the older eSMAO news archive still needs a separate pagination/search audit.",
-  "caveat": "Verified minimum not found in the current 206-record eSMAO discovery dataset; not an exhaustive claim about the full historical eSMAO database."
+  "conclusion": "Fourteen official-site posts were not present in the current nine-item eSMAO listing. A date-filtered eSMAO archive audit found 113 2026 records. Of the 14 posts, 8 have exact title/date matches, 2 are probable matches (same date with title differences/typos), 2 have similar titles only on different dates, and 2 have no match in the 2026 eSMAO archive. This is a more precise reconciliation than the earlier current-list-only comparison.",
+  "caveat": "The 113-record eSMAO archive is a 2026 date-filtered snapshot. It does not prove that eSMAO contains every official main-site announcement; two exact official-site posts were not found and two have only a similar title on another date.",
+  "archive_comparison": {
+    "source_file": "data/esmao_news_archive_inventory_2026.json",
+    "eSMAO_2026_records": 113,
+    "query_count": 16,
+    "method": "monthly date ranges with one-day overlap and recursive splitting for 12+ results",
+    "exact_matches": 8,
+    "probable_matches": 2,
+    "similar_title_other_date": 2,
+    "not_found": 2
+  }
 }
