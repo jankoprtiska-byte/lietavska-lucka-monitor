@@ -5,13 +5,13 @@
   "counts": {
     "alternate_official_html_available_pdf_not_extracted": 1,
     "alternative_official_copy_text_extracted": 1,
-    "transient_firecrawl_extraction_observed_not_archived": 3,
+    "transient_firecrawl_extraction_observed_not_archived": 1,
     "official_pdf_text_extracted_via_web_search": 21,
     "not_found_in_alternative_sources": 1,
-    "wayback_pdf_text_extracted_with_ocr": 1,
-    "wayback_pdf_text_extracted": 2
+    "wayback_pdf_text_extracted_with_ocr": 2,
+    "wayback_pdf_text_extracted": 3
   },
-  "known_exact_official_pdf_pages": 83,
+  "known_exact_official_pdf_pages": 90,
   "documents": [
     {
       "id": "2410346",
@@ -97,8 +97,9 @@
     {
       "id": "1817571",
       "title": "Štandardy kvality dodávky tepla 2022",
-      "status": "transient_firecrawl_extraction_observed_not_archived",
-      "pages": null
+      "status": "wayback_pdf_text_extracted_with_ocr",
+      "pages": 4,
+      "note": "Four-page scanned PDF recovered from Wayback and OCR processed; tables need manual numeric review."
     },
     {
       "id": "1763889",
@@ -184,8 +185,9 @@
     {
       "id": "1160502",
       "title": "Zásady odmeňovania poslancov obecného zastupiteľstva 2019",
-      "status": "transient_firecrawl_extraction_observed_not_archived",
-      "pages": null
+      "status": "wayback_pdf_text_extracted",
+      "pages": 3,
+      "note": "Three-page PDF recovered from Wayback and text extracted."
     },
     {
       "id": "1160523",
@@ -202,5 +204,5 @@
       "note": "Fifteen-page PDF recovered from Wayback and text extracted."
     }
   ],
-  "conclusion": "21 exact PDFs have full text via official search-indexed PDF sources; 3 additional exact PDFs were recovered from Wayback and text-extracted (including one OCR-scanned 4-page PDF); one 307-page alternative official PHSR copy is available but not byte-verified; 3 Firecrawl extractions remain transient and need archiving; one PDF remains unresolved; the Statute PDF has an official HTML text alternative."
+  "conclusion": "26 exact municipal PDFs have full text extracted (21 via official search-indexed PDFs and 5 recovered from Wayback, including two OCR-scanned reports); one 307-page alternative official PHSR copy is available but not byte-verified; one KPSS extraction succeeded transiently but needs to be repeated and archived; one PDF (Doplnenie zásad) remains unresolved; the Statute PDF has an official HTML text alternative."
 }
