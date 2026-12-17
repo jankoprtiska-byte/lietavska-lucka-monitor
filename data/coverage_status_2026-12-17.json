@@ -127,10 +127,12 @@
     "remaining_unverified_documents": 17,
     "complete": false,
     "secondary_reference_documents": 1,
-    "note": "Eight of 25 PDFs have text extracted: five via official search-indexed PDF text and three invitations recovered from Wayback. The 07.09.2026 minutes have a secondary reference but the official PDF text is still not extracted. Seventeen PDFs remain unverified.",
+    "note": "Eight of 25 PDFs have text extracted: five via official search-indexed PDF text and three invitations recovered from Wayback. A slow Wayback audit of all 17 remaining unverified PDFs found no additional snapshots. The 07.09.2026 minutes have a secondary reference but the official PDF text is still not extracted.",
     "web_reader_verified_documents": 5,
     "wayback_verified_documents": 3,
-    "wayback_verified_pages": 3
+    "wayback_verified_pages": 3,
+    "wayback_probe_checked_remaining": 17,
+    "additional_wayback_snapshots_found": 0
   },
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
