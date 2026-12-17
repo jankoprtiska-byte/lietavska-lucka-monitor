@@ -26,7 +26,7 @@ for name,url in URLS:
  try:
   r=s.get(url,timeout=45)
   item.update({"status_code":r.status_code,"final_url":r.url,"content_type":r.headers.get("Content-Type",""),"bytes":len(r.content)})
-  if name=="invoices_page":
+  if name.startswith("invoices_") and name!="invoices_2026_guess":
    from bs4 import BeautifulSoup
    soup=BeautifulSoup(r.text,"html.parser")
    item["title"]=soup.title.get_text(" ",strip=True) if soup.title else None
