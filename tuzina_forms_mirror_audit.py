@@ -13,7 +13,7 @@ soup=BeautifulSoup(page.text,"html.parser")
 links=[]
 for a in soup.find_all("a",href=True):
  href=urljoin(PAGE,a["href"])
- if not re.search(r"\.(pdf|docx?|odt|rtf|xlsx?|xls)(?:\?|$)",href,re.I):continue
+ if "download.php?file=" not in href and not re.search(r"\.(pdf|docx?|odt|rtf|xlsx?|xls)(?:\?|$)",href,re.I):continue
  parent=a.parent.get_text(" ",strip=True) if a.parent else a.get_text(" ",strip=True)
  grand=a.parent.parent.get_text(" ",strip=True) if a.parent and a.parent.parent else parent
  links.append({"title":a.get_text(" ",strip=True),"url":href,"context":grand[:700],"parent_text":parent[:500]})
