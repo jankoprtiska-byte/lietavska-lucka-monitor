@@ -44,15 +44,16 @@
       "total_pdf_documents": 30,
       "official_pdf_text_extracted_via_web_search": 21,
       "alternative_official_copy_text_extracted": 1,
-      "transient_firecrawl_extractions_not_archived": 3,
+      "transient_firecrawl_extractions_not_archived": 1,
       "not_found_in_alternative_sources": 1,
       "alternate_official_html_version": 1,
-      "known_exact_official_pdf_pages_extracted": 83,
+      "known_exact_official_pdf_pages_extracted": 90,
       "alternative_phsr_copy_pages": 307,
       "inventory_file": "data/official_static_documents_verification_2026-12-17.json",
-      "note": "21 exact official PDFs text-extracted via web search, plus 3 exact PDFs recovered from Wayback (one required OCR); one alternative official 307-page PHSR copy; three transient Firecrawl extractions need archiving; one PDF remains unresolved; Statute PDF has an official HTML text alternative.",
+      "note": "26 exact municipal PDFs have full text extracted: 21 via official search-indexed PDFs and 5 via Wayback (two scanned PDFs OCR-processed). One 307-page alternative official PHSR copy is available but not byte-verified; one KPSS extraction was transient and needs to be repeated/archived; one PDF (Doplnenie zásad) remains unresolved; Statute PDF has an official HTML text alternative.",
       "wayback_pdf_text_extracted": 3,
-      "wayback_ocr_pages": 4
+      "wayback_ocr_pages": 4,
+      "wayback_pdf_text_extracted_with_ocr": 2
     },
     "rss": {
       "ids_tested": 30,
@@ -134,5 +135,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "eSMAO canonical host and full current noticeboard/OCR crawl are working. Official main site still has at least 14 2026 news entries not found in the current eSMAO discovery snapshot; the older eSMAO news archive is not fully mapped. Static documents: 21 exact PDFs text-extracted via search, 3 recovered from Wayback (one OCR), 3 transient extractions not archived, 1 unresolved, 1 HTML alternative, plus one alternative official PHSR copy. Council archive: 8/25 PDFs text-verified. Orders register still has no stable alternative. No baseline and no daily schedule."
+  "note": "eSMAO canonical host and full current noticeboard/OCR crawl are working. Official main site still has at least 14 2026 news entries not found in the current eSMAO discovery snapshot; the older eSMAO news archive is not fully mapped. Static documents: 26 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified. Orders register still has no stable alternative. No baseline and no daily schedule."
 }
