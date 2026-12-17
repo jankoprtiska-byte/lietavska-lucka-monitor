@@ -80,9 +80,10 @@
         ],
         "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
         "source_document_pages": 1,
-        "extracted_text_status": "complete",
+        "extracted_text_status": "not_verified_in_current_audit",
         "resolutions_source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
-        "minutes_source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513"
+        "minutes_source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
+        "agenda_status": "provisional_unverified_do_not_treat_as_extracted_from_pdf"
       }
     },
     {
