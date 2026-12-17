@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-12-17",
+  "source": "https://lietavskalucka.esmao.sk/cms/novinky/zoznam?CompanyOwnerID=1323",
+  "pages_tested": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "page2_to_4_result": "identical to page 1; same nine news records, no older records discovered by page parameter",
+  "current_listing_items": 9,
+  "entries": [
+    {
+      "date": "2026-12-16",
+      "id": "37235",
+      "title": "Vianočné trhy v Lietavskej Lúčke dňa 19. 12. 2026"
+    },
+    {
+      "date": "2026-12",
+      "id": "37226",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 12.01., 13.01.2027 a 14.01.2027"
+    },
+    {
+      "date": "2026-12",
+      "id": "37218",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 12.01. a 13.01.2027"
+    },
+    {
+      "date": "2026-12",
+      "id": "37205",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 13.01.2027"
+    },
+    {
+      "date": "2026-12",
+      "id": "37188",
+      "title": "Oznámenie o zmene vodného a stočného"
+    },
+    {
+      "date": "2026-12",
+      "id": "37133",
+      "title": "Informácia o voľnom pracovnom mieste - učiteľ/ka"
+    },
+    {
+      "date": "2026-11",
+      "id": "37120",
+      "title": "ZATVORENÝ stavebný úrad"
+    },
+    {
+      "date": "2026-11",
+      "id": "37094",
+      "title": "MIKULÁŠ 2026"
+    },
+    {
+      "date": "2026-11",
+      "id": "37043",
+      "title": "Výluka na železničnej trati Žilina - Rajec - 27.11.2026"
+    }
+  ],
+  "older_search_index_record": {
+    "id": "36422",
+    "date": "2026-09-08",
+    "title": "Oznámenie o výkone trhacích prác",
+    "in_current_listing": false,
+    "source": "web search result"
+  },
+  "conclusion": "The current eSMAO news archive listing returns only nine recent entries. Query parameters page=2,3,4 return the same nine records. At least one older eSMAO news record exists outside this listing, so the historical eSMAO news archive is not fully mapped."
+}
