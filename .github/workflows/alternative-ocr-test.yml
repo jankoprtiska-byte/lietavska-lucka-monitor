@@ -2,6 +2,10 @@ name: Alternative OCR single-document test
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'alternative_ocr_test.py'
+      - '.github/workflows/alternative-ocr-test.yml'
 
 permissions:
   contents: read
