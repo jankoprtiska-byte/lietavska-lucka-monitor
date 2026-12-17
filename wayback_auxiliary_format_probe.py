@@ -1,10 +1,7 @@
-import json,subprocess,zipfile,io,os
+import json,subprocess,zipfile,io,os,xml.etree.ElementTree as ET
 from datetime import datetime,timezone
 from pathlib import Path
 import requests,fitz,docx,openpyxl,xlrd
-from odf.opendocument import load as load_odt
-from odf import text as odf_text
-from odf.teletype import extractText
 
 SAMPLES=[
  {"section":"Faktúry - dom kultúry","id":"534781","name":"Kniha_prijatych_faktur-1-12-2014.pdf","timestamp":"20220319222855","ext":"pdf"},
@@ -30,9 +27,21 @@ for d in SAMPLES:
  url=f"https://web.archive.org/web/{d['timestamp']}id_/{original}"
  rec={**d,"url":url}
  try:
-  r=s.get(url,timeout=90,allow_redirects=True)
-  b=r.content
-  rec.update({"status":r.status_code,"content_type":r.headers.get("Content-Type",""),"bytes":len(b),"final_url":r.url})
+  attempts=[]
+  candidates=[url,f"https://web.archive.org/web/{d['timestamp']}/{original}",f"http://web.archive.org/web/{d['timestamp']}id_/{original}"]
+  r=None;b=b""
+  for candidate in candidates:
+   try:
+    rr=s.get(candidate,timeout=90,allow_redirects=True)
+    valid=((d["ext"]=="pdf" and rr.content.startswith(b"%PDF-")) or
+           (d["ext"] in ("docx","xlsx","odt") and rr.content.startswith(b"PK\\x03\\x04")) or
+           (d["ext"] in ("doc","xls") and rr.content.startswith(bytes.fromhex("D0CF11E0A1B11AE1"))))
+    attempts.append({"url":candidate,"status":rr.status_code,"content_type":rr.headers.get("Content-Type",""),"bytes":len(rr.content),"signature_valid":valid})
+    r=rr;b=rr.content
+    if valid:break
+   except Exception as e:attempts.append({"url":candidate,"error":repr(e)})
+  rec["attempts"]=attempts
+  rec.update({"status":r.status_code if r else None,"content_type":r.headers.get("Content-Type","") if r else None,"bytes":len(b),"final_url":r.url if r else None})
   rec["signature_valid"]=(
    (d["ext"]=="pdf" and b.startswith(b"%PDF-")) or
    (d["ext"] in ("docx","xlsx","odt") and b.startswith(b"PK\x03\x04")) or
@@ -49,8 +58,15 @@ for d in SAMPLES:
     for row in table.rows:txt+="\n"+" | ".join(c.text for c in row.cells)
    rec.update({"text_chars":len(txt),"text_preview":txt[:2000],"extraction":"python-docx"})
   elif d["ext"]=="odt":
-   odt=load_odt(io.BytesIO(b));txt=extractText(odt)
-   rec.update({"text_chars":len(txt),"text_preview":txt[:2000],"extraction":"odfpy"})
+   with zipfile.ZipFile(io.BytesIO(b)) as z:
+    root=ET.fromstring(z.read("content.xml"))
+   ns={"text":"urn:oasis:names:tc:opendocument:xmlns:text:1.0"}
+   paras=[]
+   for node in root.findall(".//text:p",ns)+root.findall(".//text:h",ns):
+    value="".join(node.itertext()).strip()
+    if value:paras.append(value)
+   txt="\\n".join(paras)
+   rec.update({"text_chars":len(txt),"text_preview":txt[:2000],"extraction":"odt-content-xml"})
   elif d["ext"]=="xlsx":
    wb=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
    parts=[]
