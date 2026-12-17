@@ -151,6 +151,8 @@ def main():
       BASE+"/?FullText=Lietavsk%C3%A1%20L%C3%BA%C4%8Dka&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
       BASE+"/?FullText=ZZZNORESULTTEST20261217&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
       BASE+"/?FullText=Dube%C5%88&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
+      BASE+"/?FullText=%22Lietavsk%C3%A1%20L%C3%BA%C4%8Dka%22&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
+      BASE+"/?FullText=Lietavsk%C3%A1&DocumentPublishedFrom=01.01.2026&DocumentPublishedTo=31.12.2026",
     ]
     for su in search_base:
       search_checks.append(get(s,su))
