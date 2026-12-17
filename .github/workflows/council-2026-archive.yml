@@ -2,6 +2,9 @@ name: Archive 2026 council meeting documents
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "council_2026_archive.py"
 
 permissions:
   contents: write
