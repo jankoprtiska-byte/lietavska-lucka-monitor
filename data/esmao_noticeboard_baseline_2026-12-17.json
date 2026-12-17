@@ -1,0 +1,2435 @@
+{
+  "schema_version": 1,
+  "baseline_date": "2026-12-17",
+  "source": "https://lietavska-lucka.esmao.sk/edem/noticeboard",
+  "source_workflow_run_id": 50020015080,
+  "source_artifact_id": 17101411191,
+  "source_discovery_checked_at_utc": "2026-12-17T09:24:56.102038+00:00",
+  "status": "complete",
+  "scope": "All noticeboard entries returned by the complete eSMAO discovery run on 2026-12-17; this is a monitoring baseline, not a full historical archive.",
+  "item_count": 197,
+  "unique_item_urls": 197,
+  "attachment_reference_count": 219,
+  "unique_attachment_urls": 219,
+  "field_description": "Each item stores its canonical detail URL, title, publication/update dates and attachment labels/URLs. Document contents and OCR text remain in the source artifact and are not copied into this compact baseline.",
+  "items": [
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701678?slug=verejna-vyhlaska-realizacia-stavby-pokracovanie-v-pracach",
+      "title": "Verejná vyhláška - realizácia stavby - pokračovanie v prácach",
+      "published_date": "16.12.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "verejna-vyhlaska-L-Lucka-pokracovanie-v-pracach.pdf (163,33 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=756929DEF55F4D089AB13054575993A0-4307DFF6CD927A40C8A14A4358FEAA16"
+        },
+        {
+          "label": "Situacia-LL.pdf (330,83 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=E6E8E4DF9A774AA88B7C95ABC2EC863E-4447E180CF279ECCE60659B26632DB53"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701642?slug=rozhodnutie-o-preruseni-konania-o-schvaleni-navrhu-programu-starostlivosti-o-lesy-lesny-celok-duben",
+      "title": "Rozhodnutie o prerušení konania o schválení návrhu programu starostlivosti o lesy - lesný celok Dubeň",
+      "published_date": "14.12.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Rozhodnutie.pdf (252,14 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=3AF9E6CC556D4A0A91A678140C3F20D5-AB1A869DA12F0385BC313AEA8BBD8C4F"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701540?slug=rozhodnutie-uzivanie-stavby",
+      "title": "Rozhodnutie - užívanie stavby",
+      "published_date": "07.12.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "OU-ZA-OCDPK-2026-070677-9-KRI-Kolaudacne-rozhodnutie-stavby-I-64-Porubka.pdf (189,93 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8796C1B1DF4849ECBC66766AAD066724-9D1DBF4ED25CBCE6FC2446ACC7B8AD52"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701541?slug=rozhodnutie-o-predlzenie-terminu-na-predcasne-uzivanie",
+      "title": "Rozhodnutie o predĺženie termínu na predčasné užívanie",
+      "published_date": "07.12.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "01_predl-pr-uz-34596.pdf (357,76 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=27DC400A3BB8465586B17163C51D1FE6-CA556E9FDD97D45BAC501F148B0F599A"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701402?slug=navrh-vseobecne-zavazne-nariadenie-c-22026-obce-lietavska-lucka-o-poskytovani-socialnych-sluzieb-a-o-sume-uhrady-sposobe-jej-urcenia-a-platenia-uhrady-za-poskytovane-socialne-sluzby",
+      "title": "Návrh Všeobecne záväzné nariadenie č. 2/2026 Obce Lietavská Lúčka o poskytovaní sociálnych služieb a o sume úhrady, spôsobe jej určenia a platenia úhrady za poskytované sociálne služby",
+      "published_date": "27.11.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "navrh_VZN_2_2026.pdf (343,56 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=89F191F932A14E4B8B4DD122685A2D53-78177D50323F2C653FED73B7A21FD440"
+        },
+        {
+          "label": "priloha_1_cenove_opatrenie_1.pdf (227,95 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=883AA72E7DEB4304A3B737CF2A1640D1-1BE10B867D5BA2B7F80AD75E0DEA85B4"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701403?slug=navrh-vseobecne-zavazne-nariadenie-c-12026-obce-lietavska-lucka-o-miestnych-daniach-a-o-miestnom-poplatku-za-komunalne-odpady-a-drobne-stavebne-odpady-na-uzemi-obce-lietavska-lucka",
+      "title": "Návrh Všeobecne záväzné nariadenie č. 1/2026 obce Lietavská Lúčka o miestnych daniach a o miestnom poplatku za komunálne odpady a drobné stavebné odpady na území obce Lietavská Lúčka",
+      "published_date": "27.11.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "navrh-_VZN-_1_2026.pdf (322,02 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=761B4C1E5493404D8103AFE72E331E07-46D28D5FA46935BEB5336A8347D28B49"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701212?slug=navrh-planu-kontrolnej-cinnosti-hlavneho-kontrolora-na-1-polrok-2027",
+      "title": "Návrh plánu kontrolnej činnosti hlavného kontrolóra na 1. polrok 2027",
+      "published_date": "19.11.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Navrh-planu-kontrolnej-cinnosti-na-1-polrok-2027.pdf (278,84 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A02BFB665BA44C8AB5D8350ECE5F6030-26385C3541DA9825DC659F8A9B38A17F"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701128?slug=navrh-rozpoctu-obce-na-rok-2027-s-vyhladom-na-roky-2028-a-2029",
+      "title": "Návrh rozpočtu obce na rok 2027 s výhľadom na roky 2028 a 2029",
+      "published_date": "12.11.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "2027_priloha_navrh.pdf (129,58 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=DE0D3E4292704F73B01D0B9160DFAD9B-3979A1E2CDFA3CE819DC2397BCF28DFD"
+        },
+        {
+          "label": "dovodova-sprava-2027.pdf (413,21 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9CA7DFD508E0439CBBAEF3B96CCA06AB-0D438DFC503C9AA7F97C38A9C701792E"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/701097?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim-a-o-upusteni-od-ustneho-konania",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením a o upustení od ústneho konania",
+      "published_date": "09.11.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "01_Oznamenie-o-zacati-stavebneho-konania-a-o-upusteni-od-ustneho-konania_Dialnicny-privadzac-LL-ZA-I-etapa.pdf (459,12 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7B2B5FBC37774AFF8EA68A6F94F8DE07-FB8E8F92CF1ACFBED987EE890B4CDD56"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/700439?slug=verejna-vyhlaska-realizacia-stavby",
+      "title": "Verejná vyhláška - realizácia stavby",
+      "published_date": "19.10.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "verejna_vyhlaska_LLucka.pdf (148,46 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=C733E72080AB4F53AA327BB660747A04-E72C55F000B4F57CA354B3BA267B1309"
+        },
+        {
+          "label": "Situacia-LL.pdf (330,83 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=C18DA229742C46BC8B2863A218F4079A-8D16ECA5AA12324A0FB4D442A3748C61"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/700340?slug=zverejnenie-zameru-prevodu-nehnutelneho-majetku-vo-vlastnictve-obce-lietavska-lucka-ako-pripadu-hodneho-osobitneho-zretela",
+      "title": "Zverejnenie zámeru prevodu nehnuteľného majetku vo vlastníctve Obce Lietavská Lúčka ako prípadu hodného osobitného zreteľa",
+      "published_date": "14.10.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zverejnenie_zameru_nebusova.pdf (202,53 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9D78651BC99D46E69234BE63BDE4B6C3-9674C1523EF4F273FB85436CB1B190A7"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/700126?slug=zverejnenie-zameru-prevodu-nehnutelneho-majetku-vo-vlastnictve-obce-lietavska-lucka-ako-pripadu-hodneho-osobitneho-zretela",
+      "title": "Zverejnenie zámeru prevodu nehnuteľného majetku vo vlastníctve Obce Lietavská Lúčka ako prípadu hodného osobitného zreteľa",
+      "published_date": "23.09.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Zverejnenie-zameru-Imriskovci.pdf (201,18 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=71860A1C428D466F90968800D9362DCE-9C36B5D6277AC29D3271357B70C33A67"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/700124?slug=zverejnenie-zameru-prevodu-nehnutelneho-majetku-vo-vlastnictve-obce-lietavska-lucka-ako-pripadu-hodneho-osobitneho-zretela",
+      "title": "Zverejnenie zámeru prevodu nehnuteľného majetku vo vlastníctve Obce Lietavská Lúčka ako prípadu hodného osobitného zreteľa",
+      "published_date": "23.09.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Zverejnenie-zameru-pozemky.pdf (209,88 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=D11C146AE42D44938CF7C1710DB78AEF-BF81864B70A43F43DFD24AE6326C3A49"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/700059?slug=rozhodnutie-verejna-vyhlaska",
+      "title": "Rozhodnutie - verejná vyhláška",
+      "published_date": "17.09.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "rozhodnutie_verejna_vyhlaska.pdf (647,27 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8AA8BA6CA35D4AE9808F8C5971B25C71-3DE90BFA71F8C3CBFC62AA0022AF5B8A"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/699967?slug=rozhodnutie-o-stavebnom-zamere",
+      "title": "Rozhodnutie o stavebnom zámere",
+      "published_date": "07.09.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "rozhodnutie-stavebny-zamer.pdf (842,58 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=81C5D77243504BCBB8F60D19B4B2FB5F-D690503A7C363669584BEEC288B7642E"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/699809?slug=program-na-zlepsenie-kvality-ovzdusia-pre-zonu-zilinsky-kraj",
+      "title": "Program na zlepšenie kvality ovzdušia pre zónu Žilinský kraj",
+      "published_date": "18.08.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zs-pzko-za-pdf.pdf (414,45 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=D5573CA2E4004055924CAA25A2637361-A7D8EFC04AF372171BF9840B3CB6ABE2"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/699752?slug=oznamenie-o-zacati-konania-o-stavebnom-zamere-a-upusteni-od-ustneho-pojednavania",
+      "title": "Oznámenie o začatí konania o stavebnom zámere a upustení od ústneho pojednávania",
+      "published_date": "12.08.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie-o-zacati-konania.pdf (877,86 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=76A9C182AE7A4BB0B47DF97065EE5F95-F6788221EDAC355942D09DF54E92CA00"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/699753?slug=stavebne-povolenie",
+      "title": "Stavebné povolenie",
+      "published_date": "12.08.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "stavebne_povolenie.pdf (761,45 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9953AE151BDA4212B57254801E1C6175-18FF2CB8567B3FC728D6FD522C5AE0F8"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/699174?slug=informacia-o-zacati-spravneho-konania-na-vyrub-drevin",
+      "title": "Informácia o začatí správneho konania na výrub drevín",
+      "published_date": "31.07.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "informacia_2026_0169.pdf (216,08 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=BEDF19BE5D5043B8A2B408D995205651-95675A71C1815EF8DD16F936BCB301F1"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/699147?slug=informacia-o-zacati-spravneho-konania-na-vyrub-drevin",
+      "title": "Informácia o začatí správneho konania na výrub drevín",
+      "published_date": "29.07.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "informacia_2026_0167.pdf (214,61 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A6D79641B12143289AFBD4C56048F778-25B006629F552E6100C803233A6D2D0C"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/699004?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z.",
+      "published_date": "13.07.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "26270_2026-TZ-NV-Inf-Rajecka-cyklomagistrala-ku-Lietavska-Lucka.pdf (626,71 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=71BC404B22D646B69C4AE9CAC9A4DBA8-249F92EB9D821B8B571FA4030FCC10FE"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/698885?slug=rozhodnutie-o-umiestneni-stavby",
+      "title": "Rozhodnutie o umiestnení stavby",
+      "published_date": "29.06.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "934-26-UR-Obec-Turie-predlz-kan-.pdf (240,46 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7132AB8B69374822AE89960A358F0547-6EFEAD435EB47233DFA127E3A1B37A17"
+        },
+        {
+          "label": "situacia.pdf (576,24 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=82112F9BAF1D49DEA15D88F5B4B9D2DC-57FD6430F4AF5AAD12864C934E038A94"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/698798?slug=oznamenie-o-zacati-stavebneho-konania-a-upustenie-od-ustneho-pojednavania",
+      "title": "Oznámenie o začatí stavebného konania a upustenie od ústneho pojednávania",
+      "published_date": "23.06.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_o_zacati_konania.pdf (442,05 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9EC892D277594531B7C5B0B36C52E195-5B2FFAE1E8FE2F7DDDEBF09ED3A6F3B5"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/698598?slug=rozhodnutie-o-predlzeni-platnosti-uzemneho-rozhodnutia",
+      "title": "Rozhodnutie o predĺžení platnosti územného rozhodnutia",
+      "published_date": "04.06.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "rozhodnutie_predlzenie_uz_rozhodnutia.pdf (216,86 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=060497C454394DBC9436EF6344ED5C98-7DC0D1901AE0522ECC11A29750A7C7D2"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/698511?slug=uzemny-plan-regionu-zilinskeho-kraja-zaslanie-zaverecneho-stanoviska",
+      "title": "Územný plán regiónu Žilinského kraja “ - zaslanie záverečného stanoviska",
+      "published_date": "02.06.2026",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/698134?slug=rozhodnutie-o-povoleni-zmeny-stavby-pred-jej-dokoncenim",
+      "title": "Rozhodnutie o povolení zmeny stavby pred jej dokončením",
+      "published_date": "25.05.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Detske-ihrisko-ZSPD.pdf (257,72 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A3ED06939B8941F6A68E2BF5FE235B53-8AB06F300AAC1984DC4F78E1C9CF352F"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697602?slug=oznamenie-o-zruseni-trvaleho-pobytu",
+      "title": "Oznámenie o zrušení trvalého pobytu.",
+      "published_date": "08.05.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Oznamenie-o-zruseni-TP-Veronika-Zatkova.pdf (282,51 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=323AAACF30BB46808E101CFCA1F72573-CD8BF3AD5924A6B89C555A5EE181680F"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697591?slug=o-zacati-konania-na-vydanie-uzemneho-rozhodnutia-upustenie-od-ustneho-pojednavania-a-miestneho-zistovania",
+      "title": "O začatí konania na vydanie územného rozhodnutia upustenie od ústneho pojednávania a miestneho zisťovania.",
+      "published_date": "06.05.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "598-26-Ozn-UR-Obec-Turie-predlz-kan-.pdf (158,98 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=973A92F8F950452D8869691E477DCF6B-B602411FFDDBD8E541FA8A61D226CD7E"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697569?slug=program-na-zlepsenie-kvality-ovzdusia-zona-zilinsky-kraj",
+      "title": "Program na zlepšenie kvality ovzdušia Zóna Žilinský kraj",
+      "published_date": "05.05.2026",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697489?slug=oznamenie-o-zacati-konania-o-predlzeni-platnosti-uzemneho-rozhodnutia",
+      "title": "Oznámenie o začatí konania o predĺžení platnosti územného rozhodnutia",
+      "published_date": "27.04.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_10417_raj_cyklo.pdf (216,55 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=99EE245B187B4393B1409DFEC0733ECD-896C95E492B32CC1D3C00ED694D95611"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697417?slug=rozhodnutie-zmenu-stavby-pred-jej-dokoncenim",
+      "title": "Rozhodnutie - zmenu stavby pred jej dokončením",
+      "published_date": "22.04.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "01_D1-Lietavska-Lucka-Visnove-povolenie-zmeny-na-SO-720-00-6.pdf (407,48 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=0780D7F302114E08A90D22EB03F330F1-B901B4D13229BF5E0C01648CA769C5EE"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697379?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "17.04.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Detske-ihrisko-ozn-ZSPD.pdf (458,40 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=3504E7E4CFFD4B098F97EF8D44F13AD4-5C5FAC484CE6E2DD813265D0E8EC90AC"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697058?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "23.03.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "01_D1-Lietavska-Lucka-Visnove-oznamenie-o-zmene-stavby-na-SO-720-00-6.pdf (512,69 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=483DB3F299BB427A8252434005056D2E-1FBA1B7335B5762A0D2A83FE5BBF7A09"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697047?slug=statisticke-zistovania",
+      "title": "Štatistické zisťovania",
+      "published_date": "23.03.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "List_VZPS_obce_2026_5.pdf (980,85 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=BD7B211873D9460D802537C8571C58D8-6F5A6A98B30AB181C1A1E485511AC1A7"
+        },
+        {
+          "label": "List_CR_2026_obce_Kraj5.pdf (969,28 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=1F07FCE46ECB4FBB897CFF4CA8039218-161B91872E11E4F41F4A7CCDB8A6DC8E"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/697032?slug=cenova-ponuka-na-priamy-predaj-majetku-obec-lietavska-lucka-zverejnenie",
+      "title": "Cenová ponuka na priamy predaj majetku Obec Lietavská Lúčka - zverejnenie",
+      "published_date": "19.03.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "cenova_ponuka.pdf (50,97 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=DCBA21BB3977462C968D7745B37EC1DB-42A06A04959F06623C2AA8FF1EE76341"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/696881?slug=vyberove-konanie-obec-lietava",
+      "title": "Výberové konanie - Obec Lietava",
+      "published_date": "02.03.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Vyberove-konanie_inzerat-ok.pdf (254,89 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=205642457C374FE99968C3AA178085FB-5250E2D815675D66572E7B771FF7C685"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/696878?slug=verejna-vyhlaska-polovnicka-spolocnost-cerenkova",
+      "title": "Verejná vyhláška - Poľovnícka spoločnosť ČERENKOVA",
+      "published_date": "02.03.2026",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/696813?slug=zaverecny-ucet-obce-za-rok-2025",
+      "title": "Záverečný účet obce za rok 2025",
+      "published_date": "24.02.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zaverecny_ucet_LL_2025_final.pdf (634,83 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A092D98EAF6B46E99F81F487DEE5DCF0-2B5764FA8042A24903E20CD18CA0CAEE"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/696696?slug=sprava-o-vysledku-kontroly-prevodov-nehnutelneho-majetku-obce-ktoreho-vseobecna-hodnota-majetku-prevysila-20-000-eur",
+      "title": "Správa o výsledku kontroly prevodov nehnuteľného majetku obce, ktorého všeobecná hodnota majetku prevýšila 20 000 eur",
+      "published_date": "11.02.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Sprava-z-kontroly-prevodov-vlastnickeho-prava-za-rok-2025.pdf (461,14 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=44CF5C7720424ADE8F03FBE08BB97EB8-B5654B3F8DEE1E1DCC9343296F75081B"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/696642?slug=zverejnenie-zameru-priameho-predaja-majetku-obce-lietavska-lucka",
+      "title": "Zverejnenie zámeru priameho predaja majetku obce Lietavská Lúčka",
+      "published_date": "10.02.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Zverejnenie-zameru-priameho-predaja-majetku-obce-Lietavska-Lucka.pdf (374,26 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7CBF6A58BC8F46EDA2294577488B90B5-D91CE5379740A03BAD89F031FCED850F"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/696590?slug=oznamenie-o-zacati-vystavby-verejna-vyhlaska",
+      "title": "Oznámenie o začatí výstavby - verejná vyhláška",
+      "published_date": "02.02.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Lietavska-Lucka-Oznamenie-o-zacati-stavby-Vyhlaska.pdf (126,62 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7F3F071A64C340638AAB91187894BFC3-E3746AABB28B6C9637448F7B70A9773C"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694319?slug=rozhodnutie-verejna-vyhlaska-dodatocne-stavebne-povolenie-a-povolenie-na-osobitne-uzivanie-vod",
+      "title": "Rozhodnutie - Verejná vyhláška-dodatočné stavebné povolenie a povolenie na osobitné užívanie vôd",
+      "published_date": "16.01.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "01_Rozhodnutie_01_Rozhodnutie.pdf (245,44 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F85A1BD7E803451C9911391A38469ACA-44FA4111E15E049FB95B73FA9755B44A"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694294?slug=rozhodnutie-zmena-stavby-pred-jej-dokoncenim",
+      "title": "Rozhodnutie - zmena stavby pred jej dokončením",
+      "published_date": "14.01.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-2820876.pdf (355,32 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=0617104158074BD4A2E04754AC8842C3-940ED0D8D9375440646C3B5774B56BFD"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694295?slug=rozhodnutie-zmena-stavby-pred-jej-dokoncenim",
+      "title": "Rozhodnutie - zmena stavby pred jej dokončením",
+      "published_date": "14.01.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-2824396.pdf (478,26 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F5CFFBB8C4B4478E8DF28C42ED67C03D-CCEEC27BA2203FED734D3B55903C7769"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694224?slug=rozhodnutie",
+      "title": "Rozhodnutie",
+      "published_date": "02.01.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "31_01_OU-ZA-OCDPK-2025-093575-6-KRI_Predcasne_uzivanie_SO_101-a-201-Porubka.pdf (370,78 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=6F36C10EAABB4436868565E41AE54AA1-57AAE126981631307390BE12D860A290"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694225?slug=rozhodnutie",
+      "title": "Rozhodnutie",
+      "published_date": "02.01.2026",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "45_01_OU-ZA-OCDPK-2025-065134-9-KRI_Zmena-stavby_Porubka.pdf (374,48 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=5AAF98858DD04CAB957F10EA376FE825-38F9E1855FF88625BBD967CE31AD56D6"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694103?slug=oznamenie-o-zacati-prac",
+      "title": "Oznámenie o začatí prác",
+      "published_date": "12.12.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Oznamenie-o-pracach.pdf (236,58 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=1A450E68A80641DC8E1C3F9398936D6D-2206413948DB5CDDD229CEA4D0E671D8"
+        },
+        {
+          "label": "Situacia.pdf (960,41 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=B48FEEADAC05441C8CE17B0EFE67B80F-7956885540D21A92B99B8E550D11F5A8"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694078?slug=verejna-vyhlaska-o-oznameni-miesta-ulozenia-pisomnosti",
+      "title": "Verejná vyhláška o oznámení miesta uloženia písomnosti",
+      "published_date": "10.12.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694021?slug=rozhodnutie",
+      "title": "Rozhodnutie",
+      "published_date": "05.12.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-2655901.pdf (399,90 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=0FD2DC40901D47D0A525AF898C324087-A412D28D5A3209BF50A4420089A00186"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694020?slug=rozhodnutie",
+      "title": "Rozhodnutie",
+      "published_date": "05.12.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-2656338.pdf (489,81 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=64DAFC0CF88949EC899D89F430EF9204-5AA20A6A2DAD9332584FB35719129C1D"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/694007?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "04.12.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-2577326.pdf (377,21 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=ED753C48C3A64F8D90EBD7804D722086-14687C58EC39DF6A013B2C36B36F3100"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693967?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "02.12.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "01_COO-2178-100-13-2614237.pdf (372,49 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=C99BF45CC0064FAC8C28EF2C2784D425-5061B9498332C0ED704E5A0741ABFAAC"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693916?slug=zistovania-udajov-pre-statistiku-rodinnych-uctov-ru-pre-rok-2026",
+      "title": "Zisťovania údajov pre štatistiku rodinných účtov (RÚ) pre rok 2026",
+      "published_date": "28.11.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "stat_zistovanie_RU_25.pdf (939,83 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=642112DC96614D5A9E2CFC8AA275182F-36F24D3585735FD791D4AD321736B58B"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693884?slug=stavba-i64-porubka-most-107-so-101-cesta-i64-so-201-most-ev-c-64-107-oznamenie-o-zacati-konania-o-predcasnom-uzivani-stavby",
+      "title": "Stavba „I/64 Porúbka – most 107, SO 101 cesta I/64, SO 201 Most ev. č. 64-107“ - oznámenie o začatí konania o predčasnom užívaní stavby",
+      "published_date": "26.11.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "01_OU-ZA-OCDPK-2025-093575-3-KRI-I-64-oznamenie-o-zac-kon-I-64-Porubka-most-107.pdf (388,81 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=4621D586EEE8406D909850157B93A300-74006BDCCF19BD35BEFBAE2C4442D7A9"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693885?slug=rozhodnutie-casovo-obmedzene-predcasne-uzivanie",
+      "title": "Rozhodnutie - časovo obmedzené predčasné užívanie",
+      "published_date": "26.11.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-2554917.pdf (360,80 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=FC516AA7DFB44586AA71A8B2D53251A6-6FFD83D5DB9F226106101F01DB8C4E51"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693815?slug=oznamenie-o-zacati-konania-o-dodatocnom-povoleni-stavby-a-povoleni-na-osobitne-uzivanie-vod-a-nariadenieustneho-pojednavania",
+      "title": "Oznámenie o začatí konania o dodatočnom povolení stavby a povolení na osobitné užívanie vôd a nariadenieústneho pojednávania",
+      "published_date": "21.11.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_zacatie_konania.pdf (82,80 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=BD23095608BE4CA0AAA0092C022BE663-B452243712F411FEF592B3C4B155D082"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693722?slug=odvolanie-ms-pre-uzemie-sr-v-suvislosti-so-slak",
+      "title": "Odvolanie MS pre územie SR v súvislosti so SLAK",
+      "published_date": "20.11.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Uznesenie-vlady-SR-c-568_2025.pdf (69,69 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=50E094FA961944368A126A87636E7B40-5BBAFC3DEB30088ACEE638D95710A0E0"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693643?slug=zverejnenie-zameru-prenajat-nehnutelny-majetok-vo-vlastnictve-obce-lietavska-lucka-ako-pripad-hodny-osobitneho-zretela",
+      "title": "Zverejnenie zámeru prenajať nehnuteľný majetok vo vlastníctve Obce Lietavská Lúčka ako prípad hodný osobitného zreteľa",
+      "published_date": "18.11.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zverejnenie_zameru_na_prenajom.pdf (211,67 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=D2D20A91F972443180A691D294D6CAD3-D4C3FBBFCC38876836C66EF7DEEB4333"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693473?slug=rozhodnutie-o-preruseni-kolaudacneho-konania",
+      "title": "Rozhodnutie o prerušení kolaudačného konania",
+      "published_date": "05.11.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "30_COO-2178-100-13-2407215.pdf (374,72 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=E30EB5E264AE4742BFBC29BA35FD6E6A-53B213AB0D23DC6908DE4D23768A4F01"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693346?slug=informacia-o-zacati-spravneho-konania-na-vyrub-drevin",
+      "title": "Informácia o začatí správneho konania na výrub drevín",
+      "published_date": "28.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "informacia_2025_0178.pdf (211,06 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8A162AC9CD284BB0A539623294D04926-A24989373F189B9461887552681B4396"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693337?slug=informacia-o-zacati-spravneho-konania-na-vyrub-drevin",
+      "title": "Informácia o začatí správneho konania na výrub drevín",
+      "published_date": "27.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "informacia_2025_0188.pdf (208,95 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=EC741045E7CE426BA8F9AAEB51D871FE-DCFD39841E82F454133DE8CC01FA8239"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693338?slug=informacia-o-zacati-spravneho-konania-na-vyrub-drevin",
+      "title": "Informácia o začatí správneho konania na výrub drevín",
+      "published_date": "27.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "informacia_2025_0187.pdf (208,75 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=DEB94EC44E6E443FAD63A25AD163DEFA-B087ADAF30B4877F82471D8BB0BD3200"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693339?slug=informacia-o-zacati-spravneho-konania-na-vyrub-drevin",
+      "title": "Informácia o začatí správneho konania na výrub drevín",
+      "published_date": "27.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "informacia_2025_0186.pdf (208,96 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=41AB7A8A91A64FA291551AF06FF226B2-6C3FA9A991F2217B1F1C297243E07EF2"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693326?slug=oznamenie-o-zacati-konania",
+      "title": "Oznámenie o začatí konania",
+      "published_date": "27.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_zacatie_konania.pdf (418,09 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=EA652CE690C849D7B45094F3715F1CDD-C527264EF50F877B9D9B57DE170FBE9A"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693275?slug=navrh-rozpoctu-obce-na-rok-2026-vratane-rozpoctovych-organizacii",
+      "title": "Návrh rozpočtu obce na rok 2026 vrátane rozpočtových organizácií",
+      "published_date": "22.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "navrh_2026_vydavky.pdf (106,17 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=54BF929A164F4AB3A9F29AFD86ADF7E7-FCE2576ED7303107C844DC485B606AC6"
+        },
+        {
+          "label": "navrh_2026_prijmy.pdf (116,15 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8FAD6A4B48DA472EA9C87380238F82B6-261A3A68C72CAB5E44D2571229CF43B3"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693041?slug=oznamenie-o-zacati-kolaudacneho-konania-spojeneho-so-zmenou-stavby-pred-dokoncenim-a-nariadenie-ustneho-konania-s-miestnym-zistovanim",
+      "title": "Oznámenie o začatí kolaudačného konania spojeného so zmenou stavby pred dokončením a nariadenie ústneho konania s miestnym zisťovaním",
+      "published_date": "15.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "d1_lietavska_lucka_-_visnove_-_oznamenie_o_zacati_kolaudacneho_konania_spojeneho_so_zmenou_stavby_pred_dokoncenim_na_so_655-00_655-11.pdf (404,37 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=BD84DBACC41D4CD98C14240A737A2049-F2F8ECC799CD65DEAF17A6F9FBAB2B8C"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/693042?slug=rozhodnutie-o-preruseni-konania",
+      "title": "Rozhodnutie o prerušení konania",
+      "published_date": "15.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "na_vedomie_-_rozhodnutie_o_preruseni_konania.pdf (257,89 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=254E2EBA53A7491FB53E9034EA4C43E9-F89B76EEDE64C770602F2F40B13D656A"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692985?slug=oznamenie-o-zacati-kolaudacneho-konania-spojeneho-so-zmenou-stavby-pred-dokoncenim-a-nariadenie-ustneho-konania-miestnym-zistovanim",
+      "title": "Oznámenie o začatí kolaudačného konania spojeného so zmenou stavby pred dokončením a nariadenie ústneho konania miestnym zisťovaním",
+      "published_date": "14.10.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_MDSR.pdf (375,90 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=409F61F65D7B4D41813A30443A0A0826-5D98E3B25631E7C7C56134B05EB0771C"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692622?slug=oznamenie-o-zacati-kolaudacneho-konania-spojeneho-so-zmenou-stavby-pred-dokoncenim-a-nariadenie-ustneho-konania-s-miestnym-zistovanim",
+      "title": "Oznámenie o začatí kolaudačného konania spojeného so zmenou stavby pred dokončením a nariadenie ústneho konania s miestnym zisťovaním",
+      "published_date": "24.09.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-2188654.pdf (460,35 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A81D6845C0774AEEBA99AF6556355E1E-8D9D29A92E4554FECAC8D2C3B0A7D33F"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692612?slug=vyberoveho-zistovania-pracovnych-sil",
+      "title": "Výberového zisťovania pracovných síl",
+      "published_date": "23.09.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692589?slug=oznamenie-o-zruseni-trvaleho-pobytu",
+      "title": "Oznámenie o zrušení trvalého pobytu",
+      "published_date": "22.09.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692518?slug=oznamenie-o-zacati-vodopravneho-konania-a-nariadenie-ustneho-pojednavania",
+      "title": "Oznámenie o začatí vodoprávneho konania a nariadenie ústneho pojednávania",
+      "published_date": "10.09.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "na_vedomie_-_verejna_vyhlaska_oznamenie_o_zacati_vodopravneho_konania_a_nariadenie_ustneho_pojednavania.pdf (108,23 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=6C66F086CD9F4E18AD80F1F179CA125A-6A1A4A4C147E5C7AFC81CAE99F87793D"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692413?slug=rozhodnutie-o-preruseni-konania",
+      "title": "Rozhodnutie o prerušení konania",
+      "published_date": "27.08.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "rozhodnutie_prerusenie_konania.pdf (367,84 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F86D1E2C1CAC43699104DD2464EB6530-02C85F0FF07F0978CE35362E93E26769"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692400?slug=informacia-o-zacati-spravneho-konania-na-vyrub-drevin",
+      "title": "Informácia o začatí správneho konania na výrub drevín",
+      "published_date": "26.08.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "informacia_2025_0160.pdf (207,95 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=3AD7B010AE144FDF8BFD15BFC33C31F6-035F224FC51D75A04F2C312FE42E7746"
+        },
+        {
+          "label": "zoznam_drevin.pdf (42,60 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=E3448071CC8D4B95BFE43920694C9AB9-497254C0E452F01630B419B93A2A8CD0"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692360?slug=uzemne-rozhodnutie",
+      "title": "Územné rozhodnutie",
+      "published_date": "21.08.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "uzemne_rozhodnutie.pdf (461,90 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=CB9C85A42E8645FAA1E0F45B383DC49A-3D7FAFDB72038CD88DE3BF57F2699398"
+        },
+        {
+          "label": "situacia.pdf (148,32 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=C1E364B1091540A684672E14651B6501-08F78CF743580D1107936E90A05BFA46"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692328?slug=oznamenie-o-zruseni-trvaleho-pobytu",
+      "title": "Oznámenie o zrušení trvalého pobytu",
+      "published_date": "19.08.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692325?slug=verejna-vyhlaska-o-oznameni-miesta-ulozenia-pisomnosti",
+      "title": "Verejná vyhláška o oznámení miesta uloženia písomnosti",
+      "published_date": "19.08.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692246?slug=zverejnenie-zameru-zamenit-nehnutelny-majetok-vo-vlastnictve-obce-lietavska-lucka-ako-pripad-hodny-osobitneho-zretela",
+      "title": "Zverejnenie zámeru zameniť nehnuteľný majetok vo vlastníctve Obce Lietavská Lúčka ako prípad hodný osobitného zreteľa",
+      "published_date": "07.08.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zverejnenie_zameru_mikusik.pdf (375,00 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=89B4CDF65AE945479661488C47EF5971-8DE97FC57B79D5A4589B6835C9A591F7"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692199?slug=oznamenie-o-zacati-kolaudacneho-konania-spojeneho-so-zmenou-stavby-pred-dokoncenim-a-nariadenie-ustneho-konania-s-miestnym-zistovanim",
+      "title": "Oznámenie o začatí kolaudačného konania spojeného so zmenou stavby pred dokončením a nariadenie ústneho konania s miestnym zisťovaním",
+      "published_date": "01.08.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie-o-zac-KK-a-zmeny-stavby-Porubka-most-107.pdf (382,75 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=B11A7EBA5F484E0CAD44F9CD4A4E6D01-4111E953B4A6642671B9D44FAAEF4C2A"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692149?slug=dialnica-d1-visnove-dubna-skala-so-611-00-rozhodnutie-o-predcasnom-uzivani",
+      "title": "Diaľnica D1 Višňové - Dubná Skala, SO 611-00 - rozhodnutie o predčasnom užívaní",
+      "published_date": "24.07.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-1889260.pdf (367,48 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=C1FF280F12EF49B7BBC073136A71ED60-E51DDC8046558FA4DFFB279FECE9F712"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/692106?slug=uzemne-rozhodnutie",
+      "title": "ÚZEMNÉ ROZHODNUTIE",
+      "published_date": "18.07.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "uzemne_rozhodnutie_ine_-_f2bts_1974bb_zilina_-_lietavska_lucka.pdf (281,69 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=EE18D39DDB694890940AC19A86B666CD-6B4C6A9532D6BADC9892D0B235EB5885"
+        },
+        {
+          "label": "situacia_1.pdf (1,59 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=2C4802AE9AE541CC80AE3EEC3C25504C-57C2D9EA66A4CBA3EC7260F1FBAC24BC"
+        },
+        {
+          "label": "situacia_2.pdf (1,96 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=509CAF5A81B14C51BBF437ECE910DD74-B3B1F8C5C015305434E3E09FD020FFC4"
+        },
+        {
+          "label": "situacia_3.pdf (1,07 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8C39B2FBBB2048AEA98299C210EFE9CB-A2D6CE908E12BE94261AE15A13CA7D2B"
+        },
+        {
+          "label": "situacia_4.pdf (2,13 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=FDE264FB261B4C35BA5162E3E8EE18A2-C50389B16B4AA9BFAFC316E117407CD3"
+        },
+        {
+          "label": "situacia_5.pdf (2,17 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=2E0CFFBDBF5645998D5950FA09243F61-2BC9F1A015D2980611830F4DD2A560C6"
+        },
+        {
+          "label": "situacia_6.pdf (1,74 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=34CE1FD46BE44F49884C033ED3BA2C82-4AFC4034D5A2558A15EDBED9F0C19469"
+        },
+        {
+          "label": "situacia_7.pdf (2,14 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=859568605D574C7FA2D3E639F7DF88BF-F1DFD5DA639C3C547610C10E1F599F10"
+        },
+        {
+          "label": "situacia_8.pdf (2,00 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=3CD1B934A6C94FA3BF5AD7C7CC6859F2-86A65502DD8FE0A6450559D37697A2DF"
+        },
+        {
+          "label": "tabulka.pdf (701,74 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=3AE0379030BD4CE9B102810A7495CCE5-159FF6AF9D4818FF1DFB4E50C05C6CBD"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/691835?slug=verejna-vyhlaska-o-oznameni-miesta-ulozenia-pisomnosti",
+      "title": "Verejná vyhláška o oznámení miesta uloženia písomnosti",
+      "published_date": "10.07.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/691799?slug=oznamenie-o-zacati-uzemneho-konania-verejnou-vyhlaskou-a-upustenie-od-ustneho-pojednavania",
+      "title": "Oznámenie o začatí územného konania verejnou vyhláškou a upustenie od ústneho pojednávania",
+      "published_date": "09.07.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie-o-zacati-konania.pdf (407,68 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=52E8033F4EAB43D8B5609D03CC10A6D8-5E926CB4B87F6BE754338E77B83B4C87"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/691740?slug=zavazne-stanovisko-zo-zistovacieho-konania",
+      "title": "Záväzné stanovisko zo zisťovacieho konania",
+      "published_date": "07.07.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zavazne-stanovisko-zo-zistovacieho-konania-fb-pdf.pdf (383,41 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F89824DF887F415ABE3074656A97A491-54C5E0D4B5AEB39E268130B781BAF842"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/691334?slug=oznamenie-o-zacati-kolaudacneho-konania-a-nariadenie-ustneho-konania-s-miestnym-zistovanim",
+      "title": "Oznámenie o začatí kolaudačného konania a nariadenie ústneho konania s miestnym zisťovaním",
+      "published_date": "18.06.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "5115269e-303b-45e0-abc8-fc5f5feed9d1.pdf (338,89 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=5F1E398EC6EB41E8B2570A67FAD48A74-18BE38B16313D757FFCCEC8905E04E7D"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690982?slug=vyhlasenie-vyberoveho-konania-na-vymenovanie-riaditelaky-s-nastupom-od-192025-materskej-skoly-skalka-17-013-11-lietavska-lucka",
+      "title": "Vyhlásenie výberového konania na vymenovanie riaditeľa/ky s nástupom od 1.9.2025 Materskej školy, Skalka 17, 013 11 Lietavská Lúčka",
+      "published_date": "22.05.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "vyberove_konanie_MS_2025.pdf (230,62 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=D49C517D2F91487F8A3510BB2C8D177A-58201D6CFE75E1DCC6F5C55BC17EFCEC"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690960?slug=informacia-o-zacati-spravneho-konania-na-vyrub-drevin",
+      "title": "Informácia o začatí správneho konania na výrub drevín",
+      "published_date": "21.05.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "informacia_o_zacati_konania_na_vyrub-drevin.pdf (202,72 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9714D510AE4848A5B96115626D4FB458-E70B725C3E3044393ACC55BA5C2C5ADB"
+        },
+        {
+          "label": "Zoznam-drevin.pdf (248,27 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7FE14D20FAF7493A8A6A8389F4CA238B-DFC146C9291D3ADA0A6D42CA2AA9B665"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690942?slug=verejna-vyhlaska-lesny-celok-duben",
+      "title": "Verejná vyhláška - lesný celok Dubeň",
+      "published_date": "19.05.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Oznamenie-o-predlozeni-SoDH-a-pripomienok-k-prerokovaniu_LC-Duben-Varin-2026.pdf (694,93 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=53CEC55FC1B540EB9EB35FDB859C35BD-2DEE9D334A642D57F987F869D43C5E06"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690779?slug=navrh-planu-kontrolnej-cinnosti-hlavneho-kontrolora-na-2-polrok-2025",
+      "title": "Návrh plánu kontrolnej činnosti hlavného kontrolóra na 2. polrok 2025",
+      "published_date": "29.04.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Navrh-planu-kontrolnej-cinnosti-na-2-polrok-2025.pdf (382,71 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=FF54DBD335EC4CEFA441EDEA03E47C66-FD0378F46AA75F537F746C09603489F5"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690656?slug=plan-likvidacie-casti-lomu-vyhradneho-loziska-vapenca-v-dobyvacom-priestore-lietavska-lucka-na-roky-2025-2051",
+      "title": "Plán likvidácie časti lomu výhradného ložiska vápenca v dobývacom priestore Lietavská Lúčka na roky 2025 - 2051",
+      "published_date": "11.04.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "OUZP_oznamenie_likvidacia_casti_lomu_2025_2051.pdf (202,58 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=345CB4C028494F829BA7B743A79610F0-1F4C47D4A1C4A0EE9D1EDDE877883587"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690625?slug=oznamenie-o-zruseni-trvaleho-pobytu",
+      "title": "Oznámenie o zrušení trvalého pobytu",
+      "published_date": "09.04.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690608?slug=registracia-chovu-hospodarskych-zvierat-do-942025",
+      "title": "Registrácia chovu hospodárskych zvierat do 9.4.2025",
+      "published_date": "08.04.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Vyzva.pdf (178,43 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=B1807025057C48CA82390A6E1A50D40C-C4CD43DA45AB695481CBD531F5CF37DE"
+        },
+        {
+          "label": "Ziadost-o-registraciu-chovu-Priloha-c-1.docx (21,60 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=89CE7329D7B34421BF5A248ABB0681E4-AD9967D2948D939A922C3D5BDE3F6A27"
+        },
+        {
+          "label": "Priloha-c-2-Registracia-chovu-Farmy-HZ.pdf (113,42 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=72435F3812B94465B24CA20EAB6BD09E-925F6B9B50E6FED50ADAA45A0CC0CD54"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690581?slug=verejna-vyhlaska-o-oznameni-miesta-ulozenia-pisomnosti",
+      "title": "Verejná vyhláška o oznámení miesta uloženia písomnosti",
+      "published_date": "07.04.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690538?slug=rozhodnutie-zmena-stavby-pred-jej-dokoncenim",
+      "title": "Rozhodnutie - zmena stavby pred jej dokončením",
+      "published_date": "02.04.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zmena-10408-SO-342-11.pdf (373,38 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=BC9C91DE976447E193325D2108398F78-C29015859F21CD416C9228E38070476B"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690373?slug=zaverecny-ucet-obce-za-rok-2024",
+      "title": "Záverečný účet obce za rok 2024",
+      "published_date": "20.03.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zaverecny_ucet_LL_2024.pdf (613,10 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=668EE59E180747F4AED7F6C4AE97ED40-4416E292D0AB276F15ADBBB4681AAD3C"
+        },
+        {
+          "label": "hodnotiaca_sprava_2024.pdf (519,29 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F2544A1BEB2544E1BC9B8F5E30499708-8A807A834EE7D8232148DE655AE4F883"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690233?slug=rozhodnutie-o-predlzeni-platnosti-stavebneho-povolenia",
+      "title": "Rozhodnutie o predĺžení platnosti stavebného povolenia",
+      "published_date": "06.03.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "predlzenie_stavebne_povolenie.pdf (398,67 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=6710533B79134BD68325F6BAD5AAF13E-36DF77CC6FEF347E6D4920E82568C3B4"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690118?slug=verejna-vyhlaska-o-oznameni-miesta-ulozenia-pisomnosti",
+      "title": "Verejná vyhláška o oznámení miesta uloženia písomnosti",
+      "published_date": "26.02.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_salek.pdf (204,59 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=0352BE9AE8AC4007A65E32E77CAFD134-0691074DFE5437C9FE7BA01A9E38556B"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690114?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "25.02.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "5555b625-aaeb-437e-89ca-282542b257e7.pdf (514,25 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=831B814ED20A451BBB0FEF19EB9DCB12-C5F1ED51C7231A1C4695E7961A6934BC"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690081?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z",
+      "published_date": "24.02.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "INF-TZ-zalozne-pravo-00970-2025-D1-Dialnicny-privadzac-Lietavska-Lucka-Zilina-I-ETAPA-v-k-u-Lietavska-Lucka.pdf (373,36 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A4580FB0B9A94FE0952446404929BB85-6E7A28169A5A2F51C96493F6DDCD177C"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/690002?slug=oznamenie-o-zruseni-trvaleho-pobytu",
+      "title": "Oznámenie o zrušení trvalého pobytu",
+      "published_date": "17.02.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689960?slug=oznamenie-o-zacati-spravneho-konania-a-nariadenie-ustneho-pojednavania",
+      "title": "Oznámenie o začatí správneho konania a nariadenie ústneho pojednávania",
+      "published_date": "12.02.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_046_0142.pdf (208,62 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=EB3C0FE9FFB6479EAF883BAA43AECF3C-354A8211236CC78E64D572E5474925B1"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689926?slug=zmena-miesta-konania-zasadnutie-oz",
+      "title": "Zmena miesta konania zasadnutie OZ",
+      "published_date": "10.02.2025",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689900?slug=oznamenie-zacatie-uzemneho-konania",
+      "title": "Oznámenie - začatie územného konania",
+      "published_date": "06.02.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznameni_zacatie_konania.pdf (123,14 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=BE3DB22D422F43A99B405D9A20D82CE4-F83FBCDFB85E0ABD5B800ECCBAA21C34"
+        },
+        {
+          "label": "ORANGE_1.pdf (1,85 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=763E4777D57F463A810DB14EA6BD427D-1006310C4FDF8818409DB07EC07A317B"
+        },
+        {
+          "label": "ORANGE_2.pdf (1,42 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=1409A81A8FA84E19ABBDAC123CF04CEC-CF8E9D68CB516A904E1E16C447D568F6"
+        },
+        {
+          "label": "ORANGE_3.pdf (1,30 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=EC2DCA38ED964CA4B3ED11134E008C38-AD3EC2E502693260D627BC2AD394787A"
+        },
+        {
+          "label": "ORANGE_4.pdf (1,90 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8B285FDF19014B00AE38C605FA66A5B8-C1C42AB9F0E0FD38D6A90743145003C2"
+        },
+        {
+          "label": "ORANGE_5.pdf (2,17 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=69E9F9B0EB5A443AB4CC52595602A22F-419E055F14E8359C016E83825050B275"
+        },
+        {
+          "label": "ORANGE_6.pdf (1,95 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F5A382782E2145BDA5B2CADAB80AFEB4-59BA77D70868DE08575FA0FE274BA37E"
+        },
+        {
+          "label": "ORANGE_7.pdf (1,92 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=37C85ACCD0454C428B3C52F629D5E3FA-66A44477ADA968805B6AE79BC010DFEE"
+        },
+        {
+          "label": "ORANGE_8.pdf (1,61 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=FDF2C4D1E63041E7875AD4D3B33D783F-16E35373F8362821283C0C8CA66EA258"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689877?slug=vseobecne-informacie-pre-obyvatelov-obce-ako-postupovat-v-pripade-vzniku-roznych-druhov-mimoriadnych-udalosti",
+      "title": "Všeobecné informácie pre obyvateľov obce, ako postupovať v prípade vzniku rôznych druhov Mimoriadnych udalostí",
+      "published_date": "05.02.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "01_Ako_postupovat-plagat_SK.PDF (1,28 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=33DF833FF073482291F2D68DC1AD1169-B43E2495CD0FE1055B4100C2F9B424CE"
+        },
+        {
+          "label": "02_Ako_postupovat-plagat_SK.PDF (479,66 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=5F570B5C3ACC41A983A3E716BE903D3A-57131BEEBA3F2D75BD9508DC697817CB"
+        },
+        {
+          "label": "03_Ako_postupovat-plagat_SK.PDF (96,37 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=98043840B1E843E29DF456DDB354F7EE-CF6ABDE6D60410E4F748A4C66CECC219"
+        },
+        {
+          "label": "04_Ako_postupovat-plagat_SK.PDF (93,68 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9D29A86231A8444CB3574C9AC828B834-74AD8B5139F17EF9C97548AD36B77B08"
+        },
+        {
+          "label": "05_Ako_postupovat-plagat_SK.PDF (79,36 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7A532E3219594B05B751603AEA7CC6FA-9374CB3C194F939A1CCEC3CFFD5CE676"
+        },
+        {
+          "label": "06_Ako_postupovat-plagat_SK.PDF (90,72 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=243BC6A8104A42E28C28B486F39B426C-01662C9A904A11685AB79827F5229D96"
+        },
+        {
+          "label": "07_Ako_postupovat-plagat_SK.PDF (544,96 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7560BEFCE24F488AB499BA9D4D885687-C7C8DE85111EBAD0E017DE2D433922E6"
+        },
+        {
+          "label": "08_Ako_postupovat-plagat_SK.PDF (524,39 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=33004564A52245488EB9891711D8A9FD-1A37644F98D365E52474199A98DECAC9"
+        },
+        {
+          "label": "09_Ako_postupovat-plagat_SK.PDF (542,46 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=2737F08463A448ADB09221CB30799B84-CF79AD3717B08A7C133FF5E56AF09280"
+        },
+        {
+          "label": "10_Ako_postupovat-plagat_SK.PDF (99,74 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=DA79601C6382419187494A8B76CF842D-8727BC3E5EEE0ADE136CBB13CBB29A38"
+        },
+        {
+          "label": "11_Ako_postupovat-plagat_SK.PDF (1,42 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=1DD0C9FFB1A346C1BF05B7D099C93CBE-1C52D918ECB474EFBFD7FFA4F1C321E9"
+        },
+        {
+          "label": "12_Ako_postupovat-plagat_SK.PDF (1,45 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=5AD8F1B45C73456EBC324911D4C0FBCF-D8A9EECA73CF82D2D8EAD4796E74747A"
+        },
+        {
+          "label": "13_Ako_postupovat-plagat_SK.PDF (1,47 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=928BA65C7E0E47228A414EBF6E918C99-CC1EC74923751A2DB7E34C0D6F92A080"
+        },
+        {
+          "label": "14_Ako_postupovat-plagat_SK.PDF (534,09 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=EBA7EEACAA104B37BAA1AE4601BF37B7-27B7E8B68FDEC16EEEF317B9ECB631A4"
+        },
+        {
+          "label": "15_Ako_postupovat-plagat_SK.PDF (567,27 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=3D89DBA3FE764B83B1C1DE1AF0E245F9-85BD4C4A5735F5D3D3E7A22D40CC31E9"
+        },
+        {
+          "label": "16_Ako_postupovat-plagat_SK.PDF (1,31 MB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=5A451839C97D4C05A20A2DDCA7A12BED-EFDF45E771E918B6873023F8506D6345"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689868?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z",
+      "published_date": "05.02.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "INF-TZ-SPF-00951-2025-D1-Dialnicny-privadzac-Lietavska-Lucka-Zilina-I-ETAPA-v-k-u-Lietavska-Lucka.pdf (350,49 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=5F373BACC36245798557524C9D406CE0-3567ED84FC0F6BDF71B4AF789DDBAFA4"
+        },
+        {
+          "label": "INF-TZ-SPF-00863-2025-D1-Dialnicny-privadzac-Lietavska-Lucka-Zilina-I-ETAPA-v-k-u-Lietavska-Lucka.pdf (352,07 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9B4EF853413C48B8828A6B0E11598260-6B8C07AA002A94E30A3EBB44A1738649"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689869?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z",
+      "published_date": "05.02.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "INF-DZ-03440-2025-NDS-BA-D1-Lietavska-Lucka-Dubna-Skala-vratane-tunela-Visnove-cast-Visnove-Dubna-Skala-ku-Lietavska-Lucka.pdf (349,69 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=AD53712E6126494AB6B1A1A345374AD6-2E258912CC0FE9B25E37FC0964315612"
+        },
+        {
+          "label": "INF-DZ-03441-2025-NDS-BA-D1-Lietavska-Lucka-Dubna-Skala-vratane-tunela-Visnove-cast-Visnove-Dubna-Skala-ku-Lietavska-Lucka.pdf (349,86 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7877EEF4803C4ACCA8205CD6CE8ECD90-C39A735BEBE1BFF64B0FD6FC9951F5A8"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689796?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z.",
+      "published_date": "29.01.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Inf-2025-01881-24-10503-D1-Lietavska-Lucka-Visnove-TZ-ku-Lit-Lucka.pdf (251,40 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=AFC2CC8367AA409E8BC9A741F6691A07-30C64FED846B33FF8AF2654D8554AAA6"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689781?slug=informovanie-ucastnikov-konania-o-pripravovanom-konani-pozemkove-upravy-v-katastralnom-uzemi-lietavska-lucka",
+      "title": "Informovanie účastníkov konania o pripravovanom konaní: Pozemkové úpravy v katastrálnom území Lietavská Lúčka",
+      "published_date": "28.01.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Zaznam_2025_0056.pdf (123,55 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=6E577949CB4C4F91BE02BB28984029C5-F133D7666C64DE4876C9E608F4E74A6B"
+        },
+        {
+          "label": "46_Object20250124114545783_0.pdf (87,02 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=186DE869946E4E01AB89FD8CF13D7194-EDDB15944BE892377023ABAC696EB4E5"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689782?slug=rozhodnutie-casovo-obmedzene-predcasne-uzivanie",
+      "title": "Rozhodnutie - časovo obmedzené predčasné užívanie",
+      "published_date": "28.01.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "33_COO-2178-100-13-881709.pdf (578,84 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=B7642F47BDD94091BEE00549DA6685E5-49F23EAF02309F9C353B3ABB321623D7"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689658?slug=oznamenie-o-zacati-konania-vo-veci-predlzenia-platnosti-stavebneho-povolenia",
+      "title": "Oznámenie o začatí konania vo veci predĺženia platnosti stavebného povolenia",
+      "published_date": "15.01.2025",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Object20250114130428450_0.pdf (332,48 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=D1A1ADE6B3D34E549DD0B641EC6DA43E-AF79F2C17E764576B59CA9D5CD082B82"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689524?slug=oznamenie-o-zacati-konania-o-casovo-obmedzenom-predcasnom-uzivani",
+      "title": "Oznámenie o začatí konania o časovo obmedzenom predčasnom užívaní",
+      "published_date": "20.12.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-780173.pdf (538,24 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=378875AEA13442818EA29B54456C73D6-6BA19746FAAE148712F079FF7763FD99"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689497?slug=stavebne-povolenie",
+      "title": "Stavebné povolenie",
+      "published_date": "19.12.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Detske-ihrisko-UR-SP.pdf (650,94 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=6BEB6DE8806140B3BD1DE2FE55257B82-0E3B98091FA3640736C3A3E1E139098E"
+        },
+        {
+          "label": "DI-situacia.pdf (331,11 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A254E78DEBF2485794EC6EAAE3C8B31F-74FF8C6B46E3A7CDDDD09FBC06508ACD"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/689477?slug=rozhodnutie-zmena-stavby-pred-jej-dokoncenim",
+      "title": "Rozhodnutie - zmena stavby pred jej dokončením",
+      "published_date": "18.12.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-762393.pdf (559,44 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=E2CAA1BC2CA3432F9191DD8C897A2B26-7C7D820D6614523C69D1CB444FED75FF"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/688399?slug=rozhodnutie-na-zmenu-stavby-pred-jej-dokoncenim",
+      "title": "Rozhodnutie na zmenu stavby pred jej dokončením",
+      "published_date": "12.12.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-724187.pdf (544,00 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F1E8525B88A84C5B9AE57BCDA837A982-88EE0D0F6FDA57F4DB1AE4842D23D1E4"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/688396?slug=oznamenie-o-zacati-konania-v-zmysle-89-ods2-zakona-c-5432002-z-z-o-ochrane-prirody-a-krajiny",
+      "title": "OZNÁMENIE o začatí konania v zmysle § 89 ods.2) zákona č. 543/2002 Z. z. o ochrane prírody a krajiny",
+      "published_date": "11.12.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "priloha_1.pdf (30,47 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=2BCC1EBED6BB40B2B3E5FE7E0D022C77-86A4EAF78DB412ABD6C94295061E596A"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/688138?slug=rozhodnutie-o-zmene-stavby-pred-dokoncenim",
+      "title": "Rozhodnutie o zmene stavby pred dokončením",
+      "published_date": "04.12.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO-2178-100-13-682057.pdf (565,66 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=0F126CB6E16C41DBB26B8F89C41DB4AA-D0408B6052379A9AA3B69E892C59C443"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687937?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z.",
+      "published_date": "26.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "2024_009042_Informacia.pdf (312,56 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8385682F32E44B85BB9475710920B01C-0D98422F7558978A769B2C8FA0922386"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687896?slug=uzemne-rozhodnutie",
+      "title": "Územné rozhodnutie",
+      "published_date": "25.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "uzemne_rozhodnutie.pdf (704,30 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7C14DF8F675648489FDFFD7EC911EC91-19A2D94358982B2F50F11DC2E3CA1910"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687773?slug=upovedomenie-o-oprave-chyby-v-pisani",
+      "title": "UPOVEDOMENIE O OPRAVE CHYBY V PÍSANÍ",
+      "published_date": "20.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Detske-ihrisko-oprava-chyby.pdf (482,51 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=89813476721B4F31BD084096F748F974-7B9348F85B57EC85F4F3D49EEC8CA990"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687764?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z.",
+      "published_date": "20.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "dc2abb92-964e-40f5-8309-3bf96ed4fa88.pdf (313,01 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=3437CFCD185D457DBB9615FA2A655983-2AAEDA71E3B094CF9ECEBBD8E10DD3DA"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687735?slug=navrh-rozpoctu-obce-na-rok-2025-s-vyhladom-na-roky-2026-a-2027",
+      "title": "Návrh rozpočtu obce na rok 2025 s výhľadom na roky 2026 a 2027",
+      "published_date": "19.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "navrh_rozpocet_2025.pdf (130,60 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F8A78319B0144DEA865862365214E858-82A48C5F86E1BFB9AA47566C8D0B7DB3"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687665?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "15.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "003a3c8f-d985-41f0-9bae-61b7b1c06194.pdf (510,45 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=DFEDC3A8277A41848A5AE32A58878976-1D3F9A80ACA6A2599AA91AC46C968D7F"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687554?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "12.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "695419bf-86d0-4bd2-970f-7629f8b40e6d.pdf (510,05 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=73C37A4B7BF347518BB99A20E2879DF7-184D90FDED08B47316C2E7DED202AFB7"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687488?slug=rozhodnutie-zastavenie-konania",
+      "title": "Rozhodnutie - zastavenie konania",
+      "published_date": "08.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "68dca86c-55e4-4b7c-a50f-31571f82df27.pdf (510,16 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=E4B13E603C1F49E1B71ACD58662CEA85-290194BF8A112C13842EFD4A334EAF46"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687440?slug=oznamenie-o-zacati-spravneho-konania-a-nariadenie-ustneho-pojednavania-vyrub-drevin",
+      "title": "Oznámenie o začatí správneho konania a nariadenie ústneho pojednávania - výrub drevín",
+      "published_date": "06.11.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_vyrub_2191.pdf (204,89 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=404A5EB298C64445873373D97ED1A487-9BBEBF14E0B46C46AD5742001CB76821"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687330?slug=pozemkove-upravy-v-katastralnom-uzemi-lietavska-lucka",
+      "title": "Pozemkové úpravy v katastrálnom území Lietavská Lúčka",
+      "published_date": "28.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "SKM_C360i24102812210.pdf (145,37 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F4F43507A2A247C298EAAD58E2951FE1-E58EAAAA7F70E98A5CEDE6D558EA6840"
+        },
+        {
+          "label": "SKM_C360i24102812211.pdf (28,20 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=FF04B82924CD4D13824E38041BEB3986-4BD9B2F882665A6D340184B161127E35"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687323?slug=oznamenie-o-zacati-spojeneho-uzemneho-a-stavebneho-konania",
+      "title": "Oznámenie o začatí spojeného územného a stavebného konania",
+      "published_date": "28.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Detske-ihrisko-ozm-UR-SP.pdf (482,33 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=27D34EFBD78D45DBA201C92FA026BF38-E44C7A3165103CAEADBF276FF8C35E67"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687252?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "25.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "414255e3-17c7-4616-9f65-ec2eeeccd458.pdf (512,95 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=E05F3E13DD044AE1BABEBE3BCA89EE08-C3B5EBDCD5ABEBC2160B255A5D84716D"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687154?slug=rozhodnutie-stavebne-a-vodopravne-konanie",
+      "title": "Rozhodnutie Stavebné a vodoprávne konanie",
+      "published_date": "23.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "na_vedomie___dodatocne_stavebne_povolenie_a_povolenie_na_osobitne_uzivanie_vod.pdf (298,89 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=120BBD146A094F4B9B203170444BC323-5D8E6D6032B6F4394F07371B4EE9A1C1"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/687015?slug=oznamenie-o-zacati-uzemneho-konania-a-upustenie-od-ustneho-pojednavania",
+      "title": "Oznámenie o začatí územného konania a upustenie od ústneho pojednávania",
+      "published_date": "10.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznámenie o začatí konania a upustenie od ústneho pojednávania.pdf (395,57 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7D4D12FDAD4743BCB2AA7E7EE44DBFFD-7B288C44002DFDFC9B1AFD6668ABC05A"
+        },
+        {
+          "label": "C2_2EGE 10989_Celková situácia stavby A3.pdf (836,41 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=983CB6935F60457D94D8EF4F035D3B99-D68BD406D186AA138CB37BE27EFCD0F0"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686881?slug=rozhodnutie-povolenie-predlzenie-terminu-casovo-obmedzeneho-predcasneho-uzivania",
+      "title": "Rozhodnutie - povolenie predĺženie termínu časovo obmedzeného predčasného užívania",
+      "published_date": "01.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "93fddccf-73f2-4af7-ba4c-55db404205ef.pdf (532,25 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=49A55DC6E10744E889F632EE4F22F847-FD13430E0FB686054D009EDD20B66530"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686873?slug=oznamenie-o-zacati-konania-o-dodatocnom-povoleni-stavby-a-povoleni-na-osobitne-uzivanie-vod-a-nariadenie-ustneho-pojednavania",
+      "title": "Oznámenie o začatí konania o dodatočnom povolení stavby a povolení na osobitné užívanie vôd a nariadenie ústneho pojednávania",
+      "published_date": "01.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_o_zacati_konania_o_dodatocnom_povoleni_stavby_a_povoleni_na_osobitne_uzivanie_vod_a_nariadenie_ustneho_pojednavania.pdf (110,53 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=B5AA43C3CD7741028FEB2F936AA0FE9C-EFA45A3829EA8C865112C6D18B193791"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686874?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z-c-2024024943-a-2024024953-d1-visnove-dubna-skala",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z. č. 2024/024943 a 2024/024953 D1 Višňové- Dubná Skala",
+      "published_date": "01.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "INF TZ SPF 2024024943 NDS-ZA D1 Višňové - Dubná Skala k.ú. Lietavská Lúčka.pdf (336,25 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=62897A5CA11E46ACBA23CFD1C9F4D3B5-82CBEDBC702CE37142AD404D947C3BA3"
+        },
+        {
+          "label": "INF TZ SPF 2024024953 NDS-ZA D1 Višňové - Dubná Skala k.ú. Lietavská Lúčka.pdf (336,24 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=AE898DC9CF3C442A8611F248A538608A-513672264A414CA0331041D31608F712"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686875?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z-c-2024017227-a-202417241-d1-lietavska-lucka-visnove",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z. č. 2024/017227 a 2024/17241 D1 Lietavská Lúčka - Višňové",
+      "published_date": "01.10.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "INF TZ (bez.) 2024017227 NDS-ZA D1 Lietavská Lúčka - Višňové k.ú. Lietavská Lúčka.pdf (333,79 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9BC76DA842CB4A7ABB516E7619EBBB3D-5FD746F1D6EE7E445FB63D8D6E0E9480"
+        },
+        {
+          "label": "INF TZ z.v. 2024017241 NDS-ZA D1 Lietavská Lúčka - Višňové k.ú. Lietavská Lúčka.pdf (335,93 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=52566E6EBA5D472582F18F3D91464E7A-F733D26AF43B1B395CCF33FD5F8F58C6"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686781?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "24.09.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "3e445c19-db66-45fc-ab0d-c228591edcda.pdf (237,82 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=3184973541ED4F1B9A91D648AD3E65FB-691748F85361E90724D00247473D64B8"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686708?slug=oznamenie-o-zacati-spravneho-konania-a-nariadenie-ustneho-pojednavania-vyrub-drevin",
+      "title": "Oznámenie o začatí správneho konania a nariadenie ústneho pojednávania - výrub drevin",
+      "published_date": "17.09.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_2020.pdf (207,44 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7933F03A034546C78948B08C9882EB7D-07502E64ADF9062FA83615BCD3506F90"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686691?slug=rozhodnutie-casovo-obmedzene-predcasne-uzivanie",
+      "title": "Rozhodnutie - časovo obmedzené predčasné užívanie",
+      "published_date": "17.09.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "52_COO.2178.100.13.315348.pdf (560,47 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=D56E36DC83F54C3392968977D0F62EEE-EA55DCB56937CA22FF3215B068ED6916"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686590?slug=rozhodnutie-prerusenie-kolaudacneho-konania",
+      "title": "Rozhodnutie - prerušenie kolaudačného konania",
+      "published_date": "10.09.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "53_COO.2178.100.13.277215.pdf (533,80 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=252C340DDFAF4096A0AA29A8DCEF3DCD-14ECFBF03AB83CE7D971E3C3085664A4"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686435?slug=uzemne-rozhodnutie",
+      "title": "Územné rozhodnutie",
+      "published_date": "26.08.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "uzemne_roz.pdf (306,21 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=40C948E35EC34C8D820DD5ED78A71F50-4231496D1C6901550C3825390799706F"
+        },
+        {
+          "label": "situacia.pdf (191,37 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=731722F012E44884B255C88042E204D4-EFAF4E79CBE624B737A00F9B22B63AD6"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686192?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z",
+      "published_date": "07.08.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "b54d166f-cc9b-4e42-9b61-ea8f29f65b46.pdf (294,43 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F8A353C50BD347B6B389D86372B971A6-EE6F6F0D09B44EF7A8BCACE02DEB7687"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/686121?slug=oznamenie-o-zacati-kolaudacneho-konania-a-nariadenie-ustneho-pojednavania-s-miestnym-zistovanim",
+      "title": "Oznámenie o začatí kolaudačného konania a nariadenie ústneho pojednávania s miestnym zisťovaním",
+      "published_date": "06.08.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "49a9e3d1-f3ff-4230-baba-fa3cecd41576.pdf (518,19 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=FC2AA0A037DD44B6B2E63284C38058F3-C1BAEB75971C245765D17DF707005831"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685915?slug=zverejnenie-zameru-zamenit-nehnutelny-majetok-vo-vlastnictve-obce-lietavska-lucka-ako-pripad-hodny-osobitneho-zretela",
+      "title": "Zverejnenie zámeru zameniť nehnuteľný majetok vo vlastníctve Obce Lietavská Lúčka ako prípad hodný osobitného zreteľa",
+      "published_date": "01.08.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "zamer_zamena_hudec.pdf (276,61 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=230A2D4D51874B18B8D6CB6A1EC36FD0-32EF40902BEA5F65AF81EF982F651F31"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685916?slug=spolocny-program-hospodarskeho-rozvoja-a-socialneho-rozvoja-mesta-zilina-obci-bitarova-divinka-horny-hricov-horky-lietavska-lucka-mojs-ovciarsko-teplicka-nad-vahom-visnove-na-programovacie-obdobie-202",
+      "title": "Spoločný program hospodárskeho rozvoja a sociálneho rozvoja mesta Žilina, obcí Bitarová, Divinka, Horný Hričov, Hôrky, Lietavská Lúčka, Mojš, Ovčiarsko, Teplička nad Váhom, Višňové na programovacie obdobie 2023 - 2032",
+      "published_date": "01.08.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "rozhodnutie-fabasoft-pdf-pdf.pdf (347,15 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=5C404C7717C74D28B2FDD8F8E4E24F0E-57F8C8517AC83A7B679E53F246B1B409"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685828?slug=uzemny-plan-mesta-zilina-zmeny-a-doplnky-c-10",
+      "title": "Územný plán mesta Žilina, Zmeny a doplnky č. 10",
+      "published_date": "31.07.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685779?slug=oznamenie-o-zacati-konania",
+      "title": "Oznámenie o začatí konania",
+      "published_date": "29.07.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "d79995f0-7440-4c25-a242-179bb9c78134.pdf (520,00 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=34B5472496EA4A5FB100F3FAAD69E4D5-54E028EF70F86BD5067627B11B970D61"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685771?slug=oznamenie-o-zruseni-trvaleho-pobytu",
+      "title": "Oznámenie o zrušení trvalého pobytu",
+      "published_date": "29.07.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685612?slug=vyhlasenie-casu-zvyseneho-nebezpecenstva-vzniku-poziaru",
+      "title": "Vyhlásenie času zvýšeného nebezpečenstva vzniku požiaru",
+      "published_date": "23.07.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685514?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "12.07.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "39a8f8f4-353d-4fa5-9c92-1edb82aeb60c.pdf (237,75 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=41895C24BEF54479AD3485B1932F41EC-1534D4F5BA9A8DDF0E4DAD7132E5096B"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685427?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "04.07.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "9eeb2005-016e-4c6d-b05e-feab0f5f9965.pdf (247,23 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=29CE8A1E29604474A6137C72F43369AB-ABCC180522ACABDADB16FEBA53DB74EB"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685385?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "02.07.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "9e5d3089-7a21-412b-b25c-ef92178cea42.pdf (281,40 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A27FEE4D65EA4D5D90A84B17BC9C6608-04617F169F26FC48853EF492EA42117E"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685370?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "02.07.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "42adc84b-b6b7-45a3-a0cc-157f1a41040e.pdf (290,38 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=100882667AB54007BD5AE64F8CF53549-FF1194838C8CCD116FB0BC6F5EFF3EED"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685322?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z.",
+      "published_date": "27.06.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "c1591990-1d59-4138-8aa2-b8783677c591.pdf (239,82 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=24EED01699C241C19ADED81917231673-6C1838889D968AD0D794767342266487"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685299?slug=oznamenie-o-zacati-uzemneho-konania-a-upustenie-od-ustneho-pojednavania",
+      "title": "Oznámenie o začatí územného konania a upustenie od ústneho pojednávania",
+      "published_date": "27.06.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie o zacati UK_bayer.pdf (312,56 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=87C7B7A597B343829846FE84E509DDF8-A5E460E9A96EA04E6AAC45635878CC23"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685300?slug=pre-zlepsenie-kvality-ovzdusia-v-obci",
+      "title": "Pre zlepšenie kvality ovzdušia v obci",
+      "published_date": "27.06.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685201?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z.",
+      "published_date": "20.06.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "1a3b6360-14b9-4aa5-b3be-7956b54d5d87.pdf (292,51 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7714F256077A4774B34FBC8545C76EE5-DF02D68A746B25393AB5F3B273BF4B82"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685176?slug=statisticke-zistovanie-vzps",
+      "title": "Štatistické zisťovanie VZPS",
+      "published_date": "19.06.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "List_VZPS_obce_2024_5.pdf (911,38 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A322BEEBFAB04F0DB3AEF9F6D2F66943-2A4BCCEA89195107C7E8DEEF69D27749"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685173?slug=spolocny-program-hospodarskeho-rozvoja-a-socialneho-rozvoja-mesta-zilina-obci-bitarova-divinka-horny-hricov-horky-lietavska-lucka-mojs-ovciarsko-teplicka-nad-vahom-visnove-na-programovacie-obdobie-202",
+      "title": "Spoločný program hospodárskeho rozvoja a sociálneho rozvoja mesta Žilina, obcí Bitarová, Divinka, Horný Hričov, Hôrky, Lietavská Lúčka, Mojš, Ovčiarsko, Teplička nad Váhom, Višňové na programovacie obdobie 2023 - 2032",
+      "published_date": "19.06.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685174?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z.",
+      "published_date": "19.06.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "d25436ca-b393-4bd0-836a-174b6093947f.pdf (288,00 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=85CE37F5BE504278831F1D010BBCCB4E-FEDD5BA185ABA096DDDEF93374F2599D"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685152?slug=oznamenie-o-zacati-spravneho-konania-a-nariadenie-ustneho-pojednavania-vyrub-dreviny",
+      "title": "Oznámenie o začatí správneho konania a nariadenie ústneho pojednávania - výrub dreviny",
+      "published_date": "18.06.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie.pdf (201,94 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=A46A3AFA0976462D947E88449A3AECA1-99DF39801AD79D11E7A23A3D07E7F24C"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685114?slug=program-na-zlepsenie-kvality-ovzdusia-pre-zonu-zilinsky-kraj",
+      "title": "Program na zlepšenie kvality ovzdušia pre zónu Žilinský kraj",
+      "published_date": "14.06.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/685115?slug=upovedomenie-o-oprave-chyby-v-pisani",
+      "title": "UPOVEDOMENIE O OPRAVE CHYBY V PÍSANÍ",
+      "published_date": "14.06.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oprava chyby v pisani.pdf (512,58 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=B59E2C7EFAF440678F0B7C9E586109B4-C879AED535CA64C16579A9C7FD926D84"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684948?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-zz",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z.z.",
+      "published_date": "06.06.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Inf. -2024-024915 diaľnica D1 Lietavská Lúčka - Višňové, k.ú. Lietavská Lúčka.pdf (280,72 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=6333E360B3B1452394FABDE08987F4FF-2FA9E6F61040BA7B7C164D77A1C865DF"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684843?slug=rozhodnutie-o-zmene-stavby-pred-dokoncenim-so-611-00",
+      "title": "Rozhodnutie o zmene stavby pred dokončením SO 611-00",
+      "published_date": "31.05.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "08bc5bd7-272a-4718-8377-df00c8ac00f1.pdf (530,21 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8159C1796E9245C499D105A8F82A812D-74A982DE30E55B0C3D0824FE09D31764"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684751?slug=oznamenie-o-predlozeni-spravy-o-doterajsom-hospodareni-a-ziadost-o-predlozenie-pripomienok-k-sprave-a-poziadaviek-na-vyhotovenie-psl",
+      "title": "Oznámenie o predložení správy o doterajšom hospodárení a žiadosť o predloženie pripomienok k správe a požiadaviek na vyhotovenie PSL",
+      "published_date": "24.05.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "224d3094-8e06-4a3d-b9a3-35b1d9465794.pdf (692,03 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=312F908625FA419395B19F776B06BA4D-1037443FFDD007E892DCF01A4818E558"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684718?slug=rozhodnutie-o-preruseni-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Rozhodnutie o prerušení konania o zmene stavby pred jej dokončením",
+      "published_date": "23.05.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "15d9df5c-7ac4-45a9-a50b-695200355b21.pdf (510,63 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9D1AD5DF469147E59F9CD368FC33C7E5-6B74CE9277ECB970DD51909E2C3AAA5D"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684663?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015",
+      "published_date": "17.05.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Inf. 2024-017286 Lietavská Lúčka TZ -ZV_Inf. 2024-017286 Lietavská Lúčka TZ -ZV.pdf (281,22 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=F553068BCD7949F0B0EA2E4B81D5640C-72029AE0A31A38463A30057BE4085097"
+        },
+        {
+          "label": "Inf. 2024-017274 Lietavská Lúčka TZ -ZV.pdf_Inf. 2024-017274 Lietavská Lúčka TZ -ZV.pdf (273,00 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=CE2C9FD69E5A48ADB73A241B9BC3869D-E0C44C345A0D522622598F0B27908823"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684605?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015",
+      "published_date": "14.05.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684598?slug=uzemne-rozhodnutie-modernizacia-zs-lietava",
+      "title": "Územné rozhodnutie - modernizácia ZŠ Lietava",
+      "published_date": "13.05.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "uzemne_rozhodnutie_modern_ZS.pdf (721,75 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=4401CDBCC305420E910B0FDB192946C4-9A49FE3E34EA197ADA691A293888BB38"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684485?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "03.05.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "SKM_C360i24050310570.pdf (90,50 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=76B15817CBD04B90A2A13E1F28B83BF7-84A647227DDCC1C7E085296FB791D3B5"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684486?slug=navrh-planu-kontrolnej-cinnosti-hlavneho-kontrolora-na-2-polrok-2024",
+      "title": "Návrh plánu kontrolnej činnosti hlavného kontrolóra na 2. polrok 2024",
+      "published_date": "03.05.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "navrh_plan_2_polrok_2024.pdf (386,21 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=CF59E5A515E841CC872B22B7C27B7D3E-9252BEBC5E384EE510326977DD458628"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684432?slug=verejna-vyhlaska-lesny-celok-duben",
+      "title": "Verejná vyhláška - lesný celok Dubeň",
+      "published_date": "30.04.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Lesný celok Dubeň_Rozhodnutie OÚ Žilina OOP o určení.pdf (690,29 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=FBD5CD87101E4E21BEAB0D2C577EC7BE-F9AAF24E1D90271891F89D963FB70C64"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684246?slug=oznamenie-o-vypracovani-strategickeho-dokumentu-program-na-zlepsenie-kvality-ovzdusia-pre-zonu-zilinsky-kraj",
+      "title": "Oznámenie o vypracovaní strategického dokumentu „Program na zlepšenie kvality ovzdušia pre zónu Žilinský kraj“",
+      "published_date": "19.04.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "za-kraj-oznamenie_o_strategickom_dokumente_pzko-pdf-pdf.pdf (630,17 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=6E7D940650D44CC0AB92A283935965FB-F569909A361B34569F89EFA0D98E0FB6"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684210?slug=oznamenie-o-zacati-konania-o-zmene-stavby-pred-jej-dokoncenim",
+      "title": "Oznámenie o začatí konania o zmene stavby pred jej dokončením",
+      "published_date": "17.04.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "35_COO.2178.100.12.12028536-1.pdf (536,72 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=32631BE20E4B4B008A7185743E1C4B76-2CAA772F410C6F17737753C01E045593"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/684043?slug=informacie-smogoveho-varovneho-systemu-a-aktualny-stav-kvality-ovzdusia",
+      "title": "Informácie smogového varovného systému a aktuálny stav kvality ovzdušia",
+      "published_date": "04.04.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683994?slug=oznamenie-o-mieste-ulozenia-pisomnosti",
+      "title": "Oznámenie o mieste uloženia písomnosti",
+      "published_date": "02.04.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683912?slug=volby-prezidenta-slovenskej-republiky-2024",
+      "title": "Voľby prezidenta Slovenskej republiky 2024",
+      "published_date": "24.03.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "vysledky_1_kolo_lietavska_lucka.pdf (97,83 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=838AB2D1B1B841DE9CB032743869CE7E-E451DD74DB1FE4AE124D2988C8861B7E"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683910?slug=vysledky-hlasovania-vo-volebnom-okrsku-1-obec-lietavska-lucka-vo-volbach-prezidenta-slovenskej-republiky-26032024",
+      "title": "Výsledky hlasovania vo volebnom okrsku 1, obec Lietavská Lúčka vo voľbách prezidenta Slovenskej republiky 26.03.2024",
+      "published_date": "24.03.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683862?slug=oznamenie-o-zruseni-trvaleho-pobytu",
+      "title": "Oznámenie o zrušení trvalého pobytu",
+      "published_date": "20.03.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683762?slug=oznamenia-o-umysle-vydat-rozhodnutie-vo-veci-urcenia-lesneho-celku-duben",
+      "title": "Oznámenia o úmysle vydať rozhodnutie vo veci určenia lesného celku „Dubeň“",
+      "published_date": "13.03.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "Oznámenie OÚ Žilina OOP o úmysle vydať rozhodnutie o určení LC Dubeň.pdf (561,11 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=98DB4871614E4F388349F9F213BF78AD-9DFE01A87A68E218CCF06EBFE32410B4"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683641?slug=oznamenie-o-zruseni-trvaleho-pobytu",
+      "title": "Oznámenie o zrušení trvalého pobytu",
+      "published_date": "04.03.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683635?slug=rozhodnutie-zo-zistovacieho-konania-strategickeho-dokumentu",
+      "title": "Rozhodnutie zo zisťovacieho konania strategického dokumentu",
+      "published_date": "04.03.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "rozhodnutie_2024_015283.pdf (521,26 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=C06EC694662B492185667D9B110FBEED-654A53EC4B3B114B78DC777FE89DDDA8"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683409?slug=poskytnutie-informacii-dotknutym-osobam-o-spracovani-osobnych-udajov-potrebnom-k-zabezpeceniu-priebehu-volieb-prezidenta-slovenskej-republiky",
+      "title": "Poskytnutie informácií dotknutým osobám o spracovaní osobných údajov, potrebnom k zabezpečeniu priebehu volieb prezidenta Slovenskej republiky",
+      "published_date": "21.02.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "16-GDPR - Splnenie informačnej povinnosti - 2024 - VP - Obec Lietavská Lúčka.pdf (370,05 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=227D5C4A022F44ADAA8AA09056A3501A-C8CDCFC63E0A4BD29CA7517C68B4E110"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683306?slug=upovedomenie-ucastnikov-konania-o-oprave-chyby-v-pisani-v-listine-c-ou-za-oop4-2024009366cvi",
+      "title": "Upovedomenie účastníkov konania o oprave chyby v písaní v listine č. OU-ZA-OOP4-2024/009366/CVI",
+      "published_date": "14.02.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "640d02ff-0730-4648-b3a5-31eaaa7364e3.pdf (414,66 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=9BE6C091720B48E8B62E886037EEA85D-556788DCCCCFE334829A4231B952E27A"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683171?slug=zmeny-a-doplnky-c-5-upn-o-lietavska-svinna-babkov",
+      "title": "Zmeny a Doplnky č. 5 ÚPN-O Lietavská Svinná - Babkov",
+      "published_date": "06.02.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "rozhodnutie_2024_007688.pdf (1 023,03 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8A542AE5183D4BDBB6334CA7B28D545E-F9E131EB7D1A67CF4370AA4CAFBD1515"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683146?slug=oznamenie-o-strategickom-dokumente-spolocny-program-rozvoja-zdruzenia-obci-rajecka-dolina-na-roky-2023-2027-s-vyhladom-do-roku-2030-zaslanie-oznamenia",
+      "title": "Oznámenie o strategickom dokumente „Spoločný program rozvoja Združenia obcí Rajecká dolina na roky 2023 – 2027 (s výhľadom do roku 2030)“ zaslanie oznámenia",
+      "published_date": "05.02.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683147?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015",
+      "published_date": "05.02.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/683148?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015",
+      "published_date": "05.02.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682989?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "26.01.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682927?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "24.01.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682928?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "24.01.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682918?slug=oznamenie-o-zacati-uzemneho-konania",
+      "title": "OZNÁMENIE O ZAČATÍ ÚZEMNÉHO KONANIA",
+      "published_date": "23.01.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "oznamenie_443_2023.pdf (489,68 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=0118BBEB903245358A6A5D132F6FD886-522F0159FC2902421E5702AE402CDC90"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682881?slug=rozhodnutie-ou-zilina-oop-o-urceni-lesneho-celku-turie",
+      "title": "Rozhodnutie OÚ Žilina OOP o určení lesného celku Turie",
+      "published_date": "19.01.2024",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "7e0ef303-f46b-4471-9db0-e122e4990ed4.pdf (609,57 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=7D28E6C2803C425AB534FFB5EA1C11C1-CE1A5C1D3DD56EB7F557300FCAEB3554"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682732?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "09.01.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682733?slug=informacia-o-zacati-vyvlastnovacieho-konania-podla-10-ods-1-a-3-zak-c-2822015-z-z",
+      "title": "Informácia o začatí vyvlastňovacieho konania podľa § 10 ods. 1 a 3 zák. č. 282/2015 Z. z.",
+      "published_date": "09.01.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682617?slug=zoznam-danovych-dlznikov-podla-stavu-k-31122023",
+      "title": "Zoznam daňových dlžníkov podľa stavu k 31.12.2023",
+      "published_date": "02.01.2024",
+      "updated_date": null,
+      "attachments": []
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682614?slug=oznamenia-ou-zilina-oop-o-umysle-vydat-rozhodnutie-o-urceni-lesneho-celku-turie",
+      "title": "Oznámenia OÚ Žilina OOP o úmysle vydať rozhodnutie o určení lesného celku Turie",
+      "published_date": "29.12.2023",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "LC Turie_Oznámenie OÚ Žilina OOP o úmysle vydať rozhodnutie o určení lesného celku.pdf (527,83 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=8F3F4D8C3AD7464787C5789301545B3C-A092420839724E253FAC716CF99C014D"
+        }
+      ]
+    },
+    {
+      "url": "https://lietavskalucka.esmao.sk/edem/noticeboard/notice/682615?slug=rozhodnutie",
+      "title": "Rozhodnutie",
+      "published_date": "29.12.2023",
+      "updated_date": null,
+      "attachments": [
+        {
+          "label": "COO.2178.100.12.11459552.pdf (549,07 kB)",
+          "url": "https://lietavskalucka.esmao.sk/download.dat?id=AEEFAFC6E38B4A6CA5FD8A9B4D7F419C-7AB4F1B063AF7F9CCB775B4E9E01E469"
+        }
+      ]
+    }
+  ]
+}
