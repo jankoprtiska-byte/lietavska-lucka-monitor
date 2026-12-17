@@ -36,8 +36,8 @@ Dôležitý princíp: **nájdený odkaz nie je to isté ako stiahnutý dokument 
 
 | Zdroj | Čo sledujeme | Poznámka |
 |---|---|---|
-| [eSMAO – Novinky](https://lietavska-lucka.esmao.sk/cms/novinky) | Nové obecné príspevky | Dostupné alternatívnymi priamymi postupmi; historický archív bol mapovaný. |
-| [eSMAO – Úradná tabuľa](https://lietavska-lucka.esmao.sk/edem/uradna-tabula/zoznam) | Zverejnené úradné dokumenty a prílohy | Získané záznamy a prílohy sú evidované v dátových výstupoch. |
+| [eSMAO – Novinky](https://lietavskalucka.esmao.sk/cms/novinky/zoznam?CompanyOwnerID=1323) | Nové obecné príspevky | Dostupné alternatívnymi priamymi postupmi; historický archív bol mapovaný. |
+| [eSMAO – Úradná tabuľa](https://lietavskalucka.esmao.sk/edem/uradna-tabula/zoznam) | Zverejnené úradné dokumenty a prílohy | Získané záznamy a prílohy sú evidované v dátových výstupoch. |
 | [Oficiálny web obce](https://lietavskalucka.sk/) | Oznamy, úradná tabuľa, zasadnutia OZ a ďalšie sekcie | Časť stránok blokuje hCaptcha; nemožno tvrdiť, že obsah webu je kompletne pokrytý. |
 | [Žilinský samosprávny kraj](https://zilinskazupa.sk/) | Nové príspevky týkajúce sa cementárne Lietavská Lúčka | Denné automatické sledovanie ešte treba dokončiť a otestovať. |
 | Internet Archive / Wayback Machine | Historické snímky stránok a dokumentov | Doplnkový archívny zdroj, nie záruka úplnosti. |
