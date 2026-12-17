@@ -82,3 +82,5 @@ def main():
 
 if __name__=="__main__":
     main()
+
+# Trigger the first live run of the public search-index probe.
