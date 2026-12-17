@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 import xml.etree.ElementTree as ET
 
 BASE="https://lietavskalucka.esmao.sk"
-URLS=[BASE+"/",BASE+"/robots.txt",BASE+"/sitemap.xml",BASE+"/cms/novinky",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&page=2",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&page=3",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&page=4",BASE+"/edem/uradna-tabula/zoznam",BASE+"/rss/news/1323?slug=obec-lietavska-lucka",BASE+"/rss/noticeboard/1323?slug=obec-lietavska-lucka",BASE+"/session/zoznam",BASE+"/County"]
+URLS=[BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&page=2",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&Page=2",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&PageIndex=2",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&strana=2",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&offset=9",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&start=9",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&skip=9",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&limit=100",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&perPage=100",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&pageSize=100",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&take=100",BASE+"/cms/novinky/zoznam?CompanyOwnerID=1323&count=100",BASE+"/rss/news/1323?slug=obec-lietavska-lucka",BASE+"/rss/news/1323?slug=obec-lietavska-lucka&limit=100",BASE+"/rss/news/1323?slug=obec-lietavska-lucka&count=100",BASE+"/rss/news/1323?slug=obec-lietavska-lucka&page=2",BASE+"/",BASE+"/robots.txt",BASE+"/sitemap.xml",BASE+"/cms/novinky",BASE+"/edem/uradna-tabula/zoznam",BASE+"/rss/noticeboard/1323?slug=obec-lietavska-lucka",BASE+"/session/zoznam",BASE+"/County"]
 s=requests.Session()
 s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; LietavskaLuckaMonitor/1.0)"})
 results=[]
@@ -36,6 +36,10 @@ for url in URLS:
     if href.startswith("http") and "esmao.sk" in href:
      links.append({"text":a.get_text(" ",strip=True)[:180],"url":href})
    item["links"]=links
+   item["news_items"]=[x for x in links if "/cms/news/" in x["url"]]
+   item["forms"]=[{"action":f.get("action"),"method":f.get("method"),"inputs":[{"name":i.get("name"),"type":i.get("type"),"value":i.get("value")} for i in f.find_all(["input","select","button"])]} for f in soup.find_all("form")]
+   item["pager_text"]=[a.get_text(" ",strip=True) for a in soup.find_all(["a","button"]) if re.search(r"ďal|next|prev|strana|page|\\b[1-9]\\b",a.get_text(" ",strip=True),re.I)]
+   item["html_pagination_hints"]=re.findall(r"(?i).{0,80}(?:pagination|pager|page=|offset|limit).{0,120}",r.text)[:30]
    item["keyword_links"]=[x for x in links if re.search(r"objedn|faktur|zmluv|order|invoice|contract|rozpočet|úradná tabuľa|novink|session|zasad",x["text"]+" "+x["url"],re.I)]
  except Exception as e:item["error"]=repr(e)
  results.append(item)
