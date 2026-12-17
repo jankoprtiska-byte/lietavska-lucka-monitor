@@ -84,3 +84,5 @@ seed["web_text_extraction_complete"]=seed["verified_document_links"]==25
 seed["correction_note"]="Current audit distinguishes directly web-indexed PDF text and Wayback archived PDF text. Documents are only counted verified when a PDF binary was retrieved and its text extracted; search-result snippets or secondary references alone do not count."
 seed_path.write_text(json.dumps(seed,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps({k:out[k] for k in ["documents_tested","snapshots_found","pdf_binaries_retrieved","text_extracted"]},ensure_ascii=False))
+
+# Trigger one-time council Wayback audit after workflow registration.
