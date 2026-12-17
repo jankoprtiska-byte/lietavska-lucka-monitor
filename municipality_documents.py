@@ -169,3 +169,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Trigger full re-audit after adding the nonprintable-character OCR heuristic.
