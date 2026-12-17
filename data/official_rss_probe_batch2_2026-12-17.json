@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-17",
+  "feeds": [
+    {
+      "id": "16_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=16_atom",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "preview": "SK\n\nEN\n\n\n# Security Verification\n\nBefore accessing this page, we need to verify that you are not a robot.\n\nThis verification protects us from automated attacks.\n\nhCaptcha\n\n'I am human', Select in order to trigger the challenge, or to bypass it if you have an accessibility cookie\n\nI am human\n\n[hCaptcha logo, opens new window with more information](https://www.hcaptcha.com/what-is-hcaptcha-about?ref=www.lietavskalucka.sk&utm_campaign=1564cf6e-e634-44bc-864c-07ae759627a0&utm_medium=checkbox&hl=en)\n\n[Privacy](https://hcaptcha.com/privacy?ref=www.lietavskalucka.sk&utm_campaign=1564cf6e-e634-44bc-864c-07ae759627a0&utm_medium=checkbox&hl=en) \\- [Terms](https://hcaptcha.com/terms?ref=www.lietavskalucka.sk&utm_campaign=1564cf6e-e634-44bc-864c-07ae759627a0&utm_medium=checkbox&hl=en)\n\n![](<Base64-Ima",
+      "error": null
+    },
+    {
+      "id": "20_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=20_atom",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 457,
+      "preview": "SK\n\nEN\n\n\n# Security Verification\n\nBefore accessing this page, we need to verify that you are not a robot.\n\nThis verification protects us from automated attacks.\n\nWaiting for verification...\n\n### Why am I seeing this?\n\nThis security layer helps protect us from malicious bots, DDoS attacks, and automated threats. Verification is valid for 60 minutes.\n\nBot protection\n\nUser privacy\n\nDDoS prevention\n\nProtected by hCaptcha security system\n\nPowered by hCaptcha",
+      "error": null
+    },
+    {
+      "id": "21_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=21_atom",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 2465,
+      "preview": "SK\n\nEN\n\n\n# Security Verification\n\nBefore accessing this page, we need to verify that you are not a robot.\n\nThis verification protects us from automated attacks.\n\nhCaptcha\n\n'I am human', Select in order to trigger the challenge, or to bypass it if you have an accessibility cookie\n\nI am human\n\n[hCaptcha logo, opens new window with more information](https://www.hcaptcha.com/what-is-hcaptcha-about?ref=www.lietavskalucka.sk&utm_campaign=1564cf6e-e634-44bc-864c-07ae759627a0&utm_medium=checkbox&hl=en)\n\n[Privacy](https://hcaptcha.com/privacy?ref=www.lietavskalucka.sk&utm_campaign=1564cf6e-e634-44bc-864c-07ae759627a0&utm_medium=checkbox&hl=en) \\- [Terms](https://hcaptcha.com/terms?ref=www.lietavskalucka.sk&utm_campaign=1564cf6e-e634-44bc-864c-07ae759627a0&utm_medium=checkbox&hl=en)\n\n![](<Base64-Ima",
+      "error": null
+    },
+    {
+      "id": "23_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=23_atom",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 457,
+      "preview": "SK\n\nEN\n\n\n# Security Verification\n\nBefore accessing this page, we need to verify that you are not a robot.\n\nThis verification protects us from automated attacks.\n\nWaiting for verification...\n\n### Why am I seeing this?\n\nThis security layer helps protect us from malicious bots, DDoS attacks, and automated threats. Verification is valid for 60 minutes.\n\nBot protection\n\nUser privacy\n\nDDoS prevention\n\nProtected by hCaptcha security system\n\nPowered by hCaptcha",
+      "error": null
+    },
+    {
+      "id": "25_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=25_atom",
+      "title": "",
+      "status": "feed_xml",
+      "chars": 114,
+      "preview": "Lietavská Lúčka Feedhttps://www.lietavskalucka.sk/get\\_rss.php?id=25\\_atom2026-12-17T10:13:07+02:00Lietavská Lúčka",
+      "error": null
+    },
+    {
+      "id": "27_atom",
+      "url": "https://www.lietavskalucka.sk/get_rss.php?id=27_atom",
+      "title": "Security Verification - hCaptcha",
+      "status": "hcaptcha",
+      "chars": 457,
+      "preview": "SK\n\nEN\n\n\n# Security Verification\n\nBefore accessing this page, we need to verify that you are not a robot.\n\nThis verification protects us from automated attacks.\n\nWaiting for verification...\n\n### Why am I seeing this?\n\nThis security layer helps protect us from malicious bots, DDoS attacks, and automated threats. Verification is valid for 60 minutes.\n\nBot protection\n\nUser privacy\n\nDDoS prevention\n\nProtected by hCaptcha security system\n\nPowered by hCaptcha",
+      "error": null
+    }
+  ]
+}
