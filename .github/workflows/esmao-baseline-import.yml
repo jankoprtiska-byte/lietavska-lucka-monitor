@@ -1,4 +1,5 @@
 name: Import verified eSMAO noticeboard baseline
+# Re-trigger the one-time baseline import after artifact validation.
 
 on:
   push:
