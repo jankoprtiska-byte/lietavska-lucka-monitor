@@ -69,20 +69,25 @@
     "official_news_missing_file": "data/official_news_missing_from_esmao_2026-12-17.json",
     "eSMAO_live_status": {
       "checked_at": "2026-12-17",
-      "github_actions_http_status": 403,
-      "affected_endpoints": [
-        "/",
-        "/robots.txt",
-        "/sitemap.xml",
-        "/cms/novinky",
-        "/edem/uradna-tabula/zoznam",
-        "/rss/news/1323",
-        "/rss/noticeboard/1323",
-        "/session/zoznam"
-      ],
-      "final_url": "http://www.esmao.sk",
-      "response": "Generic Rocky Linux HTTP Server Test Page",
-      "conclusion": "The eSMAO subdomain is currently not refreshable from GitHub Actions. The previously completed 16.12.2026 crawl remains a valid snapshot, but must be refreshed when the provider restores the service."
+      "canonical_host": "https://lietavskalucka.esmao.sk",
+      "canonical_host_tests": {
+        "root": 200,
+        "robots": 200,
+        "sitemap": 200,
+        "sitemap_urls": 25,
+        "news_listing": 200,
+        "news_archive": 200,
+        "noticeboard_listing": 200,
+        "news_rss": 200,
+        "noticeboard_rss": 200,
+        "session_listing": 200
+      },
+      "news_rss_bytes": 17511,
+      "noticeboard_rss_bytes": 372,
+      "noticeboard_rss_items": 0,
+      "hyphenated_wrong_host": "https://lietavska-lucka.esmao.sk",
+      "wrong_host_result": "403 redirect to http://www.esmao.sk generic Rocky Linux test page",
+      "correction": "The earlier HTTP 403 was caused by the separate diagnostic script using a wrong hostname with a hyphen. The main municipality crawler already uses the correct hostname; eSMAO itself is accessible."
     },
     "esmao_news_archive": {
       "current_listing_items": 9,
@@ -95,7 +100,8 @@
       "invoices": "verejnystat filtered page works; 5,495 reported for 2015-2026; latest visible invoice 26.11.2026; source is incomplete and freshness must be checked",
       "orders": "no stable alternative source found; official page remains blocked",
       "procurement": "UVO/CRZ-derived summary available; no 2026 result listed in the profile snapshot, but this is not a complete substitute for the municipality's own pages"
-    }
+    },
+    "eSMAO_live_status_note": "Full crawl and OCR audit on the canonical host succeeded in workflow run 50020015080; the 16.12.2026 snapshot remains valid."
   },
   "official_noticeboard_documents": {
     "pdf_links": 26,
@@ -118,5 +124,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "The current eSMAO crawl is a snapshot from 16-17.12.2026; eSMAO is now returning HTTP 403 to GitHub Actions. The official site has at least 14 2026 news items absent from eSMAO. The official council archive, static documents page and orders register remain incomplete. No baseline and no daily schedule have been created."
+  "note": "The eSMAO canonical host is accessible and the core crawler uses it correctly. The official main site remains partially blocked by hCaptcha and at least 14 2026 news items are absent from the current eSMAO discovery dataset. The official council archive, static documents page and orders register remain incomplete. No baseline and no daily schedule have been created."
 }
