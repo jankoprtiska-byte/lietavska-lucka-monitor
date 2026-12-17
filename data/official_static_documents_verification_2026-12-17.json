@@ -1,0 +1,200 @@
+{
+  "checked_at": "2026-12-17",
+  "source_page": "https://www.lietavskalucka.sk/dokumenty-obce.html",
+  "total_documents": 30,
+  "counts": {
+    "alternate_official_html_available_pdf_not_extracted": 1,
+    "alternative_official_copy_text_extracted": 1,
+    "transient_firecrawl_extraction_observed_not_archived": 3,
+    "official_pdf_text_extracted_via_web_search": 20,
+    "not_found_in_alternative_sources": 5
+  },
+  "known_exact_official_pdf_pages": 57,
+  "documents": [
+    {
+      "id": "2410346",
+      "title": "Štatút obce Lietavská Lúčka",
+      "status": "alternate_official_html_available_pdf_not_extracted",
+      "pages": null,
+      "note": "The official website has an HTML text version of the 2010 statute; the linked PDF itself remains blocked."
+    },
+    {
+      "id": "2117111",
+      "title": "Spoločný Program hospodárskeho rozvoja a sociálneho rozvoja obcí združených v mikroregióne Rajecká dolina 2023–2032",
+      "status": "alternative_official_copy_text_extracted",
+      "pages": 307,
+      "source": "https://www.zilina.sk/wp-content/uploads/2024/01/25.-PHSR.pdf",
+      "note": "Alternative copy on the official Žilina city site. Same title; binary identity with the municipality's PDF has not been verified. A one-off Firecrawl extraction of the municipality URL also succeeded but was not archived."
+    },
+    {
+      "id": "1962882",
+      "title": "Komunitný plán sociálnych služieb obce Lietavská Lúčka 2024–2030",
+      "status": "transient_firecrawl_extraction_observed_not_archived",
+      "pages": null
+    },
+    {
+      "id": "2322517",
+      "title": "Dodatok č. 1 k Zásadám hospodárenia s majetkom obce",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": null
+    },
+    {
+      "id": "1962695",
+      "title": "Zásady hospodárenia s majetkom obce Lietavská Lúčka",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 22
+    },
+    {
+      "id": "2024135",
+      "title": "Doplnenie zásad hospodárenia s majetkom obce",
+      "status": "not_found_in_alternative_sources",
+      "pages": null
+    },
+    {
+      "id": "2024117",
+      "title": "Príloha č. 1 k Zásadám hospodárenia",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "2024118",
+      "title": "Príloha č. 2 k Zásadám hospodárenia",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "2024120",
+      "title": "Príloha č. 3 k Zásadám hospodárenia",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "2024125",
+      "title": "Príloha č. 4 k Zásadám hospodárenia",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "2024126",
+      "title": "Príloha č. 5 k Zásadám hospodárenia",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "1817573",
+      "title": "Štatút Obecnej knižnice v Lietavskej Lúčke",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 2
+    },
+    {
+      "id": "1817572",
+      "title": "Knižničný a výpožičný poriadok Obecnej knižnice",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 3
+    },
+    {
+      "id": "1817571",
+      "title": "Štandardy kvality dodávky tepla 2022",
+      "status": "transient_firecrawl_extraction_observed_not_archived",
+      "pages": null
+    },
+    {
+      "id": "1763889",
+      "title": "Štandardy kvality dodávky tepla 2021",
+      "status": "not_found_in_alternative_sources",
+      "pages": null
+    },
+    {
+      "id": "1471683",
+      "title": "Štandardy kvality dodávky tepla 2020",
+      "status": "not_found_in_alternative_sources",
+      "pages": null
+    },
+    {
+      "id": "1394144",
+      "title": "Prevádzkový poriadok Zberného dvora",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 6
+    },
+    {
+      "id": "1375809",
+      "title": "Všeobecné podmienky využívania spoločenských priestorov Domu kultúry",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 6
+    },
+    {
+      "id": "1903161",
+      "title": "Príloha č. 1 k Všeobecným podmienkam Domu kultúry",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 2
+    },
+    {
+      "id": "1903162",
+      "title": "Príloha č. 2 k Všeobecným podmienkam Domu kultúry",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "1903163",
+      "title": "Príloha č. 3 k Všeobecným podmienkam Domu kultúry",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "1903164",
+      "title": "Príloha č. 4 k Všeobecným podmienkam Domu kultúry",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "1903165",
+      "title": "Príloha č. 5 k Všeobecným podmienkam Domu kultúry",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "1903166",
+      "title": "Príloha č. 6 k Všeobecným podmienkam Domu kultúry",
+      "status": "not_found_in_alternative_sources",
+      "pages": null
+    },
+    {
+      "id": "1903167",
+      "title": "Príloha č. 7 k Všeobecným podmienkam Domu kultúry",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 1
+    },
+    {
+      "id": "1903168",
+      "title": "Príloha č. 8 k Všeobecným podmienkam Domu kultúry",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 2
+    },
+    {
+      "id": "1160501",
+      "title": "Prevádzkový poriadok viacúčelových ihrísk",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": 4
+    },
+    {
+      "id": "1160502",
+      "title": "Zásady odmeňovania poslancov obecného zastupiteľstva 2019",
+      "status": "transient_firecrawl_extraction_observed_not_archived",
+      "pages": null
+    },
+    {
+      "id": "1160523",
+      "title": "Zásady postupu pri vybavovaní sťažností",
+      "status": "official_pdf_text_extracted_via_web_search",
+      "pages": null,
+      "note": "Full extracted text contains the main rules and all seven appendices; PDF page count not confirmed."
+    },
+    {
+      "id": "1712341",
+      "title": "Smernica o oznamovaní protispoločenskej činnosti",
+      "status": "not_found_in_alternative_sources",
+      "pages": null
+    }
+  ],
+  "conclusion": "21 of 30 documents have full text available through official-site PDF indexing or an alternative official copy; 3 more were successfully extracted transiently by Firecrawl but were not archived; 6 remain unresolved. The 307-page PHSR alternative copy is not yet confirmed byte-identical to the municipality's PDF."
+}
