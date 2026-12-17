@@ -44,3 +44,5 @@ for n,d in enumerate(docs,1):
 out={"checked_at":datetime.now(timezone.utc).isoformat(),"documents_tested":len(results),"documents_with_snapshots":sum(1 for x in results if x["snapshot_count"]),"documents_without_snapshots":sum(1 for x in results if not x["snapshot_count"]),"documents":results}
 Path("wayback_auxiliary_documents_probe.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps({"documents_tested":out["documents_tested"],"documents_with_snapshots":out["documents_with_snapshots"],"documents_without_snapshots":out["documents_without_snapshots"],"examples":[{"file_id":x["file_id"],"title":x["title"],"snapshots":x["snapshots"][:2]} for x in results if x["snapshot_count"]][:20]},ensure_ascii=False,indent=2))
+
+# Trigger one-time Wayback availability audit after workflow registration.
