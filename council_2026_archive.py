@@ -84,7 +84,8 @@ def main():
                 resp.raise_for_status()
                 raw = resp.content
                 if not raw.startswith(b"%PDF-"):
-                    snippet = raw[:500].decode("utf-8", errors="replace").replace("\\n", " ")\n                    raise ValueError(f"not_pdf: status={resp.status_code} final_url={resp.url} content-type={resp.headers.get('Content-Type')} bytes={len(raw)} body_start={snippet!r}")
+                    snippet = raw[:500].decode("utf-8", errors="replace").replace("\\n", " ")
+                    raise ValueError(f"not_pdf: status={resp.status_code} final_url={resp.url} content-type={resp.headers.get('Content-Type')} bytes={len(raw)} body_start={snippet!r}")
                 pdf = fitz.open(stream=raw, filetype="pdf")
                 pages = []
                 for n, page in enumerate(pdf, 1):
