@@ -1,0 +1,35 @@
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+import requests
+
+BASE="https://verejnystat.sk"
+URLS=[
+ ("subject",f"{BASE}/api/v1/subjekt/00648981"),
+ ("contracts_2026",f"{BASE}/api/v1/subjekt/00648981/zmluvy?rola=objednavatel&rok=2026&strana=1&na_stranu=100"),
+ ("search",f"{BASE}/api/v1/hladat?q=00648981&limit=10"),
+]
+s=requests.Session()
+s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; LietavskaLuckaMonitor/1.0)","Accept":"application/json"})
+results=[]
+for name,url in URLS:
+ item={"name":name,"url":url}
+ try:
+  r=s.get(url,timeout=45)
+  item.update({"status_code":r.status_code,"final_url":r.url,"content_type":r.headers.get("Content-Type",""),"bytes":len(r.content)})
+  try:
+   data=r.json()
+   item["json_valid"]=True
+   item["data"]=data
+   if isinstance(data,dict):
+    item["top_level_keys"]=list(data.keys())
+    for k,v in data.items():
+     if isinstance(v,list): item[k+"_count"]=len(v)
+  except Exception:
+   item["json_valid"]=False
+   item["preview"]=r.text[:1500]
+ except Exception as e:item["error"]=repr(e)
+ results.append(item)
+out={"checked_at":datetime.now(timezone.utc).isoformat(),"results":results}
+Path("verejnystat_api_probe.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print(json.dumps([{"name":x["name"],"status":x.get("status_code"),"content_type":x.get("content_type"),"bytes":x.get("bytes"),"json_valid":x.get("json_valid"),"keys":x.get("top_level_keys"),"error":x.get("error")} for x in results],ensure_ascii=False,indent=2))
