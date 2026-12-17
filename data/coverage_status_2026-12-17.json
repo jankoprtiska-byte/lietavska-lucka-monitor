@@ -110,7 +110,38 @@
       "completeness": "113 distinct 2026 eSMAO records recovered by date filtering; two official-site posts not found in eSMAO and two only have similar titles on different dates."
     },
     "financial_disclosures": {
-      "contracts": "verejnystat API works; 166 buyer contracts and 9 supplier contracts in 2026; latest buyer record 16.12.2026",
+      "contracts": {
+        "official_url": "https://www.lietavskalucka.sk/zmluvy.html",
+        "latest_official_index_total_records": 1177,
+        "latest_official_index_page": "1-30",
+        "latest_visible_effective_date": "2026-12-01",
+        "official_search_index_accessible": true,
+        "direct_automated_access": "hCaptcha-blocked; no full automated crawl verified",
+        "alternative_crz_source": {
+          "url": "https://verejnezmluvy.sk/obec/lietavska-lucka/",
+          "records": 408,
+          "period": "2024-01-01 to 2026-12-08",
+          "reported_total_eur": 3728119,
+          "updated": "nightly from official CRZ export",
+          "coverage": "supplementary CRZ mirror; not the full 1,177-row municipal website register"
+        },
+        "open_data_source": {
+          "url": "https://verejnystat.sk/data",
+          "export": "zmluvy.csv.gz",
+          "snapshot_date": "2026-12-16",
+          "records": 6048565,
+          "compressed_size_mb": 372.6,
+          "last_registry_export_date": "2026-12-15",
+          "api": "read-only, no API key; 1 request/sec, up to 100 records/page",
+          "note": "CRZ export includes records as registered (contracts, addenda and some order/invoice types); this is not a substitute for the municipality's own orders register."
+        },
+        "verejnystat_api_2026": {
+          "buyer_contracts": 166,
+          "supplier_contracts": 9,
+          "latest_buyer_record_date": "2026-12-16"
+        },
+        "note": "Three sources provide partial cross-checking. The official page lists 1,177 records; the CRZ-derived mirror provides 408 records since 2024 and updates nightly; the public CRZ export is much larger but does not guarantee coverage of every municipal register entry."
+      },
       "invoices": {
         "official_url": "https://www.lietavskalucka.sk/faktury.html",
         "latest_indexed_total_records": 5975,
@@ -128,7 +159,8 @@
         "estimated_pages": 239,
         "official_search_index_accessible": true,
         "automated_access": "not verified; likely subject to same hCaptcha as the main site",
-        "note": "Newer official search-indexed page snapshot reports 5,975 invoices, compared with an older 5,881 snapshot. Counts vary between crawls, so use the latest observed index snapshot rather than treating this as a stable baseline."
+        "note": "Newer official search-indexed page snapshot reports 5,975 invoices, compared with an older 5,881 snapshot. Counts vary between crawls, so use the latest observed index snapshot rather than treating this as a stable baseline.",
+        "direct_automated_access": "not verified; likely subject to hCaptcha"
       },
       "orders": {
         "official_url": "https://www.lietavskalucka.sk/objednavky.html",
@@ -165,7 +197,8 @@
         "eSMAO_alternative": "https://lietavskalucka.esmao.sk/edem/order",
         "eSMAO_orders_result": "no records",
         "monitoring_candidate": "search-index fallback only until source or host provides automated access",
-        "note": "The previous 1,939 records/78 pages and June 2026 date came from a stale cached page. A newer official search-indexed page snapshot reports 2,006 records and entries through 27.11.2026. Direct GitHub Actions and Jina Reader access to listing, pagination and PDF export all return hCaptcha. This is not a verified complete automated feed."
+        "note": "The previous 1,939 records/78 pages and June 2026 date came from a stale cached page. A newer official search-indexed page snapshot reports 2,006 records and entries through 27.11.2026. Direct GitHub Actions and Jina Reader access to listing, pagination and PDF export all return hCaptcha. This is not a verified complete automated feed.",
+        "direct_automated_access": "hCaptcha-blocked; eSMAO orders list empty; search index is the only currently working fallback"
       },
       "procurement": "UVO/CRZ-derived summary available; no 2026 result listed in the profile snapshot, but this is not a complete substitute for the municipality's own pages"
     },
