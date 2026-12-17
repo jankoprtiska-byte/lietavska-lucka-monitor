@@ -4,7 +4,7 @@
   "total_url_occurrences": 93,
   "unique_url_count": 93,
   "urls": [
-    "https://www.lietavskalucka.sk1daily2026-12-17https://www.lietavskalucka.sk/starosta.html",
+    "https://www.lietavskalucka.sk/",
     "https://www.lietavskalucka.sk/poslanci.html",
     "https://www.lietavskalucka.sk/rokovaci-poriadok-oz.html",
     "https://www.lietavskalucka.sk/komisie.html",
@@ -99,5 +99,5 @@
     "https://www.lietavskalucka.sk/ochrana-osobnych-udajov.html"
   ],
   "last_modified": "2026-12-17",
-  "note": "Sitemap XML content was extracted through Firecrawl. These are URLs advertised by the official sitemap; they still need page-content and attachment accessibility tests."
+  "note": "93 unique public URLs were extracted from the official sitemap via Firecrawl. The first URL is the homepage (normalized from the flattened sitemap representation). These are sitemap-listed pages, not yet proof that every page and linked file can be fetched or parsed."
 }
