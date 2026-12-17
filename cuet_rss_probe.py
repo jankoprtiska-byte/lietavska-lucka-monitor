@@ -34,6 +34,7 @@ def get(session,url):
             out["forms"]=p.forms
             out["inputs"]=p.inputs
             out["body_excerpt"]=re.sub(r"\\s+"," ",r.text)[:1800]
+            out["document_result_fragments"]=re.findall(r".{0,180}(?:Zverejňovateľ|Zverejnené od|Názov dokumentu|metadataDocumentName|Žiaden dokument|Zobrazených).{0,260}",r.text,re.I|re.S)[:40]
             # capture RSS-related fragments, form actions and hidden identifiers
             out["rss_fragments"]=re.findall(r".{0,100}(?:RSS|rss|PublisherName|PublisherId|Zverejňovateľ).{0,180}",r.text,re.I)[:30]
     except Exception as e: out["error"]=repr(e)
