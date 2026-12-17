@@ -4,6 +4,7 @@ This does not bypass CAPTCHA and is not treated as a complete site crawl.
 """
 import json
 import time
+from html.parser import HTMLParser
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -49,6 +50,44 @@ def parse_feed(content):
             })
     return root.tag,items
 
+class ResultParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links=[]
+        self.active=False
+        self.current=None
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        if tag=="a" and attrs.get("href"):
+            classes=attrs.get("class","")
+            if "result__a" in classes or "heading-serpresult" in classes or "snippet-title" in classes:
+                self.active=True
+                self.current={"title":"","link":attrs["href"]}
+    def handle_data(self,data):
+        if self.active and self.current is not None:
+            self.current["title"]+=data
+    def handle_endtag(self,tag):
+        if tag=="a" and self.active and self.current is not None:
+            self.links.append(self.current)
+            self.current=None
+            self.active=False
+
+def probe_html_engine(engine,url):
+    row={"engine":engine,"url":url,"status":"failed","items":[]}
+    try:
+        response=requests.get(url,headers=HEADERS,timeout=(8,15))
+        row["http_status"]=response.status_code
+        row["content_type"]=response.headers.get("content-type","")
+        response.raise_for_status()
+        parser=ResultParser()
+        parser.feed(response.text)
+        row["items"]=[x for x in parser.links if "lietavskalucka.sk" in x.get("link","").lower()]
+        row["item_count"]=len(row["items"])
+        row["status"]="relevant_results" if row["items"] else "no_relevant_results"
+    except Exception as exc:
+        row["error"]=f"{type(exc).__name__}: {exc}"
+    return row
+
 def main():
     report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"scope":"Supplementary public search-engine RSS index probe; not a full crawl","results":[],"complete":False}
     for engine,base in ENGINES.items():
@@ -76,7 +115,7 @@ def main():
     report["complete"]=report["successful_feeds"]==report["total_feeds"]
     report["note"]="Search results are supplementary and can be incomplete or stale. They do not replace the official archive or direct document verification."
     (OUT/"municipality_search_index_probe.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
-    print(json.dumps({k:report[k] for k in ("successful_feeds","total_feeds","total_indexed_items","complete")},ensure_ascii=False))
+    print(json.dumps({k:report[k] for k in ("successful_feeds","total_feeds","total_indexed_items","html_search_successes","complete")},ensure_ascii=False))
     if report["successful_feeds"]==0:
         raise SystemExit("No public search RSS endpoint was accessible.")
 
