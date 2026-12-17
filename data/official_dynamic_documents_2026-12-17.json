@@ -1,0 +1,89 @@
+{
+  "checked_at": "2026-12-17",
+  "sources": [
+    "https://www.lietavskalucka.sk/vzn-0.html",
+    "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
+    "https://www.lietavskalucka.sk/rozpocet-obce.html",
+    "https://www.lietavskalucka.sk/zverejnenie-zameru-predaja-a-prenajatia-majetku-obce.html"
+  ],
+  "pdf_count": 11,
+  "pdf_pages": 37,
+  "all_opened_and_text_parsed": true,
+  "binaries_saved_to_repository": false,
+  "documents": [
+    {
+      "title": "Návrh VZN č. 1/2026 – miestne dane a poplatok za odpad",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2504635",
+      "pages": 13,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Schválené VZN č. 2/2026 – sociálne služby",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515265",
+      "pages": 7,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Príloha 1 – cenník sociálnych služieb",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515266",
+      "pages": 2,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Návrh VZN č. 2/2026 – sociálne služby",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2504807",
+      "pages": 6,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Cenové opatrenie – príloha k návrhu VZN č. 2/2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2504808",
+      "pages": 2,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432758",
+      "pages": 1,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2337734",
+      "pages": 2,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Rozpočtový harmonogram na rok 2026",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2474918",
+      "pages": 1,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Schválený rozpočet obce na rok 2026 – výdavky",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329332",
+      "pages": 1,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Schválený rozpočet obce na rok 2026 – príjmy",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329331",
+      "pages": 1,
+      "status": "text_extracted"
+    },
+    {
+      "title": "Zverejnenie zámeru – Imriškovci",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2473323",
+      "pages": 1,
+      "status": "text_extracted"
+    }
+  ],
+  "findings": [
+    "VZN 2/2026 was approved 14.12.2026, published 15.12.2026 and takes effect 1.1.2027.",
+    "VZN 1/2026 remains a proposal published 27.11.2026; it concerns local taxes and municipal waste fees.",
+    "The chief auditor's plans for both halves of 2026 are published.",
+    "The 2026 budget timetable and approved income/expenditure budget documents are published.",
+    "A property-transfer intention dated 23.09.2026 is published."
+  ],
+  "note": "Diagnostic document manifest, not a monitoring baseline. Text was available through the ChatGPT web reader."
+}
