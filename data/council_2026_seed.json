@@ -23,10 +23,15 @@
           "source_verified": false,
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
           "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "pdf_download_blocked_by_hcaptcha_or_not_verified",
+          "status": "wayback_pdf_text_parsed",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "archive_verified": true,
+          "archive_source": "Internet Archive Wayback Machine",
+          "archive_timestamp": "20260204140857",
+          "archive_text_extraction_status": "pdf_text_extracted_from_wayback_snapshot",
+          "archive_pdf_pages": 1
         },
         {
           "type": "uznesenia",
@@ -98,10 +103,15 @@
           "published_date": "2026-04-08",
           "source_verified": false,
           "item_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "pdf_download_blocked_by_hcaptcha_or_not_verified",
+          "status": "wayback_pdf_text_parsed",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "archive_verified": true,
+          "archive_source": "Internet Archive Wayback Machine",
+          "archive_timestamp": "20260409074556",
+          "archive_text_extraction_status": "pdf_text_extracted_from_wayback_snapshot",
+          "archive_pdf_pages": 1
         },
         {
           "type": "uznesenia",
@@ -144,10 +154,15 @@
           "published_date": "2026-04-21",
           "source_verified": false,
           "item_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "pdf_download_blocked_by_hcaptcha_or_not_verified",
+          "status": "wayback_pdf_text_parsed",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "archive_verified": true,
+          "archive_source": "Internet Archive Wayback Machine",
+          "archive_timestamp": "20260421225615",
+          "archive_text_extraction_status": "pdf_text_extracted_from_wayback_snapshot",
+          "archive_pdf_pages": 1
         },
         {
           "type": "uznesenia",
@@ -253,7 +268,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "secondary_reference_verified": true,
+          "secondary_reference_url": "https://sites.google.com/view/prachvlucke/domov",
+          "secondary_reference_note": "An independent public page cites this exact official PDF URL (id 2468115) as containing resolution 13/XXVII/2026, which cancelled the temporary air-quality commission. The official PDF text itself is still not extracted."
         },
         {
           "type": "zapisnica",
@@ -445,12 +463,13 @@
     "Site-wide monitoring is not complete: other official site sections and their RSS feeds remain to be covered.",
     "No monitoring baseline or schedule has been created.",
     "Only 3/25 PDFs (19 pages) are verified as directly opened and text-extracted. Remaining 22 direct PDF links are unverified due hCaptcha or lack of a successful test. No baseline is created.",
-    "Only 5/25 PDFs have verified text extraction. The 07.09.2026 minutes have a secondary reference but not official PDF text extraction. The remaining 20 PDFs are still unverified."
+    "Only 5/25 PDFs have verified text extraction. The 07.09.2026 minutes have a secondary reference but not official PDF text extraction. The remaining 20 PDFs are still unverified.",
+    "Eight of 25 PDFs have text extracted; 17 remain unverified. The 07.09.2026 resolutions PDF is only supported by a secondary reference, not a full text extraction."
   ],
   "link_manifest_complete": true,
   "content_archive_complete": false,
-  "verified_document_links": 5,
-  "unverified_document_links": 20,
+  "verified_document_links": 8,
+  "unverified_document_links": 17,
   "checked_at_utc": "2026-12-17T09:30:00Z",
   "web_reader_verified_documents": 5,
   "web_reader_verified_pages": 19,
@@ -461,8 +480,10 @@
   "web_reader_text_archive_complete": false,
   "pdf_binary_archive_complete": false,
   "item_pages_mapped": 25,
-  "pdf_links_directly_verified": 5,
-  "pdf_text_extracted": 5,
-  "pdf_pages_text_extracted": 19,
-  "correction_note": "Only five of 25 council PDFs have verified text extraction: the three 14.12.2026 PDFs plus the 29.06.2026 and 17.11.2026 invitations. The 07.09.2026 minutes PDF is cited by an independent public page, but its official PDF text is still not verified. The other 20 PDFs remain unverified."
+  "pdf_links_directly_verified": 8,
+  "pdf_text_extracted": 8,
+  "pdf_pages_text_extracted": 22,
+  "correction_note": "Eight of 25 council PDFs now have verified text extraction: three 14.12.2026 PDFs and two invitations (29.06.2026, 17.11.2026) via official search-indexed PDF text; three additional invitations (09.02.2026, 13.04.2026, 27.04.2026) were recovered and text-extracted from Wayback snapshots. The 07.09.2026 resolutions PDF has a secondary reference but its official PDF text is still not extracted. Seventeen PDFs remain unverified.",
+  "wayback_verified_documents": 3,
+  "wayback_verified_pages": 3
 }
