@@ -172,20 +172,23 @@
     {
       "name": "Faktúry – Dom kultúry",
       "url": "https://www.lietavskalucka.sk/faktury-dom-kultury.html",
-      "web_reader_access": "not_yet_checked",
-      "coverage": "not_yet_reconciled"
+      "web_reader_access": "accessible",
+      "coverage": "historical_archive_no_recent_2026_records_visible",
+      "notes": "The visible archive shows 2019, 2018, 2017 and older records; no 2026 entries were visible. Keep as a page-change check, not a current active document stream."
     },
     {
       "name": "Objednávky – Dom kultúry",
       "url": "https://www.lietavskalucka.sk/objednavky-dom-kultury.html",
-      "web_reader_access": "not_yet_checked",
-      "coverage": "not_yet_reconciled"
+      "web_reader_access": "accessible",
+      "coverage": "historical_archive_no_recent_2026_records_visible",
+      "notes": "The visible archive shows 2019 and 2017 records; no 2026 entries were visible."
     },
     {
       "name": "Odpady – komunálny a separovaný odpad",
       "url": "https://www.lietavskalucka.sk/komunalny-a-separovany-odpad.html",
-      "web_reader_access": "not_yet_checked",
-      "coverage": "not_yet_reconciled"
+      "web_reader_access": "accessible",
+      "coverage": "dynamic_waste_collection_calendar_mapped",
+      "notes": "Contains a live waste-collection calendar (December 2026 visible), filters by waste type and location, and pages for sorting rules and collection yard. The official RSS catalogue also lists a waste-collection feed, but its endpoint is blocked by hCaptcha."
     }
   ],
   "official_rss_audit": {
