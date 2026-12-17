@@ -42,16 +42,31 @@
     "documents_obce": {
       "page_accessible": true,
       "pdf_links": 30,
-      "pdf_text_extracted": 8,
-      "hcaptcha": 22
+      "direct_text_extraction_successes_observed": 8,
+      "full_text_extractions_persisted": 1,
+      "hcaptcha_or_failed": 22,
+      "transient_non_www_successes": 1,
+      "github_actions_alias_probe": "both www and non-www redirected to /verify",
+      "note": "Eight PDFs yielded text in one-off Firecrawl tests; only one result was saved to the repo. One 12.6 MB PHSR PDF was extracted transiently through the non-www URL, but the same route failed from GitHub Actions. Firecrawl daily credits are exhausted; repeat and archive these extractions after credits reset."
     },
     "rss": {
-      "ids_tested": 24,
-      "stable_usable_feeds": 0,
-      "intermittent_vzn_feed_id": "4_atom",
-      "empty_video_feed_id": "15_atom",
-      "note": "Feed 4_atom yielded a valid VZN Atom entry in one probe, but subsequent fetch was blocked by hCaptcha; not stable enough for unattended monitoring."
-    }
+      "ids_tested": 30,
+      "valid_xml_feeds_from_github_actions": 0,
+      "feeds_with_entries": 0,
+      "all_redirected_to_verify": true,
+      "firecrawl_credit_exhausted": true,
+      "conclusion": "No official RSS feed is usable from GitHub Actions at this time."
+    },
+    "search_fallbacks": {
+      "bing_rss": "reachable but returned unrelated results",
+      "duckduckgo": "bot challenge",
+      "brave": "429 captcha",
+      "startpage": "Anubis JS challenge",
+      "yahoo": "HTTP 500",
+      "google": "200 but no usable parsed results"
+    },
+    "official_news_missing_from_esmao_minimum": 9,
+    "official_news_missing_file": "data/official_news_missing_from_esmao_2026-12-17.json"
   },
   "official_noticeboard_documents": {
     "pdf_links": 26,
@@ -74,5 +89,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "eSMAO noticeboard/news and attachment/OCR pipeline is complete for the current crawl. The official main site is not fully covered because hCaptcha blocks many pages and static document downloads; council archive and several static pages still require alternative-source reconciliation. Do not claim full coverage or create a monitoring baseline yet."
+  "note": "eSMAO noticeboard/news and attachment/OCR pipeline is complete for the current crawl, but the official site has at least 9 2026 news items absent from eSMAO, and its RSS endpoints, direct page downloads and search-engine fallbacks are blocked or unreliable from GitHub Actions. Council archive and static documents remain incomplete. No baseline or schedule."
 }
