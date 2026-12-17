@@ -1,10 +1,6 @@
 name: Test browser-based council PDF downloads
 
 on:
-  push:
-    paths:
-      - "council_browser_download_test.py"
-      - ".github/workflows/council-browser-download-test.yml"
   workflow_dispatch:
 
 permissions:
