@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-12-17",
+  "official_news_page": "https://www.lietavskalucka.sk/oznamy-0.html",
+  "esmao_discovery_dataset": "municipality_discovery.json (206 detail records, 9 news records, 197 noticeboard records)",
+  "official_only_news_count": 9,
+  "items": [
+    {
+      "date": "2026-08-04",
+      "title": "Vyhlásenie času zvýšeného nebezpečenstva vzniku požiaru",
+      "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "attachment": "Vyhlasenie-CZNVP_1_8_2026_ORZA_4.pdf",
+      "official_attachment_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2452123",
+      "esmao_match": false
+    },
+    {
+      "date": "2026-07-24",
+      "title": "Obecné slávnosti v obci Rosina",
+      "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "attachment": null,
+      "esmao_match": false
+    },
+    {
+      "date": "2026-06-05",
+      "title": "Výzva – udržiavanie pozemkov",
+      "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "attachment": null,
+      "esmao_match": false
+    },
+    {
+      "date": "2026-05-27",
+      "title": "Odstávka vody",
+      "official_url": "https://www.lietavskalucka.sk/odstavka-vody-oznam-0/mid/522914/.html",
+      "attachment": null,
+      "esmao_match": false
+    },
+    {
+      "date": "2026-05-11",
+      "title": "Fotografie z behu oslobodenia Lietavskej Lúčky 2026",
+      "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "attachment": "Flickr gallery",
+      "esmao_match": false
+    },
+    {
+      "date": "2026-05-05",
+      "title": "Slovenská republika – Regionálne údaje 2024",
+      "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "attachment": "external Štatistický úrad SR publication",
+      "esmao_match": false
+    },
+    {
+      "date": "2026-04-27",
+      "title": "Stanovisko Cementárne k prašnosti – 21.04.2026",
+      "official_url": "https://www.lietavskalucka.sk/stanovisko-cementarne-k-prasnosti-21-04-2026-oznam/mid/522914/.html",
+      "attachments": [
+        "List-otazky-Lietavska-Lucka.pdf",
+        "Prasnost-CLL.pdf"
+      ],
+      "official_attachment_ids": [
+        "2399172",
+        "2399173"
+      ],
+      "esmao_match": false
+    },
+    {
+      "date": "2026-02-04",
+      "updated": "2026-08-14",
+      "title": "Voľný nebytový priestor v dome služieb",
+      "official_url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "attachment": null,
+      "esmao_match": false
+    },
+    {
+      "date": "2026-01-12",
+      "title": "SEVAK – Oznámenie o zmene ceny a odpočtoch vodomerov",
+      "official_url": "https://www.lietavskalucka.sk/sevak-oznamenie-o-zmene-ceny-a-odpoctoch-vodomerov-oznam/mid/522914/.html",
+      "attachments": [
+        "Oznámenie o zmene ceny",
+        "Informácie o odpočte vodomeru"
+      ],
+      "esmao_match": false
+    }
+  ],
+  "conclusion": "At least nine 2026 official-site news entries (plus the 2026 updated notice about signature verification, if tracked as a content change) are not present in the current eSMAO discovery dataset. Therefore eSMAO alone cannot be treated as a complete mirror of the municipality's official news page. Main-site news monitoring is a separate required source.",
+  "caveat": "This is a verified minimum based on the official news page snapshot and exact-title search against the eSMAO discovery records. It is not asserted to be the exhaustive list of every missing post."
+}
