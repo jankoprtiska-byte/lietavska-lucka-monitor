@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-17T10:11:10Z",
+  "workflow_run_id": 50028519722,
+  "artifact_id": 17101849335,
+  "endpoint": "https://www.bing.com/search?format=rss&q=...",
+  "http_success": true,
+  "xml_success": true,
+  "queries_tested": 6,
+  "useful_municipal_results": 0,
+  "observed_failures": [
+    "site:lietavskalucka.sk/oznamy-0.html returned Microsoft home pages",
+    "site:lietavskalucka.sk/uradna-tabula-0.html returned unrelated biology quiz pages",
+    "site:lietavskalucka.sk/zasadnutie returned unrelated content",
+    "site:lietavskalucka.sk/dokumenty-obce.html returned unrelated content",
+    "site:lietavskalucka.sk with 2026 returned unrelated Microsoft pages",
+    "site:lietavskalucka.sk cementáreň returned unrelated geriatric BMI calculator pages"
+  ],
+  "conclusion": "Bing RSS endpoint is reachable from GitHub Actions but its RSS results are unrelated to the requested site and therefore cannot be used as a trustworthy monitoring fallback. Do not rely on it."
+}
