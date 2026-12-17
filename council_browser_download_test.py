@@ -108,3 +108,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Trigger browser-based PDF download probe.
