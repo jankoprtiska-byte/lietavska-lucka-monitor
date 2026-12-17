@@ -14,3 +14,5 @@ try:
 except Exception as e:out["parse_error"]=repr(e)
 Path("wayback_cdx_batch_probe.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps(out,ensure_ascii=False,indent=2))
+
+# Trigger one-time batched CDX probe.
