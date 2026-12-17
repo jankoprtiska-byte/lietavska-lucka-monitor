@@ -45,7 +45,7 @@ def main():
        lp=LP(); lp.feed(dr.text)
        att=[]
        for link in lp.links:
-        href=urljoin(dr.url,link["href"])
+        href=(BASE+"/"+link["href"].lstrip("/")) if link["href"].startswith("Upload/") else urljoin(dr.url,link["href"])
         if any(href.lower().split("?")[0].endswith(ext) for ext in (".pdf",".doc",".docx",".xls",".xlsx",".jpg",".png",".zip")) or "download.dat" in href.lower():
          ar=s.get(href,headers=HEADERS,timeout=(15,60),allow_redirects=True)
          att.append({"url":href,"status":ar.status_code,"type":ar.headers.get("Content-Type",""),"bytes":len(ar.content),"is_pdf":ar.content.startswith(b"%PDF-")})
