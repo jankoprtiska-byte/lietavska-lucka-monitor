@@ -6,6 +6,11 @@ FEEDS={
  "noticeboard":"/rss/noticeboard/1323?slug=obec-lietavska-lucka",
  "news":"/rss/news/1323?slug=obec-lietavska-lucka",
  "activity":"/rss/activity/1323?slug=obec-lietavska-lucka",
+ "noticeboard_no_slug":"/rss/noticeboard/1323",
+ "noticeboard_owner_param":"/rss/noticeboard/1323?CompanyOwnerID=1323",
+ "noticeboard_alt_slug":"/rss/noticeboard/1323?slug=lietavska-lucka",
+ "news_no_slug":"/rss/news/1323",
+ "activity_no_slug":"/rss/activity/1323",
  "session_candidate":"/rss/session/1323?slug=obec-lietavska-lucka",
  "sessions_candidate":"/rss/sessions/1323?slug=obec-lietavska-lucka",
 }
@@ -21,10 +26,31 @@ def main():
     channel=root.find("./channel")
     item["channel_title"]=channel.findtext("title") if channel is not None else None
     entries=root.findall(".//item")+root.findall(".//{http://www.w3.org/2005/Atom}entry")
-    item["items_count"]=len(entries); item["items"]=[]
+    item["items_count"]=len(entries); item["items"]=[]; item["xml_text"]=r.text
     for n in entries:
      entry={"title":(n.findtext("title") or "").strip(),"link":(n.findtext("link") or "").strip(),"pubDate":(n.findtext("pubDate") or "").strip(),"description":(n.findtext("description") or "").strip(),"guid":(n.findtext("guid") or "").strip()}
      item["items"].append(entry)
+     if name=="news" and entry["link"]:
+      try:
+       dr=s.get(entry["link"],headers=HEADERS,timeout=(15,60),allow_redirects=True)
+       from html.parser import HTMLParser
+       from urllib.parse import urljoin
+       class LP(HTMLParser):
+        def __init__(self): super().__init__(); self.links=[]
+        def handle_starttag(self,t,a):
+         d=dict(a)
+         if t=="a" and d.get("href"): self.links.append({"href":d["href"],"text":""})
+        def handle_data(self,d):
+         if self.links and not self.links[-1]["text"]: self.links[-1]["text"]=d.strip()
+       lp=LP(); lp.feed(dr.text)
+       att=[]
+       for link in lp.links:
+        href=urljoin(dr.url,link["href"])
+        if any(href.lower().split("?")[0].endswith(ext) for ext in (".pdf",".doc",".docx",".xls",".xlsx",".jpg",".png",".zip")) or "download.dat" in href.lower():
+         ar=s.get(href,headers=HEADERS,timeout=(15,60),allow_redirects=True)
+         att.append({"url":href,"status":ar.status_code,"type":ar.headers.get("Content-Type",""),"bytes":len(ar.content),"is_pdf":ar.content.startswith(b"%PDF-")})
+       entry["detail_status"]=dr.status_code; entry["detail_final_url"]=dr.url; entry["attachments"]=att
+      except Exception as de: entry["detail_error"]=repr(de)
     item["valid_xml_feed"]=True
    except Exception as e: item["xml_error"]=str(e)
    results[name]=item
