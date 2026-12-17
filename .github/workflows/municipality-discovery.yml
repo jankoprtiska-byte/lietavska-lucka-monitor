@@ -1,4 +1,5 @@
 name: Municipality discovery and document audit
+# One-time diagnostic refresh trigger 2026-12-17
 
 on:
   workflow_dispatch:
