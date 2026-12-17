@@ -1,0 +1,1074 @@
+{
+  "checked_at": "2026-12-17T11:19:35.780956+00:00",
+  "source": "https://lietavskalucka.esmao.sk/cms/novinky/zoznam",
+  "owner_id": "1323",
+  "year": 2026,
+  "date_range_queries": 16,
+  "unique_news_items": 111,
+  "max_page_size_guard": 12,
+  "method": "Monthly date ranges; any response with 12 or more results is recursively split into halves to avoid silent pagination truncation.",
+  "items": [
+    {
+      "id": "37235",
+      "title": "Vianočné trhy v Lietavskej Lúčke dňa 19. 12. 2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/37235?slug=vianocne-trhy-v-lietavskej-lucke-dna-19-12-2026",
+      "date": "16.12.2026",
+      "context": "16.12.2026 Vianočné trhy v Lietavskej Lúčke dňa 19. 12. 2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "37226",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 12.01., 13.01.2027 a 14.01.2027",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/37226?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-1201-13012027-a-14012027",
+      "date": "15.12.2026",
+      "context": "15.12.2026 Oznámenie o prerušení dodávky elektrickej energie 12.01., 13.01.2027 a 14.01.2027 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "37218",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 12.01. a 13.01.2027",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/37218?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-1201-a-13012027",
+      "date": "14.12.2026",
+      "context": "14.12.2026 Oznámenie o prerušení dodávky elektrickej energie 12.01. a 13.01.2027 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "37205",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 13.01.2027",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/37205?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-13012027",
+      "date": "13.12.2026",
+      "context": "13.12.2026 Oznámenie o prerušení dodávky elektrickej energie 13.01.2027 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "37188",
+      "title": "Oznámenie o zmene vodného a stočného",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/37188?slug=oznamenie-o-zmene-vodneho-a-stocneho",
+      "date": "10.12.2026",
+      "context": "10.12.2026 Oznámenie o zmene vodného a stočného Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "37133",
+      "title": "Informácia o voľnom pracovnom mieste - učiteľ/ka",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/37133?slug=informacia-o-volnom-pracovnom-mieste-ucitelka",
+      "date": "02.12.2026",
+      "context": "02.12.2026 Informácia o voľnom pracovnom mieste - učiteľ/ka Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "37094",
+      "title": "MIKULÁŠ 2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/37094?slug=mikulas-2026",
+      "date": "25.11.2026",
+      "context": "25.11.2026 MIKULÁŠ 2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "37043",
+      "title": "Výluka na železničnej trati Žilina - Rajec - 27.11.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/37043?slug=vyluka-na-zeleznicnej-trati-zilina-rajec-27112026",
+      "date": "20.11.2026",
+      "context": "20.11.2026 Výluka na železničnej trati Žilina - Rajec - 27.11.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36972",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36972?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "10.11.2026",
+      "context": "10.11.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36938",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36938?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "05.11.2026",
+      "context": "05.11.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36907",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 26.11.2026, 27.11.2026 a 30.11.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36907?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-26112026-27112026-a-30112026",
+      "date": "02.11.2026",
+      "context": "02.11.2026 Oznámenie o prerušení dodávky elektrickej energie 26.11.2026, 27.11.2026 a 30.11.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36902",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36902?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "02.11.2026",
+      "context": "02.11.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36893",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 26.11.2026 a 27.11.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36893?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-26112026-a-27112026",
+      "date": "30.10.2026",
+      "context": "30.10.2026 Oznámenie o prerušení dodávky elektrickej energie 26.11.2026 a 27.11.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36877",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 25.11.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36877?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-25112026",
+      "date": "28.10.2026",
+      "context": "28.10.2026 Oznámenie o prerušení dodávky elektrickej energie 25.11.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36878",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 16.11.2026, 17.11.2026, 18.11.2026, 19.11.2026, 20.11.2026, 23.11.2026 a 24.11.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36878?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-16112026-17112026-18112026-19112026-20112026-23112026-a-24112026",
+      "date": "28.10.2026",
+      "context": "28.10.2026 Oznámenie o prerušení dodávky elektrickej energie 16.11.2026, 17.11.2026, 18.11.2026, 19.11.2026, 20.11.2026, 23.11.2026 a 24.11.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36871",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36871?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "28.10.2026",
+      "context": "28.10.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36842",
+      "title": "Zápisnica MVK o výsledku volieb zo dňa 24. 10. 2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36842?slug=zapisnica-mvk-o-vysledku-volieb-zo-dna-24-10-2026",
+      "date": "25.10.2026",
+      "context": "25.10.2026 Zápisnica MVK o výsledku volieb zo dňa 24. 10. 2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36832",
+      "title": "Voľba do prenosnej hlasovacej schránky",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36832?slug=volba-do-prenosnej-hlasovacej-schranky",
+      "date": "23.10.2026",
+      "context": "23.10.2026 Voľba do prenosnej hlasovacej schránky Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36827",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36827?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "22.10.2026",
+      "context": "22.10.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36789",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 16.11.2026, 17.11.2026, 18.11.2026 a 19.11.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36789?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-16112026-17112026-18112026-a-19112026",
+      "date": "19.10.2026",
+      "context": "19.10.2026 Oznámenie o prerušení dodávky elektrickej energie 16.11.2026, 17.11.2026, 18.11.2026 a 19.11.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36764",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 16.11.2026, 17.11.2026 a 18.11.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36764?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-16112026-17112026-a-18112026",
+      "date": "15.10.2026",
+      "context": "15.10.2026 Oznámenie o prerušení dodávky elektrickej energie 16.11.2026, 17.11.2026 a 18.11.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36734",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36734?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "13.10.2026",
+      "context": "13.10.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36726",
+      "title": "Predchádzanie vzniku požiarov",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36726?slug=predchadzanie-vzniku-poziarov",
+      "date": "12.10.2026",
+      "context": "12.10.2026 Predchádzanie vzniku požiarov Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36713",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36713?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "11.10.2026",
+      "context": "11.10.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36698",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36698?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "09.10.2026",
+      "context": "09.10.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36680",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 03.11.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36680?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-03112026",
+      "date": "07.10.2026",
+      "context": "07.10.2026 Oznámenie o prerušení dodávky elektrickej energie 03.11.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36661",
+      "title": "Lúčanská kvapka krvi 12.10.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36661?slug=lucanska-kvapka-krvi-12102026",
+      "date": "06.10.2026",
+      "context": "06.10.2026 Lúčanská kvapka krvi 12.10.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36654",
+      "title": "Slávnostné otvorenie bábkovej sály v dome kultúry",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36654?slug=slavnostne-otvorenie-babkovej-saly-v-dome-kultury",
+      "date": "05.10.2026",
+      "context": "05.10.2026 Slávnostné otvorenie bábkovej sály v dome kultúry Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36628",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36628?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "01.10.2026",
+      "context": "01.10.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36607",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 28.10.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36607?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-28102026",
+      "date": "29.09.2026",
+      "context": "29.09.2026 Oznámenie o prerušení dodávky elektrickej energie 28.10.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36592",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36592?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "28.09.2026",
+      "context": "28.09.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36594",
+      "title": "Kurz brušných tancov v kultúrnom dome",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36594?slug=kurz-brusnych-tancov-v-kulturnom-dome",
+      "date": "28.09.2026",
+      "context": "28.09.2026 Kurz brušných tancov v kultúrnom dome Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36581",
+      "title": "Výluka na železničnej trati Žilina - Rajec - 29. a 30.9.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36581?slug=vyluka-na-zeleznicnej-trati-zilina-rajec-29-a-3092026",
+      "date": "25.09.2026",
+      "context": "25.09.2026 Výluka na železničnej trati Žilina - Rajec - 29. a 30.9.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36532",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36532?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "18.09.2026",
+      "context": "18.09.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36438",
+      "title": "Skúška sirén",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36438?slug=skuska-siren",
+      "date": "09.09.2026",
+      "context": "09.09.2026 Skúška sirén Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36428",
+      "title": "Jesenné trhy v obci",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36428?slug=jesenne-trhy-v-obci",
+      "date": "08.09.2026",
+      "context": "08.09.2026 Jesenné trhy v obci Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36429",
+      "title": "Zoznam zaregistrovaných kandidátov pre voľby do obecného zastupiteľstva a starostu obce Lietavská Lúčka",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36429?slug=zoznam-zaregistrovanych-kandidatov-pre-volby-do-obecneho-zastupitelstva-a-starostu-obce-lietavska-lucka",
+      "date": "08.09.2026",
+      "context": "08.09.2026 Zoznam zaregistrovaných kandidátov pre voľby do obecného zastupiteľstva a starostu obce Lietavská Lúčka Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36422",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36422?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "08.09.2026",
+      "context": "08.09.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36406",
+      "title": "Upozornenie na úhradu nedoplatkov",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36406?slug=upozornenie-na-uhradu-nedoplatkov",
+      "date": "04.09.2026",
+      "context": "04.09.2026 Upozornenie na úhradu nedoplatkov Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36377",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36377?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "02.09.2026",
+      "context": "02.09.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36332",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36332?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "26.08.2026",
+      "context": "26.08.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36330",
+      "title": "Voľby do orgánov samosprávy v obci - podanie kandidátnych listín",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36330?slug=volby-do-organov-samospravy-v-obci-podanie-kandidatnych-listin",
+      "date": "25.08.2026",
+      "context": "25.08.2026 Voľby do orgánov samosprávy v obci - podanie kandidátnych listín Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36288",
+      "title": "Oslavy SNP",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36288?slug=oslavy-snp",
+      "date": "19.08.2026",
+      "context": "19.08.2026 Oslavy SNP Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36262",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36262?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "17.08.2026",
+      "context": "17.08.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36252",
+      "title": "Voľný nebytový priestor v dome služieb",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36252?slug=volny-nebytovy-priestor-v-dome-sluzieb",
+      "date": "14.08.2026",
+      "context": "14.08.2026 Voľný nebytový priestor v dome služieb Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36214",
+      "title": "Čipovanie smetných nádob",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36214?slug=cipovanie-smetnych-nadob",
+      "date": "10.08.2026",
+      "context": "10.08.2026 Čipovanie smetných nádob Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36211",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36211?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "10.08.2026",
+      "context": "10.08.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36174",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36174?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "06.08.2026",
+      "context": "06.08.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36120",
+      "title": "Zberný dvor v stredu 5.8.2026 ZATVORENÝ",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36120?slug=zberny-dvor-v-stredu-582026-zatvoreny",
+      "date": "04.08.2026",
+      "context": "04.08.2026 Zberný dvor v stredu 5.8.2026 ZATVORENÝ Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36059",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36059?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "30.07.2026",
+      "context": "30.07.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36044",
+      "title": "Lietavské letné slávnosti",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36044?slug=lietavske-letne-slavnosti",
+      "date": "29.07.2026",
+      "context": "29.07.2026 Lietavské letné slávnosti Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36039",
+      "title": "Lietavské slávnosti",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36039?slug=lietavske-slavnosti",
+      "date": "29.07.2026",
+      "context": "29.07.2026 Lietavské slávnosti Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36012",
+      "title": "Obecné slávnosti v obci Rosina",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36012?slug=obecne-slavnosti-v-obci-rosina",
+      "date": "24.07.2026",
+      "context": "24.07.2026 Obecné slávnosti v obci Rosina Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "36008",
+      "title": "Výluka na železničnej trati Žilina - Rajec - od 21.07.2026 do 30.07.2026 - aktualizácia",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/36008?slug=vyluka-na-zeleznicnej-trati-zilina-rajec-od-21072026-do-30072026-aktualizacia",
+      "date": "24.07.2026",
+      "context": "24.07.2026 Výluka na železničnej trati Žilina - Rajec - od 21.07.2026 do 30.07.2026 - aktualizácia Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35977",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35977?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "20.07.2026",
+      "context": "20.07.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35979",
+      "title": "Výluka na železničnej trati Žilina - Rajec - od 21.07.2026 do 30.07.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35979?slug=vyluka-na-zeleznicnej-trati-zilina-rajec-od-21072026-do-30072026",
+      "date": "20.07.2026",
+      "context": "20.07.2026 Výluka na železničnej trati Žilina - Rajec - od 21.07.2026 do 30.07.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35896",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35896?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "06.07.2026",
+      "context": "06.07.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35885",
+      "title": "Odvolanie času zvýšeného nebezpečenstva vzniku požiaru",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35885?slug=odvolanie-casu-zvyseneho-nebezpecenstva-vzniku-poziaru",
+      "date": "03.07.2026",
+      "context": "03.07.2026 Odvolanie času zvýšeného nebezpečenstva vzniku požiaru Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35833",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35833?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "29.06.2026",
+      "context": "29.06.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35816",
+      "title": "Uzatvorenie detského ihriska pri obecnom úrade",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35816?slug=uzatvorenie-detskeho-ihriska-pri-obecnom-urade",
+      "date": "25.06.2026",
+      "context": "25.06.2026 Uzatvorenie detského ihriska pri obecnom úrade Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35794",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35794?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "24.06.2026",
+      "context": "24.06.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35754",
+      "title": "Oznámenie o výkone trhacích prác dňa 19. 6. 2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35754?slug=oznamenie-o-vykone-trhacich-prac-dna-19-6-2026",
+      "date": "18.06.2026",
+      "context": "18.06.2026 Oznámenie o výkone trhacích prác dňa 19. 6. 2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35677",
+      "title": "Výzva - udržiavanie pozemkov",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35677?slug=vyzva-udrziavanie-pozemkov",
+      "date": "05.06.2026",
+      "context": "05.06.2026 Výzva - udržiavanie pozemkov Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35580",
+      "title": "Vyhlásenie času zvýšeného nebezpečenstva vzniku požiaru",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35580?slug=vyhlasenie-casu-zvyseneho-nebezpecenstva-vzniku-poziaru",
+      "date": "26.05.2026",
+      "context": "26.05.2026 Vyhlásenie času zvýšeného nebezpečenstva vzniku požiaru Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35577",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35577?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "26.05.2026",
+      "context": "26.05.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35560",
+      "title": "Informácia o voľnom pracovnom mieste - učiteľ/ka",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35560?slug=informacia-o-volnom-pracovnom-mieste-ucitelka",
+      "date": "22.05.2026",
+      "context": "22.05.2026 Informácia o voľnom pracovnom mieste - učiteľ/ka Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35546",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35546?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "21.05.2026",
+      "context": "21.05.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35487",
+      "title": "Odvolanie času zvýšeného nebezpečenstva vzniku požiaru",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35487?slug=odvolanie-casu-zvyseneho-nebezpecenstva-vzniku-poziaru",
+      "date": "13.05.2026",
+      "context": "13.05.2026 Odvolanie času zvýšeného nebezpečenstva vzniku požiaru Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35473",
+      "title": "Pozývame Vás na Majáles v Lietavskej Lúčke dňa 23. 5. 2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35473?slug=pozyvame-vas-na-majales-v-lietavskej-lucke-dna-23-5-2026",
+      "date": "12.05.2026",
+      "context": "12.05.2026 Pozývame Vás na Majáles v Lietavskej Lúčke dňa 23. 5. 2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35471",
+      "title": "Súťaž vo varení guľášu počas Majálesu - pokyny pre súťažiacich",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35471?slug=sutaz-vo-vareni-gulasu-pocas-majalesu-pokyny-pre-sutaziacich",
+      "date": "12.05.2026",
+      "context": "12.05.2026 Súťaž vo varení guľášu počas Majálesu - pokyny pre súťažiacich Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35453",
+      "title": "Fotografie z behu oslobodenia Lietavskej Lúčky 2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35453?slug=fotografie-z-behu-oslobodenia-lietavskej-lucky-2026",
+      "date": "11.05.2026",
+      "context": "11.05.2026 Fotografie z behu oslobodenia Lietavskej Lúčky 2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35444",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35444?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "08.05.2026",
+      "context": "08.05.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35421",
+      "title": "Zákaz vjazdu",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35421?slug=zakaz-vjazdu",
+      "date": "06.05.2026",
+      "context": "06.05.2026 Zákaz vjazdu Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35416",
+      "title": "Slovenská republika ‐ Regionálne údaje 2024",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35416?slug=slovenska-republika-regionalne-udaje-2024",
+      "date": "05.05.2026",
+      "context": "05.05.2026 Slovenská republika ‐ Regionálne údaje 2024 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35404",
+      "title": "Povinné očkovanie psov a mačiek",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35404?slug=povinne-ockovanie-psov-a-maciek",
+      "date": "04.05.2026",
+      "context": "04.05.2026 Povinné očkovanie psov a mačiek Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35393",
+      "title": "Informácia o voľnom pracovnom mieste - učiteľ/ka",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35393?slug=informacia-o-volnom-pracovnom-mieste-ucitelka",
+      "date": "04.05.2026",
+      "context": "04.05.2026 Informácia o voľnom pracovnom mieste - učiteľ/ka Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35360",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35360?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "29.04.2026",
+      "context": "29.04.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35339",
+      "title": "Stanovisko Cementárne k prašnosti - 21.04.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35339?slug=stanovisko-cementarne-k-prasnosti-21042026",
+      "date": "27.04.2026",
+      "context": "27.04.2026 Stanovisko Cementárne k prašnosti - 21.04.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35335",
+      "title": "Stanovisko Cementárne k prašnosti",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35335?slug=stanovisko-cementarne-k-prasnosti",
+      "date": "27.04.2026",
+      "context": "27.04.2026 Stanovisko Cementárne k prašnosti Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35326",
+      "title": "12. Lúčanské hody",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35326?slug=12-lucanske-hody",
+      "date": "26.04.2026",
+      "context": "26.04.2026 12. Lúčanské hody Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35297",
+      "title": "DIVIDENDY - Urbár Patúch",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35297?slug=dividendy-urbar-patuch",
+      "date": "22.04.2026",
+      "context": "22.04.2026 DIVIDENDY - Urbár Patúch Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35280",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35280?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "21.04.2026",
+      "context": "21.04.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35267",
+      "title": "Voľné pracovné miesto - upratovačky na zastupovanie počas PN do Základnej školy Lietavská Lúčka",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35267?slug=volne-pracovne-miesto-upratovacky-na-zastupovanie-pocas-pn-do-zakladnej-skoly-lietavska-lucka",
+      "date": "20.04.2026",
+      "context": "20.04.2026 Voľné pracovné miesto - upratovačky na zastupovanie počas PN do Základnej školy Lietavská Lúčka Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35256",
+      "title": "48. ročník Výstupu na Žibrid - Memoriál Štefana Jureckého",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35256?slug=48-rocnik-vystupu-na-zibrid-memorial-stefana-jureckeho",
+      "date": "17.04.2026",
+      "context": "17.04.2026 48. ročník Výstupu na Žibrid - Memoriál Štefana Jureckého Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35213",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35213?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "15.04.2026",
+      "context": "15.04.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35179",
+      "title": "Beh oslobodenia 9. mája 2026 - HARMONOGRAM",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35179?slug=beh-oslobodenia-9-maja-2026-harmonogram",
+      "date": "13.04.2026",
+      "context": "13.04.2026 Beh oslobodenia 9. mája 2026 - HARMONOGRAM Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35132",
+      "title": "Odstávka vody",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35132?slug=odstavka-vody",
+      "date": "02.04.2026",
+      "context": "02.04.2026 Odstávka vody Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35056",
+      "title": "Zápis do 1. ročníka pre školský rok 2026/2027",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35056?slug=zapis-do-1-rocnika-pre-skolsky-rok-20262027",
+      "date": "26.03.2026",
+      "context": "26.03.2026 Zápis do 1. ročníka pre školský rok 2026/2027 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35038",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 28.4.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35038?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-2842026",
+      "date": "24.03.2026",
+      "context": "24.03.2026 Oznámenie o prerušení dodávky elektrickej energie 28.4.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35030",
+      "title": "Výluka na železničnej trati Žilina - Rajec - od 25.03.2026 do 26.03.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35030?slug=vyluka-na-zeleznicnej-trati-zilina-rajec-od-25032026-do-26032026",
+      "date": "22.03.2026",
+      "context": "22.03.2026 Výluka na železničnej trati Žilina - Rajec - od 25.03.2026 do 26.03.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "35010",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/35010?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "19.03.2026",
+      "context": "19.03.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34939",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 13.4.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34939?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-1342026",
+      "date": "11.03.2026",
+      "context": "11.03.2026 Oznámenie o prerušení dodávky elektrickej energie 13.4.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34924",
+      "title": "Ochrana vodných tokov a ich pobrežných pásiem",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34924?slug=ochrana-vodnych-tokov-a-ich-pobreznych-pasiem",
+      "date": "09.03.2026",
+      "context": "09.03.2026 Ochrana vodných tokov a ich pobrežných pásiem Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34903",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 7.4.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34903?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-742026",
+      "date": "06.03.2026",
+      "context": "06.03.2026 Oznámenie o prerušení dodávky elektrickej energie 7.4.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34907",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34907?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "06.03.2026",
+      "context": "06.03.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34848",
+      "title": "Lúčanská kvapka krvi 16.03.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34848?slug=lucanska-kvapka-krvi-16032026",
+      "date": "02.03.2026",
+      "context": "02.03.2026 Lúčanská kvapka krvi 16.03.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34833",
+      "title": "Turnaj v hre Osadníci z Catanu v kultúrnom dome dňa 14. 03. 2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34833?slug=turnaj-v-hre-osadnici-z-catanu-v-kulturnom-dome-dna-14-03-2026",
+      "date": "26.02.2026",
+      "context": "26.02.2026 Turnaj v hre Osadníci z Catanu v kultúrnom dome dňa 14. 03. 2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34807",
+      "title": "Zatvorenie zdravotného strediska dňa 25. 2. 2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34807?slug=zatvorenie-zdravotneho-strediska-dna-25-2-2026",
+      "date": "23.02.2026",
+      "context": "23.02.2026 Zatvorenie zdravotného strediska dňa 25. 2. 2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34770",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 17.02.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34770?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-17022026",
+      "date": "16.02.2026",
+      "context": "16.02.2026 Oznámenie o prerušení dodávky elektrickej energie 17.02.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34728",
+      "title": "2 percentá pre všetkých",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34728?slug=2-percenta-pre-vsetkych",
+      "date": "12.02.2026",
+      "context": "12.02.2026 2 percentá pre všetkých Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34722",
+      "title": "Valentín na Lietavskom hrade",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34722?slug=valentin-na-lietavskom-hrade",
+      "date": "10.02.2026",
+      "context": "10.02.2026 Valentín na Lietavskom hrade Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34718",
+      "title": "Voľné nebytové priestory v dome služieb",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34718?slug=volne-nebytove-priestory-v-dome-sluzieb",
+      "date": "09.02.2026",
+      "context": "09.02.2026 Voľné nebytové priestory v dome služieb Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34683",
+      "title": "Voľné nebytové priestorv v dome služieb",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34683?slug=volne-nebytove-priestorv-v-dome-sluzieb",
+      "date": "04.02.2026",
+      "context": "04.02.2026 Voľné nebytové priestorv v dome služieb Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34542",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34542?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "28.01.2026",
+      "context": "28.01.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34361",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 25.02.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34361?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-25022026",
+      "date": "21.01.2026",
+      "context": "21.01.2026 Oznámenie o prerušení dodávky elektrickej energie 25.02.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34356",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 04.02.2026 - kópia",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34356?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-04022026-kopia",
+      "date": "21.01.2026",
+      "context": "21.01.2026 Oznámenie o prerušení dodávky elektrickej energie 04.02.2026 - kópia Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34358",
+      "title": "Oznámenie o výkone trhacích prác",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34358?slug=oznamenie-o-vykone-trhacich-prac",
+      "date": "21.01.2026",
+      "context": "21.01.2026 Oznámenie o výkone trhacích prác Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34289",
+      "title": "Novoročný koncert vo Višňovom",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34289?slug=novorocny-koncert-vo-visnovom",
+      "date": "13.01.2026",
+      "context": "13.01.2026 Novoročný koncert vo Višňovom Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34285",
+      "title": "Oznámenie o prerušení dodávky elektrickej energie 04.02.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34285?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-04022026",
+      "date": "12.01.2026",
+      "context": "12.01.2026 Oznámenie o prerušení dodávky elektrickej energie 04.02.2026 Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34284",
+      "title": "SEVAK - Oznámenie o zmene ceny a odpočtoch vodomerov",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34284?slug=sevak-oznamenie-o-zmene-ceny-a-odpoctoch-vodomerov",
+      "date": "12.01.2026",
+      "context": "12.01.2026 SEVAK - Oznámenie o zmene ceny a odpočtoch vodomerov Zdroj: www.lietavskalucka.sk"
+    },
+    {
+      "id": "34256",
+      "title": "Výzva na podanie priznania k dani z nehnuteľností na rok 2026 do 31.1.2026",
+      "url": "https://lietavskalucka.esmao.sk/cms/news/34256?slug=vyzva-na-podanie-priznania-k-dani-z-nehnutelnosti-na-rok-2026-do-3112026",
+      "date": "05.01.2026",
+      "context": "05.01.2026 Výzva na podanie priznania k dani z nehnuteľností na rok 2026 do 31.1.2026 Zdroj: www.lietavskalucka.sk"
+    }
+  ],
+  "queries": [
+    {
+      "from": "2026-01-01",
+      "to": "2026-01-31",
+      "status": 200,
+      "count": 8,
+      "ids": [
+        "34542",
+        "34361",
+        "34356",
+        "34358",
+        "34289",
+        "34285",
+        "34284",
+        "34256"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-02-01",
+      "to": "2026-02-28",
+      "status": 200,
+      "count": 7,
+      "ids": [
+        "34833",
+        "34807",
+        "34770",
+        "34728",
+        "34722",
+        "34718",
+        "34683"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-03-01",
+      "to": "2026-03-31",
+      "status": 200,
+      "count": 9,
+      "ids": [
+        "35056",
+        "35038",
+        "35030",
+        "35010",
+        "34939",
+        "34924",
+        "34903",
+        "34907",
+        "34848"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-04-01",
+      "to": "2026-04-30",
+      "status": 200,
+      "count": 11,
+      "ids": [
+        "35360",
+        "35339",
+        "35335",
+        "35326",
+        "35297",
+        "35280",
+        "35267",
+        "35256",
+        "35213",
+        "35179",
+        "35132"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-05-01",
+      "to": "2026-05-31",
+      "status": 200,
+      "count": 13,
+      "ids": [
+        "35580",
+        "35577",
+        "35560",
+        "35546",
+        "35487",
+        "35473",
+        "35471",
+        "35453",
+        "35444",
+        "35421",
+        "35416",
+        "35404",
+        "35393"
+      ],
+      "split": true
+    },
+    {
+      "from": "2026-05-01",
+      "to": "2026-05-16",
+      "status": 200,
+      "count": 9,
+      "ids": [
+        "35487",
+        "35473",
+        "35471",
+        "35453",
+        "35444",
+        "35421",
+        "35416",
+        "35404",
+        "35393"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-05-17",
+      "to": "2026-05-31",
+      "status": 200,
+      "count": 4,
+      "ids": [
+        "35580",
+        "35577",
+        "35560",
+        "35546"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-06-01",
+      "to": "2026-06-30",
+      "status": 200,
+      "count": 5,
+      "ids": [
+        "35833",
+        "35816",
+        "35794",
+        "35754",
+        "35677"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-07-01",
+      "to": "2026-07-31",
+      "status": 200,
+      "count": 9,
+      "ids": [
+        "36059",
+        "36044",
+        "36039",
+        "36012",
+        "36008",
+        "35977",
+        "35979",
+        "35896",
+        "35885"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-08-01",
+      "to": "2026-08-31",
+      "status": 200,
+      "count": 9,
+      "ids": [
+        "36332",
+        "36330",
+        "36288",
+        "36262",
+        "36252",
+        "36214",
+        "36211",
+        "36174",
+        "36120"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-09-01",
+      "to": "2026-09-30",
+      "status": 200,
+      "count": 11,
+      "ids": [
+        "36607",
+        "36592",
+        "36594",
+        "36581",
+        "36532",
+        "36438",
+        "36428",
+        "36429",
+        "36422",
+        "36406",
+        "36377"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-10-01",
+      "to": "2026-10-31",
+      "status": 200,
+      "count": 15,
+      "ids": [
+        "36893",
+        "36877",
+        "36878",
+        "36871",
+        "36842",
+        "36832",
+        "36827",
+        "36789",
+        "36764",
+        "36734",
+        "36726",
+        "36713",
+        "36698",
+        "36680",
+        "36661"
+      ],
+      "split": true
+    },
+    {
+      "from": "2026-10-01",
+      "to": "2026-10-16",
+      "status": 200,
+      "count": 9,
+      "ids": [
+        "36764",
+        "36734",
+        "36726",
+        "36713",
+        "36698",
+        "36680",
+        "36661",
+        "36654",
+        "36628"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-10-17",
+      "to": "2026-10-31",
+      "status": 200,
+      "count": 8,
+      "ids": [
+        "36893",
+        "36877",
+        "36878",
+        "36871",
+        "36842",
+        "36832",
+        "36827",
+        "36789"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-11-01",
+      "to": "2026-11-30",
+      "status": 200,
+      "count": 6,
+      "ids": [
+        "37094",
+        "37043",
+        "36972",
+        "36938",
+        "36907",
+        "36902"
+      ],
+      "split": false
+    },
+    {
+      "from": "2026-12-01",
+      "to": "2026-12-31",
+      "status": 200,
+      "count": 6,
+      "ids": [
+        "37235",
+        "37226",
+        "37218",
+        "37205",
+        "37188",
+        "37133"
+      ],
+      "split": false
+    }
+  ]
+}
