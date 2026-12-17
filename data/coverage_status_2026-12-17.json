@@ -95,10 +95,19 @@
       "correction": "The earlier HTTP 403 was caused by the separate diagnostic script using a wrong hostname with a hyphen. The main municipality crawler already uses the correct hostname; eSMAO itself is accessible."
     },
     "esmao_news_archive": {
-      "current_listing_items": 9,
-      "older_news_record_found_via_search": "Oznámenie o výkone trhacích prác, 08.09.2026, cms/news/36422",
-      "archive_completeness": "not_verified",
-      "note": "The current 9-item listing is not proof that the entire historical news archive has been mapped. Fourteen 2026 official-site posts were not found in the current crawl, but may be in older eSMAO archive pages."
+      "current_unfiltered_listing_items": 9,
+      "date_filtered_2026_archive_records": 113,
+      "date_range_queries": 16,
+      "inventory_file": "data/esmao_news_archive_inventory_2026.json",
+      "pagination_guard": "All intervals with 12 or more results recursively split; monthly queries overlap by one day to avoid date-boundary omissions.",
+      "reconciliation_of_14_official_posts": {
+        "exact_matches": 8,
+        "probable_matches": 2,
+        "similar_title_other_date": 2,
+        "not_found": 2,
+        "file": "data/official_news_missing_from_esmao_2026-12-17.json"
+      },
+      "completeness": "113 distinct 2026 eSMAO records recovered by date filtering; two official-site posts not found in eSMAO and two only have similar titles on different dates."
     },
     "financial_disclosures": {
       "contracts": "verejnystat API works; 166 buyer contracts and 9 supplier contracts in 2026; latest buyer record 16.12.2026",
@@ -161,7 +170,7 @@
       "procurement": "UVO/CRZ-derived summary available; no 2026 result listed in the profile snapshot, but this is not a complete substitute for the municipality's own pages"
     },
     "eSMAO_live_status_note": "Full crawl and OCR audit on the canonical host succeeded in workflow run 50020015080; the 16.12.2026 snapshot remains valid.",
-    "official_news_not_found_in_current_esmao_snapshot_minimum": 14,
+    "official_news_not_found_in_current_esmao_snapshot_minimum": 2,
     "page_inventory": {
       "discovered_pages": 100,
       "content_returned": 25,
@@ -296,5 +305,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "The official main site remains partially blocked for direct automated crawling by hCaptcha. eSMAO provides a complete snapshot of 197 noticeboard records and OCR audit, but its news listing only exposes nine recent records and older archive completeness is unverified. At least 14 official 2026 news entries are not found in the current eSMAO snapshot. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified. Financial registers are readable in the official search index (2,006 orders; 5,975 invoices) but direct automated retrieval is hCaptcha-blocked. Auxiliary site inventory: 100 discovered pages (25 content returned, 75 hCaptcha); 359 file links across 8 accessible sections, none of 5 representative auxiliary downloads passed hCaptcha. No baseline and no daily schedule."
+  "note": "The eSMAO canonical host is accessible. Its unfiltered news listing shows only nine current records, but date-filtered queries recovered 113 distinct 2026 news records. Comparison with 14 known official-site posts found 8 exact matches, 2 probable matches, 2 similar titles on other dates and 2 not found. Static documents: 26/30 exact PDFs text-extracted, one alternative PHSR copy, one transient KPSS extraction, one unresolved PDF, one HTML alternative. Council archive: 8/25 PDFs text-verified. Financial registers are readable in the official search index (2,006 orders; 5,975 invoices) but direct automated retrieval is hCaptcha-blocked. Auxiliary site inventory: 100 discovered pages (25 content returned, 75 hCaptcha); 359 file links across 8 accessible sections, none of 5 representative auxiliary downloads passed hCaptcha. No baseline and no daily schedule."
 }
