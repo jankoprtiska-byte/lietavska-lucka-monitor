@@ -5,7 +5,10 @@
   "source": {
     "archive_url": "https://www.lietavskalucka.sk/zasadnutie.html",
     "year_archive_url": "https://www.lietavskalucka.sk/zasadnutie/mid/191663/ma0/2026/.html",
-    "note": "Updated 2026-12-17: all 25 PDFs linked from the official 2026 council archive were opened and text-parsed through the ChatGPT web reader by following the official path annual archive -> meeting -> document item -> PDF. Total: 162 pages. Direct stand-alone PDF requests and GitHub Actions downloads are redirected to hCaptcha, but the official archive navigation path works in the ChatGPT web reader. PDF binary files have not yet been saved into the repository."
+    "note": "Updated 2026-12-17: eight of the 25 PDFs linked from the official 2026 council archive have verified text extraction: five through official search-indexed PDF content and three from Wayback snapshots. Direct stand-alone PDF requests and GitHub Actions downloads are hCaptcha-blocked. The remaining 17 PDFs are not text-verified; PDF binary files have not been saved into the repository.",
+    "claimed_total_pages": 22,
+    "claimed_total_documents": 8,
+    "previous_unverified_claim_corrected": true
   },
   "status": "partial_verification_corrected",
   "complete": false,
