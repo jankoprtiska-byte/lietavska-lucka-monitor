@@ -4,7 +4,7 @@ import base64, hashlib, json, os, re, sys, time
 from pathlib import Path
 import requests
 import fitz
-from rapidocr import EngineType, LangDet, ModelType, OCRVersion, RapidOCR
+from rapidocr import EngineType, ModelType, OCRVersion, RapidOCR\nimport numpy as np
 
 ROOT = Path(__file__).resolve().parent
 MANIFEST = ROOT / "data/council_2026_seed.json"
