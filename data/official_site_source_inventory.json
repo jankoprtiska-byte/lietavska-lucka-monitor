@@ -10,7 +10,10 @@
       "items_seen": 14,
       "attachments_seen": 11,
       "coverage": "partial_in_automated_monitor",
-      "notes": "Main page has 14 announcements and 11 attachments. All 11 attachments have now been opened and text-read via the ChatGPT web reader. The 2-page cement-industry response and 8-page older school-meal subsidy document were visually OCR-read from PDF page images; the remaining PDFs exposed text. The 9-item eSMAO news list does not cover the full official announcements page, so the main-site news archive needs its own monitoring route."
+      "notes": "Main page has 14 announcements and 11 attachments (27 PDF pages total). All 11 PDFs were opened and text-read. The 2-page cement-industry response and 8-page older school-meal subsidy document were visually OCR-read from PDF page images; the remaining PDFs exposed text. The 9-item eSMAO news list does not cover the full official announcements page, so the main-site news archive needs its own monitoring route.",
+      "attachments_opened": 11,
+      "pdf_pages": 27,
+      "scanned_pages_visually_ocr_read": 10
     },
     {
       "name": "Úradná tabuľa",
@@ -153,7 +156,8 @@
       "attachments_opened": 11,
       "scanned_pages_visually_ocr_read": 10,
       "coverage": "current_page_and_attachments_text_reviewed",
-      "notes": "The main-site page contains older announcements not represented in the 9-item eSMAO news feed. All 11 linked PDFs were opened; scanned PDFs were read from page images."
+      "notes": "The main-site page contains older announcements not represented in the 9-item eSMAO news feed. All 11 linked PDFs were opened; scanned PDFs were read from page images.",
+      "pdf_pages": 27
     }
   ],
   "official_rss_audit": {
