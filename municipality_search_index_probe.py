@@ -109,6 +109,13 @@ def main():
             report["results"].append(row)
             print(json.dumps({k:v for k,v in row.items() if k not in ("items","url")},ensure_ascii=False),flush=True)
             time.sleep(1)
+    html_results=[]
+    for query in QUERIES:
+        q=urllib.parse.quote(query)
+        html_results.append(probe_html_engine("duckduckgo_html","https://html.duckduckgo.com/html/?q="+q))
+        html_results.append(probe_html_engine("brave_html","https://search.brave.com/search?q="+q+"&source=web"))
+    report["html_search_results"]=html_results
+    report["html_search_successes"]=sum(r["status"]=="relevant_results" for r in html_results)
     report["successful_feeds"]=sum(r["status"]=="rss_ok" for r in report["results"])
     report["total_feeds"]=len(report["results"])
     report["total_indexed_items"]=sum(r.get("item_count",0) for r in report["results"])
