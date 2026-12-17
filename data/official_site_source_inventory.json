@@ -10,14 +10,14 @@
       "items_seen": 14,
       "attachments_seen": 11,
       "coverage": "partial_in_automated_monitor",
-      "notes": "Main page has 14 announcements and 11 attachments. Ten attachments were opened or page-count verified via the ChatGPT web reader; one Orange fibre PDF was not accessible. A 2-page scanned cement-industry response was visually OCR-read; an 8-page older scanned subsidy PDF remains to be OCR-reviewed. The 9-item eSMAO news list does not cover the full official announcements page."
+      "notes": "Main page has 14 announcements and 11 attachments. All 11 attachments have now been opened and text-read via the ChatGPT web reader. The 2-page cement-industry response and 8-page older school-meal subsidy document were visually OCR-read from PDF page images; the remaining PDFs exposed text. The 9-item eSMAO news list does not cover the full official announcements page, so the main-site news archive needs its own monitoring route."
     },
     {
       "name": "Úradná tabuľa",
       "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
       "web_reader_access": "accessible",
       "coverage": "cross_checked_against_esmao",
-      "notes": "Current official page entries (16 Dec, 14 Dec, two 7 Dec items, 12 Nov, 14 Oct, 2 Feb) were matched to eSMAO records. Official page also links to council meetings."
+      "notes": "The current official page records from 16 Dec, 14 Dec, 7 Dec (two items), 12 Nov, 14 Oct and 2 Feb were matched to eSMAO records. The official page also lists two recent council meetings, which are handled through the separate council archive."
     },
     {
       "name": "Zasadnutie",
@@ -34,14 +34,14 @@
       "url": "https://www.lietavskalucka.sk/rss.html",
       "web_reader_access": "accessible",
       "coverage": "catalogued_but_feed_endpoints_blocked",
-      "notes": "11 official feeds listed. All 11 feed IDs were tested on both www and bare domains (22 requests); all redirected to hCaptcha. Public search-engine RSS/HTML fallbacks were tested and were not useful."
+      "notes": "11 official feeds listed. All 11 feed IDs were tested on both www and bare domains (22 requests); all redirected to hCaptcha. Bing/Google News/DuckDuckGo/Brave public search alternatives were tested and were not reliable."
     },
     {
       "name": "Email notifications",
       "url": "https://www.lietavskalucka.sk/registracia-na-portal.html",
       "web_reader_access": "accessible",
       "coverage": "manual_opt_in_alternative",
-      "notes": "Official email alert offers categories Oznamy, Kultúra, VZN and Uznesenia. Requires user registration and confirmation. No subscription has been created."
+      "notes": "Official email alert registration page was inspected. It offers Oznamy, Kultúra, VZN and Uznesenia categories. Registration requires user opt-in and confirmation; no subscription has been created."
     },
     {
       "name": "Dokumenty zastupiteľstva",
@@ -133,6 +133,17 @@
       "url": "https://www.lietavskalucka.sk/projekty.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled"
+    },
+    {
+      "name": "Main site announcements attachment audit",
+      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "web_reader_access": "accessible_via_page_links",
+      "items_seen": 14,
+      "attachments_seen": 11,
+      "attachments_opened": 11,
+      "scanned_pages_visually_ocr_read": 10,
+      "coverage": "current_page_and_attachments_text_reviewed",
+      "notes": "The main-site page contains older announcements not represented in the 9-item eSMAO news feed. All 11 linked PDFs were opened; scanned PDFs were read from page images."
     }
   ],
   "official_rss_audit": {
@@ -184,10 +195,9 @@
   },
   "next_steps": [
     "Complete eSMAO re-crawl and OCR after the new nonprintable-character heuristic.",
-    "Use the official web-reader archive navigation to keep the 2026 council document manifest accurate; investigate whether binary files can be obtained through an authorized user-provided export.",
-    "Review all 14 official announcements and their 11 attachments; finish the inaccessible Orange PDF and the 8-page scanned legacy PDF only if still within agreed scope.",
     "Reconcile the remaining dynamic publication sections: VZN, budget, chief auditor, municipal documents, orders, invoices, contracts, public procurement, property-sale notices and projects.",
-    "Determine an approved way to monitor the official-site pages despite all 22 RSS endpoint attempts and GitHub browser navigation being blocked by hCaptcha. The site's opt-in email alerts may be used after the user subscribes.",
-    "Only after source reconciliation, decide whether to create a baseline and schedule."
+    "Choose an authorized ongoing monitoring route for main-site changes: the official opt-in email alerts (user subscription required) and/or daily ChatGPT web-reader checks. All 22 official RSS attempts and GitHub browser navigation were blocked by hCaptcha.",
+    "Investigate whether the 25 council PDFs can be saved as binary files through an authorized export; their full text and all 162 pages are already verified via the ChatGPT web reader.",
+    "Only after source reconciliation and a stable monitoring route, decide whether to create a baseline and schedule."
   ]
 }
