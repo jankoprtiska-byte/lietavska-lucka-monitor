@@ -6,7 +6,17 @@ from bs4 import BeautifulSoup
 import xml.etree.ElementTree as ET
 
 BASE="https://lietavska-lucka.esmao.sk"
-URLS=[BASE+"/",BASE+"/robots.txt",BASE+"/sitemap.xml",BASE+"/cms/novinky",BASE+"/edem/uradna-tabula/zoznam",BASE+"/rss/news/1323?slug=obec-lietavska-lucka",BASE+"/rss/noticeboard/1323?slug=obec-lietavska-lucka",BASE+"/session/zoznam"]
+URLS=[
+ "https://lietavska-lucka.esmao.sk/",
+ "http://lietavska-lucka.esmao.sk/",
+ "https://www.lietavska-lucka.esmao.sk/",
+ "https://lietavskalucka.esmao.sk/",
+ "https://www.lietavskalucka.esmao.sk/",
+ "https://esmao.sk/",
+ "https://www.esmao.sk/",
+ "https://lietavska-lucka.esmao.sk/cms/novinky",
+ "https://lietavska-lucka.esmao.sk/edem/uradna-tabula/zoznam"
+]
 s=requests.Session()
 s.headers.update({"User-Agent":"Mozilla/5.0 (compatible; LietavskaLuckaMonitor/1.0)"})
 results=[]
