@@ -86,3 +86,5 @@ def main():
  if report["xml_feed_ok"]==0: raise SystemExit("No official RSS feed was accessible.")
 
 if __name__=="__main__": main()
+
+# Trigger first complete RSS endpoint audit.
