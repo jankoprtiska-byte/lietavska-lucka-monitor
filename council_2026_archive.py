@@ -158,3 +158,5 @@ if __name__ == "__main__":
 # Trigger archive extraction after workflow activation.
 
 # Retry after fixing pip's shell parsing of the NumPy version constraint.
+
+# Retry after correcting the malformed import line.
