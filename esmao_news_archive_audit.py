@@ -51,3 +51,5 @@ out={"checked_at":datetime.now(timezone.utc).isoformat(),"source":BASE,"queries_
 Path("esmao_news_archive_audit.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 summary=[{"name":x["name"],"status":x.get("status"),"count":len(x.get("news_items",[])),"items":[{"id":i["id"],"title":i["title"],"context":i["context"][:160]} for i in x.get("news_items",[])],"pagination":x.get("pagination_links",[])} for x in results]
 print(json.dumps({"unique_news_ids":out["unique_news_ids"],"summary":summary},ensure_ascii=False,indent=2))
+
+# Trigger one-time eSMAO archive audit after workflow registration.
