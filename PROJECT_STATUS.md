@@ -60,6 +60,15 @@ Podľa diagnostických výstupov z 17. 12. 2026:
 
 **Interpretácia:** eSMAO je zatiaľ najlepšie pokrytý a najpraktickejší zdroj. Pred produkčným nasadením treba ešte zabezpečiť opakovateľný denný beh, kontrolu zmien a stabilný archívny register.
 
+**Overenie reálneho behu a dostupných dát (17. 12. 2026):**
+
+- GitHub Actions run `50020015080` skončil úspešne; artifact `municipality-full-document-audit` (ID `17101411191`) obsahuje kompletné výstupy zberu, sťahovania príloh a OCR. Artifact je dočasný a jeho uvedená expirácia je 31. 12. 2026.
+- V skutočnom výstupe `municipality_discovery.json` je stav `complete: true`: 9 aktualít, 197 položiek úradnej tabule a 0 položiek v eSMAO zozname zasadnutí. Zber prešiel 1 stránku aktualít a 15 strán úradnej tabule bez evidovaných chýb.
+- `municipality_documents.json`: 227/227 príloh stiahnutých, 0 zlyhaní; 226 PDF.
+- `municipality_ocr.json`: 41/41 cieľov spracovaných, 99/99 strán s textom, 0 chýb, 0 dokumentov na manuálnu kontrolu.
+- Všetkých 9 aktuálnych aktualít sa nachádza aj v historickom inventári 113 noviniek za rok 2026. Historický inventár preto môže pokryť počiatočný baseline aktualít za rok 2026; pre úradnú tabuľu treba pripraviť trvalý kompaktný baseline z 197 položiek.
+- Tieto plné výstupy zatiaľ nie sú trvalým monitorovacím registrom v repozitári. Pred expiráciou artifactu treba rozhodnúť, ktoré metadáta a textové výstupy sa majú archivovať trvalo.
+
 ### 4.2 Oficiálny web obce
 
 Diagnostika inventára webu z 17. 12. 2026:
@@ -80,6 +89,7 @@ Diagnostika inventára webu z 17. 12. 2026:
 - Priamy archivačný beh council_2026_archive.py zaznamenal 25 neúspešných stiahnutí: server vrátil bezpečnostné overenie hCaptcha namiesto PDF. Súbor data/council_2026_text.json preto eviduje 25 zlyhaných položiek, 0 strán a 25 chýb; nejde o úspešný textový archív.
 - Súhrnný inventár coverage_status_2026-12-17.json samostatne uvádza 8/25 textovo overených dokumentov: 5 cez oficiálne vyhľadávacie indexy a 3 pozvánky získané z Wayback. Zvyšných 17 dokumentov zostáva bez potvrdeného textu.
 - data/wayback_extractions_manifest.json obsahuje 8 ďalších historických dokumentov, z ktorých 3 sú uvedené pozvánky OZ a 5 sú iné statické obecné dokumenty. Tieto počty sa nesmú zamieňať s úplným spracovaním 25 položiek zasadnutí.
+- Samostatný test headless Chromium z 17. 12. 2026 otvoril 3 položkové stránky zasadnutia a všetky 3 boli presmerované na hCaptcha; nebolo stiahnuté žiadne PDF. Automatizovaný browser teda ochranu neodstráni a CAPTCHA sa nesmie obchádzať.
 - Východiskový obsahový baseline zasadnutí ešte nie je vytvorený.
 
 **Ďalší cieľ:** dokončiť spracovanie dokumentov za rok 2026, vyhodnotiť kvalitu textu/OCR, označiť neúplné strany a až potom vytvoriť baseline.
@@ -146,6 +156,8 @@ Pri poslednej kontrole nemal žiadny z týchto workflow nastavené denné pláno
 Firecrawl sa nemá používať ako hlavný produkčný crawler tohto projektu.
 
 Dôvod: pri poslednom crawle sitemap sa z 100 stránok podarilo získať obsah len z 25; 75 stránok bolo blokovaných hCaptcha. Spotreba kreditov preto nebola primeraná získanému výsledku.
+
+Dňa 17. 12. 2026 ďalší pokus o jednorazové načítanie domovskej stránky ŽSK cez pripojený Firecrawl neprebehol, pretože dostupný kreditový limit bol vyčerpaný. Nespúšťať opakované pokusy s inými parametrami; denný monitoring navrhnúť bez závislosti od Firecrawl.
 
 Preferovaný smer:
 
@@ -230,6 +242,7 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 17. 12. 2026 | Rozhodnutie nepoužívať Firecrawl ako hlavný produkčný crawler pre vysokú spotrebu kreditov a blokovanie hCaptcha. |
 | 17. 12. 2026 | Vytvorený tento priebežný odovzdávací dokument. |
 | 17. 12. 2026 | Dokončený obsahový audit všetkých 12 zostávajúcich GitHub Actions workflow a hlavných skriptov; potvrdené, že žiadny nemá denný schedule. Nič nebolo odstránené. |
+| 17. 12. 2026 | Otvorený a skontrolovaný plný artifact úspešného eSMAO behu: 9 aktualít, 197 položiek úradnej tabule, 227 stiahnutých príloh a 41 úspešných OCR/extrakčných cieľov; artifact expirovaný 31. 12. 2026. |
 | 17. 12. 2026 | Spresnený stav archívu zasadnutí OZ: priamy beh zlyhal na hCaptcha pri 25/25 PDF; 8/25 textových overení pochádza z oddelených alternatívnych zdrojov (5 vyhľadávací index, 3 Wayback). |
 | 17. 12. 2026 | Doplnené pravidlo priebežnej aktualizácie projektového statusu a odložený plán na vytvorenie CONTRIBUTING.md pri začatí spolupráce alebo po stabilizácii postupov. |
 
