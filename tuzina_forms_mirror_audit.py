@@ -78,3 +78,5 @@ for n,d in enumerate(unique.values(),1):
  print(json.dumps({"n":n,"title":rec["title"],"status":rec.get("status"),"format":rec.get("format"),"bytes":rec.get("bytes"),"text_chars":rec.get("text_chars"),"matches":rec.get("official_form_matches"),"error":rec.get("error")},ensure_ascii=False),flush=True)
 out={"checked_at":datetime.now(timezone.utc).isoformat(),"source_page":PAGE,"page_status":page.status_code,"page_bytes":len(page.content),"discovered_links":len(links),"unique_files":len(unique),"files_with_text":sum(1 for x in results if x.get("text_chars",0)>0),"matched_official_municipal_form_files":len(set(m["file_id"] for x in results for m in x.get("official_form_matches",[]))),"results":results}
 Path("data/tuzina_forms_mirror_audit_2026-12-17.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+
+# Trigger one-time public forms mirror audit.
