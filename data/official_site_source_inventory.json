@@ -97,21 +97,21 @@
       "url": "https://www.lietavskalucka.sk/objednavky.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The page contains 2026 order records; latest visible record in the current page view was dated 11.11.2026."
+      "notes": "The list is newest-first and paginated: 2,006 records across 81 pages, 25 per page. Page 1 currently shows late-November 2026 records. For incremental monitoring, comparing the newest page's record IDs is sufficient to detect additions; full historical archive processing is a separate, much larger task."
     },
     {
       "name": "Faktúry",
       "url": "https://www.lietavskalucka.sk/faktury.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The page contains 2026 invoice records; latest visible records in the current page view were dated 27.11.2026."
+      "notes": "The list is newest-first and paginated: 5,975 records across 239 pages, 25 per page. Page 1 currently shows late-November 2026 records. For incremental monitoring, comparing newest record IDs is sufficient; full historical archive processing is a separate, much larger task."
     },
     {
       "name": "Zmluvy",
       "url": "https://www.lietavskalucka.sk/zmluvy.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The page contains 2026 contracts; latest visible records in the current page view were dated 1.12.2026. Includes property leases, land transactions, and service contracts."
+      "notes": "The list is newest-first and paginated: 1,179 records across 40 pages, 30 per page. Page 1 currently shows contracts effective through 10.12.2026. For incremental monitoring, comparing newest record IDs is sufficient; full historical archive processing is a separate, much larger task."
     },
     {
       "name": "Profil verejného obstarávateľa",
@@ -218,7 +218,8 @@
   },
   "next_steps": [
     "Complete eSMAO re-crawl and OCR after the new nonprintable-character heuristic.",
-    "Reconcile all dynamic publication sections, prioritizing VZN, budget, chief auditor, orders, invoices, contracts, procurement, property intentions and projects.",
+    "Reconcile the remaining dynamic publication sections: municipal documents, public procurement, projects, waste and culture pages; capture the latest records on each page.",
+    "For orders (2,006 records), invoices (5,975) and contracts (1,179), design incremental monitoring of the newest-first first page and record IDs rather than reprocessing the full historical archive daily.",
     "Choose an authorized ongoing monitoring route for main-site changes: official opt-in email alerts (user subscription required) and/or daily ChatGPT web-reader checks. All 22 official RSS attempts and GitHub browser navigation were blocked by hCaptcha.",
     "Investigate whether the 25 council PDFs can be saved as binary files through an authorized export; their full text and all 162 pages are already verified via the ChatGPT web reader.",
     "Only after source reconciliation and a stable monitoring route, decide whether to create a baseline and schedule."
