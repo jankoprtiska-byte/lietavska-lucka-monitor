@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Probe CUET search and RSS discovery for Obec Lietavska Lucka."""
 import json, re, time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin
@@ -49,10 +50,44 @@ def main():
       BASE+"/sk/?PublisherName=00648981",
     ]
     results=[get(s,u) for u in urls]
-    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"results":results}
+    # The institution search page exposes a dedicated POST form for the selected publisher.
+    rss_action = None
+    for page in results:
+        for form in page.get("forms", []):
+            if "RssFeed" in (form.get("action") or ""):
+                rss_action = urljoin(BASE, form["action"])
+                break
+        if rss_action: break
+    feed_checks=[]
+    if rss_action:
+        for method in ("POST", "GET"):
+            item={"method":method,"url":rss_action}
+            try:
+                if method=="POST":
+                    response=s.post(rss_action,data={},headers=HEADERS,timeout=(15,60),allow_redirects=True)
+                else:
+                    response=s.get(rss_action,headers=HEADERS,timeout=(15,60),allow_redirects=True)
+                raw=response.content
+                item.update(status=response.status_code,final_url=response.url,content_type=response.headers.get("Content-Type",""),bytes=len(raw),body_prefix=raw[:300].decode("utf-8","replace"))
+                try:
+                    root=ET.fromstring(raw)
+                    item["xml_root"]=root.tag
+                    entries=root.findall(".//item")+root.findall(".//{http://www.w3.org/2005/Atom}entry")
+                    item["items_count"]=len(entries)
+                    item["sample_titles"]=[(n.findtext("title") or n.findtext("{http://www.w3.org/2005/Atom}title") or "").strip() for n in entries[:10]]
+                    item["is_valid_feed"]=True
+                except Exception as e:
+                    item["xml_parse_error"]=str(e)
+            except Exception as e: item["error"]=repr(e)
+            feed_checks.append(item)
+    else:
+        feed_checks.append({"error":"No RssFeed form found in the institution search result."})
+    report={"checked_at_utc":datetime.now(timezone.utc).isoformat(),"target":{"name":"Obec Lietavská Lúčka","ico":"00648981"},"rss_action":rss_action,"feed_checks":feed_checks,"results":results}
     import os
     os.makedirs("diagnostics",exist_ok=True)
     with open("diagnostics/cuet_probe.json","w",encoding="utf-8") as f: json.dump(report,f,ensure_ascii=False,indent=2)
+    print("RSS ACTION:", rss_action)
+    print("FEED CHECKS:", json.dumps(feed_checks,ensure_ascii=False,indent=2))
     for r in results:
       print(json.dumps({k:r.get(k) for k in ("url","status","final_url","content_type","bytes","error","links","scripts","forms","inputs","rss_fragments")},ensure_ascii=False))
 if __name__=="__main__": main()
