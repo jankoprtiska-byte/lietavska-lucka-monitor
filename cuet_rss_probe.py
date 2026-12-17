@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Probe CUET search and RSS discovery for Obec Lietavska Lucka."""
-import json, re, time
+import json, re, time, html
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -52,7 +52,8 @@ def get(session,url):
             out["rss_fragments"]=re.findall(r".{0,100}(?:RSS|rss|PublisherName|PublisherId|Zverejňovateľ).{0,180}",r.text,re.I)[:30]
             cards=re.findall(r'<div class="resultItem">(.*?)</div>\\s*</div>',r.text,re.I|re.S)
             out["result_card_count"]=len(re.findall(r'class="resultItem"',r.text,re.I))
-            out["result_cards"]=p.cards[:100]
+            parts=re.split(r'<div class="resultItem">',r.text,flags=re.I)
+            out["result_cards"]=[re.sub(r"\\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",part))).strip()[:1800] for part in parts[1:101]]
             out["document_detail_links"]=re.findall(r'href="(/sk/dokument/[^"]+)"',r.text,re.I)[:100]
             out["pagination_links"]=re.findall(r'href="([^"]*(?:page|strana|offset)[^"]*)"',r.text,re.I)[:50]
     except Exception as e: out["error"]=repr(e)
