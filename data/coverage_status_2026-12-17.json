@@ -65,8 +65,37 @@
       "yahoo": "HTTP 500",
       "google": "200 but no usable parsed results"
     },
-    "official_news_missing_from_esmao_minimum": 9,
-    "official_news_missing_file": "data/official_news_missing_from_esmao_2026-12-17.json"
+    "official_news_missing_from_esmao_minimum": 14,
+    "official_news_missing_file": "data/official_news_missing_from_esmao_2026-12-17.json",
+    "eSMAO_live_status": {
+      "checked_at": "2026-12-17",
+      "github_actions_http_status": 403,
+      "affected_endpoints": [
+        "/",
+        "/robots.txt",
+        "/sitemap.xml",
+        "/cms/novinky",
+        "/edem/uradna-tabula/zoznam",
+        "/rss/news/1323",
+        "/rss/noticeboard/1323",
+        "/session/zoznam"
+      ],
+      "final_url": "http://www.esmao.sk",
+      "response": "Generic Rocky Linux HTTP Server Test Page",
+      "conclusion": "The eSMAO subdomain is currently not refreshable from GitHub Actions. The previously completed 16.12.2026 crawl remains a valid snapshot, but must be refreshed when the provider restores the service."
+    },
+    "esmao_news_archive": {
+      "current_listing_items": 9,
+      "older_news_record_found_via_search": "Oznámenie o výkone trhacích prác, 08.09.2026, cms/news/36422",
+      "archive_completeness": "not_verified",
+      "note": "The current 9-item listing is not proof that the entire historical news archive has been mapped."
+    },
+    "financial_disclosures": {
+      "contracts": "verejnystat API works; 166 buyer contracts and 9 supplier contracts in 2026; latest buyer record 16.12.2026",
+      "invoices": "verejnystat filtered page works; 5,495 reported for 2015-2026; latest visible invoice 26.11.2026; source is incomplete and freshness must be checked",
+      "orders": "no stable alternative source found; official page remains blocked",
+      "procurement": "UVO/CRZ-derived summary available; no 2026 result listed in the profile snapshot, but this is not a complete substitute for the municipality's own pages"
+    }
   },
   "official_noticeboard_documents": {
     "pdf_links": 26,
@@ -89,5 +118,5 @@
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "eSMAO noticeboard/news and attachment/OCR pipeline is complete for the current crawl, but the official site has at least 9 2026 news items absent from eSMAO, and its RSS endpoints, direct page downloads and search-engine fallbacks are blocked or unreliable from GitHub Actions. Council archive and static documents remain incomplete. No baseline or schedule."
+  "note": "The current eSMAO crawl is a snapshot from 16-17.12.2026; eSMAO is now returning HTTP 403 to GitHub Actions. The official site has at least 14 2026 news items absent from eSMAO. The official council archive, static documents page and orders register remain incomplete. No baseline and no daily schedule have been created."
 }
