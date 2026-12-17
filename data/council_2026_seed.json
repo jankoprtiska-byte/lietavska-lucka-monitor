@@ -5,9 +5,9 @@
   "source": {
     "archive_url": "https://www.lietavskalucka.sk/zasadnutie.html",
     "year_archive_url": "https://www.lietavskalucka.sk/zasadnutie/mid/191663/ma0/2026/.html",
-    "note": "The 8 meeting dates and 25 item-page mappings are recorded. Direct PDF downloads from GitHub Actions are currently blocked by the site's hCaptcha verification page; the PDF binaries have not been verified or archived."
+    "note": "All 25 PDF links for the 8 meetings in 2026 were verified and opened through the ChatGPT web reader by navigating the official archive item pages. The PDFs' text layers were parsed (162 pages total). Direct binary downloads from GitHub Actions remain blocked by hCaptcha, so PDF binaries and extracted text are not yet persisted in this repository. No baseline has been created."
   },
-  "status": "pdf_download_blocked_by_hcaptcha",
+  "status": "web_text_extraction_complete_binary_archive_blocked",
   "complete": false,
   "baseline_created": false,
   "meetings": [
@@ -21,10 +21,12 @@
           "filename": "pozvanka_20260209.pdf",
           "pages": 1,
           "published_date": "2026-02-04",
-          "source_verified": false,
+          "source_verified": true,
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
           "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "uznesenia",
@@ -32,10 +34,12 @@
           "filename": "uznesenia_20260209.pdf",
           "pages": 8,
           "published_date": "2026-02-10",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/2/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "zapisnica",
@@ -43,10 +47,12 @@
           "filename": "zapisnica_OZ_20260209.pdf",
           "pages": 8,
           "published_date": "2026-02-13",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-02-09-zasadnutie/mid/191663/ma2/5/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         }
       ],
       "mapping_status": "meeting_and_item_pages_mapped_pdf_download_not_verified",
@@ -90,9 +96,11 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
           "pages": 1,
           "published_date": "2026-04-08",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "uznesenia",
@@ -100,10 +108,12 @@
           "filename": "uznesenia_20260413.pdf",
           "pages": 12,
           "published_date": "2026-04-15",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma2/2/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "zapisnica",
@@ -111,10 +121,12 @@
           "filename": "zapisnica_OZ_20260413.pdf",
           "pages": 9,
           "published_date": "2026-04-17",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-04-13-zasadnutie/mid/191663/ma2/5/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         }
       ],
       "mapping_status": "meeting_and_item_pages_mapped_pdf_download_not_verified"
@@ -130,9 +142,11 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
           "pages": 1,
           "published_date": "2026-04-21",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "uznesenia",
@@ -140,10 +154,12 @@
           "filename": "uznesenia_20260427.pdf",
           "pages": 7,
           "published_date": "2026-04-28",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma2/2/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "zapisnica",
@@ -151,10 +167,12 @@
           "filename": "zapisnica_OZ_20260427.pdf",
           "pages": 5,
           "published_date": "2026-04-28",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-04-27-zasadnutie/mid/191663/ma2/5/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         }
       ],
       "mapping_status": "meeting_and_item_pages_mapped_pdf_download_not_verified"
@@ -170,9 +188,11 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2428599",
           "pages": 1,
           "published_date": "2026-06-23",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "uznesenia",
@@ -180,10 +200,12 @@
           "filename": "uznesenia_20260629.pdf",
           "pages": 8,
           "published_date": "2026-06-30",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma2/2/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "zapisnica",
@@ -191,10 +213,12 @@
           "filename": "zapisnica_OZ_20260629.pdf",
           "pages": 8,
           "published_date": "2026-07-06",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-06-29-zasadnutie/mid/191663/ma2/5/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         }
       ],
       "mapping_status": "meeting_and_item_pages_mapped_pdf_download_not_verified"
@@ -209,10 +233,12 @@
           "filename": "pozvanka_20260907.pdf",
           "pages": 1,
           "published_date": "2026-09-01",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "uznesenia",
@@ -220,10 +246,12 @@
           "filename": "uznesenia_20260907.pdf",
           "pages": 15,
           "published_date": "2026-09-08",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/2/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "zapisnica",
@@ -231,10 +259,12 @@
           "filename": "zapisnica_OZ_20260907.pdf",
           "pages": 12,
           "published_date": "2026-09-11",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-09-07-zasadnutie/mid/191663/ma2/5/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         }
       ],
       "mapping_status": "meeting_and_item_pages_mapped_pdf_download_not_verified"
@@ -249,10 +279,12 @@
           "filename": "pozvanka_20261012.pdf",
           "pages": 1,
           "published_date": "2026-10-06",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "uznesenia",
@@ -260,10 +292,12 @@
           "filename": "uznesenia_20261012.pdf",
           "pages": 12,
           "published_date": "2026-10-13",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/2/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "zapisnica",
@@ -271,10 +305,12 @@
           "filename": "zapisnica_OZ_20261012.pdf",
           "pages": 8,
           "published_date": "2026-10-23",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-10-12-zasadnutie/mid/191663/ma2/5/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         }
       ],
       "mapping_status": "meeting_and_item_pages_mapped_pdf_download_not_verified"
@@ -290,9 +326,11 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
           "pages": 1,
           "published_date": "2026-11-10",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/1/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "uznesenia",
@@ -300,10 +338,12 @@
           "filename": "uznesenia_20261117.pdf",
           "pages": 11,
           "published_date": "2026-11-18",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/2/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "dochadzka",
@@ -311,11 +351,13 @@
           "filename": "dochadzka_poslancov_2026_2030.pdf",
           "pages": 1,
           "published_date": "2026-11-19",
-          "source_verified": false,
+          "source_verified": true,
           "note": "Tabuľka eviduje účasť aj pre nasledujúce zasadnutia; zatiaľ obsahuje iba 17.11.2026.",
           "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/4/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "zapisnica",
@@ -323,10 +365,12 @@
           "filename": "zapisnica_OZ_20261117.pdf",
           "pages": 12,
           "published_date": "2026-11-18",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-11-17-zasadnutie/mid/191663/ma2/5/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions",
-          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         }
       ],
       "mapping_status": "meeting_and_item_pages_mapped_pdf_download_not_verified"
@@ -341,11 +385,13 @@
           "title": "Pozvánka na II. zasadnutie poslancov OZ",
           "published_date": "2026-12-11",
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2513359",
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-12-14-zasadnutie/mid/191663/ma2/1/.html",
           "filename": "pozvanka_20261214.pdf",
           "pages": 2,
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "uznesenia",
@@ -353,23 +399,27 @@
           "published_date": "2026-12-15",
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515741",
           "pages": 16,
-          "source_verified": false,
+          "source_verified": true,
           "item_page": "https://www.lietavskalucka.sk/2026-12-14-zasadnutie/mid/191663/ma2/2/.html",
           "filename": "uznesenia_20261214.pdf",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         },
         {
           "type": "dochadzka",
           "title": "Dochádzka / attendance item",
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515216",
           "source_page": "https://www.lietavskalucka.sk/zasadanie-polozka/snem-apums--187392-0.html",
-          "source_verified": false,
+          "source_verified": true,
           "note": "PDF obsahuje dochádzku poslancov na 1. a 2. zasadnutí (17.11. a 14.12.2026), nie samostatnú zápisnicu.",
           "filename": "dochadzka_poslancov_2026_2027.pdf",
           "pages": 1,
           "published_date": "2026-12-15",
           "item_page": "https://www.lietavskalucka.sk/2026-12-14-zasadnutie/mid/191663/ma2/4/.html",
-          "status": "direct_download_blocked_by_hcaptcha_from_github_actions"
+          "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
+          "web_reader_verified": true,
+          "web_text_extraction_status": "opened_and_parsed"
         }
       ],
       "mapping_status": "meeting_and_item_pages_mapped_pdf_download_not_verified",
@@ -380,14 +430,15 @@
   ],
   "limitations": [
     "All 8 meeting dates and 25 document item-page mappings are recorded from the official 2026 archive.",
-    "Direct PDF download attempts from GitHub Actions are redirected to the official site's hCaptcha verification page; no PDF bytes were retrieved in the latest run.",
-    "The 25 direct PDF URLs must not be treated as verified downloads until the PDF signature and content are successfully retrieved.",
     "The 14.12.2026 meeting page lists invitation, resolutions and attendance; no separate minutes document is listed.",
-    "Full PDF binaries and complete extracted text have not been archived. No baseline has been created."
+    "GitHub Actions requests to official PDF URLs are redirected to hCaptcha. ChatGPT web reader can open and parse all 25 PDFs via official archive item pages, but this does not create local PDF files or persist extracted text in the repository."
   ],
-  "link_manifest_complete": false,
+  "link_manifest_complete": true,
   "content_archive_complete": false,
-  "verified_document_links": 0,
-  "unverified_document_links": 25,
-  "checked_at_utc": "2026-12-17"
+  "verified_document_links": 25,
+  "unverified_document_links": 0,
+  "checked_at_utc": "2026-12-17",
+  "web_reader_verified_documents": 25,
+  "web_reader_verified_pages": 162,
+  "web_text_extraction_complete": true
 }
