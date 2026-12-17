@@ -27,13 +27,15 @@ def get_ocr():
     global ocr
     if ocr is None:
         ocr = RapidOCR(params={
-            "Det.engine_type": EngineType.ONNXRUNTIME,
-            "Det.lang_type": LangDet.MULTI,
-            "Rec.engine_type": EngineType.ONNXRUNTIME,
-            "Rec.model_type": ModelType.MOBILE,
-            "Rec.ocr_version": OCRVersion.PPOCRV6,
-            "Rec.lang_type": "sk",
-        })
+        "Det.engine_type": EngineType.ONNXRUNTIME,
+        "Det.lang_type": "sk",
+        "Det.model_type": ModelType.SMALL,
+        "Det.ocr_version": OCRVersion.PPOCRV6,
+        "Rec.engine_type": EngineType.ONNXRUNTIME,
+        "Rec.lang_type": "sk",
+        "Rec.model_type": ModelType.SMALL,
+        "Rec.ocr_version": OCRVersion.PPOCRV6,
+    })
     return ocr
 
 def ocr_page(page):
@@ -82,7 +84,7 @@ def main():
                 resp.raise_for_status()
                 raw = resp.content
                 if not raw.startswith(b"%PDF-"):
-                    raise ValueError(f"not_pdf: content-type={resp.headers.get('Content-Type')} bytes={len(raw)}")
+                    snippet = raw[:500].decode("utf-8", errors="replace").replace("\\n", " ")\n                    raise ValueError(f"not_pdf: status={resp.status_code} final_url={resp.url} content-type={resp.headers.get('Content-Type')} bytes={len(raw)} body_start={snippet!r}")
                 pdf = fitz.open(stream=raw, filetype="pdf")
                 pages = []
                 for n, page in enumerate(pdf, 1):
