@@ -45,12 +45,14 @@
       "official_pdf_text_extracted_via_web_search": 21,
       "alternative_official_copy_text_extracted": 1,
       "transient_firecrawl_extractions_not_archived": 3,
-      "not_found_in_alternative_sources": 4,
+      "not_found_in_alternative_sources": 1,
       "alternate_official_html_version": 1,
-      "known_exact_official_pdf_pages_extracted": 61,
+      "known_exact_official_pdf_pages_extracted": 83,
       "alternative_phsr_copy_pages": 307,
       "inventory_file": "data/official_static_documents_verification_2026-12-17.json",
-      "note": "21 exact official PDFs have full text via official search-indexed PDF sources; one 307-page alternative official PHSR copy is available but not byte-verified; three further Firecrawl extractions need to be repeated and archived; four documents remain unresolved; the Statute PDF has an official HTML text alternative."
+      "note": "21 exact official PDFs text-extracted via web search, plus 3 exact PDFs recovered from Wayback (one required OCR); one alternative official 307-page PHSR copy; three transient Firecrawl extractions need archiving; one PDF remains unresolved; Statute PDF has an official HTML text alternative.",
+      "wayback_pdf_text_extracted": 3,
+      "wayback_ocr_pages": 4
     },
     "rss": {
       "ids_tested": 30,
@@ -119,15 +121,18 @@
     "year": 2026,
     "meetings_mapped": 8,
     "document_items_mapped": 25,
-    "directly_text_verified_documents": 5,
-    "directly_text_verified_pages": 19,
-    "remaining_unverified_documents": 20,
+    "directly_text_verified_documents": 8,
+    "directly_text_verified_pages": 22,
+    "remaining_unverified_documents": 17,
     "complete": false,
     "secondary_reference_documents": 1,
-    "note": "Three 14.12.2026 PDFs and invitations from 29.06.2026 and 17.11.2026 have text verified via official search-indexed PDF content. The 07.09.2026 minutes have a secondary public reference but the official PDF itself is not text-extracted. Twenty other PDFs remain unverified."
+    "note": "Eight of 25 PDFs have text extracted: five via official search-indexed PDF text and three invitations recovered from Wayback. The 07.09.2026 minutes have a secondary reference but the official PDF text is still not extracted. Seventeen PDFs remain unverified.",
+    "web_reader_verified_documents": 5,
+    "wayback_verified_documents": 3,
+    "wayback_verified_pages": 3
   },
   "status": "partial_not_ready_for_daily_monitoring",
   "baseline_created": false,
   "daily_schedule_enabled": false,
-  "note": "eSMAO canonical host and full current noticeboard/OCR crawl are working. Official main site still has at least 14 2026 news entries not found in the current eSMAO discovery snapshot; the older eSMAO news archive is not fully mapped. Static documents: 20 official PDFs text-extracted, 3 transient extractions not archived, 5 unresolved, 1 HTML alternative. Council archive: 5/25 PDFs text-verified. Orders register still has no stable alternative. No baseline and no daily schedule."
+  "note": "eSMAO canonical host and full current noticeboard/OCR crawl are working. Official main site still has at least 14 2026 news entries not found in the current eSMAO discovery snapshot; the older eSMAO news archive is not fully mapped. Static documents: 21 exact PDFs text-extracted via search, 3 recovered from Wayback (one OCR), 3 transient extractions not archived, 1 unresolved, 1 HTML alternative, plus one alternative official PHSR copy. Council archive: 8/25 PDFs text-verified. Orders register still has no stable alternative. No baseline and no daily schedule."
 }
