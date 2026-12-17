@@ -31,7 +31,10 @@
           "archive_source": "Internet Archive Wayback Machine",
           "archive_timestamp": "20260204140857",
           "archive_text_extraction_status": "pdf_text_extracted_from_wayback_snapshot",
-          "archive_pdf_pages": 1
+          "archive_pdf_pages": 1,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 1
         },
         {
           "type": "uznesenia",
@@ -44,7 +47,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "zapisnica",
@@ -57,7 +63,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified",
@@ -111,7 +120,10 @@
           "archive_source": "Internet Archive Wayback Machine",
           "archive_timestamp": "20260409074556",
           "archive_text_extraction_status": "pdf_text_extracted_from_wayback_snapshot",
-          "archive_pdf_pages": 1
+          "archive_pdf_pages": 1,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 1
         },
         {
           "type": "uznesenia",
@@ -124,7 +136,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "zapisnica",
@@ -137,7 +152,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -162,7 +180,10 @@
           "archive_source": "Internet Archive Wayback Machine",
           "archive_timestamp": "20260421225615",
           "archive_text_extraction_status": "pdf_text_extracted_from_wayback_snapshot",
-          "archive_pdf_pages": 1
+          "archive_pdf_pages": 1,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 1
         },
         {
           "type": "uznesenia",
@@ -175,7 +196,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "zapisnica",
@@ -188,7 +212,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -209,7 +236,10 @@
           "web_reader_verified": true,
           "web_text_extraction_status": "official_pdf_text_parsed_from_search_result",
           "search_index_verified": true,
-          "verification_note": "Full PDF text was returned by web search from the official municipal PDF source; binary file is not archived in the repository."
+          "verification_note": "Full PDF text was returned by web search from the official municipal PDF source; binary file is not archived in the repository.",
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": null
         },
         {
           "type": "uznesenia",
@@ -222,7 +252,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "zapisnica",
@@ -235,7 +268,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -255,7 +291,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "uznesenia",
@@ -268,7 +307,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "zapisnica",
@@ -284,7 +326,10 @@
           "search_index_verified": false,
           "secondary_reference_verified": true,
           "secondary_reference_url": "https://sites.google.com/view/prachvlucke/domov",
-          "secondary_reference_note": "The independent public page cites this exact official PDF URL (id 2468115) as containing resolution 13/XXVII/2026, which cancelled the temporary air-quality commission. The official PDF text itself is still not extracted."
+          "secondary_reference_note": "The independent public page cites this exact official PDF URL (id 2468115) as containing resolution 13/XXVII/2026, which cancelled the temporary air-quality commission. The official PDF text itself is still not extracted.",
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -304,7 +349,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "uznesenia",
@@ -317,7 +365,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "zapisnica",
@@ -330,7 +381,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -351,7 +405,10 @@
           "web_reader_verified": true,
           "web_text_extraction_status": "official_pdf_text_parsed_from_search_result",
           "search_index_verified": true,
-          "verification_note": "Full PDF text was returned by web search from the official municipal PDF source; binary file is not archived in the repository."
+          "verification_note": "Full PDF text was returned by web search from the official municipal PDF source; binary file is not archived in the repository.",
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": null
         },
         {
           "type": "uznesenia",
@@ -364,7 +421,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "dochadzka",
@@ -378,7 +438,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         },
         {
           "type": "zapisnica",
@@ -391,7 +454,10 @@
           "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
           "web_reader_verified": false,
           "web_text_extraction_status": "not_verified_direct_pdf_access_blocked_or_not_tested",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": 0
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -413,7 +479,10 @@
           "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
           "web_reader_verified": true,
           "web_text_extraction_status": "opened_and_parsed_via_official_archive_meeting_item_pdf_chain",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": null
         },
         {
           "type": "uznesenia",
@@ -427,7 +496,10 @@
           "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
           "web_reader_verified": true,
           "web_text_extraction_status": "opened_and_parsed_via_official_archive_meeting_item_pdf_chain",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": null
         },
         {
           "type": "dochadzka",
@@ -443,7 +515,10 @@
           "status": "web_reader_verified_text_parsed_binary_archive_not_saved",
           "web_reader_verified": true,
           "web_text_extraction_status": "opened_and_parsed_via_official_archive_meeting_item_pdf_chain",
-          "search_index_verified": false
+          "search_index_verified": false,
+          "wayback_probe_checked": true,
+          "wayback_checked_at": "2026-12-17",
+          "wayback_snapshot_count": null
         }
       ],
       "mapping_status": "3_documents_text_verified_via_official_archive",
@@ -482,5 +557,16 @@
   "pdf_pages_text_extracted": 22,
   "correction_note": "Eight of 25 council PDFs now have verified text extraction: three 14.12.2026 PDFs and two invitations (29.06.2026, 17.11.2026) via official search-indexed PDF text; three additional invitations (09.02.2026, 13.04.2026, 27.04.2026) were recovered and text-extracted from Wayback snapshots. The 07.09.2026 resolutions PDF has a secondary reference but its official PDF text is still not extracted. Seventeen PDFs remain unverified.",
   "wayback_verified_documents": 3,
-  "wayback_verified_pages": 3
+  "wayback_verified_pages": 3,
+  "wayback_probe_summary": {
+    "checked_at": "2026-12-17",
+    "remaining_unverified_documents_checked": 17,
+    "additional_snapshots_found": 0,
+    "three_existing_snapshots": [
+      "2359093",
+      "2388985",
+      "2395320"
+    ],
+    "result": "No additional Wayback snapshots found for the 17 remaining unverified council PDFs; direct PDF access remains hCaptcha-blocked."
+  }
 }
