@@ -97,55 +97,56 @@
       "url": "https://www.lietavskalucka.sk/objednavky.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The list is newest-first and paginated: 2,006 records across 81 pages, 25 per page. Page 1 currently shows late-November 2026 records. For incremental monitoring, comparing the newest page's record IDs is sufficient to detect additions; full historical archive processing is a separate, much larger task."
+      "notes": "Newest-first, 2,006 records across 81 pages (25 per page). Page 1 currently shows records dated 27.11.2026. Incremental monitoring can compare the first-page record IDs."
     },
     {
       "name": "Faktúry",
       "url": "https://www.lietavskalucka.sk/faktury.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The list is newest-first and paginated: 5,975 records across 239 pages, 25 per page. Page 1 currently shows late-November 2026 records. For incremental monitoring, comparing newest record IDs is sufficient; full historical archive processing is a separate, much larger task."
+      "notes": "Newest-first, 5,975 records across 239 pages (25 per page). Page 1 currently shows records through 27.11.2026. Incremental monitoring can compare first-page record IDs."
     },
     {
       "name": "Zmluvy",
       "url": "https://www.lietavskalucka.sk/zmluvy.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The list is newest-first and paginated: 1,179 records across 40 pages, 30 per page. Page 1 currently shows contracts effective through 10.12.2026. For incremental monitoring, comparing newest record IDs is sufficient; full historical archive processing is a separate, much larger task."
+      "notes": "Newest-first, 1,179 records across 40 pages (30 per page). Page 1 currently shows contracts effective through 10.12.2026. Incremental monitoring can compare first-page record IDs."
     },
     {
       "name": "Profil verejného obstarávateľa",
       "url": "https://www.lietavskalucka.sk/profil-verejneho-obstaravatela-1.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "This is a static profile page referring to the 2017 public-procurement regime; no current 2026 procurement notices were visible here."
     },
     {
       "name": "Podlimitné zákazky",
       "url": "https://www.lietavskalucka.sk/podlimitne-zakazky-0.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "Dynamic procurement listing page; current-year records and attachments need reconciliation."
+      "notes": "The visible archive contains a 2018 kindergarten reconstruction procurement and its attachments. No 2026 entries were visible; retain as a page-change check rather than a current document stream."
     },
     {
       "name": "Zákazky s nízkymi hodnotami",
       "url": "https://www.lietavskalucka.sk/zakazky-s-nizkymi-hodnotami.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "Long procurement listing page; current-year records and attachments need reconciliation."
+      "notes": "The visible archive contains a 2022 footpath/road reconstruction notice and a 2020 project with many attachments. No 2026 entries were visible."
     },
     {
       "name": "Zverejnenie zámeru predaja a prenájmu majetku",
       "url": "https://www.lietavskalucka.sk/zverejnenie-zameru-predaja-a-prenajatia-majetku-obce.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "The page contains 2026 property-intention notices; a record dated 23.9.2026 and its PDF were opened and text-parsed."
+      "notes": "The page contains 2026 property-intention notices; the 23.9.2026 record and its PDF were opened and text-parsed."
     },
     {
       "name": "Projekty",
       "url": "https://www.lietavskalucka.sk/projekty.html",
       "web_reader_access": "accessible",
       "coverage": "mapped_not_yet_reconciled",
-      "notes": "Public projects page is accessible; no 2026 content reconciliation completed."
+      "notes": "The visible project entries are dated 2024 and 2023; no 2026 project updates were visible."
     },
     {
       "name": "Main site announcements attachment audit",
@@ -167,6 +168,24 @@
       "pdf_pages": 37,
       "coverage": "current_2026_vzn_budget_control_and_property_documents_text_reviewed",
       "notes": "Includes VZN 1/2026 draft, VZN 2/2026 final and attachments, both 2026 chief auditor plans, budget timetable and approved budget documents, and one property-intention PDF."
+    },
+    {
+      "name": "Faktúry – Dom kultúry",
+      "url": "https://www.lietavskalucka.sk/faktury-dom-kultury.html",
+      "web_reader_access": "not_yet_checked",
+      "coverage": "not_yet_reconciled"
+    },
+    {
+      "name": "Objednávky – Dom kultúry",
+      "url": "https://www.lietavskalucka.sk/objednavky-dom-kultury.html",
+      "web_reader_access": "not_yet_checked",
+      "coverage": "not_yet_reconciled"
+    },
+    {
+      "name": "Odpady – komunálny a separovaný odpad",
+      "url": "https://www.lietavskalucka.sk/komunalny-a-separovany-odpad.html",
+      "web_reader_access": "not_yet_checked",
+      "coverage": "not_yet_reconciled"
     }
   ],
   "official_rss_audit": {
