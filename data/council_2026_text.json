@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "dataset": "lietavska_lucka_council_2026_full_text",
+  "checked_at_utc": "2026-12-17T06:10:36Z",
+  "complete": false,
+  "expected_documents": 25,
+  "processed_documents": 25,
+  "documents_with_full_text": 0,
+  "documents_failed_or_partial": 25,
+  "total_pages": 0,
+  "total_characters": 0,
+  "documents": [
+    {
+      "meeting_date": "2026-02-09",
+      "document_type": "pozvanka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-02-09",
+      "document_type": "uznesenia",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-02-09",
+      "document_type": "zapisnica",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-04-13",
+      "document_type": "pozvanka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-04-13",
+      "document_type": "uznesenia",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-04-13",
+      "document_type": "zapisnica",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-04-27",
+      "document_type": "pozvanka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-04-27",
+      "document_type": "uznesenia",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-04-27",
+      "document_type": "zapisnica",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-06-29",
+      "document_type": "pozvanka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2428599",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-06-29",
+      "document_type": "uznesenia",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-06-29",
+      "document_type": "zapisnica",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-09-07",
+      "document_type": "pozvanka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-09-07",
+      "document_type": "uznesenia",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-09-07",
+      "document_type": "zapisnica",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-10-12",
+      "document_type": "pozvanka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-10-12",
+      "document_type": "uznesenia",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-10-12",
+      "document_type": "zapisnica",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "document_type": "pozvanka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "document_type": "uznesenia",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "document_type": "dochadzka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "document_type": "zapisnica",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-12-14",
+      "document_type": "pozvanka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2513359",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-12-14",
+      "document_type": "uznesenia",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515741",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "meeting_date": "2026-12-14",
+      "document_type": "dochadzka",
+      "source_pdf_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515216",
+      "extraction_status": "failed",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    }
+  ],
+  "errors": [
+    {
+      "date": "2026-02-09",
+      "type": "pozvanka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359093",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-02-09",
+      "type": "uznesenia",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2362230",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-02-09",
+      "type": "zapisnica",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2364513",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-04-13",
+      "type": "pozvanka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2388985",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-04-13",
+      "type": "uznesenia",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2392179",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-04-13",
+      "type": "zapisnica",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2393317",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-04-27",
+      "type": "pozvanka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2395320",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-04-27",
+      "type": "uznesenia",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399536",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-04-27",
+      "type": "zapisnica",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399537",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-06-29",
+      "type": "pozvanka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2428599",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-06-29",
+      "type": "uznesenia",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432724",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-06-29",
+      "type": "zapisnica",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2436286",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-09-07",
+      "type": "pozvanka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2462070",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-09-07",
+      "type": "uznesenia",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2465529",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-09-07",
+      "type": "zapisnica",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2468115",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-10-12",
+      "type": "pozvanka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2479047",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-10-12",
+      "type": "uznesenia",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482206",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-10-12",
+      "type": "zapisnica",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2486199",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "pozvanka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2496203",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "uznesenia",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500045",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "dochadzka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500618",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "zapisnica",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500050",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "pozvanka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2513359",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "uznesenia",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515741",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "dochadzka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515216",
+      "error": "not_pdf: content-type=text/html; charset=UTF-8 bytes=11005"
+    }
+  ]
+}
