@@ -54,13 +54,15 @@
       "name": "Hlavná kontrolórka",
       "url": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "The page lists control activity plans for both halves of 2026. Reports and new plans should be checked."
     },
     {
       "name": "Rozpočet obce",
       "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "The page lists the 2026 budget timetable and approved budget documents (income and expenditure). Not yet reconciled with the noticeboard archive."
     },
     {
       "name": "Dokumenty obce",
@@ -84,25 +86,29 @@
       "name": "VZN",
       "url": "https://www.lietavskalucka.sk/vzn-0.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "The page contains VZN 2/2026, approved 14.12.2026, published 15.12.2026 and effective 1.1.2027. The VZN stream must be monitored separately from the noticeboard."
     },
     {
       "name": "Objednávky",
       "url": "https://www.lietavskalucka.sk/objednavky.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "The page contains 2026 order records; latest visible record in the current page view was dated 11.11.2026."
     },
     {
       "name": "Faktúry",
       "url": "https://www.lietavskalucka.sk/faktury.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "The page contains 2026 invoice records; latest visible records in the current page view were dated 27.11.2026."
     },
     {
       "name": "Zmluvy",
       "url": "https://www.lietavskalucka.sk/zmluvy.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "The page contains 2026 contracts; latest visible records in the current page view were dated 1.12.2026. Includes property leases, land transactions, and service contracts."
     },
     {
       "name": "Profil verejného obstarávateľa",
@@ -114,25 +120,29 @@
       "name": "Podlimitné zákazky",
       "url": "https://www.lietavskalucka.sk/podlimitne-zakazky-0.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "Dynamic procurement listing page; current-year records and attachments need reconciliation."
     },
     {
       "name": "Zákazky s nízkymi hodnotami",
       "url": "https://www.lietavskalucka.sk/zakazky-s-nizkymi-hodnotami.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "Long procurement listing page; current-year records and attachments need reconciliation."
     },
     {
       "name": "Zverejnenie zámeru predaja a prenájmu majetku",
       "url": "https://www.lietavskalucka.sk/zverejnenie-zameru-predaja-a-prenajatia-majetku-obce.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "The page contains 2026 property-intention notices; a record dated 23.9.2026 was found."
     },
     {
       "name": "Projekty",
       "url": "https://www.lietavskalucka.sk/projekty.html",
       "web_reader_access": "accessible",
-      "coverage": "mapped_not_yet_reconciled"
+      "coverage": "mapped_not_yet_reconciled",
+      "notes": "Public projects page is accessible; no 2026 content reconciliation completed."
     },
     {
       "name": "Main site announcements attachment audit",
@@ -195,8 +205,8 @@
   },
   "next_steps": [
     "Complete eSMAO re-crawl and OCR after the new nonprintable-character heuristic.",
-    "Reconcile the remaining dynamic publication sections: VZN, budget, chief auditor, municipal documents, orders, invoices, contracts, public procurement, property-sale notices and projects.",
-    "Choose an authorized ongoing monitoring route for main-site changes: the official opt-in email alerts (user subscription required) and/or daily ChatGPT web-reader checks. All 22 official RSS attempts and GitHub browser navigation were blocked by hCaptcha.",
+    "Reconcile all dynamic publication sections, prioritizing VZN, budget, chief auditor, orders, invoices, contracts, procurement, property intentions and projects.",
+    "Choose an authorized ongoing monitoring route for main-site changes: official opt-in email alerts (user subscription required) and/or daily ChatGPT web-reader checks. All 22 official RSS attempts and GitHub browser navigation were blocked by hCaptcha.",
     "Investigate whether the 25 council PDFs can be saved as binary files through an authorized export; their full text and all 162 pages are already verified via the ChatGPT web reader.",
     "Only after source reconciliation and a stable monitoring route, decide whether to create a baseline and schedule."
   ]
