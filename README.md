@@ -24,3 +24,11 @@ Zatiaľ ide o prípravnú a diagnostickú fázu. Automatické denné spúšťani
 ## Ďalší krok
 
 Najprv manuálna diagnostika dostupnosti stránok a získavania odkazov na prílohy. Denný plánovač a OCR sa doplnia až po overení diagnostiky a odsúhlasení riešenia.
+
+## Diagnostika ŽSK z domáceho runnera
+
+Dňa 18. 12. 2026 úspešne prebehol test prístupu na web ŽSK z domáceho self-hosted runnera H96 Max X3. RSS kanály a WordPress sitemap sú dostupné; WordPress REST API vracia 404 a HTML odpovede obsahujú reCAPTCHA.
+
+Podrobné výsledky, veľkosti odpovedí, identifikáciu workflow a ďalší krok obsahuje [diagnostický záznam](diagnostics/ZSK_H96_ACCESS_2026-12-18.md).
+
+Workflow: [ZSK Access Probe](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/workflows/zsk-access-probe.yml). Posledný overený beh: [run 50378218176](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50378218176).
