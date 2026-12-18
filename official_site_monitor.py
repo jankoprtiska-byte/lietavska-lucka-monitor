@@ -130,6 +130,7 @@ def fetch(url, timeout, max_bytes=20_000_000, referer=None):
         body = exc.read(200_000)
         return {"ok": False, "status": exc.code, "url": exc.geturl(),
                 "content_type": exc.headers.get("Content-Type", ""),
+                "retry_after": exc.headers.get("Retry-After"),
                 "body": body, "error": "http_error"}
     except (URLError, TimeoutError, OSError) as exc:
         return {"ok": False, "status": None, "url": url, "content_type": "",
@@ -193,8 +194,16 @@ def main():
     page_results = []
     candidate_links = []
     pdf_downloads = 0
+    pdf_attempts = 0
+    rate_limited = False
 
     for source in cfg["sources"]:
+        if rate_limited:
+            page_results.append({"source_id": source["id"], "title": source["title"],
+                "url": source["url"], "status": "not_attempted_rate_limit",
+                "http_status": None, "content_type": "",
+                "error": "Predchádzajúca požiadavka dostala HTTP 429; ďalšie požiadavky boli zastavené."})
+            continue
         result = fetch(source["url"], timeout)
         cap = is_captcha(result)
         if cap:
@@ -210,6 +219,10 @@ def main():
         }
         page_results.append(page_record)
         print(f"PAGE {source['id']}: {status} HTTP={result['status']}", flush=True)
+        if result.get("status") == 429:
+            rate_limited = True
+            page_record["retry_after"] = result.get("retry_after")
+            print("RATE LIMIT: HTTP 429; stopping requests to protect the source.", flush=True)
         if status != "html_ok":
             time.sleep(delay)
             continue
@@ -268,7 +281,8 @@ def main():
                 "importance": "high" if decision == "extract" else "normal",
                 "notes": [f"Odkaz objavený v sekcii {source['title']}."]
             }
-            if decision == "extract" and pdf_downloads < max_pdf and path.endswith(".pdf") or (decision == "extract" and pdf_downloads < max_pdf and is_download):
+            if decision == "extract" and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
+                pdf_attempts += 1
                 pdf = fetch(url, timeout, max_bytes=max_pdf_bytes, referer=source["url"])
                 if pdf["ok"] and pdf["body"].startswith(b"%PDF-"):
                     pdf_downloads += 1
@@ -297,7 +311,7 @@ def main():
             })
         time.sleep(delay)
 
-    all_pages_ok = bool(page_results) and all(x["status"] == "html_ok" for x in page_results)
+    all_pages_ok = bool(page_results) and len(page_results) == len(cfg["sources"]) and all(x["status"] == "html_ok" for x in page_results)
     changes = []
     for iid, item in observed.items():
         prev = old_items.get(iid)
@@ -319,7 +333,9 @@ def main():
         "checked_at_utc": now, "runner_expected": "H96 Max X3 home runner",
         "mode": "apply" if args.apply else "dry_run",
         "policy": {"original_files_persisted": False, "max_pdf_downloads": max_pdf,
-                   "pdf_downloads_attempted": pdf_downloads, "ocr_enabled": False},
+                   "pdf_download_attempts": pdf_attempts, "pdf_downloads_succeeded": pdf_downloads,
+                   "ocr_enabled": False},
+        "rate_limited": rate_limited,
         "sources_checked": len(page_results),
         "sources_ok": sum(x["status"] == "html_ok" for x in page_results),
         "sources_failed": [x for x in page_results if x["status"] != "html_ok"],
@@ -355,6 +371,8 @@ def main():
                     fh.write(json.dumps({"detected_at":now,**change},ensure_ascii=False)+"\n")
         report["baseline_initialized"] = first_run
         print("BASELINE " + ("initialized" if first_run else "updated"), flush=True)
+    if rate_limited:
+        raise SystemExit("HTTP 429: zdroj obmedzil požiadavky; ďalšie URL sa v tomto behu nekontaktovali.")
     if not report["complete"]:
         raise SystemExit(1)
 
