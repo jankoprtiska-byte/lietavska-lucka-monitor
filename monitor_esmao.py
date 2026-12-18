@@ -3,10 +3,9 @@ import base64
 import gzip
 import json
 import re
+import zlib
 from datetime import datetime, timezone
 from pathlib import Path
-
-from playwright.sync_api import sync_playwright
 
 from municipality_crawl import LISTINGS, crawl_listing, crawl_detail
 
@@ -40,7 +39,7 @@ def load_baseline(path):
         if path.name.endswith(".gz.b64"):
             raw = gzip.decompress(base64.b64decode(raw, validate=True))
         data = json.loads(raw.decode("utf-8"))
-    except (OSError, ValueError, UnicodeDecodeError, gzip.BadGzipFile) as exc:
+    except (OSError, ValueError, UnicodeDecodeError, EOFError, zlib.error) as exc:
         raise SystemExit(f"Nepodarilo sa načítať baseline {path}: {exc}") from exc
 
     if not isinstance(data, dict) or not isinstance(data.get("items"), list):
@@ -95,6 +94,8 @@ def main():
     if not known:
         for _, data in baselines:
             known.update(key(i["url"]) for i in data["items"])
+
+    from playwright.sync_api import sync_playwright
 
     now = datetime.now(timezone.utc).isoformat()
     new_items, errors, counts = [], [], {}
