@@ -4,12 +4,13 @@ Projekt na automatické sledovanie nových oznamov, úradných dokumentov a rele
 
 ## Aktuálny stav
 
-Projekt už nie je iba v diagnostickej fáze. Sú nasadené dva samostatné denné monitory:
+Projekt už nie je iba v diagnostickej fáze. Sú nasadené dva samostatné denné monitory a je dokončený historický archív zasadnutí OZ za rok 2026:
 
 - **eSMAO – obecné novinky a úradná tabuľa:** denný prírastkový monitoring beží na cloudovom GitHub Actions runneri.
 - **Žilinský samosprávny kraj (ŽSK):** denný RSS monitoring beží na domácom H96 Max X3 so self-hosted GitHub Actions runnerom.
+- **Obecné zastupiteľstvo 2026:** všetkých 25 publikovaných PDF z 8 zasadnutí je uložených v repozitári a textovo spracovaných (162 strán, bez chýb).
 
-Oba monitory ukladajú stav a posledné výsledky do repozitára. Prvý úspešný beh ŽSK monitora vytvoril východiskový zoznam 63 unikátnych článkov. Prvý potvrdený úspešný beh eSMAO monitora skontroloval 9 aktualít a 197 položiek úradnej tabule bez chýb a bez nových položiek.
+Oba denné monitory ukladajú stav a posledné výsledky do repozitára. Prvý úspešný beh ŽSK monitora vytvoril východiskový zoznam 63 unikátnych článkov. Prvý potvrdený úspešný beh eSMAO monitora skontroloval 9 aktualít a 197 položiek úradnej tabule bez chýb a bez nových položiek.
 
 Výsledok ŽSK RSS monitoringu je integrovaný do existujúcej rannej úlohy ChatGPT. Prvé reálne ranné načítanie tejto integrácie ešte treba overiť. Integrácia eSMAO reportu do rannej úlohy zatiaľ nie je potvrdená.
 
@@ -23,7 +24,7 @@ Podrobný technický stav, výsledky auditov, obmedzenia a pracovný plán sú v
 - [Žilinský samosprávny kraj](https://zilinskazupa.sk/)
 - RSS kanály ŽSK a verejné archívne zdroje podľa dostupnosti
 
-Oficiálny web obce je pokrytý iba čiastočne: viaceré stránky a dokumenty blokuje hCaptcha. RSS monitoring ŽSK takisto nepokrýva všetky PDF, uznesenia a zápisnice, preto zostáva dôležitá aj doplnková kontrola oficiálneho webu.
+Oficiálny web obce je ako celok pokrytý iba čiastočne: viaceré bežné stránky a registre blokuje hCaptcha. Archív zasadnutí OZ za rok 2026 je však kompletný; všetkých 25 PDF sa podarilo získať z domácej siete cez H96 a spracovať bez obchádzania CAPTCHA. RSS monitoring ŽSK takisto nepokrýva všetky PDF, uznesenia a zápisnice, preto zostáva dôležitá aj doplnková kontrola oficiálneho webu.
 
 ## Denné monitory a výstupy
 
@@ -46,6 +47,19 @@ Monitor sleduje obecné novinky a úradnú tabuľu. Register známych položiek 
 - Register spracovaných článkov: [state/zsk_rss_seen.json](state/zsk_rss_seen.json)
 
 Monitor kontroluje 10 RSS adries, deduplikuje články a porovnáva ich s trvalým registrom už spracovaných položiek.
+
+## Archív zasadnutí obecného zastupiteľstva 2026
+
+<details>
+<summary>Úplný archív: 8 zasadnutí, 25 PDF, 162 strán</summary>
+</details>
+
+- **Originálne PDF:** [data/council_2026_pdfs_2026.zip](data/council_2026_pdfs_2026.zip) – 25 súborov, 7 247 452 bajtov v ZIP archíve.
+- **Textový archív:** [data/council_2026_text.json](data/council_2026_text.json) – úplný text 25/25 dokumentov, 162/162 strán, 286 226 znakov, bez chýb.
+- **Manifest:** [data/council_2026_seed.json](data/council_2026_seed.json) – dátumy, názvy, zdrojové URL, SHA-256 a stav úplnosti.
+- **Workflow:** [council-2026-archive.yml](.github/workflows/council-2026-archive.yml) – sťahovanie z domáceho H96 a textová extrakcia na cloudovom runneri.
+
+Archivované zasadnutia: 9. 2., 13. 4., 27. 4., 29. 6., 7. 9., 12. 10., 17. 11. a 14. 12. 2026. Pri zasadnutí 14. 12. 2026 oficiálna stránka uvádza pozvánku, uznesenia a dochádzku; samostatná zápisnica nie je zverejnená.
 
 ## Technické prostredie
 
@@ -74,7 +88,7 @@ Podrobnosti sú v [diagnostickom zázname](diagnostics/ZSK_H96_ACCESS_2026-12-18
 ## Dôležité obmedzenia a otvorené úlohy
 
 - Obsah oficiálneho webu obce nie je kompletne pokrytý pre prekážky hCaptcha.
-- Archív dokumentov zasadnutí obecného zastupiteľstva za rok 2026 nie je kompletný; priame sťahovanie viacerých PDF blokovalo bezpečnostné overenie.
+- Historický archív zasadnutí OZ za rok 2026 je kompletný. Samostatný denný prírastkový monitoring budúcich zasadnutí ešte nie je nasadený.
 - Načítanie eSMAO gzip+Base64 baseline je opravené. Workflow teraz pred každým monitoringom vykoná samostatnú kontrolu baseline súborov; úspešnosť tohto nového validačného kroku treba potvrdiť pri najbližšom behu.
 - Treba overiť prvé reálne ranné načítanie ŽSK reportu v ChatGPT a rozhodnúť o integrácii eSMAO reportu.
 
