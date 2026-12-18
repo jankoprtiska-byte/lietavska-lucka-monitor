@@ -22,11 +22,13 @@ jobs:
         uses: actions/checkout@v4
       - name: Run read-only public access probe
         run: python3 official_site_h96_access_probe.py
+      - name: Run full sitemap and attachment audit
+        run: python3 official_site_h96_full_audit.py
       - name: Upload diagnostic report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: official-site-h96-access-probe
-          path: diagnostics/official_site_h96_access_probe.json
+          path: diagnostics/official_site_h96_access_probe.json\n            diagnostics/official_site_h96_full_audit.json
           if-no-files-found: warn
           retention-days: 30
