@@ -93,7 +93,7 @@ Diagnostika inventára webu z 17. 12. 2026:
 
 ### 4.3 Zasadnutia obecného zastupiteľstva
 
-<badge>Archív 2026 kompletne spracovaný</badge>
+**Stav: archív 2026 kompletne spracovaný.**
 
 - Oficiálny archív obsahuje 8 zasadnutí: 9. 2., 13. 4., 27. 4., 29. 6., 7. 9., 12. 10., 17. 11. a 14. 12. 2026.
 - Zmapovaných a stiahnutých je všetkých 25 publikovaných PDF položiek. Sťahovanie prebehlo z domácej siete cez H96 Max X3; pri všetkých 25 položkách boli overené HTTP 200 a PDF podpis. H96 dokázal otvoriť oficiálne stránky aj súbory bez hCaptcha.
