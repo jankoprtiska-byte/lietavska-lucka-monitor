@@ -93,3 +93,8 @@ Aktuálne úlohy a podrobnosti sú vedené v [PROJECT_STATUS.md](PROJECT_STATUS.
 ## Oddelenie projektov
 
 Tento repozitár je samostatný monitorovací a archivačný projekt. Samotná ranná úloha „Ranný prehľad – Lietavská Lúčka“ beží v ChatGPT; tento repozitár nie je jej backendom. Projekt je oddelený od repozitára `ranna-uloha-data` a nesmie meniť jeho súbory.
+
+
+## Priamy prístup na oficiálny web cez H96
+
+Dňa 18. 12. 2026 domáci H96 Max X3 úspešne načítal 14/14 prioritných stránok oficiálneho webu a stiahol 3/3 testované PDF prílohy bežnými HTTP GET požiadavkami, bez hCaptcha a bez jej obchádzania. Rozšírený audit sitemap a príloh je v príprave. [Výsledok testu](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50389571644). H96 sa preto javí ako najlepšia primárna cesta k originálnemu obsahu; eSMAO, CUET a Wayback zostávajú doplnkovými zdrojmi.
