@@ -50,10 +50,6 @@ Monitor kontroluje 10 RSS adries, deduplikuje články a porovnáva ich s trval�
 
 ## Archív zasadnutí obecného zastupiteľstva 2026
 
-<details>
-<summary>Úplný archív: 8 zasadnutí, 25 PDF, 162 strán</summary>
-</details>
-
 - **Originálne PDF:** [data/council_2026_pdfs_2026.zip](data/council_2026_pdfs_2026.zip) – 25 súborov, 7 247 452 bajtov v ZIP archíve.
 - **Textový archív:** [data/council_2026_text.json](data/council_2026_text.json) – úplný text 25/25 dokumentov, 162/162 strán, 286 226 znakov, bez chýb.
 - **Manifest:** [data/council_2026_seed.json](data/council_2026_seed.json) – dátumy, názvy, zdrojové URL, SHA-256 a stav úplnosti.
