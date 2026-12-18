@@ -70,3 +70,20 @@ Každý beh uvedie: počet kontrolovaných stránok, nových/zmenených položie
 ## Nasadenie
 
 Najprv pilot na prioritných sekciách a niekoľkých typoch dokumentov. Až po kontrole falošných zmien, kvality extrakcie a objemu dát sa rozšíri na ďalšie sekcie. H96 používa len bežné povolené HTTP požiadavky; hCaptcha sa neobchádza.
+
+
+## Implementácia pilotu (18. 12. 2026)
+
+Prvá verzia je v repozitári:
+
+- `official_site_monitor.py` – allow-list zberač stránok, odkazov a textov.
+- `config/official_site_monitor.json` – 12 prioritných sekcií a limity zberu.
+- `.github/workflows/official-site-json-monitor.yml` – pilot na self-hosted H96.
+
+Pilot je bezpečne nastavený na dry-run: nevytvára ani nemení baseline. Pri úplnom a úspešnom zbere bude možné použiť `--apply`, ale až po kontrole výsledkov. Pri HTTP 429 zberač rešpektuje hlavičku `Retry-After` a okamžite zastaví ďalšie HTTP požiadavky v danom behu. Konfigurácia používa 3-sekundový odstup medzi požiadavkami.
+
+Prvý pilotný beh `50392138729` dostal HTTP 429 na prvej stránke. Následný test `50392330856` potvrdil, že server vrátil `Retry-After: 600`; skript preto zastavil ďalšie požiadavky a všetky zostávajúce sekcie označil ako neskontrolované. Žiadny obsah sa neuložil a baseline sa neposunul. Toto je očakávané bezpečné správanie pri rate-limite.
+
+PyMuPDF sa inštaluje do izolovaného `.venv` prostredia na H96; systémový Debian sa nemení. OCR zatiaľ nie je povolené. Workflow zatiaľ nemá denný cron – automatické plánovanie sa pridá až po úspešnom pilote a overení, že prístup na obecný web je stabilný a primerane šetrný.
+
+**Stav:** implementácia pilotu je uložená v GitHube; produkčný zber a baseline zatiaľ nie sú aktivované.
