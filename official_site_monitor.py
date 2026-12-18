@@ -144,7 +144,7 @@ def item_id(source, url):
     return hashlib.sha256((source + "|" + url).encode("utf-8")).hexdigest()[:20]
 
 def date_hint(text):
-    for match in re.finditer(r"(?<!\\d)(\\d{1,2})\\.\\s*(\\d{1,2})\\.\\s*(\\d{4})(?!\\d)", text or ""):
+    for match in re.finditer(r"(?<!\d)(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})(?!\d)", text or ""):
         try:
             from datetime import date
             return date(int(match.group(3)), int(match.group(2)), int(match.group(1))).isoformat() + "T00:00:00Z"
