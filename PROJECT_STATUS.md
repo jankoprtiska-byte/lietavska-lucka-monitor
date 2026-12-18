@@ -345,7 +345,7 @@ Rozhodnutie z 18. 12. 2026: oficiálny web sa bude monitorovať ako zdroj inform
 5. Každú nedostupnú stránku, prílohu alebo chybu OCR evidovať samostatne.
 6. V reporte jasne odlišovať „nenašlo sa nič nové“ od „zdroj sa nepodarilo skontrolovať“.
 
-## 10. Dôležité dátové výstupy
+## 11. Dôležité dátové výstupy
 
 V priečinkoch `data/`, `state/` a `diagnostics/` sa nachádzajú JSON inventáre, výsledky denných monitorov, diagnostické reporty, OCR výstupy a ďalšie pracovné dáta. Medzi dôležité výstupy patria:
 
@@ -363,7 +363,7 @@ V priečinkoch `data/`, `state/` a `diagnostics/` sa nachádzajú JSON inventár
 
 Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v repozitári; inventár sa môže meniť. Tento dokument nie je náhradou zdrojových JSON dát.
 
-## 11. História významných zmien
+## 12. História významných zmien
 
 | Dátum | Zmena |
 |---|---|
@@ -388,7 +388,7 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 18. 12. 2026 | Dokončený archív zasadnutí OZ za rok 2026: H96 bez hCaptcha stiahol a overil 25/25 PDF, trvalý ZIP má 7 247 452 bajtov; cloudová extrakcia spracovala 25/25 dokumentov, 162/162 strán a 286 226 znakov bez chyby. Úspešný workflow run 50388010961. |
 | 18. 12. 2026 | Pri kontrole eSMAO monitora zistený nesúlad medzi komentárom workflow a aktívnym schedule a fallback cesta k baseline, ktorá nezodpovedá uloženému názvu gzip+base64 súboru. |
 
-## 12. Plán spolupráce a dokument CONTRIBUTING.md
+## 13. Plán spolupráce a dokument CONTRIBUTING.md
 
 **Stav: odložené – zatiaľ nevytvárať.**
 
@@ -408,7 +408,7 @@ Vtedy dokument doplníme o:
 
 Dovtedy zostáva `PROJECT_STATUS.md` hlavným odovzdávacím dokumentom. Pri dosiahnutí niektorého zo spúšťacích momentov treba vytvorenie `CONTRIBUTING.md` zaradiť medzi najbližšie úlohy.
 
-## 13. Ako tento dokument udržiavať
+## 14. Ako tento dokument udržiavať
 
 Po každej významnej pracovnej etape aktualizovať:
 
@@ -425,6 +425,7 @@ Pri každom číselnom údaji uviesť dátum a zdrojový súbor. Ak je údaj len
 
 **Pracovné pravidlo:** Tento súbor je živý projektový denník a odovzdávací dokument. README má zostať stručným vstupným opisom projektu; podrobný stav, rozhodnutia a ďalšie kroky patria sem.
 
+| 18. 12. 2026 | Zmenená koncepcia monitorovania obecného webu: namiesto hromadnej archivácie originálnych príloh sa bude uchovávať odkaz a relevantný extrahovaný text v JSON; pridaná dokumentácia architektúry a JSON Schema. |
 | 18. 12. 2026 | Opravené načítanie komprimovaného eSMAO baseline (Base64 + gzip), pridaný bezpečný režim `--check-baselines` a validačný krok na začiatok denného workflow; odstránený aj zastaraný komentár o aktivácii schedule. |
 
 ### 4.5 Priamy prístup na oficiálny web cez domáci H96 – potvrdené 18. 12. 2026
@@ -436,7 +437,7 @@ Dôležitý nový výsledok: oficiálny web, ktorý bol z cloudových runnerov a
 - Skript official_site_h96_access_probe.py a workflow .github/workflows/official-site-h96-access-probe.yml predstavujú opakovateľný read-only test. Report je uložený ako Actions artifact s 30-dňovou retenciou.
 - Rozšírený audit official_site_h96_full_audit.py bol pridaný na otestovanie všetkých URL zo sitemap a všetkých odkazovaných súborov; jeho prvý beh je rozpracovaný. Kým neskončí a výsledky sa nevyhodnotia, nemožno tvrdiť, že všetkých 93/100 stránok alebo všetkých 358 príloh je dostupných.
 
-**Pracovný záver:** H96 je najperspektívnejšia primárna cesta na získavanie originálneho obsahu oficiálneho webu. eSMAO, CUET, verejné indexy a Wayback zostávajú sekundárnymi zdrojmi na krížovú kontrolu a historické doplnenie. Produkčný denný crawler celého webu ešte nie je nasadený; najprv treba vyhodnotiť rozšírený audit a potom zaviesť bezpečný prírastkový zber s baseline, archiváciou príloh a kontrolou úplnosti.
+**Pracovný záver:** H96 je najperspektívnejšia primárna cesta na získavanie originálneho obsahu oficiálneho webu. eSMAO, CUET, verejné indexy a Wayback zostávajú sekundárnymi zdrojmi na krížovú kontrolu a historické doplnenie. Produkčný denný crawler celého webu ešte nie je nasadený; ďalším krokom je cielený prírastkový zber podľa novej JSON-first architektúry, bez hromadnej archivácie originálnych príloh.
 
 
 ### 4.6 Zmena koncepcie: JSON textový index, nie hromadný archív (18. 12. 2026)
