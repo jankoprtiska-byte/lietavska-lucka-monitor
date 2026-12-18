@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   probe:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, ARM64, h96-home]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
