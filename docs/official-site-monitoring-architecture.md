@@ -50,6 +50,8 @@ Samostatné JSON súbory na položku znižujú konflikty a umožňujú meniť je
 - Ak sa URL zmení, zachová sa starý odkaz aj nový odkaz a väzba medzi nimi, ak ju vieme spoľahlivo potvrdiť.
 - Pri dočasnom výpadku sa položka neoznačí ako odstránená.
 - Ak sekcia alebo významná časť zdroja zlyhá, beh je neúplný a baseline sa neposunie.
+- Prvé úplné úspešné načítanie vytvorí tichý baseline: existujúce položky sa označia ako `baseline`, nie ako nové udalosti. Až ďalšie behy hlásia nové alebo zmenené položky.
+- Diagnostický beh s `--max-sources` je vždy neúplný a nikdy nesmie aktualizovať baseline.
 - Hash obsahu sa počíta z normalizovaného textu; hash originálnych bajtov sa eviduje iba vtedy, keď sa súbor aj tak stiahol na extrakciu.
 - OCR sa nepúšťa plošne. Použije sa len pre dôležité skenované dokumenty, pri ktorých extrakcia textu zlyhala.
 
@@ -84,6 +86,6 @@ Pilot je bezpečne nastavený na dry-run: nevytvára ani nemení baseline. Pri �
 
 Prvý pilotný beh `50392138729` dostal HTTP 429 na prvej stránke. Následný test `50392330856` potvrdil, že server vrátil `Retry-After: 600`; skript preto zastavil ďalšie požiadavky a všetky zostávajúce sekcie označil ako neskontrolované. Žiadny obsah sa neuložil a baseline sa neposunul. Toto je očakávané bezpečné správanie pri rate-limite.
 
-PyMuPDF 1.26.7 sa úspešne nainštaloval a importoval v izolovanom `.venv` prostredí na H96; systémový Debian sa nemení. Offline test parsera a filtra prešiel v run `50392711278`. OCR zatiaľ nie je povolené. Workflow zatiaľ nemá denný cron – automatické plánovanie sa pridá až po úspešnom pilote a overení, že prístup na obecný web je stabilný a primerane šetrný.
+PyMuPDF 1.26.7 sa úspešne nainštaloval a importoval v izolovanom `.venv` prostredí na H96; systémový Debian sa nemení. Offline test parsera a filtra prešiel v run `50392711278`. OCR zatiaľ nie je povolené. Nasledujúci živý diagnostický beh bude obmedzený na jedinú prioritnú stránku (`--max-sources 1`); takýto čiastočný beh nemôže vytvoriť baseline. Workflow zatiaľ nemá denný cron – automatické plánovanie sa pridá až po úspešnom pilote a overení, že prístup na obecný web je stabilný a primerane šetrný.
 
 **Stav:** implementácia pilotu je uložená v GitHube; produkčný zber a baseline zatiaľ nie sú aktivované.
