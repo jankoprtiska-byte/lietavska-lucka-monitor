@@ -1,0 +1,362 @@
+#!/usr/bin/env python3
+"""JSON-first, allow-listed monitor for selected official municipal pages.
+
+Pilot mode is read-only with respect to the persistent baseline. It never
+solves, bypasses, clicks, or automates hCaptcha. Original attachments are not
+stored. Relevant PDFs may be downloaded into memory temporarily for text
+extraction, then discarded.
+"""
+import argparse
+import hashlib
+import json
+import re
+import time
+from datetime import datetime, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urljoin, urlparse
+from urllib.request import Request, urlopen
+
+CONFIG = Path("config/official_site_monitor.json")
+STATE = Path("state/official_site_seen.json")
+ITEM_DIR = Path("data/official_site/items")
+LATEST = Path("state/official_site_latest.json")
+HISTORY = Path("state/official_site_history.jsonl")
+REPORT = Path("diagnostics/official_site_pilot.json")
+UA = "Lietavska-Lucka-Information-Monitor/1.0 (+public read-only monitoring; no CAPTCHA automation)"
+DOC_EXTS = (".pdf", ".docx", ".doc", ".odt", ".rtf", ".txt")
+HIGH_VALUE = (
+    "vzn", "všeobecne záväz", "uznesen", "zápisnic", "zapisnic", "zasadnut",
+    "rozpočet", "rozpocet", "záverečný účet", "zaverecny ucet", "audit",
+    "stavebn", "územn", "uzem", "invest", "ovzdu", "hluk", "odpad",
+    "cement", "vyhlášk", "vyhlask", "rozhodnut", "verejné prerok",
+    "verejne prerok", "posudz", "eia", "povolen", "doprava", "cesta",
+    "kontrol", "obstarávan", "obstaravan", "zmluv"
+)
+SKIP_LABELS = {
+    "viac", "čítať viac", "citat viac", "detail", "stiahnuť", "stiahnut",
+    "download", "pdf", "doc", "docx", "xls", "x", "ďalej", "dalej",
+    "späť", "spat", "predchádzajúca", "nasledujúca"
+}
+
+def utcnow():
+    return datetime.now(timezone.utc).isoformat()
+
+def sha(text):
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+def norm(text):
+    return re.sub(r"\s+", " ", text or "").strip()
+
+class PageParser(HTMLParser):
+    DROP = {"script", "style", "noscript", "svg", "nav", "footer", "header"}
+    BLOCK = {"p", "li", "tr", "article", "section", "h1", "h2", "h3", "h4", "br"}
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.drop_depth = 0
+        self.text_parts = []
+        self.links = []
+        self.anchor = None
+        self.block_parts = []
+        self.title = None
+        self.in_title = False
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        attrs = dict(attrs)
+        if tag in self.DROP:
+            self.drop_depth += 1
+        if self.drop_depth:
+            return
+        if tag == "title":
+            self.in_title = True
+        if tag in self.BLOCK and self.block_parts:
+            self.block_parts.append(" ")
+        if tag == "a" and attrs.get("href"):
+            self.anchor = {
+                "href": attrs["href"],
+                "title_attr": attrs.get("title") or attrs.get("aria-label") or "",
+                "text": [],
+                "context_before": norm(" ".join(self.block_parts[-30:])),
+            }
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in self.DROP and self.drop_depth:
+            self.drop_depth -= 1
+            return
+        if self.drop_depth:
+            return
+        if tag == "title":
+            self.in_title = False
+        if tag == "a" and self.anchor:
+            self.anchor["text"] = norm(" ".join(self.anchor["text"]))
+            self.links.append(self.anchor)
+            self.anchor = None
+        if tag in self.BLOCK:
+            self.block_parts.append(" ")
+    def handle_data(self, data):
+        if self.drop_depth:
+            return
+        value = norm(data)
+        if not value:
+            return
+        self.text_parts.append(value)
+        self.block_parts.append(value)
+        if self.anchor is not None:
+            self.anchor["text"].append(value)
+        if self.in_title:
+            self.title = value
+
+def fetch(url, timeout, max_bytes=20_000_000, referer=None):
+    headers = {
+        "User-Agent": UA,
+        "Accept": "text/html,application/pdf,application/octet-stream,*/*",
+        "Cache-Control": "no-cache",
+    }
+    if referer:
+        headers["Referer"] = referer
+    req = Request(url, headers=headers)
+    try:
+        with urlopen(req, timeout=timeout) as response:
+            body = response.read(max_bytes + 1)
+            if len(body) > max_bytes:
+                return {"ok": False, "status": response.status, "url": response.geturl(),
+                        "content_type": response.headers.get("Content-Type", ""),
+                        "error": "response_exceeds_size_limit", "body": b""}
+            return {"ok": response.status == 200, "status": response.status,
+                    "url": response.geturl(), "content_type": response.headers.get("Content-Type", ""),
+                    "body": body, "error": None}
+    except HTTPError as exc:
+        body = exc.read(200_000)
+        return {"ok": False, "status": exc.code, "url": exc.geturl(),
+                "content_type": exc.headers.get("Content-Type", ""),
+                "body": body, "error": "http_error"}
+    except (URLError, TimeoutError, OSError) as exc:
+        return {"ok": False, "status": None, "url": url, "content_type": "",
+                "body": b"", "error": str(exc)}
+
+def is_captcha(result):
+    low = result.get("body", b"")[:300_000].lower()
+    return "/verify" in (result.get("url") or "").lower() or b"hcaptcha" in low or b"security verification" in low
+
+def item_id(source, url):
+    return hashlib.sha256((source + "|" + url).encode("utf-8")).hexdigest()[:20]
+
+def classify_attachment(label, source):
+    text = norm(label).lower()
+    if not text or text in SKIP_LABELS:
+        return "skip"
+    if any(k in text for k in HIGH_VALUE):
+        return "extract"
+    if source["priority"] == "high" and len(text) >= 12 and not text.lower().endswith((".jpg", ".png")):
+        # Keep as a link-only candidate; do not download unless clearly relevant.
+        return "link"
+    return "skip"
+
+def extract_pdf_text(body):
+    try:
+        import fitz
+        doc = fitz.open(stream=body, filetype="pdf")
+        pages = []
+        for page in doc:
+            pages.append(page.get_text("text"))
+        doc.close()
+        text = "\n\n".join(pages).strip()
+        if text:
+            return text, "pdftotext"
+        return None, "scanned_pdf_ocr_not_enabled"
+    except ImportError:
+        return None, "pdf_text_extractor_unavailable"
+    except Exception as exc:
+        return None, "pdf_extraction_error:" + str(exc)[:180]
+
+def load_json(path, default):
+    if not path.exists():
+        return default
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--apply", action="store_true",
+                        help="Persist approved pilot results to state and item JSON files.")
+    args = parser.parse_args()
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    policy = cfg["policy"]
+    timeout = int(policy.get("timeout_seconds", 35))
+    delay = float(policy.get("request_delay_seconds", 0.4))
+    max_pdf = int(policy.get("max_pdf_downloads_per_run", 5))
+    max_pdf_bytes = int(policy.get("max_pdf_bytes", 15_000_000))
+    now = utcnow()
+    old_state = load_json(STATE, {"schema_version": "1.0", "items": {}})
+    old_items = old_state.get("items", {})
+    observed = {}
+    page_results = []
+    candidate_links = []
+    pdf_downloads = 0
+
+    for source in cfg["sources"]:
+        result = fetch(source["url"], timeout)
+        cap = is_captcha(result)
+        if cap:
+            status = "hcaptcha"
+        elif result["ok"] and "html" in result["content_type"].lower():
+            status = "html_ok"
+        else:
+            status = "source_error"
+        page_record = {
+            "source_id": source["id"], "title": source["title"], "url": source["url"],
+            "status": status, "http_status": result["status"],
+            "content_type": result["content_type"], "error": result.get("error")
+        }
+        page_results.append(page_record)
+        print(f"PAGE {source['id']}: {status} HTTP={result['status']}", flush=True)
+        if status != "html_ok":
+            time.sleep(delay)
+            continue
+
+        decoded = result["body"].decode("utf-8", "replace")
+        parser_html = PageParser()
+        parser_html.feed(decoded)
+        page_text = norm(" ".join(parser_html.text_parts))
+        pid = item_id(source["id"], source["url"])
+        prev = old_items.get(pid, {})
+        page_item = {
+            "schema_version": "1.0", "item_id": pid, "source": "official_site",
+            "record_type": "web_page", "category": source["category"],
+            "title": parser_html.title or source["title"], "source_url": source["url"],
+            "canonical_url": source["url"], "first_seen_at": prev.get("first_seen_at", now),
+            "last_seen_at": now, "source_status": "available",
+            "content_status": "text_extracted" if page_text else "extraction_failed",
+            "content_type": result["content_type"], "text_sha256": sha(page_text) if page_text else None,
+            "text": page_text if policy.get("store_full_page_text", True) else None,
+            "extraction_method": "html", "extracted_at": now,
+            "importance": source["priority"], "change": {"kind": "unchanged", "detected_at": now}
+        }
+        if not prev:
+            page_item["change"]["kind"] = "new"
+        elif prev.get("text_sha256") != page_item["text_sha256"]:
+            page_item["change"]["kind"] = "content_changed"
+            page_item["change"]["previous_text_sha256"] = prev.get("text_sha256")
+        observed[pid] = page_item
+
+        for link in parser_html.links:
+            label = norm(link["text"] or link["title_attr"])
+            absolute = urljoin(source["url"], link["href"])
+            parsed = urlparse(absolute)
+            if parsed.scheme not in ("http", "https") or parsed.hostname not in ("www.lietavskalucka.sk", "lietavskalucka.sk"):
+                continue
+            path = parsed.path.lower()
+            is_download = "download_file_f.php" in path
+            is_doc = path.endswith(DOC_EXTS)
+            if not (is_download or is_doc):
+                continue
+            decision = classify_attachment(label, source)
+            if decision == "skip":
+                continue
+            url = absolute
+            did = item_id(source["id"], url)
+            old = old_items.get(did, {})
+            doc = {
+                "schema_version": "1.0", "item_id": did, "source": "official_site",
+                "record_type": source["record_type"], "category": source["category"],
+                "title": label or f"Príloha zo sekcie {source['title']}",
+                "source_url": url, "canonical_url": url,
+                "first_seen_at": old.get("first_seen_at", now), "last_seen_at": now,
+                "source_status": "available", "content_status": "link_only",
+                "content_type": None, "source_sha256": None, "text_sha256": None,
+                "text": None, "extraction_method": None, "extracted_at": None,
+                "importance": "high" if decision == "extract" else "normal",
+                "notes": [f"Odkaz objavený v sekcii {source['title']}."]
+            }
+            if decision == "extract" and pdf_downloads < max_pdf and path.endswith(".pdf") or (decision == "extract" and pdf_downloads < max_pdf and is_download):
+                pdf = fetch(url, timeout, max_bytes=max_pdf_bytes, referer=source["url"])
+                if pdf["ok"] and pdf["body"].startswith(b"%PDF-"):
+                    pdf_downloads += 1
+                    text, method = extract_pdf_text(pdf["body"])
+                    doc["content_type"] = pdf["content_type"] or "application/pdf"
+                    doc["source_sha256"] = hashlib.sha256(pdf["body"]).hexdigest()
+                    if text:
+                        doc["text"] = text
+                        doc["text_sha256"] = sha(norm(text))
+                        doc["content_status"] = "text_extracted"
+                        doc["extraction_method"] = method
+                        doc["extracted_at"] = now
+                    else:
+                        doc["content_status"] = "extraction_failed"
+                        doc["extraction_method"] = method
+                elif is_captcha(pdf):
+                    doc["content_status"] = "link_only"
+                    doc["notes"].append("Originál pri bežnom GET vrátil hCaptcha; nebola vykonaná žiadna interakcia.")
+                else:
+                    doc["content_status"] = "link_only"
+                    doc["notes"].append(f"Text sa nezískal: {pdf.get('error') or pdf['status']}.")
+            observed.setdefault(did, doc)
+            candidate_links.append({
+                "item_id": did, "source_id": source["id"], "title": doc["title"],
+                "url": url, "decision": decision, "content_status": doc["content_status"]
+            })
+        time.sleep(delay)
+
+    all_pages_ok = bool(page_results) and all(x["status"] == "html_ok" for x in page_results)
+    changes = []
+    for iid, item in observed.items():
+        prev = old_items.get(iid)
+        kind = item.get("change", {}).get("kind", "new") if item["record_type"] == "web_page" else ("new" if not prev else "unchanged")
+        if prev and item["record_type"] != "web_page":
+            item["first_seen_at"] = prev.get("first_seen_at", now)
+            item["change"] = {"kind": "unchanged", "detected_at": now}
+            if prev.get("text_sha256") != item.get("text_sha256") and item.get("text_sha256"):
+                item["change"] = {"kind": "content_changed", "detected_at": now,
+                                  "previous_text_sha256": prev.get("text_sha256")}
+                kind = "content_changed"
+        if not prev:
+            item.setdefault("change", {"kind": "new", "detected_at": now})
+        if not prev or item.get("change", {}).get("kind") != "unchanged":
+            changes.append({"item_id": iid, "title": item["title"], "url": item["source_url"],
+                            "record_type": item["record_type"], "kind": item["change"]["kind"]})
+
+    report = {
+        "checked_at_utc": now, "runner_expected": "H96 Max X3 home runner",
+        "mode": "apply" if args.apply else "dry_run",
+        "policy": {"original_files_persisted": False, "max_pdf_downloads": max_pdf,
+                   "pdf_downloads_attempted": pdf_downloads, "ocr_enabled": False},
+        "sources_checked": len(page_results),
+        "sources_ok": sum(x["status"] == "html_ok" for x in page_results),
+        "sources_failed": [x for x in page_results if x["status"] != "html_ok"],
+        "pages_with_text": sum(x["record_type"] == "web_page" and x["content_status"] == "text_extracted" for x in observed.values()),
+        "candidate_attachments": len(candidate_links),
+        "attachment_candidates": candidate_links,
+        "items_observed": len(observed), "changes_detected": changes,
+        "complete": all_pages_ok,
+        "pages": page_results
+    }
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({k: report[k] for k in ("mode","sources_checked","sources_ok","sources_failed","pages_with_text","candidate_attachments","items_observed","changes_detected","complete")}, ensure_ascii=False), flush=True)
+
+    if args.apply:
+        # Do not advance baseline when any source failed or returned a challenge.
+        if not all_pages_ok:
+            raise SystemExit("Neúplný zber: baseline sa neposunul.")
+        ITEM_DIR.mkdir(parents=True, exist_ok=True)
+        STATE.parent.mkdir(parents=True, exist_ok=True)
+        HISTORY.parent.mkdir(parents=True, exist_ok=True)
+        first_run = not STATE.exists()
+        registry = dict(old_items)
+        for iid, item in observed.items():
+            registry[iid] = {k: item.get(k) for k in ("item_id","source_url","title","first_seen_at","last_seen_at","text_sha256","content_status","record_type","category")}
+            (ITEM_DIR / f"{iid}.json").write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        STATE.write_text(json.dumps({"schema_version":"1.0","updated_at":now,"items":registry},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        LATEST.parent.mkdir(parents=True, exist_ok=True)
+        LATEST.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        if not first_run and changes:
+            with HISTORY.open("a",encoding="utf-8") as fh:
+                for change in changes:
+                    fh.write(json.dumps({"detected_at":now,**change},ensure_ascii=False)+"\n")
+        report["baseline_initialized"] = first_run
+        print("BASELINE " + ("initialized" if first_run else "updated"), flush=True)
+    if not report["complete"]:
+        raise SystemExit(1)
+
+if __name__ == "__main__":
+    main()
