@@ -7,8 +7,6 @@ import zlib
 from datetime import datetime, timezone
 from pathlib import Path
 
-from municipality_crawl import LISTINGS, crawl_listing, crawl_detail
-
 DATA = Path("data")
 OUT = DATA / "monitor"
 BASELINES = [
@@ -95,6 +93,7 @@ def main():
         for _, data in baselines:
             known.update(key(i["url"]) for i in data["items"])
 
+    from municipality_crawl import LISTINGS, crawl_listing, crawl_detail
     from playwright.sync_api import sync_playwright
 
     now = datetime.now(timezone.utc).isoformat()
