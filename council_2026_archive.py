@@ -78,14 +78,19 @@ def main():
                 continue
             expected += 1
             key = (meeting["date"], item["type"])
-            print(f"DOWNLOAD {meeting['date']} {item['type']} {url}", flush=True)
+            local_pdf = ROOT / "data/council_2026_pdfs" / meeting["date"] / item.get("filename", "")
+            print(f"LOAD {meeting['date']} {item['type']} {local_pdf if local_pdf.is_file() else url}", flush=True)
             try:
-                resp = session.get(url, timeout=(20, 90))
-                resp.raise_for_status()
-                raw = resp.content
+                if local_pdf.is_file():
+                    raw = local_pdf.read_bytes()
+                    download_source = "git_binary_archive"
+                else:
+                    resp = session.get(url, timeout=(20, 90))
+                    resp.raise_for_status()
+                    raw = resp.content
+                    download_source = "direct_official_url_fallback"
                 if not raw.startswith(b"%PDF-"):
-                    snippet = raw[:500].decode("utf-8", errors="replace").replace("\\n", " ")
-                    raise ValueError(f"not_pdf: status={resp.status_code} final_url={resp.url} content-type={resp.headers.get('Content-Type')} bytes={len(raw)} body_start={snippet!r}")
+                    raise ValueError(f"not_pdf: source={download_source} bytes={len(raw)}")
                 pdf = fitz.open(stream=raw, filetype="pdf")
                 pages = []
                 for n, page in enumerate(pdf, 1):
@@ -100,7 +105,7 @@ def main():
                 doc = {
                     "meeting_date": meeting["date"], "document_type": item["type"],
                     "title": item.get("title"), "filename": item.get("filename"),
-                    "source_item_page": item.get("item_page"), "source_pdf_url": url,
+                    "source_item_page": item.get("item_page"), "source_pdf_url": url,\n                    "binary_archive_path": item.get("binary_archive_path"), "content_source": download_source,
                     "published_date": item.get("published_date"),
                     "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw),
                     "page_count": len(pdf), "expected_page_count": expected_pages,
