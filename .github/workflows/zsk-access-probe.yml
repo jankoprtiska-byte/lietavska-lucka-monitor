@@ -13,16 +13,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Install dependencies
-        run: pip install requests
+      - name: Create Python virtual environment and install dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/pip install requests
 
       - name: Run ZSK access probe
-        run: python zsk_access_probe.py
+        run: .venv/bin/python zsk_access_probe.py
 
       - name: Upload probe report artifact
         if: always()
