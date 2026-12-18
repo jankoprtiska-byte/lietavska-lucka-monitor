@@ -1,15 +1,12 @@
 name: Archive 2026 council meeting documents
 
 on:
-  schedule:
-    - cron: "5 21 18 12 *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "council_h96_pdf_archive.py"
       - "council_2026_archive.py"
-      - ".github/workflows/council-2026-archive.yml"
 
 permissions:
   contents: write
