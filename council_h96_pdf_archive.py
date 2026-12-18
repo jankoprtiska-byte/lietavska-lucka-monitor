@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Download all official 2026 council PDFs from the H96 home network and archive them in Git.
+"""Download official 2026 council PDFs on H96 and commit one ZIP via Contents API.
 
-The script first opens each official meeting-item page, then downloads its PDF with
-the same cookie jar and Referer. It never solves or bypasses CAPTCHA.
-All PDFs and the updated seed manifest are committed in one Git commit via the
-GitHub Git Data API.
+The script opens each official meeting item page, then downloads its PDF with the
+same cookie jar and Referer. It never solves or bypasses CAPTCHA.
 """
 import base64
 import hashlib
+import io
 import json
 import os
 import time
+import zipfile
 from http.cookiejar import CookieJar
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -23,7 +23,8 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "jankoprtiska-byte/lietavska-lucka-mo
 TOKEN = os.environ.get("GITHUB_TOKEN")
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
 API = "https://api.github.com"
-UA = "Lietavska-Lucka-Council-Archive/2.0 (+official public document retrieval)"
+ZIP_PATH = "data/council_2026_pdfs_2026.zip"
+UA = "Lietavska-Lucka-Council-Archive/2.1 (+official public document retrieval)"
 web = build_opener(HTTPCookieProcessor(CookieJar()))
 
 def web_get(url, referer=None):
@@ -36,26 +37,34 @@ def web_get(url, referer=None):
         return response.status, response.geturl(), response.headers.get("Content-Type", ""), body
 
 def api(method, path, payload=None):
-    if not TOKEN:
-        raise RuntimeError("GITHUB_TOKEN is missing.")
-    url = path if path.startswith("https://") else API + path
     data = None if payload is None else json.dumps(payload, ensure_ascii=False).encode("utf-8")
     headers = {
-        "User-Agent": UA,
-        "Accept": "application/vnd.github+json",
-        "Authorization": f"Bearer {TOKEN}",
-        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": UA, "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {TOKEN}", "X-GitHub-Api-Version": "2022-11-28",
     }
     if data is not None:
         headers["Content-Type"] = "application/json"
-    req = Request(url, data=data, headers=headers, method=method)
+    req = Request(API + path, data=data, headers=headers, method=method)
     try:
-        with web.open(req, timeout=60) as response:
+        with web.open(req, timeout=90) as response:
             raw = response.read()
             return json.loads(raw.decode("utf-8")) if raw else {}
     except HTTPError as e:
         detail = e.read(5000).decode("utf-8", errors="replace")
-        raise RuntimeError(f"GitHub API {method} {url}: HTTP {e.code}: {detail}") from e
+        if e.code == 404:
+            return {"_http_status": 404, "message": detail}
+        raise RuntimeError(f"GitHub API {method} {path}: HTTP {e.code}: {detail}") from e
+
+def put_file(path, raw_bytes, message):
+    existing = api("GET", f"/repos/{REPO}/contents/{path}?ref={BRANCH}")
+    payload = {
+        "message": message,
+        "content": base64.b64encode(raw_bytes).decode("ascii"),
+        "branch": BRANCH,
+    }
+    if existing.get("sha"):
+        payload["sha"] = existing["sha"]
+    return api("PUT", f"/repos/{REPO}/contents/{path}", payload)
 
 def main():
     if not TOKEN:
@@ -78,21 +87,23 @@ def main():
                     f"Not a verified PDF: {pdf_url}; status={status}; final={final_url}; "
                     f"content-type={ctype}; bytes={len(raw)}"
                 )
-            rel = f"data/council_2026_pdfs/{meeting['date']}/{item['filename']}"
+            member = f"{meeting['date']}/{item['filename']}"
             sha256 = hashlib.sha256(raw).hexdigest()
             item.update({
-                "binary_archive_path": rel,
+                "binary_archive_path": ZIP_PATH,
+                "binary_archive_member": member,
                 "binary_sha256": sha256,
                 "binary_bytes": len(raw),
-                "binary_archive_status": "stored_in_git",
+                "binary_archive_status": "stored_in_git_zip",
                 "binary_archive_checked_at_utc": stamp,
             })
-            files.append((rel, raw))
+            files.append((member, raw))
             results.append({
                 "meeting_date": meeting["date"], "document_type": item["type"],
-                "filename": item["filename"], "path": rel, "source_url": pdf_url,
-                "http_status": status, "content_type": ctype, "bytes": len(raw),
-                "sha256": sha256, "pdf_signature_verified": True,
+                "filename": item["filename"], "archive_member": member,
+                "source_url": pdf_url, "http_status": status,
+                "content_type": ctype, "bytes": len(raw), "sha256": sha256,
+                "pdf_signature_verified": True,
             })
             print(f"PDF_OK {meeting['date']} {item['type']} {len(raw)} bytes {sha256}", flush=True)
             time.sleep(0.25)
@@ -100,58 +111,54 @@ def main():
     if len(files) != expected:
         raise RuntimeError(f"Expected {expected} PDFs, downloaded {len(files)}.")
     total_bytes = sum(len(raw) for _, raw in files)
+    zip_buffer = io.BytesIO()
+    with zipfile.ZipFile(zip_buffer, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        for member, raw in files:
+            z.writestr(member, raw)
+    zip_bytes = zip_buffer.getvalue()
+    zip_sha256 = hashlib.sha256(zip_bytes).hexdigest()
+
     data["pdf_binary_archive_complete"] = True
     data["pdf_binary_archive_checked_at_utc"] = stamp
     data["pdf_binary_archive_documents"] = len(files)
     data["pdf_binary_archive_total_bytes"] = total_bytes
-    data["pdf_binary_archive_path"] = "data/council_2026_pdfs/"
+    data["pdf_binary_archive_zip_bytes"] = len(zip_bytes)
+    data["pdf_binary_archive_zip_sha256"] = zip_sha256
+    data["pdf_binary_archive_path"] = ZIP_PATH
     data["source"]["note"] = (
         f"Updated {stamp}: all {len(files)} official 2026 council PDFs were downloaded "
         "from the H96 home runner, verified by PDF signature and SHA-256, and stored "
-        "under data/council_2026_pdfs/. Text extraction is a separate completion stage."
+        f"in {ZIP_PATH}. Text extraction is a separate completion stage."
     )
-    seed_bytes = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
-    # Build one atomic Git commit containing all PDF binaries and the updated manifest.
-    ref = api("GET", f"/repos/{REPO}/git/ref/heads/{BRANCH}")
-    parent = ref["object"]["sha"]
-    parent_commit = api("GET", f"/repos/{REPO}/git/commits/{parent}")
-    base_tree = parent_commit["tree"]["sha"]
-    tree_entries = []
-    for rel, raw in files:
-        blob = api("POST", f"/repos/{REPO}/git/blobs", {
-            "content": base64.b64encode(raw).decode("ascii"), "encoding": "base64"
-        })
-        tree_entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]})
-    manifest_blob = api("POST", f"/repos/{REPO}/git/blobs", {
-        "content": base64.b64encode(seed_bytes).decode("ascii"), "encoding": "base64"
-    })
-    tree_entries.append({
-        "path": "data/council_2026_seed.json", "mode": "100644",
-        "type": "blob", "sha": manifest_blob["sha"]
-    })
-    tree = api("POST", f"/repos/{REPO}/git/trees", {
-        "base_tree": base_tree, "tree": tree_entries
-    })
-    commit = api("POST", f"/repos/{REPO}/git/commits", {
-        "message": f"Archive all {len(files)} official 2026 council PDFs",
-        "tree": tree["sha"], "parents": [parent]
-    })
-    api("PATCH", f"/repos/{REPO}/git/refs/heads/{BRANCH}", {
-        "sha": commit["sha"], "force": False
-    })
-
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
     report = {
         "checked_at_utc": stamp, "runner": "H96 Max X3 home runner",
         "source": "Official Lietavská Lúčka council meeting pages and linked PDFs",
         "expected_documents": expected, "downloaded_documents": len(files),
         "verified_pdf_documents": len(files), "failed_documents": 0,
-        "total_bytes": total_bytes, "complete": True,
-        "repository_commit": commit["sha"], "documents": results,
+        "total_pdf_bytes": total_bytes, "zip_bytes": len(zip_bytes),
+        "zip_sha256": zip_sha256, "archive_path": ZIP_PATH,
+        "complete": True, "documents": results,
     }
-    REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({k:v for k,v in report.items() if k != "documents"}, ensure_ascii=False, indent=2), flush=True)
+
+    zip_result = put_file(
+        ZIP_PATH, zip_bytes,
+        f"Archive all {len(files)} original 2026 council PDFs ({total_bytes} bytes)"
+    )
+    seed_bytes = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    seed_result = put_file(
+        "data/council_2026_seed.json", seed_bytes,
+        "Record verified binary archive of all 2026 council PDFs"
+    )
+    print(json.dumps({
+        "complete": True, "downloaded_documents": len(files),
+        "total_pdf_bytes": total_bytes, "zip_bytes": len(zip_bytes),
+        "zip_sha256": zip_sha256,
+        "zip_commit": zip_result.get("commit", {}).get("sha"),
+        "manifest_commit": seed_result.get("commit", {}).get("sha"),
+    }, ensure_ascii=False, indent=2), flush=True)
 
 if __name__ == "__main__":
     main()
