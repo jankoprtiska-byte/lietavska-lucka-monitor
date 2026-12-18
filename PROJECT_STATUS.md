@@ -16,13 +16,14 @@ Systém má:
 
 1. pravidelne kontrolovať určené zdroje,
 2. rozpoznávať nové alebo zmenené oznamy, úradné záznamy a dokumenty,
-3. sťahovať a archivovať dostupné prílohy,
-4. spracúvať text PDF a skenovaných dokumentov vrátane OCR,
-5. uchovávať prehľad o úplnosti, chybách a nedostupných zdrojoch,
-6. vytvárať prehľad zmien od posledného úspešného behu,
-7. poskytovať štruktúrované výstupy, ktoré možno použiť v samostatnej rannej úlohe ChatGPT.
+3. získavať text iba z nových alebo zmenených relevantných položiek,
+4. ukladať text a metadáta do JSON spolu s odkazom na originál,
+5. originálne PDF/DOCX štandardne nearchivovať; uchovať ich len pri zdôvodnenej výnimke,
+6. uchovávať prehľad o úplnosti, chybách a nedostupných zdrojoch,
+7. vytvárať prehľad zmien od posledného úspešného behu,
+8. poskytovať štruktúrované výstupy pre samostatnú rannú úlohu ChatGPT.
 
-Dôležitý princíp: **nájdený odkaz nie je to isté ako stiahnutý dokument a stiahnutý dokument nie je to isté ako kompletne spracovaný text.** Tieto stavy treba evidovať oddelene.
+Dôležitý princíp: **nájdený odkaz nie je to isté ako získaný text.** Originálny súbor sa štandardne neuchováva; evidujeme URL, stav získania textu, hash a prípadnú výnimku z pravidla.
 
 ## 2. Architektúra a hranice projektu
 
@@ -314,7 +315,28 @@ Preferovaný smer:
 - [ ] Opraviť zastarané komentáre a popisy workflow (najmä eSMAO schedule).
 - [ ] Zjednotiť spôsob ukladania výstupov a ochranu pred súbežnými zápismi do `main`.
 
-## 9. Pravidlá pre vytváranie baseline a vyhodnocovanie zmien
+## 9. Nová architektúra: JSON textový index namiesto hromadného archívu
+
+Rozhodnutie z 18. 12. 2026: oficiálny web sa bude monitorovať ako zdroj informácií a zmien, nie zrkadliť ako súborový archív. Texty relevantných dokumentov sa budú uchovávať v JSON; originálne PDF/DOCX zostanú na serveri obce a v našich záznamoch bude ich priamy odkaz.
+
+- `state/official_site_seen.json` – kompaktný register položiek, URL a hashov.
+- `data/official_site/items/<item_id>.json` – text a metadáta jednej relevantnej položky.
+- `state/official_site_latest.json` – posledný report behu.
+- `state/official_site_history.jsonl` – append-only história udalostí.
+- Schéma záznamu: `schemas/official_site_document.schema.json`.
+- Podrobný návrh: `docs/official-site-monitoring-architecture.md`.
+
+**Bez plošného sťahovania príloh.** Systém najprv filtruje sekciu, typ a relevanciu. Text získa len pre nové alebo zmenené relevantné položky. Duplicity rozpozná podľa stabilného ID/URL a SHA-256 normalizovaného textu. OCR sa použije len pre dôležité skenované dokumenty. Originál sa uloží iba pri zdôvodnenej výnimke; už existujúci archív zasadnutí OZ za rok 2026 zostáva nedotknutý.
+
+### Výsledok rozšíreného auditu H96 (18. 12. 2026)
+
+- Run [50389744687](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50389744687) skončil úspešne ako diagnostický job.
+- Live sitemap poskytla 94 URL; 85 stránok vrátilo HTML, 9 malo iný výsledok, hCaptcha sa nezistila.
+- Z HTML sa nazbieralo 731 jedinečných odkazov na súbory. Kontrola všetkých 731 skončila ako sieťová chyba; neznamená to, že súbory neexistujú alebo že sú všetky nedostupné. Ide o príliš široký inventár vrátane generovaných download URL a treba ho nahradiť cieleným testom prioritných položiek.
+- Artifact sa pre chybný viacriadkový zápis cesty v tomto konkrétnom behu nenahral. Údaje vyššie sú potvrdené z job logu.
+- Záver: HTML inventár je užitočný, ale počet odkazov nesmie viesť k plošnému sťahovaniu ani archivácii.
+
+## 10. Pravidlá pre vytváranie baseline a vyhodnocovanie zmien
 
 1. Baseline vytvoriť až po úspešnom a dostatočne úplnom prvom zbere.
 2. Pri neúplnom behu baseline neposúvať.
@@ -415,3 +437,11 @@ Dôležitý nový výsledok: oficiálny web, ktorý bol z cloudových runnerov a
 - Rozšírený audit official_site_h96_full_audit.py bol pridaný na otestovanie všetkých URL zo sitemap a všetkých odkazovaných súborov; jeho prvý beh je rozpracovaný. Kým neskončí a výsledky sa nevyhodnotia, nemožno tvrdiť, že všetkých 93/100 stránok alebo všetkých 358 príloh je dostupných.
 
 **Pracovný záver:** H96 je najperspektívnejšia primárna cesta na získavanie originálneho obsahu oficiálneho webu. eSMAO, CUET, verejné indexy a Wayback zostávajú sekundárnymi zdrojmi na krížovú kontrolu a historické doplnenie. Produkčný denný crawler celého webu ešte nie je nasadený; najprv treba vyhodnotiť rozšírený audit a potom zaviesť bezpečný prírastkový zber s baseline, archiváciou príloh a kontrolou úplnosti.
+
+
+### 4.6 Zmena koncepcie: JSON textový index, nie hromadný archív (18. 12. 2026)
+
+Používateľ rozhodol, že primárnym cieľom nie je uchovávať kópie všetkých originálnych dokumentov. Systém bude evidovať odkazy na originály a uchovávať extrahovaný text relevantných položiek v štruktúrovanom JSON. Originálne PDF/DOCX sa budú ukladať iba pri výslovne definovanej výnimke. Existujúci archív zasadnutí OZ za rok 2026 zostáva zachovaný.
+
+Pripravené návrhové súbory: `docs/official-site-monitoring-architecture.md` a `schemas/official_site_document.schema.json`. Produkčný crawler podľa novej koncepcie ešte nie je implementovaný; najprv treba dokončiť cielenú diagnostiku príloh a pilotný zber textov.
+
