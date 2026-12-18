@@ -41,3 +41,16 @@ Dňa 18. 12. 2026 sa z domáceho H96 runnera podarilo úspešne analyzovať RSS 
 Podrobné výsledky, zoznam použitých feedov a odporúčanie pre monitoring: [ZSK RSS Analysis – 18. 12. 2026](diagnostics/ZSK_RSS_ANALYSIS_2026-12-18.md).
 
 Analyzátor: [`zsk_rss_analyze.py`](zsk_rss_analyze.py). Workflow: [ZSK RSS Analysis](.github/workflows/zsk-rss-analysis.yml). Posledný overený beh: [50381810395](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50381810395).
+
+
+### Denný monitoring ŽSK
+
+Je nasadený samostatný denný workflow [ZSK Daily RSS Monitor](.github/workflows/zsk-rss-monitor.yml), ktorý beží na domácom H96 runneri každý deň o 03:30 UTC (04:30 v zime / 05:30 v lete). Sleduje RSS vyhľadávania Lietavskej Lúčky, cementu a cementárne, hlavný RSS a Aktuality.
+
+- Skript: [`zsk_rss_monitor.py`](zsk_rss_monitor.py)
+- Zoznam už spracovaných článkov: [`state/zsk_rss_seen.json`](state/zsk_rss_seen.json)
+- Posledný výsledok: [`state/zsk_rss_latest.md`](state/zsk_rss_latest.md)
+- Strojovo čitateľný výsledok: [`state/zsk_rss_latest.json`](state/zsk_rss_latest.json)
+- Prvý úspešný beh / inicializácia: [run 50382645654](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50382645654)
+
+Prvá kontrola vytvorila východiskový zoznam 63 unikátnych článkov; staršie články neoznačila ako nové. Ďalšie behy budú porovnávať nové položky s uloženým zoznamom a aktualizovať report v repozitári.
