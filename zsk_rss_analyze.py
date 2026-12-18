@@ -128,6 +128,7 @@ def main():
     session = requests.Session()
     feeds = []
     errors = []
+    no_more_results = []
     for name, (path, params) in FEEDS.items():
         url = BASE + path
         prepared_url = requests.Request("GET", url, params=params).prepare().url
@@ -139,8 +140,13 @@ def main():
             feeds.append(feed)
             print(f"  HTTP {feed['http_status']} | {feed['bytes']} B | položiek: {feed['item_count']}", flush=True)
         except Exception as exc:
-            errors.append({"feed": name, "url": prepared_url, "error": f"{type(exc).__name__}: {exc}"})
-            print(f"  CHYBA: {type(exc).__name__}: {exc}", flush=True)
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            if status == 404 and "_page" in name:
+                no_more_results.append({"feed": name, "url": prepared_url, "status_code": status})
+                print(f"  KONIEC STRÁNKOVANIA: HTTP 404", flush=True)
+            else:
+                errors.append({"feed": name, "url": prepared_url, "error": f"{type(exc).__name__}: {exc}"})
+                print(f"  CHYBA: {type(exc).__name__}: {exc}", flush=True)
 
     primary = next((f for f in feeds if f["name"] == "search_lietavska_lucka"), None)
     all_items = []
@@ -158,6 +164,7 @@ def main():
         "base_url": BASE,
         "feeds": feeds,
         "errors": errors,
+        "no_more_results": no_more_results,
         "summary": {
             "feeds_succeeded": len(feeds),
             "feeds_failed": len(errors),
@@ -167,6 +174,8 @@ def main():
             "items_matching_topic_keywords": len(relevant),
             "items_mentioning_lietavska_lucka": sum(1 for x in unique_items if x["contains_lietavska_lucka"]),
             "items_with_cement_keyword": sum(1 for x in unique_items if x["contains_cement_topic"]),
+            "items_mentioning_cement_plant": sum(1 for x in unique_items if x["contains_cement_plant_topic"]),
+            "pagination_endpoints_empty": len(no_more_results),
             "items_with_air_quality_keyword": sum(1 for x in unique_items if x["contains_air_quality_topic"]),
         },
         "relevant_items": relevant,
@@ -192,7 +201,9 @@ def main():
         f"- Unikátnych položiek naprieč feedmi: {len(unique_items)}",
         f"- Položiek so sledovanými kľúčovými slovami: {len(relevant)}",
         f"- Položiek spomínajúcich Lietavskú Lúčku: {report['summary']['items_mentioning_lietavska_lucka']}",
-        f"- Položiek s témou cement: {report['summary']['items_with_cement_keyword']}",
+        f"- Položiek obsahujúcich slovo cement (aj stavebné materiály): {report['summary']['items_with_cement_keyword']}",
+        f"- Položiek výslovne spomínajúcich cementáreň: {report['summary']['items_mentioning_cement_plant']}",
+        f"- Prázdne koncové stránky vyhľadávania (HTTP 404): {report['summary']['pagination_endpoints_empty']}",
         f"- Položiek s témou kvalita ovzdušia/prach/emisie: {report['summary']['items_with_air_quality_keyword']}",
         "",
         "## Počty položiek podľa feedu",
