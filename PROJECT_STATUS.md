@@ -2,9 +2,9 @@
 
 > **Účel dokumentu:** Toto je hlavný priebežne aktualizovaný prehľad projektu. Má umožniť pokračovať v práci aj po strate pôvodnej konverzácie a slúžiť ako vstupný dokument pre nových spolupracovníkov.
 >
-> **Posledná aktualizácia:** 17. 12. 2026  
+> **Posledná aktualizácia:** 18. 12. 2026  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
-> **Stav:** prípravná a diagnostická fáza; denný monitoring ešte nie je nasadený.
+> **Stav:** eSMAO denný monitor je už aktívny v GitHub Actions a 18. 12. 2026 úspešne dokončil plánovaný beh. Monitoring ŽSK zatiaľ nie je nasadený; po diagnostike cloudového blokovania sa pripravuje presun na domáci self-hosted runner H96 Max X3.
 
 ---
 
@@ -39,7 +39,7 @@ Dôležitý princíp: **nájdený odkaz nie je to isté ako stiahnutý dokument 
 | [eSMAO – Novinky](https://lietavskalucka.esmao.sk/cms/novinky/zoznam?CompanyOwnerID=1323) | Nové obecné príspevky | Dostupné alternatívnymi priamymi postupmi; historický archív bol mapovaný. |
 | [eSMAO – Úradná tabuľa](https://lietavskalucka.esmao.sk/edem/uradna-tabula/zoznam) | Zverejnené úradné dokumenty a prílohy | Získané záznamy a prílohy sú evidované v dátových výstupoch. |
 | [Oficiálny web obce](https://lietavskalucka.sk/) | Oznamy, úradná tabuľa, zasadnutia OZ a ďalšie sekcie | Časť stránok blokuje hCaptcha; nemožno tvrdiť, že obsah webu je kompletne pokrytý. |
-| [Žilinský samosprávny kraj](https://zilinskazupa.sk/) | Nové príspevky týkajúce sa cementárne Lietavská Lúčka | Denné automatické sledovanie ešte treba dokončiť a otestovať. |
+| [Žilinský samosprávny kraj](https://zilinskazupa.sk/) | Nové príspevky týkajúce sa cementárne Lietavská Lúčka | RSS `/feed/`, `/robots.txt` a `/wp-sitemap.xml` sú podľa testu z domácej slovenskej IP dostupné; z troch testovaných cloudových prostredí priame spojenie zlyhalo. Pripravuje sa domáci self-hosted runner. |
 | Internet Archive / Wayback Machine | Historické snímky stránok a dokumentov | Doplnkový archívny zdroj, nie záruka úplnosti. |
 
 Pri ďalšom rozširovaní zdrojov treba zaznamenať presnú URL, účel, spôsob prístupu, posledný úspešný test a známe obmedzenia.
@@ -152,14 +152,67 @@ Pri poslednej kontrole nemal žiadny z týchto workflow nastavené denné pláno
 
 ### 5.2 Spoločné technické zistenia
 
-- Žiadny z 12 workflow nemá schedule; automatické denné spúšťanie zatiaľ neexistuje.
-- municipality-discovery.yml je najbližší existujúci základ pre monitoring obce, ale kontroluje eSMAO, nie celý oficiálny web obce.
-- portal-test.yml overuje iba technickú dostupnosť ŽSK a odkazy na hlavnej stránke; chýba extrakcia nových príspevkov a filtrovanie témou „cementáreň Lietavská Lúčka“.
+- Pôvodný audit 17. 12. 2026 zistil, že vtedajších 12 workflow nemalo schedule. Následne bol pridaný `esmao-daily-monitor.yml` a jeho denný schedule je už aktívny (cron `30 3 * * *`, 03:30 UTC).
+- `esmao-daily-monitor.yml` je samostatný denný monitor eSMAO; pri aktuálnom nastavení stále používa cloudový runner `ubuntu-24.04`.
+- `municipality-discovery.yml` zostáva archivačným nástrojom pre obec; denný monitor je oddelený a kontroluje eSMAO aktuality a úradnú tabuľu.
+- `portal-test.yml` a nový `zsk-access-probe.yml` sú diagnostické nástroje; nevykonávajú tematické denné sledovanie ŽSK.
 - Viaceré workflow ukladajú výsledky len ako dočasné GitHub Actions artifacts (retencia 14 alebo 30 dní). Takéto výstupy nie sú trvalým dátovým registrom.
 - Historické/archívne workflow sa nesmú zamieňať s denným monitoringom. OCR a sťahovanie všetkých príloh pri každom dennom behu by bolo zbytočne nákladné a pomalé.
 - Niektoré workflow zapisujú do main; pred produkčným plánovaním treba zjednotiť spôsob zápisu a ochranu pred posunutím baseline pri neúplnom behu.
 
 **Záver:** Audit 12 workflow je dokončený. Zatiaľ nič nebolo odstránené. Pre denný monitor sa oplatí znovu použiť časť municipality-discovery, ale potrebujeme nový ľahký prírastkový monitor, trvalý JSON výstup a samostatné tematické sledovanie ŽSK.
+
+
+### 5.3 Denný monitor eSMAO – aktuálny stav (18. 12. 2026)
+
+- Workflow: `.github/workflows/esmao-daily-monitor.yml`; skript: `monitor_esmao.py`.
+- Workflow obsahuje `workflow_dispatch` aj aktívny plánovač `schedule` s cron výrazom `30 3 * * *` (03:30 UTC). Beží zatiaľ na cloudovom runneri `ubuntu-24.04`, nie na domácom H96.
+- GitHub Actions run **50271308954**: event `schedule`, stav `completed`, výsledok `success`; spustený 18. 12. 2026 o 09:58:21 UTC.
+- Výstup `data/monitor/latest.json` z 18. 12. 2026 09:59:14 UTC: `complete: true`, 9 aktualít, 197 položiek úradnej tabule, 0 nových položiek, 0 chýb.
+- `data/monitor/known.json` je trvalý register známych identifikátorov; `history.json` je zatiaľ prázdny, pretože neboli nájdené nové položky.
+- Dôležité: komentár vo workflow stále hovorí, že denný schedule treba odkomentovať až po testoch, ale schedule je v YAML už aktívny. Dokumentácia preto odteraz eviduje skutočný stav, nie komentár.
+- Čas v cron konfigurácii (03:30 UTC) sa nezhoduje s časom potvrdeného behu (09:58 UTC). Presný čas vykonania treba ďalej sledovať; nesľubovať používateľovi presný čas doručenia.
+- Aktuálny beh je úspešný kontrolný bod, nie dôkaz dlhodobej spoľahlivosti. Monitor treba ďalej sledovať počas viacerých dní.
+- Technická poznámka: skript má fallback načítania baseline súborov s názvom `data/esmao_noticeboard_baseline_2026-12-17.json`, zatiaľ čo uložený baseline v repozitári je `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64`. Aktuálny beh to neblokovalo, pretože `data/monitor/known.json` už existuje a je neprázdny. Treba opraviť fallback pred prípadnou obnovou registra `known.json`.
+
+## 6.1 ŽSK – sieťová diagnostika a rozhodnutie o domácom runneri (18. 12. 2026)
+
+### Výsledky testov prístupu
+
+Podľa diagnostického výstupu dodaného používateľom (testovanie dokončené 17. 12. 2026):
+
+- GitHub Actions (cloud/Azure): `ConnectTimeout` po 20 sekundách.
+- Google Apps Script (GCP): timeout približne po 50 sekundách; hlásenie „Adresa nie je k dispozícii“.
+- Cloudflare Worker: HTTP 522 (Connection Timed Out).
+- Domáce pripojenie cez slovenskú IP: `https://www.zilinskazupa.sk/feed/`, `/robots.txt` a `/wp-sitemap.xml` podľa testu fungujú a vracajú XML/textový obsah.
+- RSS feed je podľa dodaného testu RSS 2.0 s obsahom článkov a deklarovanou aktualizáciou hourly.
+- WordPress REST API endpoint `/wp-json/wp/v2/posts` vracia `404 rest_no_route`.
+
+**Vyhodnotenie:** tri nezávislé cloudové prostredia zlyhali pri priamom prístupe, zatiaľ čo domáce slovenské pripojenie fungovalo. To silno naznačuje obmedzenie prístupu podľa pôvodu/siete alebo ochrannú politiku servera. Samotné timeouty však nedokazujú úmyselnú geoblokáciu ani presnú konfiguráciu firewallu. Ďalšie bezplatné cloudové runtime testy nemajú prioritu.
+
+### Rozhodnutie: domáci self-hosted GitHub Actions runner
+
+Používateľ zvolil variant B – runner prevádzkovaný v domácej sieti, aby sa workflow mohli pripájať k ŽSK z domácej slovenskej IP.
+
+Zariadenie pripravené používateľom:
+- Model: **H96 Max X3**.
+- Uvádzaná konfigurácia: 4 GB RAM, 64 GB eMMC, Amlogic S905X3.
+- Nainštalovaný systém: `Armbian_26.11.0_amlogic_s905x3_bookworm_6.12.120_server_2026.12.01.img.gz`.
+- Podľa používateľa je Armbian nainštalovaný; funkčnosť SSH, sieťového pripojenia, Pythonu, Dockeru a GitHub runnera ešte treba overiť.
+
+**Stav:** hardvér a operačný systém sú pripravené na ďalšiu konfiguráciu, ale self-hosted runner zatiaľ nie je preukázateľne nainštalovaný ani zaregistrovaný v GitHube. ŽSK workflow ešte nebol presunutý na tento runner.
+
+### Ďalšie kroky pre H96
+
+1. Overiť pripojenie do domácej siete, IP adresu, SSH prístup a aktualizácie systému.
+2. Overiť architektúru CPU a kompatibilitu oficiálneho GitHub Actions runnera s Amlogic/ARM64 Armbianom. Ak natívny runner nebude podporovaný alebo stabilný, vybrať podporovanú alternatívu; nepredpokladať automaticky kompatibilitu.
+3. Nainštalovať a zaregistrovať runner do repozitára `lietavska-lucka-monitor` s vlastným labelom (napr. `h96-home`).
+4. Najprv spustiť neškodný test workflow na self-hosted runneri a overiť, že úloha skutočne beží na H96.
+5. Spustiť priamy test RSS ŽSK z H96; uložiť iba diagnostický výsledok bez tajomstiev.
+6. Až po úspešnom teste vytvoriť alebo upraviť workflow ŽSK tak, aby používal self-hosted runner. Ostatné workflow zatiaľ nepresúvať.
+7. Nastaviť bezpečné automatické spúšťanie, aktualizácie systému, reštart po výpadku napájania a pravidlá práce s tokenom runnera. Token registrácie nikdy neukladať do repozitára.
+
+
 ## 6. Firecrawl – rozhodnutie
 
 Firecrawl sa nemá používať ako hlavný produkčný crawler tohto projektu.
@@ -199,10 +252,11 @@ Preferovaný smer:
 
 ### Priorita 2 – denné sledovanie zdrojov
 
-- [ ] Navrhnúť a otestovať priamy monitoring eSMAO noviniek a úradnej tabule.
+- [x] Vytvoriť a spustiť denný prírastkový monitoring eSMAO noviniek a úradnej tabule; prvý potvrdený plánovaný beh 18. 12. 2026.
 - [ ] Dokončiť monitoring dostupných sekcií oficiálneho webu obce.
 - [ ] Dokončiť dennú kontrolu webu ŽSK na nové príspevky o cementárni Lietavská Lúčka.
-- [ ] Nastaviť plánované spúšťanie až po úspešnom opakovanom testovaní.
+- [x] Aktivovať plánované spúšťanie eSMAO monitora; naďalej sledovať úspešnosť a čas reálneho spúšťania.
+- [ ] Pripraviť a otestovať self-hosted GitHub Actions runner na H96 Max X3 pre monitoring ŽSK.
 - [ ] Pri neúspešnom alebo neúplnom behu neposúvať baseline.
 - [ ] V každom behu zaznamenať čas, kontrolované zdroje, nové položky, chyby a stav úplnosti.
 
@@ -255,6 +309,11 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 17. 12. 2026 | Vytvorený a uložený trvalý kompaktný baseline 197 položiek eSMAO úradnej tabule; 9 aktualít už pokrýva existujúci 113-položkový historický inventár. |
 | 17. 12. 2026 | Spresnený stav archívu zasadnutí OZ: priamy beh zlyhal na hCaptcha pri 25/25 PDF; 8/25 textových overení pochádza z oddelených alternatívnych zdrojov (5 vyhľadávací index, 3 Wayback). |
 | 17. 12. 2026 | Doplnené pravidlo priebežnej aktualizácie projektového statusu a odložený plán na vytvorenie CONTRIBUTING.md pri začatí spolupráce alebo po stabilizácii postupov. |
+| 17. 12. 2026 | Diagnostika ŽSK: podľa dodaných výsledkov zlyhali priame požiadavky z GitHub Actions, Google Apps Script a Cloudflare Worker; RSS, robots.txt a sitemap fungovali z domácej slovenskej IP. |
+| 17. 12. 2026 | Používateľ rozhodol o variante B – domáci self-hosted GitHub Actions runner; pripravené zariadenie H96 Max X3 s Armbianom. |
+| 18. 12. 2026 | Potvrdený plánovaný úspešný beh eSMAO monitora (run 50271308954): 9 aktualít, 197 položiek úradnej tabule, 0 nových položiek a 0 chýb. |
+| 18. 12. 2026 | Doplnený stav ŽSK diagnostiky a plán konfigurácie domáceho H96 runnera; runner ešte nie je zaregistrovaný. |
+| 18. 12. 2026 | Pri kontrole eSMAO monitora zistený nesúlad medzi komentárom workflow a aktívnym schedule a fallback cesta k baseline, ktorá nezodpovedá uloženému názvu gzip+base64 súboru. |
 
 ## 12. Plán spolupráce a dokument CONTRIBUTING.md
 
