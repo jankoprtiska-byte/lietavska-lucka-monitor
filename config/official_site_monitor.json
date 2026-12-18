@@ -6,7 +6,7 @@
     "download_originals": false,
     "max_pdf_downloads_per_run": 5,
     "max_pdf_bytes": 15000000,
-    "request_delay_seconds": 0.4,
+    "request_delay_seconds": 3,
     "timeout_seconds": 35,
     "store_full_page_text": true,
     "ocr_enabled": false,
