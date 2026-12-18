@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - "official_site_h96_access_probe.py"
+      - "official_site_h96_full_audit.py"
       - ".github/workflows/official-site-h96-access-probe.yml"
 
 permissions:
@@ -16,7 +17,7 @@ concurrency:
 jobs:
   probe:
     runs-on: [self-hosted, linux, ARM64, h96-home]
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -24,11 +25,13 @@ jobs:
         run: python3 official_site_h96_access_probe.py
       - name: Run full sitemap and attachment audit
         run: python3 official_site_h96_full_audit.py
-      - name: Upload diagnostic report
+      - name: Upload diagnostic reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: official-site-h96-access-probe
-          path: diagnostics/official_site_h96_access_probe.json\n            diagnostics/official_site_h96_full_audit.json
+          path: |
+            diagnostics/official_site_h96_access_probe.json
+            diagnostics/official_site_h96_full_audit.json
           if-no-files-found: warn
           retention-days: 30
