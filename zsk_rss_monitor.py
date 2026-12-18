@@ -165,14 +165,22 @@ def main():
                     if len(item.get(field, "")) > len(merged[key].get(field, "")):
                         merged[key][field] = item[field]
 
-    baseline = parse_date(baseline_at) or baseline_at
+    try:
+        baseline_dt = datetime.fromisoformat(baseline_at.replace("Z", "+00:00")).astimezone(timezone.utc)
+    except Exception:
+        baseline_dt = datetime(2026, 12, 18, 20, 29, 51, tzinfo=timezone.utc)
     new_items = []
     for key, item in merged.items():
         if key in seen:
             continue
         published = item.get("published_at")
-        if baseline_mode and published and published < baseline:
-            continue
+        if baseline_mode and published:
+            try:
+                published_dt = datetime.fromisoformat(published.replace("Z", "+00:00")).astimezone(timezone.utc)
+                if published_dt < baseline_dt:
+                    continue
+            except Exception:
+                pass
         new_items.append(item)
 
     new_items.sort(key=lambda x: x.get("published_at") or "", reverse=True)
