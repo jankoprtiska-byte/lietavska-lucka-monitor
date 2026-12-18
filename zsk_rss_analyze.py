@@ -105,6 +105,7 @@ def parse_feed(name, requested_url, response):
             "matched_keywords": matches,
             "contains_lietavska_lucka": "lietavska lucka" in normalized,
             "contains_cement_topic": "cement" in normalized,
+            "contains_cement_plant_topic": "cementarn" in normalized,
             "contains_air_quality_topic": any(x in normalized for x in ("ovzdus", "prach", "emisi", "znecisten", "kvalita ovzdusia")),
         })
     return {
