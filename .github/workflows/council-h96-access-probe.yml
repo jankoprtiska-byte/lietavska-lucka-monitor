@@ -1,14 +1,6 @@
 name: Council PDF access probe (H96 home runner)
 
 on:
-  schedule:
-    - cron: "55 20 18 12 *"
-  push:
-    branches: [main]
-    paths:
-      - "council_h96_access_probe.py"
-      - ".github/workflows/council-h96-access-probe.yml"
-      - "data/council_2026_seed.json"
   workflow_dispatch:
 
 permissions:
