@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "base_url": "https://www.lietavskalucka.sk",
+  "policy": {
+    "mode": "pilot",
+    "download_originals": false,
+    "max_pdf_downloads_per_run": 5,
+    "max_pdf_bytes": 15000000,
+    "request_delay_seconds": 0.4,
+    "timeout_seconds": 35,
+    "store_full_page_text": true,
+    "ocr_enabled": false,
+    "only_extract_attachments_when_title_relevant": true
+  },
+  "sources": [
+    {
+      "id": "oznamy",
+      "title": "Oznamy",
+      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "category": "oznamy",
+      "priority": "high",
+      "record_type": "notice"
+    },
+    {
+      "id": "uradna_tabula",
+      "title": "Úradná tabuľa",
+      "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
+      "category": "uradna_tabula",
+      "priority": "high",
+      "record_type": "official_notice"
+    },
+    {
+      "id": "zasadnutia",
+      "title": "Zasadnutia obecného zastupiteľstva",
+      "url": "https://www.lietavskalucka.sk/zasadnutie.html",
+      "category": "zastupitelstvo",
+      "priority": "high",
+      "record_type": "meeting_document"
+    },
+    {
+      "id": "vzn",
+      "title": "Všeobecne záväzné nariadenia",
+      "url": "https://www.lietavskalucka.sk/vzn-0.html",
+      "category": "vzn",
+      "priority": "high",
+      "record_type": "regulation"
+    },
+    {
+      "id": "rozpocet",
+      "title": "Rozpočet obce",
+      "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
+      "category": "rozpocet",
+      "priority": "high",
+      "record_type": "budget"
+    },
+    {
+      "id": "dokumenty_obce",
+      "title": "Dokumenty obce",
+      "url": "https://www.lietavskalucka.sk/dokumenty-obce.html",
+      "category": "dokumenty_obce",
+      "priority": "normal",
+      "record_type": "other"
+    },
+    {
+      "id": "stavebny_urad",
+      "title": "Stavebný úrad",
+      "url": "https://www.lietavskalucka.sk/stavebny-urad.html",
+      "category": "stavebne_konania",
+      "priority": "high",
+      "record_type": "official_notice"
+    },
+    {
+      "id": "ochrana_ovzdusia",
+      "title": "Ochrana ovzdušia",
+      "url": "https://www.lietavskalucka.sk/ochrana-ovzdusia.html",
+      "category": "zivotne_prostredie",
+      "priority": "high",
+      "record_type": "other"
+    },
+    {
+      "id": "informacie",
+      "title": "Informácie obecného úradu",
+      "url": "https://www.lietavskalucka.sk/informacie.html",
+      "category": "informacie",
+      "priority": "normal",
+      "record_type": "other"
+    },
+    {
+      "id": "hlavna_kontrolorka",
+      "title": "Hlavná kontrolórka",
+      "url": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
+      "category": "kontrola_hospodarenia",
+      "priority": "normal",
+      "record_type": "other"
+    },
+    {
+      "id": "zmluvy",
+      "title": "Zmluvy",
+      "url": "https://www.lietavskalucka.sk/zmluvy.html",
+      "category": "zmluvy",
+      "priority": "normal",
+      "record_type": "contract_record"
+    },
+    {
+      "id": "profil_vo",
+      "title": "Verejné obstarávanie",
+      "url": "https://www.lietavskalucka.sk/profil-verejneho-obstaravatela-1.html",
+      "category": "verejne_obstaravanie",
+      "priority": "normal",
+      "record_type": "other"
+    }
+  ]
+}
