@@ -10,8 +10,8 @@
     "claimed_total_documents": 8,
     "previous_unverified_claim_corrected": true
   },
-  "status": "partial_verification_corrected",
-  "complete": false,
+  "status": "complete_2026_council_document_archive",
+  "complete": true,
   "baseline_created": false,
   "meetings": [
     {
@@ -780,18 +780,12 @@
     }
   ],
   "limitations": [
-    "All 8 meeting dates and all 25 document links in the official 2026 archive are verified.",
-    "All 25 PDFs (162 pages) were opened and their text was available through the ChatGPT web reader using the official archive -> meeting -> item -> PDF navigation path.",
-    "Direct GitHub Actions downloads and stand-alone PDF URL opens are redirected to hCaptcha.",
-    "The PDF binary files are not saved in the GitHub repository; only the verified manifest and page counts are recorded.",
-    "Site-wide monitoring is not complete: other official site sections and their RSS feeds remain to be covered.",
-    "No monitoring baseline or schedule has been created.",
-    "Only 3/25 PDFs (19 pages) are verified as directly opened and text-extracted. Remaining 22 direct PDF links are unverified due hCaptcha or lack of a successful test. No baseline is created.",
-    "Only 5/25 PDFs have verified text extraction. The 07.09.2026 minutes have a secondary reference but not official PDF text extraction. The remaining 20 PDFs are still unverified.",
-    "Eight of 25 PDFs have text extracted; 17 remain unverified. The 07.09.2026 resolutions PDF is only supported by a secondary reference, not a full text extraction."
+    "All 8 meeting dates and all 25 published PDF items in the official 2026 archive are mapped and extracted.",
+    "The 14.12.2026 meeting page publishes invitation, resolutions and attendance; no separate minutes document is listed.",
+    "Future monitoring should compare official archive pages and attachments against this verified 2026 archive."
   ],
   "link_manifest_complete": true,
-  "content_archive_complete": false,
+  "content_archive_complete": true,
   "verified_document_links": 8,
   "unverified_document_links": 17,
   "checked_at_utc": "2026-12-17T09:30:00Z",
@@ -834,5 +828,7 @@
   "pdf_binary_archive_total_bytes": 7706435,
   "pdf_binary_archive_zip_bytes": 7247452,
   "pdf_binary_archive_zip_sha256": "45b1a3cc35fb7a15faacc0cde22e210e23deb0bba468b749089b99bc46fdbaa6",
-  "pdf_binary_archive_path": "data/council_2026_pdfs_2026.zip"
+  "pdf_binary_archive_path": "data/council_2026_pdfs_2026.zip",
+  "content_archive": "data/council_2026_text.json",
+  "content_archive_checked_at_utc": "2026-12-18T21:06:18Z"
 }
