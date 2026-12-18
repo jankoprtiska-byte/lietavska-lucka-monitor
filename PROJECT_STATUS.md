@@ -404,3 +404,14 @@ Pri každom číselnom údaji uviesť dátum a zdrojový súbor. Ak je údaj len
 **Pracovné pravidlo:** Tento súbor je živý projektový denník a odovzdávací dokument. README má zostať stručným vstupným opisom projektu; podrobný stav, rozhodnutia a ďalšie kroky patria sem.
 
 | 18. 12. 2026 | Opravené načítanie komprimovaného eSMAO baseline (Base64 + gzip), pridaný bezpečný režim `--check-baselines` a validačný krok na začiatok denného workflow; odstránený aj zastaraný komentár o aktivácii schedule. |
+
+### 4.5 Priamy prístup na oficiálny web cez domáci H96 – potvrdené 18. 12. 2026
+
+Dôležitý nový výsledok: oficiálny web, ktorý bol z cloudových runnerov a externých crawlerov často blokovaný hCaptcha, je z domáceho H96 Max X3 dostupný obyčajnými HTTP GET požiadavkami. Nešlo o riešenie ani obchádzanie hCaptcha; požiadavky boli bežné, bez interakcie s CAPTCHA.
+
+- Diagnostický beh [50389571644](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50389571644) úspešne načítal 14/14 prioritných stránok: domovskú stránku, oznamy, úradnú tabuľu, zasadnutia, poslancov, komisie, dokumenty, rozpočet, zmluvy, faktúry, objednávky, spravodaj obce a ochranu ovzdušia. Výsledok: 14× HTTP 200, 0 hCaptcha.
+- Tri priame PDF odkazy z úradnej tabule/zasadnutia boli stiahnuté a overené podľa PDF podpisu: 3/3 HTTP 200, 0 hCaptcha.
+- Skript official_site_h96_access_probe.py a workflow .github/workflows/official-site-h96-access-probe.yml predstavujú opakovateľný read-only test. Report je uložený ako Actions artifact s 30-dňovou retenciou.
+- Rozšírený audit official_site_h96_full_audit.py bol pridaný na otestovanie všetkých URL zo sitemap a všetkých odkazovaných súborov; jeho prvý beh je rozpracovaný. Kým neskončí a výsledky sa nevyhodnotia, nemožno tvrdiť, že všetkých 93/100 stránok alebo všetkých 358 príloh je dostupných.
+
+**Pracovný záver:** H96 je najperspektívnejšia primárna cesta na získavanie originálneho obsahu oficiálneho webu. eSMAO, CUET, verejné indexy a Wayback zostávajú sekundárnymi zdrojmi na krížovú kontrolu a historické doplnenie. Produkčný denný crawler celého webu ešte nie je nasadený; najprv treba vyhodnotiť rozšírený audit a potom zaviesť bezpečný prírastkový zber s baseline, archiváciou príloh a kontrolou úplnosti.
