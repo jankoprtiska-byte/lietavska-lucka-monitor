@@ -455,5 +455,5 @@ Vytvorený prvý zberač `official_site_monitor.py`, konfiguračný allow-list 1
 - Run [50392138729](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50392138729): všetkých 12 stránok vrátilo HTTP 429; žiadny obsah nebol spracovaný.
 - Run [50392330856](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50392330856): skript zachytil `Retry-After: 600`, vykonal iba prvú požiadavku a zvyšné stránky označil ako `not_attempted_rate_limit`. Žiadny baseline sa nevytvoril ani neposunul.
 - Ochrana pred rate-limitom je potvrdená; požiadavky v konfigurácii sú spomalené na 3 sekundy a pri 429 sa beh okamžite zastaví.
-- PyMuPDF sa pripravuje v izolovanom `.venv` prostredí; výsledok inštalácie a aktuálny pilotný beh sa ešte overujú.
+- PyMuPDF 1.26.7 sa úspešne nainštaloval a importoval v izolovanom `.venv` prostredí na H96 (run `50392344904`). Aktuálne sa overuje offline test parsera a ďalšia verzia pilotu.
 - Denný schedule ani produkčné `--apply` nie sú zapnuté. Ďalší krok: overiť inštaláciu extraktora, počkať na uplynutie serverového limitu a skúsiť jedinú šetrnú požiadavku. Až po úspešnom overení pokračovať v zbere.
