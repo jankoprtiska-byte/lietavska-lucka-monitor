@@ -1,0 +1,32 @@
+name: Official municipal website access probe (H96)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "official_site_h96_access_probe.py"
+      - ".github/workflows/official-site-h96-access-probe.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: official-site-h96-access-probe
+
+jobs:
+  probe:
+    runs-on: [self-hosted, linux, ARM64, h96-home]
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Run read-only public access probe
+        run: python3 official_site_h96_access_probe.py
+      - name: Upload diagnostic report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: official-site-h96-access-probe
+          path: diagnostics/official_site_h96_access_probe.json
+          if-no-files-found: warn
+          retention-days: 30
