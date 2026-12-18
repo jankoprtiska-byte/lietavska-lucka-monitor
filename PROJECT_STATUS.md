@@ -4,7 +4,7 @@
 >
 > **Posledná aktualizácia:** 18. 12. 2026  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
-> **Stav:** eSMAO denný monitor je aktívny na cloudovom runneri. Denný RSS monitoring ŽSK je nasadený na domácom H96 Max X3 s Debianom 13 a self-hosted GitHub Actions runnerom; prvý úspešný beh vytvoril východiskový zoznam článkov. Výsledok ŽSK monitoringu je integrovaný do existujúcej rannej úlohy ChatGPT; prvé reálne ranné načítanie ešte treba overiť.
+> **Stav:** eSMAO denný monitor je aktívny na cloudovom runneri. Denný RSS monitoring ŽSK je nasadený na domácom H96 Max X3 s Debianom 13 a self-hosted GitHub Actions runnerom. Archív zasadnutí OZ za rok 2026 je kompletne stiahnutý a textovo spracovaný: 25/25 PDF, 162 strán, bez chýb. Výsledok ŽSK monitoringu je integrovaný do existujúcej rannej úlohy ChatGPT; prvé reálne ranné načítanie ešte treba overiť.
 
 ---
 
@@ -93,15 +93,17 @@ Diagnostika inventára webu z 17. 12. 2026:
 
 ### 4.3 Zasadnutia obecného zastupiteľstva
 
-- Pre rok 2026 bolo namapovaných 25 PDF dokumentov.
-- Pre rok 2026 je namapovaných 8 zasadnutí a 25 dokumentových položiek.
-- Priamy archivačný beh council_2026_archive.py zaznamenal 25 neúspešných stiahnutí: server vrátil bezpečnostné overenie hCaptcha namiesto PDF. Súbor data/council_2026_text.json preto eviduje 25 zlyhaných položiek, 0 strán a 25 chýb; nejde o úspešný textový archív.
-- Súhrnný inventár coverage_status_2026-12-17.json samostatne uvádza 8/25 textovo overených dokumentov: 5 cez oficiálne vyhľadávacie indexy a 3 pozvánky získané z Wayback. Zvyšných 17 dokumentov zostáva bez potvrdeného textu.
-- data/wayback_extractions_manifest.json obsahuje 8 ďalších historických dokumentov, z ktorých 3 sú uvedené pozvánky OZ a 5 sú iné statické obecné dokumenty. Tieto počty sa nesmú zamieňať s úplným spracovaním 25 položiek zasadnutí.
-- Samostatný test headless Chromium z 17. 12. 2026 otvoril 3 položkové stránky zasadnutia a všetky 3 boli presmerované na hCaptcha; nebolo stiahnuté žiadne PDF. Automatizovaný browser teda ochranu neodstráni a CAPTCHA sa nesmie obchádzať.
-- Východiskový obsahový baseline zasadnutí ešte nie je vytvorený.
+<badge>Archív 2026 kompletne spracovaný</badge>
 
-**Ďalší cieľ:** dokončiť spracovanie dokumentov za rok 2026, vyhodnotiť kvalitu textu/OCR, označiť neúplné strany a až potom vytvoriť baseline.
+- Oficiálny archív obsahuje 8 zasadnutí: 9. 2., 13. 4., 27. 4., 29. 6., 7. 9., 12. 10., 17. 11. a 14. 12. 2026.
+- Zmapovaných a stiahnutých je všetkých 25 publikovaných PDF položiek. Sťahovanie prebehlo z domácej siete cez H96 Max X3; pri všetkých 25 položkách boli overené HTTP 200 a PDF podpis. H96 dokázal otvoriť oficiálne stránky aj súbory bez hCaptcha.
+- Originálne PDF sú trvalo uložené v data/council_2026_pdfs_2026.zip (7 247 452 bajtov). Súčet pôvodných PDF je 7 706 435 bajtov. SHA-256 ZIP archívu: 45b1a3cc35fb7a15faacc0cde22e210e23deb0bba468b749089b99bc46fdbaa6.
+- Trvalý textový archív data/council_2026_text.json obsahuje 25/25 dokumentov s úplným textom: 162/162 strán, 286 226 znakov, 0 chýb a 0 čiastočných dokumentov. Všetky strany mali vložený text; OCR fallback nebol potrebný.
+- data/council_2026_seed.json má complete: true, pdf_binary_archive_complete: true a content_archive_complete: true. Obsahuje zdrojové URL, dátumy, názvy, názvy súborov, SHA-256 a väzby na archivované PDF.
+- Zasadnutie 14. 12. 2026 má na oficiálnej stránke zverejnenú pozvánku, uznesenia a dochádzku; samostatná zápisnica na tejto stránke uvedená nie je. Preto je správny počet pre toto zasadnutie 3 dokumenty, nie chýbajúci štvrtý dokument.
+- Úspešný kompletný beh: GitHub Actions run 50388010961; H96 sťahovanie aj cloudová extrakcia skončili úspešne.
+
+**Zostávajúca samostatná úloha:** vytvoriť denný prírastkový monitoring budúcich zasadnutí a jeho baseline. To nie je prekážka úplnosti historického archívu za rok 2026.
 
 ### 4.4 Zmluvy, faktúry a objednávky
 
@@ -116,11 +118,12 @@ Doterajšie diagnostické inventáre uvádzajú:
 
 ## 5. GitHub Actions – aktuálny stav
 
-Pri kontrole 18. 12. 2026 je v `.github/workflows/` **17 workflow súborov**. Aktuálny inventár z GitHubu:
+Pri kontrole 18. 12. 2026 je v `.github/workflows/` **18 workflow súborov**. Aktuálny inventár z GitHubu:
 
 - `council-2026-archive.yml`
 - `council-2026-map.yml`
 - `council-document-audit.yml`
+- `council-h96-access-probe.yml`
 - `council-wayback-availability.yml`
 - `esmao-baseline-import.yml`
 - `esmao-daily-monitor.yml`
@@ -136,7 +139,7 @@ Pri kontrole 18. 12. 2026 je v `.github/workflows/` **17 workflow súborov**. Ak
 - `zsk-rss-analysis.yml`
 - `zsk-rss-monitor.yml`
 
-Zoznam je aktuálny inventár názvov, nie tvrdenie, že všetkých 17 workflow je produkčných alebo pravidelne spúšťaných. Z nich sú denné monitory eSMAO a ŽSK; ostatné slúžia najmä na archívne, jednorazové alebo diagnostické účely.
+Zoznam je aktuálny inventár názvov, nie tvrdenie, že všetkých 18 workflow je produkčných alebo pravidelne spúšťaných. Z nich sú denné monitory eSMAO a ŽSK; ostatné slúžia najmä na archívne, jednorazové alebo diagnostické účely.
 
 Historický audit z 17. 12. 2026 odstránil 28 jednorazových diagnostických workflow a podrobne skontroloval vtedajších 12 zostávajúcich workflow. V tom čase žiadny z týchto 12 nemal denný schedule; toto historické zistenie sa nevzťahuje na neskôr pridané workflow.
 
@@ -144,10 +147,10 @@ Historický audit z 17. 12. 2026 odstránil 28 jednorazových diagnostických wo
 
 | Workflow | Skutočný účel a zistenie | Odporúčané naloženie |
 |---|---|---|
-| council-2026-archive.yml | Sťahuje 25 PDF zo zasadnutí a robí extrakciu/OCR. Priamy beh skončil na hCaptcha pri všetkých 25 položkách; výsledok je v data/council_2026_text.json. | Ponechať do uzavretia archívu, ale nepoužívať ako denný monitor. |
-| council-2026-map.yml | Mapuje pevne zadaných 8 zasadnutí v roku 2026; výstup je iba diagnostický artifact. | Dočasne ponechať ako archívny nástroj; po stabilizácii manifestu možno odstrániť. |
-| council-document-audit.yml | Opakovane testuje priame stiahnutie a text PDF; baseline nevytvára a výsledok ukladá iba ako artifact. | Diagnostická/QA úloha, nie produkčný monitor. Čiastočne sa prekrýva s archivačným workflow. |
-| council-wayback-availability.yml | Overuje historické snímky 25 PDF cez Wayback a dopĺňa archívny manifest. | Jednorazová archívna úloha; ponechať výsledky, nespúšťať denne. |
+| council-2026-archive.yml | Dvojstupňový archivačný workflow: H96 sťahuje oficiálne PDF a ukladá ich do trvalého ZIP archívu; cloudový runner extrahuje text. Úspešný beh 18. 12. 2026: 25/25 PDF, 162 strán, 0 chýb. | Ponechať ako archivačný nástroj; nie je to denný monitor. |
+| council-2026-map.yml | Mapuje pevne zadaných 8 zasadnutí v roku 2026; archív je už trvalo uložený a spracovaný. | Ponechať iba ako diagnostický nástroj alebo neskôr odstrániť po zachovaní výsledkov. |
+| council-document-audit.yml | Diagnosticky testuje priame stiahnutie a text PDF; hlavný archív už je dokončený. | Diagnostická/QA úloha; možno ponechať na opakované testy dostupnosti. |
+| council-h96-access-probe.yml | Manuálne overuje dostupnosť oficiálnych stránok a PDF z domáceho H96 bez interakcie s CAPTCHA. | Diagnostický nástroj; manuálne spúšťanie podľa potreby. |\n| council-wayback-availability.yml | Overuje historické snímky 25 PDF cez Wayback a dopĺňa archívny manifest. | Jednorazová archívna úloha; ponechať výsledky, nespúšťať denne. |
 | esmao-news-archive-audit.yml | Rekonštruuje historický archív eSMAO za rok 2026; inventár obsahuje 113 záznamov z 16 dátumových dotazov. | Zachovať historický inventár; skript nie je denný prírastkový monitor. |
 | municipality-discovery.yml | Najpoužiteľnejší základ pre obec: prechádza eSMAO aktuality, úradnú tabuľu a zasadnutia, následne sťahuje prílohy a spúšťa OCR. Nejde o crawler oficiálneho webu lietavskalucka.sk. Výstupy sú v artifacts s retenciou 14 dní, nie v trvalom dátovom registri. | Znovu použiť časť logiky, ale rozdeliť na ľahký denný zber metadát a spracovanie iba nových príloh. |
 | portal-test.yml | Diagnostikuje dostupnosť a odkazy na eSMAO novinkách, úradnej tabuli a hlavnej stránke ŽSK. Nevyhľadáva obsah o cementárni. Výstupy sú iba artifacts. | Ponechať dočasne na testovanie prístupu; nenazývať ho monitorom ŽSK. |
@@ -274,9 +277,9 @@ Preferovaný smer:
 
 - [ ] Vytvoriť centrálny register všetkých nájdených položiek a dokumentov.
 - [ ] Pri každej položke evidovať zdroj, URL, dátum, názov, typ, stav stiahnutia, stav extrakcie/OCR a prípadnú chybu.
-- [ ] Dokončiť spracovanie 25 namapovaných PDF zo zasadnutí OZ za rok 2026.
-- [ ] Overiť úplnosť strán a kvalitu textu; pri skenoch uviesť OCR a prípadné nečitateľné strany.
-- [ ] Rozlíšiť trvalé súbory v repozitári od dočasných GitHub Actions artifacts.
+- [x] Dokončiť spracovanie 25 namapovaných PDF zo zasadnutí OZ za rok 2026: 25/25 stiahnutých, 162/162 strán s úplným textom, 0 chýb.
+- [x] Overiť úplnosť strán a kvalitu textu; všetkých 162 strán má vložený text, OCR nebolo potrebné a neboli zistené nečitateľné strany.
+- [x] Rozlíšiť trvalé súbory v repozitári od dočasných GitHub Actions artifacts; originálne PDF aj textový archív sú trvalé súbory v repozitári.
 - [ ] Vytvoriť baseline až po kontrole úplnosti a uložiť jeho dátum a rozsah.
 
 ### Priorita 2 – denné sledovanie zdrojov
@@ -325,7 +328,9 @@ V priečinkoch `data/`, `state/` a `diagnostics/` sa nachádzajú JSON inventár
 
 - `coverage_status_2026-12-17.json` – súhrn pokrytia zdrojov a stavu spracovania.
 - `official_site_page_inventory_2026-12-17.json` – inventár stránok oficiálneho webu.
-- `council_2026_text.json` – evidencia pokusov o získanie textu zo zasadnutí OZ.
+- `council_2026_seed.json` – kompletný manifest 8 zasadnutí a 25 PDF vrátane metadát a kontrolných súčtov.
+- `council_2026_pdfs_2026.zip` – trvalý archív všetkých 25 originálnych PDF.
+- `council_2026_text.json` – kompletný textový archív 25 dokumentov / 162 strán / 286 226 znakov.
 - `wayback_extractions/` – textové výstupy získané z historických snímok.
 - `data/monitor/latest.json` – posledný výsledok denného eSMAO monitoringu.
 - `data/monitor/known.json` – trvalý register už známych eSMAO položiek.
@@ -347,7 +352,7 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 17. 12. 2026 | Dokončený obsahový audit všetkých 12 zostávajúcich GitHub Actions workflow a hlavných skriptov; potvrdené, že žiadny nemá denný schedule. Nič nebolo odstránené. |
 | 17. 12. 2026 | Otvorený a skontrolovaný plný artifact úspešného eSMAO behu: 9 aktualít, 197 položiek úradnej tabule, 227 stiahnutých príloh a 41 úspešných OCR/extrakčných cieľov; artifact expirovaný 31. 12. 2026. |
 | 17. 12. 2026 | Vytvorený a uložený trvalý kompaktný baseline 197 položiek eSMAO úradnej tabule; 9 aktualít už pokrýva existujúci 113-položkový historický inventár. |
-| 17. 12. 2026 | Spresnený stav archívu zasadnutí OZ: priamy beh zlyhal na hCaptcha pri 25/25 PDF; 8/25 textových overení pochádza z oddelených alternatívnych zdrojov (5 vyhľadávací index, 3 Wayback). |
+| 17. 12. 2026 | Spresnený pôvodný stav archívu zasadnutí OZ: cloudový priamy beh zlyhal na hCaptcha; vtedy bolo textovo overených 8/25 PDF. |
 | 17. 12. 2026 | Doplnené pravidlo priebežnej aktualizácie projektového statusu a odložený plán na vytvorenie CONTRIBUTING.md pri začatí spolupráce alebo po stabilizácii postupov. |
 | 17. 12. 2026 | Diagnostika ŽSK: podľa dodaných výsledkov zlyhali priame požiadavky z GitHub Actions, Google Apps Script a Cloudflare Worker; RSS, robots.txt a sitemap fungovali z domácej slovenskej IP. |
 | 17. 12. 2026 | Používateľ rozhodol o variante B – domáci self-hosted GitHub Actions runner na H96 Max X3. Pôvodný plánovací záznam nesprávne uvádzal Armbian; skutočne nainštalovaný a používaný systém je Debian 13 Trixie z USB. |
@@ -356,7 +361,8 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 18. 12. 2026 | Dokončená RSS analýza ŽSK: 16 URL variantov, 14 úspešných feedov, 63 unikátnych článkov a report diagnostics/ZSK_RSS_ANALYSIS_2026-12-18.md. |
 | 18. 12. 2026 | Nasadený denný RSS monitor ŽSK na H96; prvý beh vytvoril baseline 63 článkov a uložil stav/report do state/. |
 | 18. 12. 2026 | Doplnená integrácia výsledkov RSS monitoringu ŽSK do existujúcej rannej úlohy ChatGPT; prvé reálne načítanie v rannom behu ešte treba overiť. |
-| 18. 12. 2026 | Opätovne skontrolovaný aktuálny stav repozitára: 17 workflow súborov, denný eSMAO monitor na cloudovom runneri a denný ŽSK RSS monitor na H96. Opravené zastarané tvrdenia v projektovom statuse a zdokumentovaný nesúlad cesty k eSMAO baseline. |
+| 18. 12. 2026 | Opätovne skontrolovaný aktuálny stav repozitára: 18 workflow súborov, denný eSMAO monitor na cloudovom runneri a denný ŽSK RSS monitor na H96. Opravené zastarané tvrdenia v projektovom statuse a zdokumentovaný nesúlad cesty k eSMAO baseline. |
+| 18. 12. 2026 | Dokončený archív zasadnutí OZ za rok 2026: H96 bez hCaptcha stiahol a overil 25/25 PDF, trvalý ZIP má 7 247 452 bajtov; cloudová extrakcia spracovala 25/25 dokumentov, 162/162 strán a 286 226 znakov bez chyby. Úspešný workflow run 50388010961. |
 | 18. 12. 2026 | Pri kontrole eSMAO monitora zistený nesúlad medzi komentárom workflow a aktívnym schedule a fallback cesta k baseline, ktorá nezodpovedá uloženému názvu gzip+base64 súboru. |
 
 ## 12. Plán spolupráce a dokument CONTRIBUTING.md
