@@ -84,6 +84,6 @@ Pilot je bezpečne nastavený na dry-run: nevytvára ani nemení baseline. Pri �
 
 Prvý pilotný beh `50392138729` dostal HTTP 429 na prvej stránke. Následný test `50392330856` potvrdil, že server vrátil `Retry-After: 600`; skript preto zastavil ďalšie požiadavky a všetky zostávajúce sekcie označil ako neskontrolované. Žiadny obsah sa neuložil a baseline sa neposunul. Toto je očakávané bezpečné správanie pri rate-limite.
 
-PyMuPDF sa inštaluje do izolovaného `.venv` prostredia na H96; systémový Debian sa nemení. OCR zatiaľ nie je povolené. Workflow zatiaľ nemá denný cron – automatické plánovanie sa pridá až po úspešnom pilote a overení, že prístup na obecný web je stabilný a primerane šetrný.
+PyMuPDF 1.26.7 sa úspešne nainštaloval a importoval v izolovanom `.venv` prostredí na H96; systémový Debian sa nemení. Offline test parsera a filtra prešiel v run `50392711278`. OCR zatiaľ nie je povolené. Workflow zatiaľ nemá denný cron – automatické plánovanie sa pridá až po úspešnom pilote a overení, že prístup na obecný web je stabilný a primerane šetrný.
 
 **Stav:** implementácia pilotu je uložená v GitHube; produkčný zber a baseline zatiaľ nie sú aktivované.
