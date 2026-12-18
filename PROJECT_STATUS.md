@@ -116,7 +116,7 @@ Doterajšie diagnostické inventáre uvádzajú:
 
 ## 5. GitHub Actions – aktuálny stav
 
-Pri čistení repozitára bolo odstránených 28 jednorazových diagnostických workflow. Zostalo 12 workflow:
+Pri čistení repozitára 17. 12. 2026 bolo odstránených 28 jednorazových diagnostických workflow. Nasledujúci zoznam 12 workflow je historický inventár z tohto auditu, nie aktuálny úplný zoznam; následne pribudli samostatné workflow pre denné eSMAO a ŽSK monitorovanie a diagnostiku prístupu:
 
 - `council-2026-archive.yml`
 - `council-2026-map.yml`
@@ -131,7 +131,7 @@ Pri čistení repozitára bolo odstránených 28 jednorazových diagnostických 
 - `wayback-auxiliary-format-probe.yml`
 - `wayback-document-extract.yml`
 
-Pri poslednej kontrole nemal žiadny z týchto workflow nastavené denné plánované spúšťanie (schedule). Všetkých 12 workflow a ich hlavných Python skriptov bolo následne obsahovo skontrolovaných (17. 12. 2026).
+Pri audite 17. 12. 2026 nemal žiadny z vtedajších 12 workflow denný schedule. Toto zistenie opisuje stav v čase auditu; nemožno ho vzťahovať na neskôr pridané workflow. Všetkých 12 vtedajších workflow a ich hlavných Python skriptov bolo obsahovo skontrolovaných.
 
 ### 5.1 Výsledok auditu všetkých 12 workflow
 
@@ -155,12 +155,12 @@ Pri poslednej kontrole nemal žiadny z týchto workflow nastavené denné pláno
 - Pôvodný audit 17. 12. 2026 zistil, že vtedajších 12 workflow nemalo schedule. Následne bol pridaný `esmao-daily-monitor.yml` a jeho denný schedule je už aktívny (cron `30 3 * * *`, 03:30 UTC).
 - `esmao-daily-monitor.yml` je samostatný denný monitor eSMAO; pri aktuálnom nastavení stále používa cloudový runner `ubuntu-24.04`.
 - `municipality-discovery.yml` zostáva archivačným nástrojom pre obec; denný monitor je oddelený a kontroluje eSMAO aktuality a úradnú tabuľu.
-- `portal-test.yml` a nový `zsk-access-probe.yml` sú diagnostické nástroje; nevykonávajú tematické denné sledovanie ŽSK.
+- `portal-test.yml` a `zsk-access-probe.yml` sú diagnostické nástroje. Tematické denné sledovanie ŽSK vykonáva samostatný `zsk-rss-monitor.yml`; širšiu jednorazovú analýzu RSS vykonáva `zsk-rss-analysis.yml`.
 - Viaceré workflow ukladajú výsledky len ako dočasné GitHub Actions artifacts (retencia 14 alebo 30 dní). Takéto výstupy nie sú trvalým dátovým registrom.
 - Historické/archívne workflow sa nesmú zamieňať s denným monitoringom. OCR a sťahovanie všetkých príloh pri každom dennom behu by bolo zbytočne nákladné a pomalé.
 - Niektoré workflow zapisujú do main; pred produkčným plánovaním treba zjednotiť spôsob zápisu a ochranu pred posunutím baseline pri neúplnom behu.
 
-**Záver:** Audit 12 workflow je dokončený. Zatiaľ nič nebolo odstránené. Pre denný monitor sa oplatí znovu použiť časť municipality-discovery, ale potrebujeme nový ľahký prírastkový monitor, trvalý JSON výstup a samostatné tematické sledovanie ŽSK.
+**Záver auditu z 17. 12. 2026:** Obsahový audit vtedajších 12 workflow je dokončený. Následne boli nasadené samostatné denné monitory eSMAO a ŽSK s trvalými stavovými/reportovacími súbormi. Starší auditný zoznam a jeho odporúčania sú historickým záznamom; aktuálny stav je uvedený v sekciách 5.2, 5.3 a 6.1.
 
 
 ### 5.3 Denný monitor eSMAO – aktuálny stav (18. 12. 2026)
