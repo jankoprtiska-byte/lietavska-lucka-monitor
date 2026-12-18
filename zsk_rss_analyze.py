@@ -9,15 +9,18 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin
 
 import requests
 
 BASE = "https://zilinskazupa.sk"
 FEEDS = {
-    "search_lietavska_lucka": "/?s=Lietavska+Lucka&feed=rss2",
-    "main": "/feed/",
-    "aktuality": "/category/aktuality/feed/",
+    "search_lietavska_lucka": ("/", {"s": "Lietavska Lucka", "feed": "rss2"}),
+    "search_lietavska_lucka_page2": ("/", {"s": "Lietavska Lucka", "feed": "rss2", "paged": "2"}),
+    "search_lietavska_lucka_100": ("/", {"s": "Lietavska Lucka", "feed": "rss2", "posts_per_rss": "100"}),
+    "search_cementaren": ("/", {"s": "cementaren", "feed": "rss2"}),
+    "search_cement:": ("/", {"s": "cement", "feed": "rss2"}),
+    "main": ("/feed/", {}),
+    "aktuality": ("/category/aktuality/feed/", {}),
 }
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; LietavskaLuckaMonitor/1.0; +https://github.com/jankoprtiska-byte/lietavska-lucka-monitor)",
@@ -26,10 +29,9 @@ HEADERS = {
 }
 TIMEOUT = 35
 NS = {"content": "http://purl.org/rss/1.0/modules/content/"}
-KEYWORDS = [
-    "lietavska lucka", "lietavská lúčka", "lietavska", "cementaren",
-    "cementáreň", "cement", "cementarna", "cementárensk",
-    "prach", "emisie", "ovzdusie", "ovzdušie",
+TOPIC_KEYWORDS = [
+    "lietavska lucka", "cementaren", "cement", "prach", "emisie",
+    "ovzdusie", "znecistenie", "kvalita ovzdusia",
 ]
 
 
@@ -63,7 +65,7 @@ def child_text(node, path):
     return (found.text or "").strip() if found is not None and found.text else ""
 
 
-def parse_feed(name, url, response):
+def parse_feed(name, requested_url, response):
     root = ET.fromstring(response.content)
     channel = root.find("channel")
     if channel is None:
@@ -82,7 +84,7 @@ def parse_feed(name, url, response):
         content_text = plain_text(content_html)
         full_text = " ".join(x for x in (title, description_text, content_text) if x)
         normalized = norm(full_text)
-        matches = [kw for kw in KEYWORDS if norm(kw) in normalized]
+        matches = [kw for kw in TOPIC_KEYWORDS if norm(kw) in normalized]
         items.append({
             "title": title,
             "link": link,
@@ -93,11 +95,12 @@ def parse_feed(name, url, response):
             "content": content_text,
             "matched_keywords": matches,
             "contains_lietavska_lucka": "lietavska lucka" in normalized,
-            "contains_cement_topic": any(x in normalized for x in ("cement", "prach", "emisie", "ovzdus")),
+            "contains_cement_topic": "cement" in normalized,
+            "contains_air_quality_topic": any(x in normalized for x in ("ovzdus", "prach", "emisi", "znecisten", "kvalita ovzdusia")),
         })
     return {
         "name": name,
-        "requested_url": url,
+        "requested_url": requested_url,
         "final_url": response.url,
         "http_status": response.status_code,
         "content_type": response.headers.get("Content-Type", ""),
@@ -116,17 +119,18 @@ def main():
     session = requests.Session()
     feeds = []
     errors = []
-    for name, path in FEEDS.items():
-        url = urljoin(BASE, path)
-        print(f"Načítavam {name}: {url}", flush=True)
+    for name, (path, params) in FEEDS.items():
+        url = BASE + path
+        prepared_url = requests.Request("GET", url, params=params).prepare().url
+        print(f"Načítavam {name}: {prepared_url}", flush=True)
         try:
-            response = session.get(url, headers=HEADERS, timeout=TIMEOUT)
+            response = session.get(url, params=params, headers=HEADERS, timeout=TIMEOUT)
             response.raise_for_status()
-            feed = parse_feed(name, url, response)
+            feed = parse_feed(name, prepared_url, response)
             feeds.append(feed)
             print(f"  HTTP {feed['http_status']} | {feed['bytes']} B | položiek: {feed['item_count']}", flush=True)
         except Exception as exc:
-            errors.append({"feed": name, "url": url, "error": f"{type(exc).__name__}: {exc}"})
+            errors.append({"feed": name, "url": prepared_url, "error": f"{type(exc).__name__}: {exc}"})
             print(f"  CHYBA: {type(exc).__name__}: {exc}", flush=True)
 
     primary = next((f for f in feeds if f["name"] == "search_lietavska_lucka"), None)
@@ -153,7 +157,8 @@ def main():
             "unique_items_across_feeds": len(unique_items),
             "items_matching_topic_keywords": len(relevant),
             "items_mentioning_lietavska_lucka": sum(1 for x in unique_items if x["contains_lietavska_lucka"]),
-            "items_with_cement_or_environment_topic": sum(1 for x in unique_items if x["contains_cement_topic"]),
+            "items_with_cement_keyword": sum(1 for x in unique_items if x["contains_cement_topic"]),
+            "items_with_air_quality_keyword": sum(1 for x in unique_items if x["contains_air_quality_topic"]),
         },
         "relevant_items": relevant,
     }
@@ -174,15 +179,19 @@ def main():
         "",
         f"- Vygenerované: {report['generated_at']}",
         f"- Úspešne načítané feedy: {len(feeds)}/{len(FEEDS)}",
-        f"- Položiek vo vyhľadávacom RSS: {report['summary']['search_feed_items']}",
+        f"- Položiek v základnom vyhľadávacom RSS: {report['summary']['search_feed_items']}",
         f"- Unikátnych položiek naprieč feedmi: {len(unique_items)}",
         f"- Položiek so sledovanými kľúčovými slovami: {len(relevant)}",
         f"- Položiek spomínajúcich Lietavskú Lúčku: {report['summary']['items_mentioning_lietavska_lucka']}",
-        f"- Položiek s témou cement/životné prostredie: {report['summary']['items_with_cement_or_environment_topic']}",
+        f"- Položiek s témou cement: {report['summary']['items_with_cement_keyword']}",
+        f"- Položiek s témou kvalita ovzdušia/prach/emisie: {report['summary']['items_with_air_quality_keyword']}",
         "",
-        "## Položky zachytené kľúčovými slovami",
+        "## Počty položiek podľa feedu",
         "",
     ]
+    for feed in feeds:
+        lines.append(f"- {feed['name']}: {feed['item_count']} položiek, {feed['bytes']} B, HTTP {feed['http_status']}")
+    lines.extend(["", "## Položky zachytené kľúčovými slovami", ""])
     for item in sorted(relevant, key=lambda x: x.get("pub_date", ""), reverse=True):
         lines.extend([
             f"### {item['title'] or '(bez názvu)'}",
