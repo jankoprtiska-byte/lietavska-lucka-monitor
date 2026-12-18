@@ -30,6 +30,15 @@ Oficiálny web obce je ako celok pokrytý iba čiastočne: viaceré bežné str�
 
 Primárnym výstupom budú **odkazy na originály a štruktúrované textové záznamy JSON**, nie kópie všetkých súborov. Text dokumentu sa uloží do JSON iba vtedy, keď patrí do sledovaného rozsahu a jeho obsah sa podarí spoľahlivo získať. Originálne PDF/DOCX sa štandardne nearchivujú; výnimkou sú už existujúce historické archívy a osobitne schválené dôležité dokumenty. Podrobnosti: [architektúra monitorovania](docs/official-site-monitoring-architecture.md) a [JSON Schema](schemas/official_site_document.schema.json).
 
+### Pilotný zberač oficiálneho webu (H96)
+
+- Skript: [official_site_monitor.py](official_site_monitor.py)
+- Povolený zoznam 12 prioritných sekcií: [config/official_site_monitor.json](config/official_site_monitor.json)
+- Workflow: [official-site-json-monitor.yml](.github/workflows/official-site-json-monitor.yml)
+- Výstup pilotu: `diagnostics/official_site_pilot.json` (Actions artifact)
+
+Pilot je zatiaľ iba v režime dry-run; baseline nemení. Pri HTTP 429 rešpektuje `Retry-After` a okamžite zastaví ďalšie požiadavky. Originálne prílohy sa neukladajú. Pred pravidelným plánovaným spúšťaním treba potvrdiť stabilný prístup, extrakciu PDF a kvalitu výberu relevantných odkazov.
+
 ## Denné monitory a výstupy
 
 ### eSMAO
