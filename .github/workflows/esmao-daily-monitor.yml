@@ -21,12 +21,12 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Validate baseline files
+        run: python monitor_esmao.py --check-baselines
       - name: Install Playwright
         run: |
           pip install playwright==1.56.0
           playwright install --with-deps chromium
-      - name: Validate baseline files
-        run: python monitor_esmao.py --check-baselines
       - name: Check eSMAO
         run: python monitor_esmao.py
       - name: Save results
