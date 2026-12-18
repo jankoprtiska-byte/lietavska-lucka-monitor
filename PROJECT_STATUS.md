@@ -28,7 +28,7 @@ Dôležitý princíp: **nájdený odkaz nie je to isté ako stiahnutý dokument 
 
 - Tento repozitár je dátovým, archívnym a monitorovacím projektom.
 - Samotná ranná úloha „Ranný prehľad – Lietavská Lúčka“ beží v ChatGPT. Tento repozitár nie je jej backendom.
-- Výstupy z repozitára majú byť v budúcnosti dostupné rannej úlohe ako overiteľný zdroj zmien a dokumentov.
+- Výstupy zo ŽSK RSS monitoringu sú už doplnené do existujúcej rannej úlohy ChatGPT. Prvé reálne ranné načítanie tejto integrácie ešte treba overiť. Výstupy eSMAO zatiaľ zostávajú v repozitári a ich integrácia do rannej úlohy nie je potvrdená.
 - Repozitár je oddelený od `jankoprtiska-byte/ranna-uloha-data`. Nesmie meniť jeho súbory ani preberať jeho úlohy.
 - Samostatný Google Apps Script vytvorený počas testovania slúžil len na experimenty so sťahovaním a OCR PDF. Nie je súčasťou produkčnej architektúry rannej úlohy.
 
@@ -58,7 +58,7 @@ Podľa diagnostických výstupov z 17. 12. 2026:
 - Historické vyhľadávanie používalo 16 dátumových dotazov s rekurzívnym delením rozsahov pri väčšom počte výsledkov.
 - Pri porovnaní so 14 oficiálnymi príspevkami bolo 8 presných zhôd, 2 pravdepodobné zhody, 2 podobné názvy s iným dátumom a 2 záznamy sa nenašli.
 
-**Interpretácia:** eSMAO je zatiaľ najlepšie pokrytý a najpraktickejší zdroj. Pred produkčným nasadením treba ešte zabezpečiť opakovateľný denný beh, kontrolu zmien a stabilný archívny register.
+**Interpretácia a aktuálny stav:** eSMAO je zatiaľ najlepšie pokrytý a najpraktickejší zdroj. Denný prírastkový monitor už je nasadený a má potvrdený úspešný beh uvedený v sekcii 5.3. Výsledok jedného úspešného behu však ešte nedokazuje dlhodobú spoľahlivosť; treba sledovať ďalšie plánované behy.
 
 **Trvalý eSMAO baseline vytvorený (17. 12. 2026):**
 
@@ -76,7 +76,7 @@ Podľa diagnostických výstupov z 17. 12. 2026:
 - `municipality_documents.json`: 227/227 príloh stiahnutých, 0 zlyhaní; 226 PDF.
 - `municipality_ocr.json`: 41/41 cieľov spracovaných, 99/99 strán s textom, 0 chýb, 0 dokumentov na manuálnu kontrolu.
 - Všetkých 9 aktuálnych aktualít sa nachádza aj v historickom inventári 113 noviniek za rok 2026. Historický inventár preto môže pokryť počiatočný baseline aktualít za rok 2026; pre úradnú tabuľu treba pripraviť trvalý kompaktný baseline z 197 položiek.
-- Tieto plné výstupy zatiaľ nie sú trvalým monitorovacím registrom v repozitári. Pred expiráciou artifactu treba rozhodnúť, ktoré metadáta a textové výstupy sa majú archivovať trvalo.
+- Plný auditný artifact je dočasný a podľa vtedajšej evidencie mal expirovať 31. 12. 2026. Trvalý kompaktný baseline úradnej tabule je však uložený v repozitári a denný monitor ukladá svoj stav do `data/monitor/known.json`, `latest.json` a `history.json`. Samotné plné texty všetkých 227 príloh/OCR výstupov nie sú týmto baseline automaticky archivované.
 
 ### 4.2 Oficiálny web obce
 
@@ -116,12 +116,14 @@ Doterajšie diagnostické inventáre uvádzajú:
 
 ## 5. GitHub Actions – aktuálny stav
 
-Pri čistení repozitára 17. 12. 2026 bolo odstránených 28 jednorazových diagnostických workflow. Nasledujúci zoznam 12 workflow je historický inventár z tohto auditu, nie aktuálny úplný zoznam; následne pribudli samostatné workflow pre denné eSMAO a ŽSK monitorovanie a diagnostiku prístupu:
+Pri kontrole 18. 12. 2026 je v `.github/workflows/` **17 workflow súborov**. Aktuálny inventár z GitHubu:
 
 - `council-2026-archive.yml`
 - `council-2026-map.yml`
 - `council-document-audit.yml`
 - `council-wayback-availability.yml`
+- `esmao-baseline-import.yml`
+- `esmao-daily-monitor.yml`
 - `esmao-news-archive-audit.yml`
 - `municipality-discovery.yml`
 - `portal-test.yml`
@@ -130,10 +132,15 @@ Pri čistení repozitára 17. 12. 2026 bolo odstránených 28 jednorazových dia
 - `wayback-auxiliary-documents-probe.yml`
 - `wayback-auxiliary-format-probe.yml`
 - `wayback-document-extract.yml`
+- `zsk-access-probe.yml`
+- `zsk-rss-analysis.yml`
+- `zsk-rss-monitor.yml`
 
-Pri audite 17. 12. 2026 nemal žiadny z vtedajších 12 workflow denný schedule. Toto zistenie opisuje stav v čase auditu; nemožno ho vzťahovať na neskôr pridané workflow. Všetkých 12 vtedajších workflow a ich hlavných Python skriptov bolo obsahovo skontrolovaných.
+Zoznam je aktuálny inventár názvov, nie tvrdenie, že všetkých 17 workflow je produkčných alebo pravidelne spúšťaných. Z nich sú denné monitory eSMAO a ŽSK; ostatné slúžia najmä na archívne, jednorazové alebo diagnostické účely.
 
-### 5.1 Výsledok auditu všetkých 12 workflow
+Historický audit z 17. 12. 2026 odstránil 28 jednorazových diagnostických workflow a podrobne skontroloval vtedajších 12 zostávajúcich workflow. V tom čase žiadny z týchto 12 nemal denný schedule; toto historické zistenie sa nevzťahuje na neskôr pridané workflow.
+
+### 5.1 Výsledok historického auditu pôvodných 12 workflow
 
 | Workflow | Skutočný účel a zistenie | Odporúčané naloženie |
 |---|---|---|
@@ -153,12 +160,12 @@ Pri audite 17. 12. 2026 nemal žiadny z vtedajších 12 workflow denný schedule
 ### 5.2 Spoločné technické zistenia
 
 - Pôvodný audit 17. 12. 2026 zistil, že vtedajších 12 workflow nemalo schedule. Následne bol pridaný `esmao-daily-monitor.yml` a jeho denný schedule je už aktívny (cron `30 3 * * *`, 03:30 UTC).
-- `esmao-daily-monitor.yml` je samostatný denný monitor eSMAO; pri aktuálnom nastavení stále používa cloudový runner `ubuntu-24.04`.
+- `esmao-daily-monitor.yml` je samostatný denný monitor eSMAO; používa cloudový runner `ubuntu-24.04`, nie H96. YAML má aktívny `schedule` cron `30 3 * * *` UTC aj `workflow_dispatch`, hoci komentár nad schedule stále nesprávne tvrdí, že ho treba ešte odkomentovať.
 - `municipality-discovery.yml` zostáva archivačným nástrojom pre obec; denný monitor je oddelený a kontroluje eSMAO aktuality a úradnú tabuľu.
 - `portal-test.yml` a `zsk-access-probe.yml` sú diagnostické nástroje. Tematické denné sledovanie ŽSK vykonáva samostatný `zsk-rss-monitor.yml`; širšiu jednorazovú analýzu RSS vykonáva `zsk-rss-analysis.yml`.
 - Viaceré workflow ukladajú výsledky len ako dočasné GitHub Actions artifacts (retencia 14 alebo 30 dní). Takéto výstupy nie sú trvalým dátovým registrom.
 - Historické/archívne workflow sa nesmú zamieňať s denným monitoringom. OCR a sťahovanie všetkých príloh pri každom dennom behu by bolo zbytočne nákladné a pomalé.
-- Niektoré workflow zapisujú do main; pred produkčným plánovaním treba zjednotiť spôsob zápisu a ochranu pred posunutím baseline pri neúplnom behu.
+- Denné workflow zapisujú svoje stavové/reportovacie súbory do vetvy `main`. eSMAO monitor posúva register známych položiek iba pri kompletnom behu; rovnakú zásadu treba zachovať aj pri budúcich úpravách. Spôsob súbežného zápisu viacerých workflow treba sledovať, aby sa nestratili commity alebo neprepisovali stavové súbory.
 
 **Záver auditu z 17. 12. 2026:** Obsahový audit vtedajších 12 workflow je dokončený. Následne boli nasadené samostatné denné monitory eSMAO a ŽSK s trvalými stavovými/reportovacími súbormi. Starší auditný zoznam a jeho odporúčania sú historickým záznamom; aktuálny stav je uvedený v sekciách 5.2, 5.3 a 6.1.
 
@@ -173,7 +180,8 @@ Pri audite 17. 12. 2026 nemal žiadny z vtedajších 12 workflow denný schedule
 - Dôležité: komentár vo workflow stále hovorí, že denný schedule treba odkomentovať až po testoch, ale schedule je v YAML už aktívny. Dokumentácia preto odteraz eviduje skutočný stav, nie komentár.
 - Čas v cron konfigurácii (03:30 UTC) sa nezhoduje s časom potvrdeného behu (09:58 UTC). Presný čas vykonania treba ďalej sledovať; nesľubovať používateľovi presný čas doručenia.
 - Aktuálny beh je úspešný kontrolný bod, nie dôkaz dlhodobej spoľahlivosti. Monitor treba ďalej sledovať počas viacerých dní.
-- Technická poznámka: skript má fallback načítania baseline súborov s názvom `data/esmao_noticeboard_baseline_2026-12-17.json`, zatiaľ čo uložený baseline v repozitári je `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64`. Aktuálny beh to neblokovalo, pretože `data/monitor/known.json` už existuje a je neprázdny. Treba opraviť fallback pred prípadnou obnovou registra `known.json`.
+- **Otvorená technická chyba:** `monitor_esmao.py` očakáva baseline `data/esmao_noticeboard_baseline_2026-12-17.json`, ale v repozitári je uložený súbor `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64`. Aktuálny beh to neblokuje, pretože `data/monitor/known.json` existuje a je neprázdny. Ak by sa register `known.json` vymazal alebo obnovoval, fallback zlyhá. Pred obnovou registra treba opraviť načítanie gzip+Base64 baseline alebo zmeniť cestu/obnovovací postup.
+- **Otvorená dokumentačná nepresnosť:** komentár vo workflow hovorí, že schedule treba ešte odkomentovať, hoci schedule je aktívny. Treba opraviť komentár, nie schedule.
 
 ## 6.1 ŽSK – sieťová diagnostika, domáci runner a denný RSS monitoring (18. 12. 2026)
 
@@ -273,30 +281,34 @@ Preferovaný smer:
 
 ### Priorita 2 – denné sledovanie zdrojov
 
-- [x] Vytvoriť a spustiť denný prírastkový monitoring eSMAO noviniek a úradnej tabule; prvý potvrdený plánovaný beh 18. 12. 2026.
+- [x] Nasadiť denný prírastkový monitoring eSMAO noviniek a úradnej tabule; potvrdený úspešný beh 18. 12. 2026.
 - [ ] Dokončiť monitoring dostupných sekcií oficiálneho webu obce.
 - [x] Nasadiť denný RSS monitoring ŽSK na domácom H96 a uložiť trvalý baseline/report.
 - [x] Integrovať načítanie výsledkov RSS monitoringu do existujúcej rannej úlohy ChatGPT; prvý reálny ranný beh integrácie ešte overiť.
 - [ ] Pokračovať v priamej kontrole oficiálneho webu ŽSK, pretože RSS nepokrýva všetky dokumenty a sekcie.
 - [x] Aktivovať plánované spúšťanie eSMAO monitora; naďalej sledovať úspešnosť a čas reálneho spúšťania.
 - [x] Pripraviť Debian 13 na H96 Max X3 z USB, nainštalovať a overiť self-hosted GitHub Actions runner.
-- [ ] Pri neúspešnom alebo neúplnom behu neposúvať baseline.
-- [ ] V každom behu zaznamenať čas, kontrolované zdroje, nové položky, chyby a stav úplnosti.
+- [x] Pri eSMAO monitore implementovať pravidlo, že pri neúplnom behu sa register známych položiek neposúva.
+- [x] V eSMAO aj ŽSK reportoch zaznamenávať čas kontroly, kontrolované zdroje, nové položky, chyby a stav úplnosti.
+- [ ] Opraviť nesúlad názvu/kompresie eSMAO baseline súboru v `monitor_esmao.py` a bezpečne otestovať obnovu registra.
 
 ### Priorita 3 – výstup pre ranný prehľad
 
-- [ ] Definovať stabilný JSON výstup so zoznamom nových a zmenených položiek.
-- [ ] Pri každej položke pridať priamy odkaz na pôvodný zdroj a podľa možnosti na archivovaný dokument.
-- [ ] Oddeliť nové položky od zmien už známych položiek.
-- [ ] Uvádzať aj stav pokrytia a prípadné výpadky zdrojov.
-- [ ] Otestovať, ako bude ranná úloha ChatGPT tento výstup načítavať a interpretovať.
+- [x] Vytvoriť strojovo čitateľné JSON reporty pre eSMAO (`data/monitor/latest.json`) a ŽSK (`state/zsk_rss_latest.json`).
+- [x] Pri položkách monitoringu uvádzať zdrojové URL; ŽSK report obsahuje aj stav jednotlivých feedov a chyby.
+- [x] Oddeliť nové položky od už známych položiek v oboch monitoroch.
+- [x] Uvádzať stav pokrytia a prípadné výpadky zdrojov.
+- [x] Doplniť načítanie ŽSK reportu do existujúcej rannej úlohy ChatGPT.
+- [ ] Overiť prvý reálny ranný beh integrácie ŽSK.
+- [ ] Rozhodnúť, či a ako sa má do rannej úlohy integrovať aj eSMAO JSON report.
 
 ### Priorita 4 – upratať zostávajúce workflow
 
 - [x] Skontrolovať všetkých 12 zostávajúcich workflow a súvisiace hlavné skripty (17. 12. 2026).
 - [x] Roztriediť ich na znovupoužiteľné časti, archivačné úlohy a diagnostické experimenty.
-- [ ] Až po vytvorení nového denného monitora odstrániť potvrdene nepotrebné workflow; zatiaľ sa nič nemaže.
-- [ ] Zjednotiť názvy, popisy a spôsob ukladania výstupov.
+- [ ] Prejsť historických 12 archívnych/diagnostických workflow a rozhodnúť, ktoré možno bezpečne odstrániť po zachovaní potrebných výstupov.
+- [ ] Opraviť zastarané komentáre a popisy workflow (najmä eSMAO schedule).
+- [ ] Zjednotiť spôsob ukladania výstupov a ochranu pred súbežnými zápismi do `main`.
 
 ## 9. Pravidlá pre vytváranie baseline a vyhodnocovanie zmien
 
@@ -309,12 +321,17 @@ Preferovaný smer:
 
 ## 10. Dôležité dátové výstupy
 
-V priečinku `data/` sa nachádzajú JSON inventáre, výsledky diagnostiky, OCR výstupy a ďalšie pracovné dáta. Medzi dôležité výstupy identifikované pri audite patria:
+V priečinkoch `data/`, `state/` a `diagnostics/` sa nachádzajú JSON inventáre, výsledky denných monitorov, diagnostické reporty, OCR výstupy a ďalšie pracovné dáta. Medzi dôležité výstupy patria:
 
 - `coverage_status_2026-12-17.json` – súhrn pokrytia zdrojov a stavu spracovania.
 - `official_site_page_inventory_2026-12-17.json` – inventár stránok oficiálneho webu.
 - `council_2026_text.json` – evidencia pokusov o získanie textu zo zasadnutí OZ.
 - `wayback_extractions/` – textové výstupy získané z historických snímok.
+- `data/monitor/latest.json` – posledný výsledok denného eSMAO monitoringu.
+- `data/monitor/known.json` – trvalý register už známych eSMAO položiek.
+- `data/monitor/history.json` – história nových eSMAO položiek.
+- `state/zsk_rss_latest.json` a `state/zsk_rss_latest.md` – posledný strojový a čitateľný report ŽSK.
+- `state/zsk_rss_seen.json` – trvalý register už spracovaných RSS položiek ŽSK.
 
 Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v repozitári; inventár sa môže meniť. Tento dokument nie je náhradou zdrojových JSON dát.
 
@@ -339,6 +356,7 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 18. 12. 2026 | Dokončená RSS analýza ŽSK: 16 URL variantov, 14 úspešných feedov, 63 unikátnych článkov a report diagnostics/ZSK_RSS_ANALYSIS_2026-12-18.md. |
 | 18. 12. 2026 | Nasadený denný RSS monitor ŽSK na H96; prvý beh vytvoril baseline 63 článkov a uložil stav/report do state/. |
 | 18. 12. 2026 | Doplnená integrácia výsledkov RSS monitoringu ŽSK do existujúcej rannej úlohy ChatGPT; prvé reálne načítanie v rannom behu ešte treba overiť. |
+| 18. 12. 2026 | Opätovne skontrolovaný aktuálny stav repozitára: 17 workflow súborov, denný eSMAO monitor na cloudovom runneri a denný ŽSK RSS monitor na H96. Opravené zastarané tvrdenia v projektovom statuse a zdokumentovaný nesúlad cesty k eSMAO baseline. |
 | 18. 12. 2026 | Pri kontrole eSMAO monitora zistený nesúlad medzi komentárom workflow a aktívnym schedule a fallback cesta k baseline, ktorá nezodpovedá uloženému názvu gzip+base64 súboru. |
 
 ## 12. Plán spolupráce a dokument CONTRIBUTING.md
