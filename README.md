@@ -32,3 +32,12 @@ Dňa 18. 12. 2026 úspešne prebehol test prístupu na web ŽSK z domáceho self
 Podrobné výsledky, veľkosti odpovedí, identifikáciu workflow a ďalší krok obsahuje [diagnostický záznam](diagnostics/ZSK_H96_ACCESS_2026-12-18.md).
 
 Workflow: [ZSK Access Probe](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/workflows/zsk-access-probe.yml). Posledný overený beh: [run 50378218176](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50378218176).
+
+
+## Monitoring ŽSK a cementárne v Lietavskej Lúčke
+
+Dňa 18. 12. 2026 sa z domáceho H96 runnera podarilo úspešne analyzovať RSS ŽSK. Vyhľadávanie Lietavskej Lúčky vrátilo 32 záznamov na štyroch stranách. Cielené vyhľadávanie `cementárne` našlo aktuálny článok ŽSK z 14. 12. 2026, podľa ktorého kraj čaká na vyhodnotenie monitorovania vonkajšieho ovzdušia od SHMÚ.
+
+Podrobné výsledky, zoznam použitých feedov a odporúčanie pre monitoring: [ZSK RSS Analysis – 18. 12. 2026](diagnostics/ZSK_RSS_ANALYSIS_2026-12-18.md).
+
+Analyzátor: [`zsk_rss_analyze.py`](zsk_rss_analyze.py). Workflow: [ZSK RSS Analysis](.github/workflows/zsk-rss-analysis.yml). Posledný overený beh: [50381810395](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50381810395).
