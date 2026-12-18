@@ -17,6 +17,7 @@ FEEDS = {
     "search_lietavska_lucka": ("/", {"s": "Lietavska Lucka", "feed": "rss2"}),
     "search_lietavska_lucka_page2": ("/", {"s": "Lietavska Lucka", "feed": "rss2", "paged": "2"}),
     "search_lietavska_lucka_page3": ("/", {"s": "Lietavska Lucka", "feed": "rss2", "paged": "3"}),
+    "search_lietavska_lucka_page4": ("/", {"s": "Lietavska Lucka", "feed": "rss2", "paged": "4"}),
     "search_lietavska_lucka_100": ("/", {"s": "Lietavska Lucka", "feed": "rss2", "posts_per_rss": "100"}),
     "search_cementaren": ("/", {"s": "cementaren", "feed": "rss2"}),
     "search_cement": ("/", {"s": "cement", "feed": "rss2"}),
