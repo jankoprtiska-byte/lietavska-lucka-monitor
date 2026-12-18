@@ -26,6 +26,10 @@ Podrobný technický stav, výsledky auditov, obmedzenia a pracovný plán sú v
 
 Oficiálny web obce je ako celok pokrytý iba čiastočne: viaceré bežné stránky a registre blokuje hCaptcha. Archív zasadnutí OZ za rok 2026 je však kompletný; všetkých 25 PDF sa podarilo získať z domácej siete cez H96 a spracovať bez obchádzania CAPTCHA. RSS monitoring ŽSK takisto nepokrýva všetky PDF, uznesenia a zápisnice, preto zostáva dôležitá aj doplnková kontrola oficiálneho webu.
 
+## Nová koncepcia monitorovania obecného webu
+
+Primárnym výstupom budú **odkazy na originály a štruktúrované textové záznamy JSON**, nie kópie všetkých súborov. Text dokumentu sa uloží do JSON iba vtedy, keď patrí do sledovaného rozsahu a jeho obsah sa podarí spoľahlivo získať. Originálne PDF/DOCX sa štandardne nearchivujú; výnimkou sú už existujúce historické archívy a osobitne schválené dôležité dokumenty. Podrobnosti: [architektúra monitorovania](docs/official-site-monitoring-architecture.md) a [JSON Schema](schemas/official_site_document.schema.json).
+
 ## Denné monitory a výstupy
 
 ### eSMAO
@@ -70,7 +74,7 @@ Archivované zasadnutia: 9. 2., 13. 4., 27. 4., 29. 6., 7. 9., 12. 10., 17. 11. 
 - Pri každom behu zaznamenať čas kontroly, stav zdrojov, nové položky a chyby.
 - Pri neúplnom behu neposúvať východiskový register.
 - Rozlišovať medzi stavom „nenašlo sa nič nové“ a stavom „zdroj sa nepodarilo skontrolovať“.
-- Odkaz, stiahnutý dokument a kompletne spracovaný text sú tri odlišné stavy.
+- Odkaz, získaný text a uložený originálny súbor sú tri odlišné stavy; originál sa štandardne neukladá.
 - Pri PDF evidovať úspešnosť stiahnutia, extrakcie textu a prípadného OCR.
 - hCaptcha neobchádzať; blokované zdroje označiť ako nedostupné a hľadať povolené alternatívne zdroje.
 - Do repozitára nikdy nevkladať API kľúče, tokeny, heslá ani iné tajomstvá.
@@ -97,4 +101,4 @@ Tento repozitár je samostatný monitorovací a archivačný projekt. Samotná r
 
 ## Priamy prístup na oficiálny web cez H96
 
-Dňa 18. 12. 2026 domáci H96 Max X3 úspešne načítal 14/14 prioritných stránok oficiálneho webu a stiahol 3/3 testované PDF prílohy bežnými HTTP GET požiadavkami, bez hCaptcha a bez jej obchádzania. Rozšírený audit sitemap a príloh je v príprave. [Výsledok testu](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50389571644). H96 sa preto javí ako najlepšia primárna cesta k originálnemu obsahu; eSMAO, CUET a Wayback zostávajú doplnkovými zdrojmi.
+Dňa 18. 12. 2026 domáci H96 Max X3 úspešne načítal 14/14 prioritných stránok a 3/3 testované PDF. Rozšírený audit sitemap následne otestoval 94 URL stránok: 85 vrátilo HTML, 9 malo iný výsledok; hCaptcha sa nezistila. Z 85 stránok sa identifikovalo 731 jedinečných odkazov na súbory, ale kontrola príloh skončila pri všetkých ako sieťová chyba; tento výsledok nepotvrdzuje ich dostupnosť. [Diagnostický beh](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50389744687). H96 zostáva primárnym kandidátom na zber; pred produkčným nasadením treba upraviť a zúžiť test príloh.
