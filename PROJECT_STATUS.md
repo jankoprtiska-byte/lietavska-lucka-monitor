@@ -4,7 +4,7 @@
 >
 > **Posledná aktualizácia:** 18. 12. 2026  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
-> **Stav:** eSMAO denný monitor je už aktívny v GitHub Actions a 18. 12. 2026 úspešne dokončil plánovaný beh. Monitoring ŽSK zatiaľ nie je nasadený; po diagnostike cloudového blokovania sa pripravuje presun na domáci self-hosted runner H96 Max X3.
+> **Stav:** eSMAO denný monitor je aktívny na cloudovom runneri. Denný RSS monitoring ŽSK je nasadený na domácom H96 Max X3 s Debianom 13 a self-hosted GitHub Actions runnerom; prvý úspešný beh vytvoril východiskový zoznam článkov. Výsledok ŽSK monitoringu je integrovaný do existujúcej rannej úlohy ChatGPT; prvé reálne ranné načítanie ešte treba overiť.
 
 ---
 
@@ -39,7 +39,7 @@ Dôležitý princíp: **nájdený odkaz nie je to isté ako stiahnutý dokument 
 | [eSMAO – Novinky](https://lietavskalucka.esmao.sk/cms/novinky/zoznam?CompanyOwnerID=1323) | Nové obecné príspevky | Dostupné alternatívnymi priamymi postupmi; historický archív bol mapovaný. |
 | [eSMAO – Úradná tabuľa](https://lietavskalucka.esmao.sk/edem/uradna-tabula/zoznam) | Zverejnené úradné dokumenty a prílohy | Získané záznamy a prílohy sú evidované v dátových výstupoch. |
 | [Oficiálny web obce](https://lietavskalucka.sk/) | Oznamy, úradná tabuľa, zasadnutia OZ a ďalšie sekcie | Časť stránok blokuje hCaptcha; nemožno tvrdiť, že obsah webu je kompletne pokrytý. |
-| [Žilinský samosprávny kraj](https://zilinskazupa.sk/) | Nové príspevky týkajúce sa cementárne Lietavská Lúčka | RSS `/feed/`, `/robots.txt` a `/wp-sitemap.xml` sú podľa testu z domácej slovenskej IP dostupné; z troch testovaných cloudových prostredí priame spojenie zlyhalo. Pripravuje sa domáci self-hosted runner. |
+| [Žilinský samosprávny kraj](https://zilinskazupa.sk/) | Nové príspevky týkajúce sa cementárne Lietavská Lúčka a kvality ovzdušia v obci | Denný RSS monitor beží na domácom H96 Max X3 cez self-hosted GitHub Actions runner. Priama kontrola oficiálneho webu zostáva doplnkovou kontrolou, pretože RSS nepokrýva všetky dokumenty a sekcie. |
 | Internet Archive / Wayback Machine | Historické snímky stránok a dokumentov | Doplnkový archívny zdroj, nie záruka úplnosti. |
 
 Pri ďalšom rozširovaní zdrojov treba zaznamenať presnú URL, účel, spôsob prístupu, posledný úspešný test a známe obmedzenia.
@@ -175,43 +175,64 @@ Pri poslednej kontrole nemal žiadny z týchto workflow nastavené denné pláno
 - Aktuálny beh je úspešný kontrolný bod, nie dôkaz dlhodobej spoľahlivosti. Monitor treba ďalej sledovať počas viacerých dní.
 - Technická poznámka: skript má fallback načítania baseline súborov s názvom `data/esmao_noticeboard_baseline_2026-12-17.json`, zatiaľ čo uložený baseline v repozitári je `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64`. Aktuálny beh to neblokovalo, pretože `data/monitor/known.json` už existuje a je neprázdny. Treba opraviť fallback pred prípadnou obnovou registra `known.json`.
 
-## 6.1 ŽSK – sieťová diagnostika a rozhodnutie o domácom runneri (18. 12. 2026)
+## 6.1 ŽSK – sieťová diagnostika, domáci runner a denný RSS monitoring (18. 12. 2026)
 
-### Výsledky testov prístupu
-
-Podľa diagnostického výstupu dodaného používateľom (testovanie dokončené 17. 12. 2026):
-
+### Výsledky sieťovej diagnostiky
 - GitHub Actions (cloud/Azure): `ConnectTimeout` po 20 sekundách.
-- Google Apps Script (GCP): timeout približne po 50 sekundách; hlásenie „Adresa nie je k dispozícii“.
-- Cloudflare Worker: HTTP 522 (Connection Timed Out).
-- Domáce pripojenie cez slovenskú IP: `https://www.zilinskazupa.sk/feed/`, `/robots.txt` a `/wp-sitemap.xml` podľa testu fungujú a vracajú XML/textový obsah.
-- RSS feed je podľa dodaného testu RSS 2.0 s obsahom článkov a deklarovanou aktualizáciou hourly.
+- Google Apps Script (GCP): timeout približne po 50 sekundách.
+- Cloudflare Worker: HTTP 522.
+- Domáce pripojenie cez slovenskú IP: RSS `/feed/`, `/robots.txt` a `/wp-sitemap.xml` boli dostupné.
 - WordPress REST API endpoint `/wp-json/wp/v2/posts` vracia `404 rest_no_route`.
+Tri cloudové prostredia zlyhali pri priamom prístupe, zatiaľ čo domáce pripojenie fungovalo. To naznačuje obmedzenie podľa pôvodu/siete alebo ochrannú politiku servera; samo osebe to nedokazuje úmyselnú geoblokáciu.
 
-**Vyhodnotenie:** tri nezávislé cloudové prostredia zlyhali pri priamom prístupe, zatiaľ čo domáce slovenské pripojenie fungovalo. To silno naznačuje obmedzenie prístupu podľa pôvodu/siete alebo ochrannú politiku servera. Samotné timeouty však nedokazujú úmyselnú geoblokáciu ani presnú konfiguráciu firewallu. Ďalšie bezplatné cloudové runtime testy nemajú prioritu.
+### H96 Max X3 – skutočný stav zariadenia
+- Model: **H96 Max X3**, Amlogic S905X3, 4 GB RAM / 64 GB eMMC.
+- Operačný systém: **Debian GNU/Linux 13 (Trixie), nie Armbian**.
+- Kernel: `6.18.64-meson64`; architektúra `aarch64` / `arm64`.
+- Debian beží z USB disku: `/dev/sda2` (ext4) ako root a `/dev/sda1` (vfat) ako `/boot`.
+- Interné eMMC zostalo nedotknuté; neprebiehal zápis do eMMC ani zmena bootloadera.
+- Ethernet a SSH server OpenSSH sú funkčné; SSH bolo overené z Windows na rezervovanej adrese `192.168.18.36`.
+- Používateľ `github-runner` je neprivilegovaný a nie je členom skupiny sudo.
 
-### Rozhodnutie: domáci self-hosted GitHub Actions runner
+### Self-hosted GitHub Actions runner – nainštalovaný a funkčný
+- Runner **v2.339.1**, linux ARM64, umiestnený v `/opt/actions-runner`, beží pod používateľom `github-runner`.
+- Názov v repozitári: `h96-max-x3`; labely: `self-hosted`, `linux`, `ARM64`, `h96-home`.
+- Systemd služba `actions.runner.jankoprtiska-byte-lietavska-lucka-monitor.h96-max-x3.service` je povolená pri štarte a bola overená ako aktívna.
+- Runner sa v GitHub Settings → Actions → Runners zobrazil ako **Idle** (online a pripravený na úlohy).
+- SHA-256 archívu runnera bol overený voči oficiálnemu digestu GitHub release.
+- Testovací workflow ZSK Access Probe úspešne bežal na H96; run **50378218176** potvrdil reálne vykonanie jobu na domácom zariadení.
+- Runner nemá sudo oprávnenia. Token registrácie sa neukladá do repozitára.
 
-Používateľ zvolil variant B – runner prevádzkovaný v domácej sieti, aby sa workflow mohli pripájať k ŽSK z domácej slovenskej IP.
+### ZSK RSS analýza – dokončená
+- Analyzátor `zsk_rss_analyze.py`; workflow `.github/workflows/zsk-rss-analysis.yml`.
+- Úspešný beh **50381810395**; report `diagnostics/ZSK_RSS_ANALYSIS_2026-12-18.md`.
+- Otestovaných 16 URL variantov; 14 feedov úspešných a 2 koncové HTTP 404 správne rozpoznané ako koniec stránkovania.
+- Získaných 63 unikátnych položiek.
+- Jediný nájdený článok výslovne spomínajúci prevádzku cementárne v Lietavskej Lúčke bol publikovaný 14. 12. 2026. ŽSK uvádza komunikáciu so štátnymi orgánmi a samosprávami, zhromažďovanie výsledkov meraní a kontrol a čakanie na vyhodnotenie monitorovania kvality ovzdušia SHMÚ. Článok neuvádza namerané hodnoty, prekročenia limitov, závery kontrol ani termín zverejnenia výsledkov.
 
-Zariadenie pripravené používateľom:
-- Model: **H96 Max X3**.
-- Uvádzaná konfigurácia: 4 GB RAM, 64 GB eMMC, Amlogic S905X3.
-- Nainštalovaný systém: `Armbian_26.11.0_amlogic_s905x3_bookworm_6.12.120_server_2026.12.01.img.gz`.
-- Podľa používateľa je Armbian nainštalovaný; funkčnosť SSH, sieťového pripojenia, Pythonu, Dockeru a GitHub runnera ešte treba overiť.
+### Denný RSS monitoring ŽSK – nasadený
+- Skript `zsk_rss_monitor.py`; workflow `.github/workflows/zsk-rss-monitor.yml`.
+- Denný cron `30 3 * * *` UTC (04:30 SEČ / 05:30 SELČ), runner labely `self-hosted, linux, ARM64, h96-home`.
+- Kontroluje 10 RSS URL vrátane vyhľadávania Lietavskej Lúčky, cementu, cementární, súvisiacich fráz a hlavných aktualít.
+- Deduplikuje články podľa stabilného identifikátora/URL a porovnáva ich s `state/zsk_rss_seen.json`.
+- Ukladá `state/zsk_rss_latest.json` a `state/zsk_rss_latest.md`; vytvára artifact s retenciou 30 dní.
+- Prvý úspešný beh **50382645654** vytvoril baseline 63 unikátnych článkov; staršie články správne neoznačil za nové.
+- Workflow zapisuje stav a report do repozitára pomocou `GITHUB_TOKEN`. Push trigger je obmedzený tak, aby stavové súbory nespúšťali nekonečnú slučku.
 
-**Stav:** hardvér a operačný systém sú pripravené na ďalšiu konfiguráciu, ale self-hosted runner zatiaľ nie je preukázateľne nainštalovaný ani zaregistrovaný v GitHube. ŽSK workflow ešte nebol presunutý na tento runner.
+### Integrácia do rannej úlohy ChatGPT
+- Existujúca aktívna automatizácia „Ranný prehľad Lietavská Lúčka“ má doplnené načítanie `state/zsk_rss_latest.json` z GitHubu.
+- Pri načítaní sa má overiť `status == "ok"`, nulový počet zlyhaných feedov a čerstvosť reportu (najviac 30 hodín, bez budúceho timestampu).
+- Pri platnom reporte sa spracujú nové relevantné články a deduplikujú podľa URL.
+- Pri neplatnom alebo zastaranom reporte sa nesmie vyhlásiť, že sa nenašli nové informácie; má pokračovať priama kontrola oficiálneho webu a uviesť konkrétne zlyhanie RSS reportu.
+- Priama kontrola oficiálnych sekcií ŽSK zostáva zachovaná, pretože RSS nepokrýva všetky PDF, uznesenia a zápisnice.
+- Prvý ranný beh, ktorý túto integráciu reálne použije, ešte treba skontrolovať.
 
-### Ďalšie kroky pre H96
-
-1. Overiť pripojenie do domácej siete, IP adresu, SSH prístup a aktualizácie systému.
-2. Overiť architektúru CPU a kompatibilitu oficiálneho GitHub Actions runnera s Amlogic/ARM64 Armbianom. Ak natívny runner nebude podporovaný alebo stabilný, vybrať podporovanú alternatívu; nepredpokladať automaticky kompatibilitu.
-3. Nainštalovať a zaregistrovať runner do repozitára `lietavska-lucka-monitor` s vlastným labelom (napr. `h96-home`).
-4. Najprv spustiť neškodný test workflow na self-hosted runneri a overiť, že úloha skutočne beží na H96.
-5. Spustiť priamy test RSS ŽSK z H96; uložiť iba diagnostický výsledok bez tajomstiev.
-6. Až po úspešnom teste vytvoriť alebo upraviť workflow ŽSK tak, aby používal self-hosted runner. Ostatné workflow zatiaľ nepresúvať.
-7. Nastaviť bezpečné automatické spúšťanie, aktualizácie systému, reštart po výpadku napájania a pravidlá práce s tokenom runnera. Token registrácie nikdy neukladať do repozitára.
-
+### Bezpečnostné a prevádzkové zásady H96
+- Debian beží z USB; interné eMMC a bootloader sa nemenia.
+- Nespúšťať `aml-multiboot-setup.sh` ani iné zásahy do bootloadera bez samostatného zdôvodnenia a výslovného súhlasu používateľa.
+- Nevykonávať flashovanie Android firmvéru ani formátovanie interného úložiska.
+- Runner ponechať ako neprivilegovaného používateľa; nepridávať mu sudo ani docker group bez konkrétnej potreby.
+- Udržiavať systémové aktualizácie a kontrolovať stav služby runnera. Pri chybe workflow rozlišovať chybu domácej siete, služby runnera a samotného RSS zdroja.
 
 ## 6. Firecrawl – rozhodnutie
 
@@ -254,9 +275,11 @@ Preferovaný smer:
 
 - [x] Vytvoriť a spustiť denný prírastkový monitoring eSMAO noviniek a úradnej tabule; prvý potvrdený plánovaný beh 18. 12. 2026.
 - [ ] Dokončiť monitoring dostupných sekcií oficiálneho webu obce.
-- [ ] Dokončiť dennú kontrolu webu ŽSK na nové príspevky o cementárni Lietavská Lúčka.
+- [x] Nasadiť denný RSS monitoring ŽSK na domácom H96 a uložiť trvalý baseline/report.
+- [x] Integrovať načítanie výsledkov RSS monitoringu do existujúcej rannej úlohy ChatGPT; prvý reálny ranný beh integrácie ešte overiť.
+- [ ] Pokračovať v priamej kontrole oficiálneho webu ŽSK, pretože RSS nepokrýva všetky dokumenty a sekcie.
 - [x] Aktivovať plánované spúšťanie eSMAO monitora; naďalej sledovať úspešnosť a čas reálneho spúšťania.
-- [ ] Pripraviť a otestovať self-hosted GitHub Actions runner na H96 Max X3 pre monitoring ŽSK.
+- [x] Pripraviť Debian 13 na H96 Max X3 z USB, nainštalovať a overiť self-hosted GitHub Actions runner.
 - [ ] Pri neúspešnom alebo neúplnom behu neposúvať baseline.
 - [ ] V každom behu zaznamenať čas, kontrolované zdroje, nové položky, chyby a stav úplnosti.
 
@@ -310,9 +333,12 @@ Pred ďalšou prácou treba overiť aktuálny obsah a názvy súborov priamo v r
 | 17. 12. 2026 | Spresnený stav archívu zasadnutí OZ: priamy beh zlyhal na hCaptcha pri 25/25 PDF; 8/25 textových overení pochádza z oddelených alternatívnych zdrojov (5 vyhľadávací index, 3 Wayback). |
 | 17. 12. 2026 | Doplnené pravidlo priebežnej aktualizácie projektového statusu a odložený plán na vytvorenie CONTRIBUTING.md pri začatí spolupráce alebo po stabilizácii postupov. |
 | 17. 12. 2026 | Diagnostika ŽSK: podľa dodaných výsledkov zlyhali priame požiadavky z GitHub Actions, Google Apps Script a Cloudflare Worker; RSS, robots.txt a sitemap fungovali z domácej slovenskej IP. |
-| 17. 12. 2026 | Používateľ rozhodol o variante B – domáci self-hosted GitHub Actions runner; pripravené zariadenie H96 Max X3 s Armbianom. |
+| 17. 12. 2026 | Používateľ rozhodol o variante B – domáci self-hosted GitHub Actions runner na H96 Max X3. Pôvodný plánovací záznam nesprávne uvádzal Armbian; skutočne nainštalovaný a používaný systém je Debian 13 Trixie z USB. |
 | 18. 12. 2026 | Potvrdený plánovaný úspešný beh eSMAO monitora (run 50271308954): 9 aktualít, 197 položiek úradnej tabule, 0 nových položiek a 0 chýb. |
-| 18. 12. 2026 | Doplnený stav ŽSK diagnostiky a plán konfigurácie domáceho H96 runnera; runner ešte nie je zaregistrovaný. |
+| 18. 12. 2026 | Dokončená konfigurácia H96 Max X3: Debian 13 Trixie z USB, neprivilegovaný používateľ github-runner a aktívna systemd služba GitHub Actions runner v2.339.1. Overený úspešný testovací job na H96. |
+| 18. 12. 2026 | Dokončená RSS analýza ŽSK: 16 URL variantov, 14 úspešných feedov, 63 unikátnych článkov a report diagnostics/ZSK_RSS_ANALYSIS_2026-12-18.md. |
+| 18. 12. 2026 | Nasadený denný RSS monitor ŽSK na H96; prvý beh vytvoril baseline 63 článkov a uložil stav/report do state/. |
+| 18. 12. 2026 | Doplnená integrácia výsledkov RSS monitoringu ŽSK do existujúcej rannej úlohy ChatGPT; prvé reálne načítanie v rannom behu ešte treba overiť. |
 | 18. 12. 2026 | Pri kontrole eSMAO monitora zistený nesúlad medzi komentárom workflow a aktívnym schedule a fallback cesta k baseline, ktorá nezodpovedá uloženému názvu gzip+base64 súboru. |
 
 ## 12. Plán spolupráce a dokument CONTRIBUTING.md
