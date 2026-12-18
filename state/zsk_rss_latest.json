@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-18T20:33:29.711423+00:00",
+  "baseline_at": "2026-12-18T20:29:51Z",
+  "baseline_initialization": true,
+  "status": "ok",
+  "feeds_succeeded": 10,
+  "feeds_failed": 0,
+  "feed_errors": [],
+  "unique_items_scanned": 63,
+  "new_items_count": 0,
+  "new_cement_plant_items_count": 0,
+  "new_location_items_count": 0,
+  "new_air_quality_items_count": 0,
+  "new_relevant_items_count": 0,
+  "new_items": [],
+  "new_cement_plant_items": [],
+  "new_location_items": [],
+  "new_air_quality_items": [],
+  "new_relevant_items": [],
+  "feeds": [
+    {
+      "name": "search_lietavska_lucka",
+      "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
+      "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
+      "status_code": 200,
+      "bytes": 699818,
+      "item_count": 10
+    },
+    {
+      "name": "search_lietavska_lucka_page2",
+      "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=2",
+      "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=2",
+      "status_code": 200,
+      "bytes": 274909,
+      "item_count": 10
+    },
+    {
+      "name": "search_lietavska_lucka_page3",
+      "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
+      "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
+      "status_code": 200,
+      "bytes": 482293,
+      "item_count": 10
+    },
+    {
+      "name": "search_lietavska_lucka_page4",
+      "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=4",
+      "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=4",
+      "status_code": 200,
+      "bytes": 62979,
+      "item_count": 2
+    },
+    {
+      "name": "search_cement",
+      "url": "https://zilinskazupa.sk/?s=cement&feed=rss2",
+      "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2",
+      "status_code": 200,
+      "bytes": 71007,
+      "item_count": 10
+    },
+    {
+      "name": "search_cement_page2",
+      "url": "https://zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
+      "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
+      "status_code": 200,
+      "bytes": 87743,
+      "item_count": 2
+    },
+    {
+      "name": "search_cementarne",
+      "url": "https://zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
+      "final_url": "https://www.zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
+      "status_code": 200,
+      "bytes": 12591,
+      "item_count": 1
+    },
+    {
+      "name": "search_prevadzka_cementarne",
+      "url": "https://zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
+      "final_url": "https://www.zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
+      "status_code": 200,
+      "bytes": 12608,
+      "item_count": 1
+    },
+    {
+      "name": "main",
+      "url": "https://zilinskazupa.sk/feed/",
+      "final_url": "https://www.zilinskazupa.sk/feed/",
+      "status_code": 200,
+      "bytes": 46917,
+      "item_count": 10
+    },
+    {
+      "name": "aktuality",
+      "url": "https://zilinskazupa.sk/category/aktuality/feed/",
+      "final_url": "https://www.zilinskazupa.sk/category/aktuality/feed/",
+      "status_code": 200,
+      "bytes": 31241,
+      "item_count": 10
+    }
+  ]
+}
