@@ -180,7 +180,7 @@ Historický audit z 17. 12. 2026 odstránil 28 jednorazových diagnostických wo
 - Dôležité: komentár vo workflow stále hovorí, že denný schedule treba odkomentovať až po testoch, ale schedule je v YAML už aktívny. Dokumentácia preto odteraz eviduje skutočný stav, nie komentár.
 - Čas v cron konfigurácii (03:30 UTC) sa nezhoduje s časom potvrdeného behu (09:58 UTC). Presný čas vykonania treba ďalej sledovať; nesľubovať používateľovi presný čas doručenia.
 - Aktuálny beh je úspešný kontrolný bod, nie dôkaz dlhodobej spoľahlivosti. Monitor treba ďalej sledovať počas viacerých dní.
-- **Otvorená technická chyba:** `monitor_esmao.py` očakáva baseline `data/esmao_noticeboard_baseline_2026-12-17.json`, ale v repozitári je uložený súbor `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64`. Aktuálny beh to neblokuje, pretože `data/monitor/known.json` existuje a je neprázdny. Ak by sa register `known.json` vymazal alebo obnovoval, fallback zlyhá. Pred obnovou registra treba opraviť načítanie gzip+Base64 baseline alebo zmeniť cestu/obnovovací postup.
+- **Opravené 18. 12. 2026:** `monitor_esmao.py` teraz načítava skutočný súbor `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64` cez Base64 + gzip a následne validuje JSON štruktúru aj URL položiek. Režim `--check-baselines` overuje oba baseline súbory bez spustenia monitoringu a bez zmeny `known.json`. Workflow vykoná túto kontrolu pred inštaláciou Playwrightu. Samotné vykonanie validačného kroku v GitHub Actions treba potvrdiť pri najbližšom behu.
 - **Otvorená dokumentačná nepresnosť:** komentár vo workflow hovorí, že schedule treba ešte odkomentovať, hoci schedule je aktívny. Treba opraviť komentár, nie schedule.
 
 ## 6.1 ŽSK – sieťová diagnostika, domáci runner a denný RSS monitoring (18. 12. 2026)
@@ -395,3 +395,5 @@ Pri každom číselnom údaji uviesť dátum a zdrojový súbor. Ak je údaj len
 ---
 
 **Pracovné pravidlo:** Tento súbor je živý projektový denník a odovzdávací dokument. README má zostať stručným vstupným opisom projektu; podrobný stav, rozhodnutia a ďalšie kroky patria sem.
+
+| 18. 12. 2026 | Opravené načítanie komprimovaného eSMAO baseline (Base64 + gzip), pridaný bezpečný režim `--check-baselines` a validačný krok na začiatok denného workflow; odstránený aj zastaraný komentár o aktivácii schedule. |
