@@ -1,0 +1,262 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/blob/main/schemas/official_site_document.schema.json",
+  "title": "Záznam textového obsahu obecného webu",
+  "description": "Metadata a získaný text s odkazom na originál. Neobsahuje binárny originálny dokument.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "item_id",
+    "source",
+    "record_type",
+    "title",
+    "source_url",
+    "first_seen_at",
+    "last_seen_at",
+    "content_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "item_id": {
+      "type": "string",
+      "description": "Stabilný interný identifikátor položky."
+    },
+    "source": {
+      "type": "string",
+      "description": "Identifikátor zdroja, napr. official_site, esmao, zsk."
+    },
+    "record_type": {
+      "type": "string",
+      "enum": [
+        "web_page",
+        "notice",
+        "official_notice",
+        "meeting_document",
+        "regulation",
+        "budget",
+        "contract_record",
+        "invoice_record",
+        "order_record",
+        "other"
+      ]
+    },
+    "category": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "published_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "canonical_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "first_seen_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_seen_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_status": {
+      "type": "string",
+      "enum": [
+        "available",
+        "changed",
+        "removed",
+        "temporarily_unavailable",
+        "unknown"
+      ]
+    },
+    "content_status": {
+      "type": "string",
+      "enum": [
+        "link_only",
+        "text_extracted",
+        "text_partial",
+        "extraction_failed",
+        "not_applicable"
+      ]
+    },
+    "content_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "text_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "text": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Extrahovaný text; bez binárneho súboru."
+    },
+    "extraction_method": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "html",
+        "pdftotext",
+        "docx",
+        "ocr",
+        "manual",
+        "none",
+        null
+      ]
+    },
+    "extracted_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "url",
+          "content_status"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "content_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "content_status": {
+            "type": "string",
+            "enum": [
+              "link_only",
+              "text_extracted",
+              "text_partial",
+              "extraction_failed",
+              "not_applicable"
+            ]
+          },
+          "text_sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "extraction_method": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "pdftotext",
+              "docx",
+              "ocr",
+              "manual",
+              "none",
+              null
+            ]
+          }
+        }
+      }
+    },
+    "change": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "new",
+            "metadata_changed",
+            "content_changed",
+            "link_changed",
+            "removed",
+            "restored",
+            "unchanged"
+          ]
+        },
+        "previous_text_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "detected_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "importance": {
+      "type": "string",
+      "enum": [
+        "high",
+        "normal",
+        "low",
+        "review"
+      ]
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
