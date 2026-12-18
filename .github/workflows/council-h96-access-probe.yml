@@ -1,0 +1,33 @@
+name: Council PDF access probe (H96 home runner)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "council_h96_access_probe.py"
+      - ".github/workflows/council-h96-access-probe.yml"
+      - "data/council_2026_seed.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: [self-hosted, linux, ARM64, h96-home]
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Check Python
+        run: python3 --version
+      - name: Test official meeting pages and PDF links
+        run: python3 council_h96_access_probe.py
+      - name: Upload access report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: council-h96-access-probe
+          path: diagnostics/council_h96_access_probe.json
+          if-no-files-found: warn
+          retention-days: 30
