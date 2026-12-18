@@ -75,7 +75,7 @@ Podrobnosti sú v [diagnostickom zázname](diagnostics/ZSK_H96_ACCESS_2026-12-18
 
 - Obsah oficiálneho webu obce nie je kompletne pokrytý pre prekážky hCaptcha.
 - Archív dokumentov zasadnutí obecného zastupiteľstva za rok 2026 nie je kompletný; priame sťahovanie viacerých PDF blokovalo bezpečnostné overenie.
-- Pri eSMAO zostáva otvorený technický nesúlad medzi názvom očakávaného baseline súboru v `monitor_esmao.py` a uloženým gzip+Base64 súborom. Aktuálny register funguje, ale záložný postup obnovy treba opraviť a otestovať.
+- Načítanie eSMAO gzip+Base64 baseline je opravené. Workflow teraz pred každým monitoringom vykoná samostatnú kontrolu baseline súborov; úspešnosť tohto nového validačného kroku treba potvrdiť pri najbližšom behu.
 - Treba overiť prvé reálne ranné načítanie ŽSK reportu v ChatGPT a rozhodnúť o integrácii eSMAO reportu.
 
 Aktuálne úlohy a podrobnosti sú vedené v [PROJECT_STATUS.md](PROJECT_STATUS.md).
