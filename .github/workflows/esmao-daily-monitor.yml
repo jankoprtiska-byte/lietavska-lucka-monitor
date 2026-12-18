@@ -2,7 +2,7 @@ name: eSMAO daily monitor
 
 on:
   workflow_dispatch:
-  # Denné spúšťanie zapnúť (odkomentovať) až po úspešných ručných testoch.
+  # Denné spúšťanie je aktívne.
   schedule:
    - cron: '30 3 * * *'   # 03:30 UTC
 
@@ -25,6 +25,8 @@ jobs:
         run: |
           pip install playwright==1.56.0
           playwright install --with-deps chromium
+      - name: Validate baseline files
+        run: python monitor_esmao.py --check-baselines
       - name: Check eSMAO
         run: python monitor_esmao.py
       - name: Save results
