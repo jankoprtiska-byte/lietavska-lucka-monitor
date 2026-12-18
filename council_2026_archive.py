@@ -112,7 +112,10 @@ def main():
                 doc = {
                     "meeting_date": meeting["date"], "document_type": item["type"],
                     "title": item.get("title"), "filename": item.get("filename"),
-                    "source_item_page": item.get("item_page"), "source_pdf_url": url,\n                    "binary_archive_path": item.get("binary_archive_path"), "content_source": download_source,
+                    "source_item_page": item.get("item_page"), "source_pdf_url": url,
+                    "binary_archive_path": item.get("binary_archive_path"),
+                    "binary_archive_member": item.get("binary_archive_member"),
+                    "content_source": download_source,
                     "published_date": item.get("published_date"),
                     "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw),
                     "page_count": len(pdf), "expected_page_count": expected_pages,
