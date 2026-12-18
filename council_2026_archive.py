@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Download and extract every published 2026 council PDF from the verified manifest."""
-import base64, hashlib, json, os, re, sys, time
+import base64, hashlib, json, os, re, sys, time, zipfile
 from pathlib import Path
 import requests
 import fitz
@@ -67,6 +67,9 @@ def github_put(path, content, message):
 
 def main():
     data = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    zip_path = ROOT / data.get("pdf_binary_archive_path", "data/council_2026_pdfs_2026.zip")
+    pdf_zip = zipfile.ZipFile(zip_path) if zip_path.is_file() else None
+    zip_members = set(pdf_zip.namelist()) if pdf_zip else set()
     docs = []
     errors = []
     expected = 0
@@ -79,11 +82,15 @@ def main():
             expected += 1
             key = (meeting["date"], item["type"])
             local_pdf = ROOT / "data/council_2026_pdfs" / meeting["date"] / item.get("filename", "")
-            print(f"LOAD {meeting['date']} {item['type']} {local_pdf if local_pdf.is_file() else url}", flush=True)
+            zip_member = f"{meeting['date']}/{item.get('filename', '')}"
+            print(f"LOAD {meeting['date']} {item['type']} {zip_member if zip_member in zip_members else (local_pdf if local_pdf.is_file() else url)}", flush=True)
             try:
                 if local_pdf.is_file():
                     raw = local_pdf.read_bytes()
-                    download_source = "git_binary_archive"
+                    download_source = "git_binary_directory"
+                elif pdf_zip and zip_member in zip_members:
+                    raw = pdf_zip.read(zip_member)
+                    download_source = "git_binary_zip"
                 else:
                     resp = session.get(url, timeout=(20, 90))
                     resp.raise_for_status()
