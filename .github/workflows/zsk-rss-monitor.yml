@@ -1,0 +1,59 @@
+name: ZSK Daily RSS Monitor
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch: {}
+  push:
+    paths:
+      - "zsk_rss_monitor.py"
+      - ".github/workflows/zsk-rss-monitor.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zsk-daily-rss-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: [self-hosted, linux, ARM64, h96-home]
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Create Python virtual environment and install dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/pip install requests
+
+      - name: Check ŽSK RSS feeds and detect new articles
+        run: .venv/bin/python zsk_rss_monitor.py
+
+      - name: Upload monitoring report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zsk-daily-rss-report
+          path: |
+            state/zsk_rss_latest.json
+            state/zsk_rss_latest.md
+          retention-days: 30
+
+      - name: Commit monitoring state and latest report
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/zsk_rss_seen.json state/zsk_rss_latest.json state/zsk_rss_latest.md
+          if git diff --cached --quiet; then
+            echo "No state changes to commit."
+          else
+            git commit -m "chore: update daily ZSK RSS monitoring state"
+            git push
+          fi
