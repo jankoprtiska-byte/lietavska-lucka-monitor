@@ -1,0 +1,72 @@
+# Architektúra monitorovania oficiálneho webu obce
+
+**Rozhodnutie:** systém je monitor zmien a textový index, nie zrkadlo webu ani hromadný archív súborov.
+
+## Ciele
+
+- Zachytiť nové a zmenené oznamy, rozhodnutia a dokumenty.
+- Uchovať názov, dátum, URL, stav zdroja a extrahovaný text v JSON.
+- Umožniť fulltextové vyhľadávanie a porovnávanie historických znení.
+- Minimalizovať úložisko a zbytočné sťahovanie.
+- Neposúvať baseline po neúplnom behu.
+
+## Čo sa ukladá
+
+1. **Register a stav:** identifikátor, zdroj, URL, názov, dátumy prvého/posledného videnia, stav dostupnosti a kontrolné odtlačky.
+2. **Textový záznam JSON:** extrahovaný text stránky alebo významnej prílohy, metadáta, metóda extrakcie a SHA-256 textu.
+3. **Denný report JSON:** nové/zmenené/odstránené položky, stav každej kontrolovanej sekcie, chyby a úplnosť behu.
+
+Originálne PDF/DOCX sa štandardne neukladajú. Uchová sa ich URL a získaný text. Originál sa uloží len pri výslovne určenej výnimke (napr. zásadné rozhodnutie, VZN alebo dokument, ktorého znenie je potrebné právne či historicky zachovať). Už existujúci kompletný archív zasadnutí OZ za rok 2026 sa nemení ani nemaže.
+
+## Čo sa nesťahuje
+
+- všetky prílohy len preto, že sa objavili v HTML,
+- obrázky, ikony, CSS, JS, fonty a technické súbory,
+- duplicitné odkazy a rovnaký obsah,
+- rutinné alebo nerelevantné dokumenty mimo schváleného rozsahu.
+
+## Filter pred extrakciou
+
+1. Zdrojová sekcia musí byť v konfigurovanom zozname sledovaných sekcií.
+2. Odkaz musí byť dokumentový odkaz alebo detail položky; nepreliezame automaticky všetky súbory hostiteľa.
+3. Vyhodnotíme kategóriu a relevanciu. VZN, zastupiteľstvo, úradná tabuľa, rozpočet, územné plánovanie, investície a životné prostredie majú vysokú prioritu.
+4. Najprv porovnáme stabilné ID/URL a metadáta; ak je dostupný ETag/Last-Modified, použijeme ich ako lacnú kontrolu.
+5. Text sťahujeme/extrahujeme len pre nové alebo zmenené relevantné položky.
+6. Rovnaký textový SHA-256 znamená rovnaký obsah, nie nový dokument.
+7. Neisté prípady dostanú stav `review`; nič sa automaticky nemaže.
+
+## JSON rozloženie
+
+- `state/official_site_seen.json` – kompaktný register ID, URL, dátumov a hashov; bez plných textov.
+- `data/official_site/items/<item_id>.json` – jeden samostatný JSON na jednu položku s textom a metadátami podľa [JSON Schema](../schemas/official_site_document.schema.json).
+- `state/official_site_latest.json` – posledný súhrnný výsledok behu.
+- `state/official_site_history.jsonl` – append-only udalosti zmien (nová/zmenená/odstránená položka, chyba zdroja).
+
+Samostatné JSON súbory na položku znižujú konflikty a umožňujú meniť jeden záznam bez prepisovania veľkého spoločného súboru. Veľké texty sa nebudú kopírovať do denného reportu; report bude odkazovať na `item_id`.
+
+## Pravidlá pre zmeny a výpadky
+
+- Odstránenie položky z webu sa zaznamená ako `removed`; uložený textový záznam sa nemaže.
+- Ak sa URL zmení, zachová sa starý odkaz aj nový odkaz a väzba medzi nimi, ak ju vieme spoľahlivo potvrdiť.
+- Pri dočasnom výpadku sa položka neoznačí ako odstránená.
+- Ak sekcia alebo významná časť zdroja zlyhá, beh je neúplný a baseline sa neposunie.
+- Hash obsahu sa počíta z normalizovaného textu; hash originálnych bajtov sa eviduje iba vtedy, keď sa súbor aj tak stiahol na extrakciu.
+- OCR sa nepúšťa plošne. Použije sa len pre dôležité skenované dokumenty, pri ktorých extrakcia textu zlyhala.
+
+## Výnimky – originálne súbory
+
+Originál sa môže uchovať len ak:
+- dokument má vysokú dôležitosť a je potrebné zachovať presné pôvodné znenie,
+- obec zmenila alebo odstránila zásadný dokument,
+- textová extrakcia nedokáže zachovať potrebný obsah/tabuľky/pečiatky,
+- používateľ výslovne požiada o archiváciu.
+
+Každá výnimka musí mať dôvod v metadátach. Automatická hromadná archivácia príloh je zakázaná.
+
+## Prevádzkové metriky
+
+Každý beh uvedie: počet kontrolovaných stránok, nových/zmenených položiek, extrahovaných textov, iba odkazov, duplicít, položiek na kontrolu, chýb a stav úplnosti. Počet odkazov na prílohy sa nesmie zamieňať s počtom stiahnutých alebo spracovaných dokumentov.
+
+## Nasadenie
+
+Najprv pilot na prioritných sekciách a niekoľkých typoch dokumentov. Až po kontrole falošných zmien, kvality extrakcie a objemu dát sa rozšíri na ďalšie sekcie. H96 používa len bežné povolené HTTP požiadavky; hCaptcha sa neobchádza.
