@@ -54,7 +54,8 @@
         "string",
         "null"
       ],
-      "format": "date-time"
+      "format": "date-time",
+      "description": "Dátum zverejnenia, ak ho možno spoľahlivo vyčítať."
     },
     "source_url": {
       "type": "string",
@@ -256,6 +257,11 @@
       "items": {
         "type": "string"
       }
+    },
+    "discovered_on": {
+      "type": "string",
+      "format": "uri",
+      "description": "Stránka, na ktorej bol odkaz na originálny dokument nájdený."
     }
   },
   "additionalProperties": false
