@@ -143,6 +143,15 @@ def is_captcha(result):
 def item_id(source, url):
     return hashlib.sha256((source + "|" + url).encode("utf-8")).hexdigest()[:20]
 
+def date_hint(text):
+    for match in re.finditer(r"(?<!\\d)(\\d{1,2})\\.\\s*(\\d{1,2})\\.\\s*(\\d{4})(?!\\d)", text or ""):
+        try:
+            from datetime import date
+            return date(int(match.group(3)), int(match.group(2)), int(match.group(1))).isoformat() + "T00:00:00Z"
+        except ValueError:
+            pass
+    return None
+
 def classify_attachment(label, source):
     text = norm(label).lower()
     if not text or text in SKIP_LABELS:
@@ -180,7 +189,23 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--apply", action="store_true",
                         help="Persist approved pilot results to state and item JSON files.")
+    parser.add_argument("--self-test", action="store_true",
+                        help="Run offline parser and filter tests without contacting the municipality.")
     args = parser.parse_args()
+    if args.self_test:
+        sample = '<html><head><title>Test stránka</title></head><body><nav>Ignorovať menu</nav><main><h1>VZN 2/2026</h1><p>15. 12. 2026 <a href="/download_file_f.php?id=123">Stiahnuť</a></p></main></body></html>'
+        test_parser = PageParser()
+        test_parser.feed(sample)
+        assert test_parser.title == "Test stránka"
+        assert "Ignorovať menu" not in " ".join(test_parser.text_parts)
+        assert len(test_parser.links) == 1
+        context = test_parser.links[0]["context_before"]
+        assert "VZN 2/2026" in context
+        assert date_hint(context) == "2026-12-15T00:00:00Z"
+        assert classify_attachment("VZN 2/2026", {"priority":"high"}) == "extract"
+        assert len(sha("test")) == 64
+        print("SELF-TEST OK: HTML parser, menu exclusion, link context, date parsing, relevance filter and SHA-256.")
+        return
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     policy = cfg["policy"]
     timeout = int(policy.get("timeout_seconds", 35))
@@ -254,6 +279,9 @@ def main():
 
         for link in parser_html.links:
             label = norm(link["text"] or link["title_attr"])
+            context = norm(link.get("context_before", ""))
+            if not label or label.lower() in SKIP_LABELS or len(label) < 8:
+                label = context[-180:]
             absolute = urljoin(source["url"], link["href"])
             parsed = urlparse(absolute)
             if parsed.scheme not in ("http", "https") or parsed.hostname not in ("www.lietavskalucka.sk", "lietavskalucka.sk"):
@@ -273,7 +301,8 @@ def main():
                 "schema_version": "1.0", "item_id": did, "source": "official_site",
                 "record_type": source["record_type"], "category": source["category"],
                 "title": label or f"Príloha zo sekcie {source['title']}",
-                "source_url": url, "canonical_url": url,
+                "source_url": url, "canonical_url": url, "discovered_on": source["url"],
+                "published_at": date_hint(context + " " + label),
                 "first_seen_at": old.get("first_seen_at", now), "last_seen_at": now,
                 "source_status": "available", "content_status": "link_only",
                 "content_type": None, "source_sha256": None, "text_sha256": None,
@@ -297,7 +326,8 @@ def main():
                         doc["extracted_at"] = now
                     else:
                         doc["content_status"] = "extraction_failed"
-                        doc["extraction_method"] = method
+                        doc["extraction_method"] = "none"
+                        doc["notes"].append("Extrakcia: " + method)
                 elif is_captcha(pdf):
                     doc["content_status"] = "link_only"
                     doc["notes"].append("Originál pri bežnom GET vrátil hCaptcha; nebola vykonaná žiadna interakcia.")
@@ -336,7 +366,9 @@ def main():
                    "pdf_download_attempts": pdf_attempts, "pdf_downloads_succeeded": pdf_downloads,
                    "ocr_enabled": False},
         "rate_limited": rate_limited,
-        "sources_checked": len(page_results),
+        "sources_configured": len(cfg["sources"]),
+        "sources_attempted": sum(x["status"] != "not_attempted_rate_limit" for x in page_results),
+        "sources_checked": sum(x["status"] != "not_attempted_rate_limit" for x in page_results),
         "sources_ok": sum(x["status"] == "html_ok" for x in page_results),
         "sources_failed": [x for x in page_results if x["status"] != "html_ok"],
         "pages_with_text": sum(x["record_type"] == "web_page" and x["content_status"] == "text_extracted" for x in observed.values()),
@@ -348,7 +380,7 @@ def main():
     }
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({k: report[k] for k in ("mode","sources_checked","sources_ok","sources_failed","pages_with_text","candidate_attachments","items_observed","changes_detected","complete")}, ensure_ascii=False), flush=True)
+    print(json.dumps({k: report[k] for k in ("mode","sources_configured","sources_attempted","sources_ok","sources_failed","pages_with_text","candidate_attachments","items_observed","changes_detected","complete")}, ensure_ascii=False), flush=True)
 
     if args.apply:
         # Do not advance baseline when any source failed or returned a challenge.
