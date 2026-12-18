@@ -1,4 +1,6 @@
 """Denný prírastkový monitor eSMAO: hlási len položky, ktoré ešte nepozná."""
+import base64
+import gzip
 import json
 import re
 from datetime import datetime, timezone
@@ -11,7 +13,7 @@ from municipality_crawl import LISTINGS, crawl_listing, crawl_detail
 DATA = Path("data")
 OUT = DATA / "monitor"
 BASELINES = [
-    DATA / "esmao_noticeboard_baseline_2026-12-17.json",
+    DATA / "esmao_noticeboard_baseline_2026-12-17.json.gz.b64",
     DATA / "esmao_news_archive_inventory_2026.json",
 ]
 SECTIONS = ("aktuality", "uradna_tabula")
@@ -31,16 +33,68 @@ def load(path, default=None):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def load_baseline(path):
+    """Načíta obyčajný JSON alebo gzip komprimovaný JSON uložený ako Base64."""
+    try:
+        raw = path.read_bytes()
+        if path.name.endswith(".gz.b64"):
+            raw = gzip.decompress(base64.b64decode(raw, validate=True))
+        data = json.loads(raw.decode("utf-8"))
+    except (OSError, ValueError, UnicodeDecodeError, gzip.BadGzipFile) as exc:
+        raise SystemExit(f"Nepodarilo sa načítať baseline {path}: {exc}") from exc
+
+    if not isinstance(data, dict) or not isinstance(data.get("items"), list):
+        raise SystemExit(f"Baseline {path} nemá očakávanú štruktúru objektu s poľom 'items'.")
+    invalid = [
+        item for item in data["items"]
+        if not isinstance(item, dict) or not isinstance(item.get("url"), str) or not item["url"].strip()
+    ]
+    if invalid:
+        raise SystemExit(f"Baseline {path} obsahuje {len(invalid)} položiek bez platnej URL.")
+    return data
+
+
+def load_baselines():
+    """Načíta a overí všetky východiskové inventáre bez zmeny stavových súborov."""
+    loaded = []
+    for path in BASELINES:
+        if not path.exists():
+            raise SystemExit(f"Chýba povinný baseline súbor: {path}")
+        loaded.append((path, load_baseline(path)))
+    return loaded
+
+
 def save(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def main():
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Denný prírastkový monitor eSMAO.")
+    parser.add_argument(
+        "--check-baselines",
+        action="store_true",
+        help="Overí všetky baseline súbory a vypíše počty položiek bez spustenia monitoringu.",
+    )
+    args = parser.parse_args()
+
+    baselines = load_baselines()
+    if args.check_baselines:
+        print(json.dumps({
+            "baselines": [
+                {"path": str(path), "items": len(data["items"])}
+                for path, data in baselines
+            ],
+            "valid": True,
+        }, ensure_ascii=False, indent=2))
+        return
+
     OUT.mkdir(parents=True, exist_ok=True)
     known = set(load(OUT / "known.json", default=[]))
     if not known:
-        for path in BASELINES:
-            known.update(key(i["url"]) for i in load(path)["items"])
+        for _, data in baselines:
+            known.update(key(i["url"]) for i in data["items"])
 
     now = datetime.now(timezone.utc).isoformat()
     new_items, errors, counts = [], [], {}
