@@ -37,7 +37,7 @@ Primárnym výstupom budú **odkazy na originály a štruktúrované textové z�
 - Workflow: [official-site-json-monitor.yml](.github/workflows/official-site-json-monitor.yml)
 - Výstup pilotu: `diagnostics/official_site_pilot.json` (Actions artifact)
 
-Pilot je zatiaľ iba v režime dry-run; baseline nemení. Pri HTTP 429 rešpektuje `Retry-After` a okamžite zastaví ďalšie požiadavky. Originálne prílohy sa neukladajú. Pred pravidelným plánovaným spúšťaním treba potvrdiť stabilný prístup, extrakciu PDF a kvalitu výberu relevantných odkazov.
+Pilot je zatiaľ iba v režime dry-run; baseline nemení. Offline test parsera overuje vynechanie navigácie, kontext odkazu, dátum a SHA-256. Pri HTTP 429 rešpektuje `Retry-After` a okamžite zastaví ďalšie požiadavky. Originálne prílohy sa neukladajú. Pred pravidelným plánovaným spúšťaním treba potvrdiť stabilný prístup, extrakciu PDF a kvalitu výberu relevantných odkazov.
 
 ## Denné monitory a výstupy
 
