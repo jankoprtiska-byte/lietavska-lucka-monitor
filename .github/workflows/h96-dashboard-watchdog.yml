@@ -54,7 +54,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Allow H96 probe time to be scheduled
-        run: sleep 180
+        run: sleep 15
       - name: Evaluate H96 availability and manage incident
         uses: actions/github-script@v7
         with:
