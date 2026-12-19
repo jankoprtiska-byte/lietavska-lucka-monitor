@@ -2,7 +2,7 @@
 
 > **Účel dokumentu:** Toto je hlavný priebežne aktualizovaný prehľad projektu. Má umožniť pokračovať v práci aj po strate pôvodnej konverzácie a slúžiť ako vstupný dokument pre nových spolupracovníkov.
 >
-> **Posledná aktualizácia:** 18. 12. 2026  
+> **Posledná aktualizácia:** 19. 12. 2026  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
 > **Stav:** eSMAO denný monitor je aktívny na cloudovom runneri. Denný RSS monitoring ŽSK je nasadený na domácom H96 Max X3 s Debianom 13 a self-hosted GitHub Actions runnerom. Archív zasadnutí OZ za rok 2026 je kompletne stiahnutý a textovo spracovaný: 25/25 PDF, 162 strán, bez chýb. Výsledok ŽSK monitoringu je integrovaný do existujúcej rannej úlohy ChatGPT; prvé reálne ranné načítanie ešte treba overiť.
 
@@ -457,3 +457,12 @@ Vytvorený prvý zberač `official_site_monitor.py`, konfiguračný allow-list 1
 - Ochrana pred rate-limitom je potvrdená; požiadavky v konfigurácii sú spomalené na 3 sekundy a pri 429 sa beh okamžite zastaví.
 - PyMuPDF 1.26.7 sa úspešne nainštaloval a importoval v izolovanom `.venv` prostredí na H96. Offline test parsera a filtra úspešne prešiel v run `50392711278`.
 - Denný schedule ani produkčné `--apply` nie sú zapnuté. Server vrátil `Retry-After: 600`; ďalší živý test sa vykoná až po uplynutí limitu a bude obmedzený na prvú prioritnú stránku. Až po úspešnom overení sa rozšíri na ostatné sekcie.
+
+
+## 16. Pokračovanie pilotu JSON-first zberača (19. 12. 2026)
+
+- Kontrola logov behu `50392711278` potvrdila, že H96 dostal pri prvej stránke HTTP 429 s `Retry-After: 600`; zvyšných 11 stránok sa vôbec nekontaktovalo. Offline test parsera a filtra prešiel a PyMuPDF 1.26.7 sa nainštaloval správne. Report bol úspešne nahraný ako Actions artifact.
+- Pri kontrole kódu sa zistilo, že plánovaný diagnostický parameter `--max-sources` v skripte chýbal. Bol doplnený; pri použití limitu sa beh vždy označí ako neúplný a nemôže aktualizovať baseline.
+- Workflow `.github/workflows/official-site-json-monitor.yml` bol upravený tak, aby ďalší živý test kontaktoval iba prvú prioritnú stránku (`--max-sources 1`). Tým sa minimalizuje záťaž zdroja a overí sa, či predchádzajúci rate-limit už pominul.
+- README bol aktualizovaný, aby presne opisoval režim jednopoložkového testu.
+- **Stav overenia:** úpravy sú commitnuté; výsledok nového behu H96 treba ešte potvrdiť. Žiadny baseline nebol vytvorený ani posunutý a produkčný denný plán nie je zapnutý.
