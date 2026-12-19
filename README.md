@@ -116,6 +116,6 @@ Dňa 18. 12. 2026 domáci H96 Max X3 úspešne načítal 14/14 prioritných str�
 ## Počiatočné databázy – stav k 19. 12. 2026
 
 - **ŽSK:** deduplikačný baseline obsahuje 63 známych RSS URL z 10 úspešne kontrolovaných feedov. Tematický katalóg `state/zsk_rss_catalog.json` používa prísny filter podľa titulku a RSS výňatku; pri poslednej úplnej kontrole nebola nájdená žiadna priama zhoda na cementáreň/Lietavskú Lúčku alebo miestnu kvalitu ovzdušia. Široké historické zhody sa nepovažujú za relevantné upozornenia.
-- **Obec:** úplný read-only pilot 12/12 stránok bol úspešný. Po vyčistení zostalo 55 záznamov (12 stránok a 43 unikátnych príloh); 5 príloh malo extrahovaný text a ostatné zostávajú iba ako odkazy. Produkčný baseline sa inicializuje až po úplnom úspešnom zbere; prvý zápis je tichý a nevytvorí hromadné „nové“ upozornenia.
+- **Obec:** čistý baseline je už zapísaný. Úplný zber 12/12 stránok vytvoril 55 JSON záznamov (12 stránok a 43 unikátnych príloh); 5 príloh má extrahovaný text a ostatné zostávajú iba ako odkazy. Register má 55 položiek, `baseline_initialized=true` a 0 nových upozornení pri inicializácii. [Potvrdzujúci commit](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/commit/d46f112cd98a5442c3a131aba2aae16c59e8d830).
 - **Originálne prílohy sa hromadne nearchivujú.** Ukladajú sa metadáta, URL a text iba pri obmedzenom počte relevantných dokumentov.
 - Podrobný stav, čísla behov a otvorené kroky: [PROJECT_STATUS.md](PROJECT_STATUS.md).
