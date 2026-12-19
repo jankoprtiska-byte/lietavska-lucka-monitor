@@ -1,0 +1,62 @@
+name: H96 status dashboard and outage watchdog
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: h96-dashboard-deploy
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check H96 runner and manage outage incident
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const { data } = await github.rest.actions.listSelfHostedRunnersForRepo({owner, repo, per_page: 100});
+            const runner = data.runners.find(r => (r.labels || []).some(l => l.name === 'h96-home'));
+            const online = !!runner && runner.status === 'online';
+            const title = 'H96 offline – self-hosted runner nedostupný';
+            const issues = await github.rest.issues.listForRepo({owner, repo, state:'open', per_page:100});
+            const incident = issues.data.find(i => i.title === title && !i.pull_request);
+            if (!online && !incident) {
+              await github.rest.issues.create({owner, repo, title,
+                body: 'Cloudový dohľad nezistil online H96 runner s labelom h96-home.\n\nČas kontroly UTC: '+new Date().toISOString()+'\nRunner: '+(runner?.name || 'nenájdený')+'\nStav: '+(runner?.status || 'unknown')+'\n\nToto upozornenie sa vytvorí iba raz na jeden výpadok.'});
+            } else if (online && incident) {
+              await github.rest.issues.createComment({owner, repo, issue_number:incident.number,
+                body:'H96 runner je opäť online. Čas obnovenia UTC: '+new Date().toISOString()});
+              await github.rest.issues.update({owner, repo, issue_number:incident.number, state:'closed'});
+            }
+            const out='site/h96';
+            fs.mkdirSync(out,{recursive:true});
+            fs.writeFileSync(path.join(out,'status.json'), JSON.stringify({
+              generated_at_utc:new Date().toISOString(),
+              runner:{name:runner?.name || null,status:runner?.status || 'not_found',busy:runner?.busy ?? null}
+            },null,2)+'\n');
+      - name: Build dashboard history
+        run: python3 scripts/build_h96_dashboard.py
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload dashboard
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4
