@@ -8,7 +8,7 @@ Tento dokument je praktickým zoznamom aktívnych spúšťacích mechanizmov, ic
 
 | Súbor workflow | Runner | Spustenie | Skript / vstup | Výstup |
 |---|---|---|---|---|
-| `esmao-daily-monitor.yml` | `ubuntu-24.04` | denne 03:30 UTC + manuálne | `monitor_esmao.py`, `municipality_crawl.py` | `data/monitor/` |
+| `esmao-daily-monitor.yml` | `ubuntu-24.04` | denne 03:30 UTC + manuálne + zmena kódu/baseline | `monitor_esmao.py`, `municipality_crawl.py` | `data/monitor/` |
 | `zsk-rss-monitor.yml` | H96 self-hosted | denne 03:30 UTC + manuálne + zmena skriptu | `zsk_rss_monitor.py` | `state/zsk_rss_*.json/md` |
 | `official-site-json-monitor.yml` | H96 self-hosted | manuálne + zmena kódu/konfigurácie | `official_site_monitor.py`, `config/official_site_monitor.json` | `state/official_site_*`, `data/official_site/items/` |
 | `official-site-h96-access-probe.yml` | H96 self-hosted | manuálne + zmena diagnostického skriptu | `official_site_h96_access_probe.py`, `official_site_h96_full_audit.py` | Actions artifact |
