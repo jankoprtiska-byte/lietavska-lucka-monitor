@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "source": "zsk_rss",
   "baseline_at": "2026-12-18T20:29:51Z",
-  "generated_at": "2026-12-19T09:16:06.292307+00:00",
+  "generated_at": "2026-12-19T09:30:50.880922+00:00",
   "feeds_succeeded": 10,
   "feeds_expected": 10,
   "unique_items_scanned": 63,
