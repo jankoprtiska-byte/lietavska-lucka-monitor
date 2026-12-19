@@ -663,3 +663,11 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 - Z verejného diagnostického JSON bol odstránený výpis routovacej tabuľky, aby sa interné LAN adresy nedostávali do Actions logov/artifactov.
 - Staršie probe/watchdog behy s týmto diagnostickým výpisom boli odstránené vrátane logov a artifactov; ponechaný je iba úspešný probe po sanitizácii (run 50478683254).
 - Jednorazový cleanup workflow bol po použití odstránený.
+
+
+### 24.4 Overenie komponentov (19. 12. 2026)
+
+- Rozšírený H96 test run 50479001732 skončil úspešne: diagnostika, zberač v dočasnom adresári, hodinový export, zostavenie dashboard JSON a syntax inštalačného skriptu prešli.
+- Cloud watchdog run 50478895127 skončil úspešne. Pages deploy sa preskočil, pretože GitHub Pages ešte nie je aktivované.
+- Dashboard teraz preberá aktuálny latest.json z H96 canary artifactu (ak je trvalý zberač nainštalovaný) a dopĺňa ho hodinovou históriou. Bez nainštalovaného zberača zobrazí poslednú archivovanú vzorku alebo stav bez dát.
+- H96 stále potrebuje jednorazovú root inštaláciu cez SSH; verejná stránka potrebuje aktiváciu GitHub Pages.
