@@ -508,3 +508,27 @@ Cieľom je mať dva samostatné baseline registre. Prvé načítanie sa nesmie i
 5. Existujúci archív 25 PDF zo zasadnutí OZ za rok 2026 sa nemení.
 
 **Stav k tejto aktualizácii:** logika filtrov a generovania katalógu je pripravená v kóde. ŽSK katalóg ešte čaká na potvrdenie živým behom; obecný baseline ešte nebol zapísaný. Neoznačovať prípravu za dokončenú, kým nebudú skontrolované výstupy a úspešné zápisy.
+
+
+## 19. Výsledky čistenia baseline a spustenie inicializácie (19. 12. 2026)
+
+### ŽSK – tematický katalóg potvrdený
+
+- Beh `50468996851` skončil úspešne; všetkých 10/10 RSS feedov bolo načítaných, spolu 63 unikátnych položiek.
+- Existujúci deduplikačný baseline `state/zsk_rss_seen.json` zostal zachovaný. Report uvádza 0 nových položiek a 0 nových relevantných článkov.
+- Katalóg bol sprísnený tak, že relevantnosť sa posudzuje iba podľa titulku a RSS výňatku, nie celého tela stránky (to obsahovalo náhodné zmienky z pätičiek a archívov).
+- Po tomto konzervatívnom filtri je `state/zsk_rss_catalog.json` čistý: 0 položiek s priamou väzbou na cementáreň/Lietavskú Lúčku alebo miestnu kvalitu ovzdušia. Nejde o chybu zberu; 63 položiek bolo načítaných úspešne, iba titulky a výňatky neobsahovali dostatočne priamu zhodu.
+- Prvý katalóg s 16 položkami sa nepoužíva ako finálny, pretože obsahoval falošné zhody. Nový filter je konzervatívny a zabraňuje falošným upozorneniam.
+
+### Obec – pilot po oprave filtra
+
+- Beh `50468847560` skončil úspešne: 12/12 stránok HTTP 200, bez zlyhaní; 45 kandidátnych príloh, 55 pozorovaných záznamov, úplný zber.
+- Filter so slovenskou diakritikou vyradil všeobecné bezpečnostné letáky a staršie rozpočtové dokumenty mimo zvoleného obdobia. Zostalo 45 kandidátnych príloh (28 odkazov bez extrakcie, 17 vhodných na extrakciu); v tomto behu bolo 5 príloh textovo extrahovaných a 40 ponechaných ako odkazy.
+- Tento beh bol stále iba `dry_run`; produkčný baseline sa ním nemenil.
+- Kód prvého zápisu je nastavený na tichú inicializáciu: `change.kind = baseline`, nulový zoznam nových udalostí a vytvorenie prázdneho histórického JSONL súboru. Tým sa prvý import nepremení na hromadné upozornenie.
+- Workflow má teraz `contents: write`, plnú históriu Git checkoutu a po úspešnom úplnom zbere vykoná `--apply`, následne commitne registre a JSON položky. Beh `50469174100` bol spustený ešte pred poslednou opravou vytvorenia prázdneho histórického súboru; po ňom čaká novší beh `50469228316` s opravou a bezpečným rebase pushom.
+- Produkčný zápis obecného baseline ešte nie je potvrdený. Čaká sa na úspešný beh `50469228316` a kontrolu vytvorených súborov.
+
+### Zásada výsledného stavu
+
+ŽSK má už zachovaný deduplikačný baseline 63 URL a prázdny, prísne tematický katalóg. Obecný web má overený čistý pilot, ale jeho trvalý baseline sa považuje za hotový až po úspešnom commite `state/official_site_seen.json`, `state/official_site_latest.json`, `state/official_site_history.jsonl` a `data/official_site/items/*.json`.
