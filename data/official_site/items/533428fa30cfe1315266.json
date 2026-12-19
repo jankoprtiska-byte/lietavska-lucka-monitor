@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "item_id": "533428fa30cfe1315266",
+  "source": "official_site",
+  "record_type": "other",
+  "category": "kontrola_hospodarenia",
+  "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2025",
+  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2236870",
+  "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2236870",
+  "discovered_on": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
+  "published_at": "2022-02-08T00:00:00Z",
+  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
+  "last_seen_at": "2026-12-19T09:13:27.110779+00:00",
+  "source_status": "available",
+  "content_status": "link_only",
+  "content_type": null,
+  "source_sha256": null,
+  "text_sha256": null,
+  "text": null,
+  "extraction_method": null,
+  "extracted_at": null,
+  "importance": "high",
+  "notes": [
+    "Odkaz objavený v sekcii Hlavná kontrolórka."
+  ],
+  "change": {
+    "kind": "baseline",
+    "detected_at": "2026-12-19T09:13:27.110779+00:00"
+  }
+}

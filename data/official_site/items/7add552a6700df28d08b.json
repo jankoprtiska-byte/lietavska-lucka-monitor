@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "item_id": "7add552a6700df28d08b",
+  "source": "official_site",
+  "record_type": "budget",
+  "category": "rozpocet",
+  "title": "Schválený rozpočet obce na rok 2026",
+  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329332",
+  "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329332",
+  "discovered_on": "https://www.lietavskalucka.sk/rozpocet-obce.html",
+  "published_at": null,
+  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
+  "last_seen_at": "2026-12-19T09:13:27.110779+00:00",
+  "source_status": "available",
+  "content_status": "text_extracted",
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "3508a570718a0baecd65b8cbfaac9d825cf809125fdaa304d18e8219b4afa218",
+  "text_sha256": "985aa6a6c9bef5e9dc742bff43fb25735d19e3238180e02c8358c3ebf82dd251",
+  "text": "Schválený rozpočet obce Lietavská Lúčka na rok 2026 s výhľadom na roky 2027, 2028 vrátane rozpočtových organizácií\nDruh\nOrganizácia\nTrieda \nČerpanie \nČerpanie \nSchválený\nOčak.skut.\nNávrh \nNávrh \nNávrh \nEK\n2023\n2024\n2025\n2025\n2026\n2027\n2028\nVÝDAVKY\nOBEC\n1 1-bežný rozpočet\n600\n1 500 514 \n      \n1 609 498 \n    \n1 550 143 \n    \n1 577 752 \n   \n1 744 660 \n   \n1 686 780 \n  \n1 696 730 \n   \n2 2-kapitálový rozpočet\n700\n383 982 \n         \n141 930 \n       \n280 857 \n       \n105 922 \n      \n816 000 \n      \n- \n                 \n- \n                  \n3 3-finančné operácie\n800\n107 021 \n         \n125 770 \n       \n78 192 \n         \n88 900 \n        \n98 200 \n        \n97 300 \n       \n97 300 \n        \nSpolu\n1 991 518 \n      \n1 877 199 \n    \n1 909 192 \n    \n1 772 574 \n   \n2 658 860 \n   \n1 784 080 \n  \n1 794 030 \n   \nZÁKLADNÁ ŠKOLA\n600\n1 177 430 \n      \n1 393 899 \n    \n1 505 100 \n    \n1 563 200 \n   \n1 578 270 \n   \n1 578 270 \n  \n1 578 270 \n   \nMATERSKÁ ŠKOLA\n600\n299 213 \n         \n337 123 \n       \n327 959 \n       \n371 000 \n      \n360 720 \n      \n360 720 \n     \n360 720 \n      \nSpolu\n1 476 643 \n      \n1 731 022 \n    \n1 833 059 \n    \n1 934 200 \n   \n1 938 990 \n   \n1 938 990 \n  \n1 938 990 \n   \nVýdaje\nSPOLU OCU+ZŠ+MŠ\n1\n1-bežný rozpočet\n2 977 157 \n      \n3 340 520 \n    \n3 383 202 \n    \n3 511 952 \n   \n3 683 650 \n   \n3 625 770 \n  \n3 635 720 \n   \n2\n2-kapitálový rozpočet\n383 982 \n         \n141 930 \n       \n280 857 \n       \n105 922 \n      \n816 000 \n      \n- \n                 \n- \n                  \n3\n3-finančné operácie\n107 021 \n         \n125 770 \n       \n78 192 \n         \n88 900 \n        \n98 200 \n        \n97 300 \n       \n97 300 \n        \nSpolu\n3 468 161 \n      \n3 608 221 \n    \n3 742 251 \n    \n3 706 774 \n   \n4 597 850 \n   \n3 723 070 \n  \n3 733 020 \n   \nV Lietavskej Lúčke dňa 17. 11. 2025\nPredložil: Mgr. Ján Čerňan\nVypracovala: Kőhlerová\nSchválené OZ dňa 17. 11. 2025",
+  "extraction_method": "pdftotext",
+  "extracted_at": "2026-12-19T09:13:27.110779+00:00",
+  "importance": "high",
+  "notes": [
+    "Odkaz objavený v sekcii Rozpočet obce."
+  ],
+  "change": {
+    "kind": "baseline",
+    "detected_at": "2026-12-19T09:13:27.110779+00:00"
+  }
+}
