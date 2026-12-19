@@ -26,7 +26,9 @@ jobs:
           H96_MONITOR_STATE_DIR=/tmp/h96-monitor-test python3 h96_monitor.py
           H96_MONITOR_STATE_DIR=/tmp/h96-monitor-test python3 scripts/archive_h96_metrics.py
           python3 -m py_compile h96_health_probe.py h96_monitor.py scripts/archive_h96_metrics.py scripts/build_h96_dashboard.py
+          python3 scripts/build_h96_dashboard.py
           bash -n scripts/install_h96_monitor.sh
+          rm -rf data/h96/metrics site/h96/history.json site/h96/latest-metrics.json
       - name: Upload diagnostics
         uses: actions/upload-artifact@v4
         with:
