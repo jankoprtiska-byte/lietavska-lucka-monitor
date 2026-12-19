@@ -1,9 +1,6 @@
 """Denný prírastkový monitor eSMAO: hlási len položky, ktoré ešte nepozná."""
-import base64
-import gzip
 import json
 import re
-import zlib
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -33,13 +30,10 @@ def load(path, default=None):
 
 
 def load_baseline(path):
-    """Načíta obyčajný JSON alebo gzip komprimovaný JSON uložený ako Base64."""
+    """Načíta kanonický čitateľný JSON baseline."""
     try:
-        raw = path.read_bytes()
-        if path.name.endswith(".gz.b64"):
-            raw = gzip.decompress(base64.b64decode(raw, validate=True))
-        data = json.loads(raw.decode("utf-8"))
-    except (OSError, ValueError, UnicodeDecodeError, EOFError, zlib.error) as exc:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError, UnicodeDecodeError) as exc:
         raise SystemExit(f"Nepodarilo sa načítať baseline {path}: {exc}") from exc
 
     if not isinstance(data, dict) or not isinstance(data.get("items"), list):
