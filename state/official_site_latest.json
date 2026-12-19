@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T09:13:27.110779+00:00",
+  "checked_at_utc": "2026-12-19T09:16:59.953324+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
@@ -72,8 +72,8 @@
       "source_id": "oznamy",
       "title": "Prasnost-CLL.pdf (PDF 107.9 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399173",
-      "decision": "link",
-      "content_status": "link_only"
+      "decision": "extract",
+      "content_status": "text_extracted"
     },
     {
       "item_id": "82799af34e00fc9d66aa",
@@ -209,7 +209,7 @@
       "title": "Schválený rozpočet obce na rok 2026",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329332",
       "decision": "extract",
-      "content_status": "text_extracted"
+      "content_status": "link_only"
     },
     {
       "item_id": "febba06c6503bef9ddec",
@@ -493,6 +493,5 @@
       "error": null
     }
   ],
-  "baseline_initialized": true,
-  "baseline_items_initialized": 55
+  "baseline_initialized": false
 }
