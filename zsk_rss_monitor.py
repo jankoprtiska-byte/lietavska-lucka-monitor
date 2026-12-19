@@ -183,6 +183,47 @@ def main():
                 pass
         new_items.append(item)
 
+    # Compact curated catalogue: preserve only metadata, never full RSS bodies.
+    # This separates topical baseline records from the broad feed de-duplication set.
+    catalog_items = []
+    for key, item in merged.items():
+        haystack = norm(" ".join((item.get("title", ""), item.get("description", ""), item.get("content", ""))))
+        if item.get("is_cement_plant") or item.get("is_location_related"):
+            relevance = "relevant"
+            reason = "cement_or_lietavska_lucka"
+        elif any(term in haystack for term in ("ovzdus", "prach", "emisi", "znecisten", "azbest", "cement")):
+            relevance = "review"
+            reason = "environment_or_cement_keyword_without_local_match"
+        else:
+            relevance = "out_of_scope"
+            reason = "no_project_topic_match"
+        if relevance != "out_of_scope":
+            catalog_items.append({
+                "item_id": key,
+                "title": item.get("title"),
+                "url": item.get("link") or key,
+                "published_at": item.get("published_at"),
+                "source_feeds": item.get("source_feeds", []),
+                "relevance": relevance,
+                "classification_reason": reason,
+                "baseline_status": "known" if key in seen else "new_since_baseline"
+            })
+    catalog = {
+        "schema_version": "1.0",
+        "source": "zsk_rss",
+        "baseline_at": baseline_at,
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "feeds_succeeded": len(feeds),
+        "feeds_expected": len(FEEDS),
+        "unique_items_scanned": len(merged),
+        "catalogued_items": len(catalog_items),
+        "items": sorted(catalog_items, key=lambda x: x.get("published_at") or "", reverse=True)
+    }
+    if not errors:
+        Path("state/zsk_rss_catalog.json").write_text(
+            json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+        )
+
     new_items.sort(key=lambda x: x.get("published_at") or "", reverse=True)
     new_cement = [x for x in new_items if x["is_cement_plant"]]
     new_location = [x for x in new_items if x["is_location_related"]]
