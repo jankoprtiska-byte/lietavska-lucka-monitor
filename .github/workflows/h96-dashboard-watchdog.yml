@@ -110,10 +110,11 @@ jobs:
           path: site/h96/live
       - name: Build dashboard history
         run: python3 scripts/build_h96_dashboard.py
-      - name: Configure GitHub Pages when enabled
+      - name: Configure GitHub Pages
         id: pages
-        continue-on-error: true
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload dashboard
         if: steps.pages.outcome == 'success'
         uses: actions/upload-pages-artifact@v3
