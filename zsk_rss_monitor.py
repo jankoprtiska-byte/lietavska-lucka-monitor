@@ -221,7 +221,7 @@ def main():
     }
     if not errors:
         Path("state/zsk_rss_catalog.json").write_text(
-            json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+            json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
 
     new_items.sort(key=lambda x: x.get("published_at") or "", reverse=True)
