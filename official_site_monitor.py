@@ -173,7 +173,7 @@ def classify_attachment(label, source):
     if any(term in text for term in generic_guidance):
         return "skip"
 
-    years = [int(y) for y in re.findall(r"20\\d{2}", text)]
+    years = [int(y) for y in re.findall(r"20\d{2}", text)]
     # For multi-year plans use the document's first year, not the latest forecast year.
     if source.get("id") == "rozpocet" and years and min(years) < 2025:
         return "skip"
