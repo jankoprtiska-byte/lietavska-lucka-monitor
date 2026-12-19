@@ -1,21 +1,19 @@
-# eSMAO baseline 2026-12-17
+# eSMAO baseline – 2026-12-17
 
-The file `esmao_noticeboard_baseline_2026-12-17.json.gz.b64` stores a gzip-compressed, Base64-encoded JSON snapshot of the 197 noticeboard entries returned by the complete eSMAO discovery run on 2026-12-17.
+The canonical noticeboard baseline is `esmao_noticeboard_baseline_2026-12-17.json`.
 
-## Decode in Python
+- 197 unique noticeboard entries.
+- Every entry has a canonical detail URL, title, publication date, update date and attachment references.
+- The file is validated by `monitor_esmao.py --check-baselines` before the daily monitor runs.
+- The daily monitor uses this snapshot only for deduplication; it does not download the historical attachments again.
+- Current eSMAO news items are covered by `esmao_news_archive_inventory_2026.json` (113 entries).
 
-```python
-import base64
-import gzip
-import json
-from pathlib import Path
+## Data format
 
-encoded = Path("data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64").read_text(encoding="ascii")
-baseline = json.loads(gzip.decompress(base64.b64decode(encoded)).decode("utf-8"))
-assert baseline["status"] == "complete"
-assert baseline["item_count"] == 197
+The JSON contains an object with an `items` array. Each item is an object with a non-empty `url` field. The duplicate gzip+Base64 representation was retired because its row shape did not satisfy the monitor's schema validator; the readable JSON is the single source of truth.
+
+To inspect counts and URL validity:
+
+```bash
+python monitor_esmao.py --check-baselines
 ```
-
-Each row in `items` is an array in this order: `url`, `title`, `published_date`, `updated_date`.
-
-The baseline is for deduplication only. It intentionally excludes attachment URLs and document text; newly discovered noticeboard entries should have their attachments fetched and processed separately. Current eSMAO news items are covered by `esmao_news_archive_inventory_2026.json`.
