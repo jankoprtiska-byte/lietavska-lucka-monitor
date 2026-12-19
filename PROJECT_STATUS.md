@@ -466,3 +466,14 @@ Vytvorený prvý zberač `official_site_monitor.py`, konfiguračný allow-list 1
 - Workflow `.github/workflows/official-site-json-monitor.yml` bol upravený tak, aby ďalší živý test kontaktoval iba prvú prioritnú stránku (`--max-sources 1`). Tým sa minimalizuje záťaž zdroja a overí sa, či predchádzajúci rate-limit už pominul.
 - README bol aktualizovaný, aby presne opisoval režim jednopoložkového testu.
 - **Stav overenia:** úpravy sú commitnuté; výsledok nového behu H96 treba ešte potvrdiť. Žiadny baseline nebol vytvorený ani posunutý a produkčný denný plán nie je zapnutý.
+
+
+## 17. Overenie živého prístupu z H96 – úspešný pilot (19. 12. 2026)
+
+- Beh GitHub Actions `50452079873` na self-hosted H96 skončil úspešne. Napriek tomu, že workflow bol následne upravený na jednopoložkový test, tento beh už prevzal predchádzajúcu verziu workflow a vykonal kompletný read-only test všetkých 12 prioritných stránok.
+- Výsledok JSON reportu: **12/12 stránok HTTP 200**, 12 stránok s extrahovaným HTML textom, bez HTTP 429 a bez hCaptcha.
+- Z 12 stránok bolo identifikovaných 157 kandidátnych príloh. Zberač dočasne stiahol 5 PDF (limit behu 5) a vo všetkých piatich získal text. Binárne originály sa trvalo neukladali; report uvádza `original_files_persisted: false`.
+- Report obsahuje 166 položiek označených ako nové, pretože produkčná baseline zatiaľ neexistuje. Ide o prvotný inventár, **nie o 166 nových udalostí**. Pred nasadením denného reportovania treba položky vyhodnotiť, odfiltrovať historické a nerelevantné záznamy a pripraviť bezpečné seedovanie baseline.
+- Artifact: `official-site-json-pilot`, ID `17294549392`; report má 92 754 bajtov. Overené počty: 152 položiek zostalo iba ako odkazy, 5 položiek má extrahovaný text.
+- Následný beh `50452085227` už použil `--max-sources 1`: prvá stránka vrátila HTTP 200, ale workflow skončil ako failure, pretože diagnostický čiastočný beh je správne označený `complete: false` a skript vracia nenulový kód. Tento beh nemenil baseline. Pred ďalším testom upraviť workflow, aby očakávaný neúplný diagnostický beh nebol vykazovaný ako chyba, alebo používať plný read-only pilot.
+- **Záver:** H96 má aktuálne funkčný prístup k všetkým 12 prioritným sekciám obecného webu. Produkčné zapisovanie JSON záznamov ani denný monitoring zatiaľ nie sú aktivované; baseline nebola zmenená.
