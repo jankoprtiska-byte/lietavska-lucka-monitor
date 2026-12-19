@@ -10,7 +10,9 @@ from pathlib import Path
 DATA = Path("data")
 OUT = DATA / "monitor"
 BASELINES = [
-    DATA / "esmao_noticeboard_baseline_2026-12-17.json.gz.b64",
+    # Canonical, human-readable snapshot. The former gzip+Base64 duplicate
+    # used a different row shape and failed the URL validator.
+    DATA / "esmao_noticeboard_baseline_2026-12-17.json",
     DATA / "esmao_news_archive_inventory_2026.json",
 ]
 SECTIONS = ("aktuality", "uradna_tabula")
