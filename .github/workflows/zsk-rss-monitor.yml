@@ -55,5 +55,15 @@ jobs:
             echo "No state changes to commit."
           else
             git commit -m "chore: update daily ZSK RSS monitoring state"
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push; then
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                echo "Push failed after three synchronized attempts."
+                exit 1
+              fi
+              sleep 2
+            done
           fi
