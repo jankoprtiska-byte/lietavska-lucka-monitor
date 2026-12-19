@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "source": "zsk_rss",
   "baseline_at": "2026-12-18T20:29:51Z",
-  "generated_at": "2026-12-19T09:05:16.253722+00:00",
+  "generated_at": "2026-12-19T09:08:11.577350+00:00",
   "feeds_succeeded": 10,
   "feeds_expected": 10,
   "unique_items_scanned": 63,
-  "catalogued_items": 40,
+  "catalogued_items": 16,
   "items": [
     {
       "item_id": "https://www.zilinskazupa.sk/pozvanky-krajskej-kniznice-v-ziline-45/",
@@ -43,7 +43,7 @@
         "search_prevadzka_cementarne"
       ],
       "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
+      "classification_reason": "cement_or_local_air_quality",
       "baseline_status": "known"
     },
     {
@@ -59,30 +59,6 @@
       "baseline_status": "known"
     },
     {
-      "item_id": "https://www.zilinskazupa.sk/doprava/dopravna-obsluznost-verejna-osobna-doprava/oznamy-a-zmeny-cestovne-poriadky-dopravne-licencie/navrhy-cestovnych-poriadkov-a-ich-zmien-pripomienkovanie/rok-2025/",
-      "title": "Rok 2025",
-      "url": "https://www.zilinskazupa.sk/doprava/dopravna-obsluznost-verejna-osobna-doprava/oznamy-a-zmeny-cestovne-poriadky-dopravne-licencie/navrhy-cestovnych-poriadkov-a-ich-zmien-pripomienkovanie/rok-2025/",
-      "published_at": "2026-02-19T10:12:00+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/mikulas-v-muzeu-dopravy/",
-      "title": "Mikuláš v Múzeu dopravy",
-      "url": "https://www.zilinskazupa.sk/mikulas-v-muzeu-dopravy/",
-      "published_at": "2025-11-24T23:00:00+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
       "item_id": "https://www.zilinskazupa.sk/regionalny-rozvoj/eurofondy-a-eu/slovak-investment-holding-a-s/rekonstrukcia-cesty-iii-2152-trnovo-valca-usek-2/",
       "title": "Rekonštrukcia cesty III/2152 Trnovo -Valča, úsek 2",
       "url": "https://www.zilinskazupa.sk/regionalny-rozvoj/eurofondy-a-eu/slovak-investment-holding-a-s/rekonstrukcia-cesty-iii-2152-trnovo-valca-usek-2/",
@@ -92,18 +68,6 @@
       ],
       "relevance": "review",
       "classification_reason": "environment_or_cement_keyword_without_local_match",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/urad-zsk/technicky-sekretariat-rady-partnerstva-zilinskeho-kraja/sprostredkovatelsky-organ-pre-irop/regionalna-integrovana-uzemna-strategia-rius/",
-      "title": "Regionálna integrovaná územná stratégia – RIÚS",
-      "url": "https://www.zilinskazupa.sk/urad-zsk/technicky-sekretariat-rady-partnerstva-zilinskeho-kraja/sprostredkovatelsky-organ-pre-irop/regionalna-integrovana-uzemna-strategia-rius/",
-      "published_at": "2024-11-18T17:03:40+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
       "baseline_status": "known"
     },
     {
@@ -155,90 +119,6 @@
       "baseline_status": "known"
     },
     {
-      "item_id": "https://www.zilinskazupa.sk/transparentny-kraj/dokumenty/ine/ocenenia-zsk-a-zastita-predsedu/podujatia-pod-zastitou-predsedu-zsk/4-volebne-obdobie-2013-2017/rok-2014/",
-      "title": "Rok 2014",
-      "url": "https://www.zilinskazupa.sk/transparentny-kraj/dokumenty/ine/ocenenia-zsk-a-zastita-predsedu/podujatia-pod-zastitou-predsedu-zsk/4-volebne-obdobie-2013-2017/rok-2014/",
-      "published_at": "2023-07-07T21:19:21+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/28-jun-2022/",
-      "title": "28. jún 2022",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/28-jun-2022/",
-      "published_at": "2022-06-28T12:33:05+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/23-april-2021/",
-      "title": "23. apríl 2021",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/23-april-2021/",
-      "published_at": "2021-04-25T19:35:13+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/3-februar-2021/",
-      "title": "3. február 2021",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/3-februar-2021/",
-      "published_at": "2021-02-03T18:20:59+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/12-september-2019/",
-      "title": "12. september 2019",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/12-september-2019/",
-      "published_at": "2019-09-12T06:15:37+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/6-marec-2019/",
-      "title": "6. marec 2019",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/6-marec-2019/",
-      "published_at": "2019-03-06T15:40:21+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/30-januar-2019/",
-      "title": "30. január 2019",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/30-januar-2019/",
-      "published_at": "2019-01-30T14:33:41+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
       "item_id": "https://www.zilinskazupa.sk/transparentny-kraj/medzinarodna-spolupraca/grodnenska-oblast/",
       "title": "Grodnenská oblasť",
       "url": "https://www.zilinskazupa.sk/transparentny-kraj/medzinarodna-spolupraca/grodnenska-oblast/",
@@ -275,90 +155,6 @@
       "baseline_status": "known"
     },
     {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/17-jun-2014/",
-      "title": "17. JÚN 2014",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/17-jun-2014/",
-      "published_at": "2015-01-09T07:57:48+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/12-marec-2014-2/",
-      "title": "12. MAREC 2014",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/12-marec-2014-2/",
-      "published_at": "2015-01-09T07:57:47+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/26-oktober-2006/",
-      "title": "26.október 2006",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/26-oktober-2006/",
-      "published_at": "2014-04-17T07:30:22+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/15-januar/",
-      "title": "15. január",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/15-januar/",
-      "published_at": "2014-01-14T10:32:49+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/29-marec-2010-2-2/",
-      "title": "29. marec  2010 (2)",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/29-marec-2010-2-2/",
-      "published_at": "2014-01-14T10:31:11+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/29-marec-2010-2/",
-      "title": "29. marec 2010",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/29-marec-2010-2/",
-      "published_at": "2014-01-14T10:31:10+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page2"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/tlacove-spravy/12-december-2013/",
-      "title": "12. december 2013",
-      "url": "https://www.zilinskazupa.sk/tlacove-spravy/12-december-2013/",
-      "published_at": "2014-01-14T10:24:25+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page3"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
       "item_id": "https://www.zilinskazupa.sk/faktury-objednavky-archiv/bateria-ntb-pc-lenovo-gel-podlozka-pod-mys-battery-replacement-kit-rbc44/",
       "title": "Batéria NTB PC Lenovo, gél. podložka pod myš , Battery replacement kit RBC44",
       "url": "https://www.zilinskazupa.sk/faktury-objednavky-archiv/bateria-ntb-pc-lenovo-gel-podlozka-pod-mys-battery-replacement-kit-rbc44/",
@@ -371,18 +167,6 @@
       "baseline_status": "known"
     },
     {
-      "item_id": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/napisali-a-povedali-o-nas-2010/23-tyzden/",
-      "title": "23. týždeň",
-      "url": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/napisali-a-povedali-o-nas-2010/23-tyzden/",
-      "published_at": "2012-02-22T12:40:13+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page3"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
       "item_id": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/napisali-a-povedali-o-nas-2010/15-tyzden/",
       "title": "15. týždeň",
       "url": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/napisali-a-povedali-o-nas-2010/15-tyzden/",
@@ -391,67 +175,7 @@
         "search_lietavska_lucka_page3"
       ],
       "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/napisali-a-povedali-o-nas-2010/5-tyzden/",
-      "title": "5. týždeň",
-      "url": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/napisali-a-povedali-o-nas-2010/5-tyzden/",
-      "published_at": "2012-02-22T12:38:37+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page3"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/40-tyzden/",
-      "title": "40. týždeň",
-      "url": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/40-tyzden/",
-      "published_at": "2012-02-22T12:36:57+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page3"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/26-tyzden/",
-      "title": "26. týždeň",
-      "url": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/26-tyzden/",
-      "published_at": "2012-02-22T12:35:46+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page3"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/27-tyzden/",
-      "title": "27. týždeň",
-      "url": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/27-tyzden/",
-      "published_at": "2012-02-22T12:35:44+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page3"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/nova-web-stranka/",
-      "title": "Nová web stránka",
-      "url": "https://www.zilinskazupa.sk/kontakty/informacie-pre-novinarov/tlacovy-servis/napisali-a-povedali-o-nas/archiv/nova-web-stranka/",
-      "published_at": "2012-02-22T12:35:35+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page3"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
+      "classification_reason": "cement_or_local_air_quality",
       "baseline_status": "known"
     },
     {
@@ -475,19 +199,7 @@
         "search_lietavska_lucka_page4"
       ],
       "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
-      "baseline_status": "known"
-    },
-    {
-      "item_id": "https://www.zilinskazupa.sk/transparentny-kraj/pristup-k-informaciam-na-zaklade-zakona-c-211-2000-z-z/ziadosti-o-informacie-vy-ste-sa-pytali-my-sme-odpovedali/ziadosti-za-rok-2004/12-04/",
-      "title": "12-04",
-      "url": "https://www.zilinskazupa.sk/transparentny-kraj/pristup-k-informaciam-na-zaklade-zakona-c-211-2000-z-z/ziadosti-o-informacie-vy-ste-sa-pytali-my-sme-odpovedali/ziadosti-za-rok-2004/12-04/",
-      "published_at": "2007-08-20T10:03:04+00:00",
-      "source_feeds": [
-        "search_lietavska_lucka_page4"
-      ],
-      "relevance": "relevant",
-      "classification_reason": "cement_or_lietavska_lucka",
+      "classification_reason": "cement_or_local_air_quality",
       "baseline_status": "known"
     }
   ]
