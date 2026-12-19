@@ -7,7 +7,7 @@ Repozitár na prírastkové sledovanie obecných oznamov, úradných dokumentov 
 - **eSMAO:** denný monitor je naplánovaný na 03:30 UTC na cloudovom GitHub Actions runneri.
 - **ŽSK RSS:** denný monitor beží o 03:30 UTC na self-hosted runneri H96.
 - **Oficiálny web obce:** JSON-first monitor má aktívny baseline; denný plánovač je nastavený na 02:30 UTC (03:30 v zime / 04:30 v lete).
-- **H96:** pripravený je zberač metrík každých 5 minút, hodinový export histórie, statický dashboard a cloudový watchdog s GitHub Issue upozornením. Read-only probe už úspešne overil CPU/DDR teploty, Ethernet, RAM, disk a stav runnera. Trvalý zberač ešte treba nainštalovať cez root SSH a potvrdiť prvé nasadenie GitHub Pages.
+- **H96:** pripravený je zberač metrík každých 5 minút, hodinový export histórie, statický dashboard a cloudový watchdog s GitHub Issue upozornením. Read-only probe už úspešne overil CPU/DDR teploty, Ethernet, RAM, disk a stav runnera. Trvalý zberač ešte treba nainštalovať cez root SSH. GitHub Pages zatiaľ nie je aktivované; po nastavení Settings → Pages → Source: GitHub Actions sa dashboard automaticky publikuje.
 
 Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PROJECT_STATUS.md). Praktické informácie o spúšťaní a súboroch sú v [prevádzkovej dokumentácii](docs/repository-operations.md).
 
