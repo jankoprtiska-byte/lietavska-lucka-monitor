@@ -10,22 +10,21 @@
   "discovered_on": "https://www.lietavskalucka.sk/oznamy-0.html",
   "published_at": "2020-08-27T00:00:00Z",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:20:34.751556+00:00",
+  "last_seen_at": "2026-12-19T09:23:48.157058+00:00",
   "source_status": "available",
-  "content_status": "extraction_failed",
-  "content_type": "application/pdf;charset=utf-8",
-  "source_sha256": "e788ae3760b8cb5b46e5bd3b69e081b4c5ed231928a8f1304272fcb94570c643",
+  "content_status": "link_only",
+  "content_type": null,
+  "source_sha256": null,
   "text_sha256": null,
   "text": null,
-  "extraction_method": "none",
+  "extraction_method": null,
   "extracted_at": null,
-  "importance": "high",
+  "importance": "normal",
   "notes": [
-    "Odkaz objavený v sekcii Oznamy.",
-    "Extrakcia: scanned_pdf_ocr_not_enabled"
+    "Odkaz objavený v sekcii Oznamy."
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:20:34.751556+00:00"
+    "detected_at": "2026-12-19T09:23:48.157058+00:00"
   }
 }
