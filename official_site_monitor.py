@@ -191,7 +191,11 @@ def main():
                         help="Persist approved pilot results to state and item JSON files.")
     parser.add_argument("--self-test", action="store_true",
                         help="Run offline parser and filter tests without contacting the municipality.")
+    parser.add_argument("--max-sources", type=int, default=0,
+                        help="Check only the first N configured pages; diagnostic runs stay incomplete and cannot update baseline.")
     args = parser.parse_args()
+    if args.max_sources < 0:
+        parser.error("--max-sources must be zero (all sources) or a positive integer.")
     if args.self_test:
         sample = '<html><head><title>Test stránka</title></head><body><nav>Ignorovať menu</nav><main><h1>VZN 2/2026</h1><p>15. 12. 2026 <a href="/download_file_f.php?id=123">Stiahnuť</a></p></main></body></html>'
         test_parser = PageParser()
@@ -222,7 +226,8 @@ def main():
     pdf_attempts = 0
     rate_limited = False
 
-    for source in cfg["sources"]:
+    selected_sources = cfg["sources"][:args.max_sources] if args.max_sources else cfg["sources"]
+    for source in selected_sources:
         if rate_limited:
             page_results.append({"source_id": source["id"], "title": source["title"],
                 "url": source["url"], "status": "not_attempted_rate_limit",
@@ -341,7 +346,7 @@ def main():
             })
         time.sleep(delay)
 
-    all_pages_ok = bool(page_results) and len(page_results) == len(cfg["sources"]) and all(x["status"] == "html_ok" for x in page_results)
+    all_pages_ok = bool(page_results) and len(page_results) == len(cfg["sources"]) and len(selected_sources) == len(cfg["sources"]) and all(x["status"] == "html_ok" for x in page_results)
     changes = []
     for iid, item in observed.items():
         prev = old_items.get(iid)
@@ -367,6 +372,7 @@ def main():
                    "ocr_enabled": False},
         "rate_limited": rate_limited,
         "sources_configured": len(cfg["sources"]),
+        "sources_selected": len(selected_sources),
         "sources_attempted": sum(x["status"] != "not_attempted_rate_limit" for x in page_results),
         "sources_checked": sum(x["status"] != "not_attempted_rate_limit" for x in page_results),
         "sources_ok": sum(x["status"] == "html_ok" for x in page_results),
