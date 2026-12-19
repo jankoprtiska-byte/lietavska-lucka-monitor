@@ -10,7 +10,7 @@
   "discovered_on": "https://www.lietavskalucka.sk/oznamy-0.html",
   "published_at": "2020-08-27T00:00:00Z",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:16:59.953324+00:00",
+  "last_seen_at": "2026-12-19T09:20:34.751556+00:00",
   "source_status": "available",
   "content_status": "text_extracted",
   "content_type": "application/pdf;charset=utf-8",
@@ -18,13 +18,13 @@
   "text_sha256": "e749a27a6eb1acb1c40bd37cd31e0d042a5ebf6f941a4ced4ccb40ae262a4e9c",
   "text": "V roku 2025 došlo v Cementárni Lietavská Lúčka k zmene výrobného programu. Začali sme vyrábať \ncement z dovezených surovín. Pri manipulácii s materiálmi a pri výrobe sa prejavila zvýšená prašnosť. \nNa jej odstránení pracujeme. \n V mesiaci júl budeme inštalovať repasovaný filter na silách pri Rajčianke. Spracováva sa projektová \ndokumentácia na zakrytovaní miesta výsypu vagónov. \nV poslednom júnovom týždni sme inštalovali odprášenie nasýpacej hubice pri nasýpaní autocisterien. \nV letných mesiacoch sa snažíme znižovať prašnosť aj zvýšeným polievaním areálu závodu. \n \nZa vzniknuté nepríjemnosti sa ospravedlňujeme.",
   "extraction_method": "pdftotext",
-  "extracted_at": "2026-12-19T09:16:59.953324+00:00",
+  "extracted_at": "2026-12-19T09:20:34.751556+00:00",
   "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Oznamy."
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:16:59.953324+00:00"
+    "detected_at": "2026-12-19T09:20:34.751556+00:00"
   }
 }

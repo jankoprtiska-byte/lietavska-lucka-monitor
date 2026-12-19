@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T09:16:59.953324+00:00",
+  "checked_at_utc": "2026-12-19T09:20:34.751556+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
@@ -17,7 +17,7 @@
   "sources_ok": 12,
   "sources_failed": [],
   "pages_with_text": 12,
-  "candidate_attachments": 45,
+  "candidate_attachments": 50,
   "attachment_candidates": [
     {
       "item_id": "ef64cb13a4416795af06",
@@ -64,8 +64,8 @@
       "source_id": "oznamy",
       "title": "List-otazky-Lietavska-Lucka.pdf (PDF 1.3 MB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
-      "decision": "link",
-      "content_status": "link_only"
+      "decision": "extract",
+      "content_status": "extraction_failed"
     },
     {
       "item_id": "0734b5a2611bb9068aee",
@@ -185,7 +185,7 @@
       "title": "Lietavska-Lucka-Oznamenie-o-zacati-stavby-Vyhlaska.pdf (PDF 126.6 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2358209",
       "decision": "extract",
-      "content_status": "text_extracted"
+      "content_status": "link_only"
     },
     {
       "item_id": "e41f43482b7fe03102a1",
@@ -288,7 +288,47 @@
       "source_id": "rozpocet",
       "title": "zaverecny_ucet_LL_2025_final.pdf (PDF 634.8 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2454883",
-      "decision": "link",
+      "decision": "extract",
+      "content_status": "link_only"
+    },
+    {
+      "item_id": "0b60b403132be016f6cb",
+      "source_id": "dokumenty_obce",
+      "title": "Spoločný Program hospodárskeho rozvoja a sociálneho rozvoja mesta Žilina a obcí Bitarová, Divinka, Horný Hričov, Hôrky, Lietavská Lúčka, Mojš, Ovčiarsko, Teplička nad Váhom, Višňové na programovacie obdobie 2023-2032",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2117111",
+      "decision": "extract",
+      "content_status": "link_only"
+    },
+    {
+      "item_id": "77654230571819299d69",
+      "source_id": "dokumenty_obce",
+      "title": "Komunitný plán sociálnych služieb obce Lietavská Lúčka na roky 2024-2030",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962882",
+      "decision": "extract",
+      "content_status": "link_only"
+    },
+    {
+      "item_id": "3bdcbd2aa4fd77350a86",
+      "source_id": "dokumenty_obce",
+      "title": "Všeobecné podmienky využívania spoločenských priestorov Domu kultúry Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1375809",
+      "decision": "extract",
+      "content_status": "link_only"
+    },
+    {
+      "item_id": "3731aff8570ec18a780b",
+      "source_id": "dokumenty_obce",
+      "title": "Zásady postupu pri vybavovaní sťažností v podmienkach Obce Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1160523",
+      "decision": "extract",
+      "content_status": "link_only"
+    },
+    {
+      "item_id": "670f9448d866a92802c8",
+      "source_id": "dokumenty_obce",
+      "title": "Štatút obce Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2410346",
+      "decision": "extract",
       "content_status": "link_only"
     },
     {
@@ -380,8 +420,44 @@
       "content_status": "link_only"
     }
   ],
-  "items_observed": 55,
-  "changes_detected": [],
+  "items_observed": 60,
+  "changes_detected": [
+    {
+      "item_id": "0b60b403132be016f6cb",
+      "title": "Spoločný Program hospodárskeho rozvoja a sociálneho rozvoja mesta Žilina a obcí Bitarová, Divinka, Horný Hričov, Hôrky, Lietavská Lúčka, Mojš, Ovčiarsko, Teplička nad Váhom, Višňové na programovacie obdobie 2023-2032",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2117111",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "77654230571819299d69",
+      "title": "Komunitný plán sociálnych služieb obce Lietavská Lúčka na roky 2024-2030",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962882",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "3bdcbd2aa4fd77350a86",
+      "title": "Všeobecné podmienky využívania spoločenských priestorov Domu kultúry Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1375809",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "3731aff8570ec18a780b",
+      "title": "Zásady postupu pri vybavovaní sťažností v podmienkach Obce Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1160523",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "670f9448d866a92802c8",
+      "title": "Štatút obce Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2410346",
+      "record_type": "other",
+      "kind": "new"
+    }
+  ],
   "complete": true,
   "pages": [
     {
