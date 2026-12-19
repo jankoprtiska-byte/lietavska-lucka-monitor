@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import json
 import re
+import unicodedata
 import time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -153,31 +154,33 @@ def date_hint(text):
     return None
 
 def classify_attachment(label, source):
-    text = norm(label).lower()
-    if not text or text in SKIP_LABELS:
+    text = fold(norm(label))
+    if not text or text in {fold(x) for x in SKIP_LABELS}:
         return "skip"
 
-    # Do not seed generic public-safety leaflets as monitored documents.
+    # Generic public-safety leaflets are stable reference material, not daily news.
     generic_guidance = (
         "ako postupovat", "odporucania pre obcanov", "pri vzniku poziaru",
         "pri horucavach", "pri extremne nizkych teplotach", "pri snehovej kalamite",
-        "pri dopravnej nehode", "pri unik", "pri zosuvoch"
+        "pri dopravnej nehode", "pri uniku", "pri zosuvoch",
+        "svedkom teroristickeho utoku", "ulozeni bomby", "strelnych zbrani"
     )
     if any(term in text for term in generic_guidance):
         return "skip"
 
-    # Historical budget and controller plans are not useful as individual
-    # monitored records. Keep only the current and immediately preceding year.
-    years = [int(y) for y in re.findall(r"20\d{2}", text)]
-    if source.get("id") in ("rozpocet", "hlavna_kontrolorka") and years and max(years) < 2025:
+    years = [int(y) for y in re.findall(r"20\\d{2}", text)]
+    # For multi-year plans use the document's first year, not the latest forecast year.
+    if source.get("id") == "rozpocet" and years and min(years) < 2025:
+        return "skip"
+    if source.get("id") == "hlavna_kontrolorka" and years and max(years) < 2025:
         return "skip"
 
-    if any(k in text for k in HIGH_VALUE):
+    if any(k in text for k in (fold(x) for x in HIGH_VALUE)):
         return "extract"
     if source.get("id") in ("oznamy", "uradna_tabula", "zasadnutia", "vzn",
-                        "stavebny_urad", "ochrana_ovzdusia"):
+                            "stavebny_urad", "ochrana_ovzdusia"):
         return "link"
-    if source["priority"] == "high" and len(text) >= 12:
+    if source.get("priority") == "high" and len(text) >= 12:
         return "link"
     return "skip"
 
