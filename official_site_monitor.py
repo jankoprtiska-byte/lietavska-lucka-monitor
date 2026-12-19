@@ -333,18 +333,23 @@ def main():
             url = absolute
             did = item_id(source["id"], url)
             old = old_items.get(did, {})
+            # Preserve previously fetched/extracted content when no new download is needed.
+            # Rebuilding this record from link_only defaults would erase the stored PDF text.
             doc = {
+                **old,
                 "schema_version": "1.0", "item_id": did, "source": "official_site",
                 "record_type": source["record_type"], "category": source["category"],
-                "title": label or f"Príloha zo sekcie {source['title']}",
+                "title": old.get("title") or label or f"Príloha zo sekcie {source['title']}",
                 "source_url": url, "canonical_url": url, "discovered_on": source["url"],
-                "published_at": date_hint(context + " " + label),
+                "published_at": old.get("published_at") or date_hint(context + " " + label),
                 "first_seen_at": old.get("first_seen_at", now), "last_seen_at": now,
-                "source_status": "available", "content_status": "link_only",
-                "content_type": None, "source_sha256": None, "text_sha256": None,
-                "text": None, "extraction_method": None, "extracted_at": None,
+                "source_status": "available",
+                "content_status": old.get("content_status", "link_only"),
+                "content_type": old.get("content_type"), "source_sha256": old.get("source_sha256"),
+                "text_sha256": old.get("text_sha256"), "text": old.get("text"),
+                "extraction_method": old.get("extraction_method"), "extracted_at": old.get("extracted_at"),
                 "importance": "high" if decision == "extract" else "normal",
-                "notes": [f"Odkaz objavený v sekcii {source['title']}."]
+                "notes": old.get("notes") or [f"Odkaz objavený v sekcii {source['title']}."]
             }
             if decision == "extract" and old.get("content_status") not in ("text_extracted", "extraction_failed") and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
                 pdf_attempts += 1
