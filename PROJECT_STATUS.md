@@ -617,3 +617,13 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 - `37742d0` – nová prevádzková dokumentácia.
 
 **Poznámka k počtom:** čistenie odstránilo 13 workflowov, 43 nepoužívaných skriptov/pomocných súborov a jednu duplicitnú baseline reprezentáciu. Všetky odstránenia sú dohľadateľné v Git histórii.
+
+
+## 23. Denný plánovač oficiálneho webu obce (19. 12. 2026)
+
+- Workflow `.github/workflows/official-site-json-monitor.yml` má nový denný plánovač `30 2 * * *` (02:30 UTC).
+- V Europe/Bratislava to zodpovedá 03:30 počas zimného času a 04:30 počas letného času. Kontrola tak prebehne pred ranným prehľadom a s hodinovým odstupom pred ŽSK RSS monitorom o 03:30 UTC.
+- Zachované je manuálne spustenie (`workflow_dispatch`) aj spustenie pri zmene monitorovacieho skriptu, konfigurácie alebo samotného workflowu.
+- Monitor beží na H96 self-hosted runneri a pri kompletnom behu používa `--apply`, teda zapíše potvrdený stav a JSON záznamy. Pri neúplnom zbere alebo rate limite sa baseline nesmie posunúť.
+- Názov workflowu bol zmenený z „pilot“ na „daily JSON monitor“, aby zodpovedal jeho produkčnému dennému účelu.
+- Prvé automatické spustenie vyvolané zmenou workflowu treba skontrolovať v GitHub Actions; až jeho výsledok potvrdí, že H96 runner vykonal nový plánovač bez chyby.
