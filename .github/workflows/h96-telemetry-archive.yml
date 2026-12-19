@@ -1,6 +1,10 @@
 name: H96 telemetry history archive
 
 on:
+  push:
+    paths:
+      - ".github/workflows/h96-telemetry-archive.yml"
+      - "scripts/archive_h96_metrics.py"
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
