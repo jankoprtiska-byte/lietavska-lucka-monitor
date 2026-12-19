@@ -30,7 +30,7 @@ DOC_EXTS = (".pdf", ".docx", ".doc", ".odt", ".rtf", ".txt")
 HIGH_VALUE = (
     "vzn", "všeobecne záväz", "uznesen", "zápisnic", "zapisnic", "zasadnut",
     "rozpočet", "rozpocet", "záverečný účet", "zaverecny ucet", "audit",
-    "stavebn", "územn", "uzem", "invest", "ovzdu", "hluk", "prach", "prasnost", "emisi", "lietavska", "odpad",
+    "stavebn", "územn", "uzem", "invest", "ovzdu", "hluk", "prach", "prasnost", "emisi", "odpad",
     "cement", "vyhlášk", "vyhlask", "rozhodnut", "verejné prerok",
     "verejne prerok", "posudz", "eia", "povolen", "doprava", "cesta",
     "kontrol", "obstarávan", "obstaravan", "zmluv"
@@ -235,7 +235,8 @@ def main():
         assert date_hint(context) == "2026-12-15T00:00:00Z"
         assert classify_attachment("VZN 2/2026", {"priority":"high"}) == "extract"
         assert classify_attachment("Prasnost-CLL.pdf", {"id":"oznamy"}) == "extract"
-        assert classify_attachment("List-otazky-Lietavska-Lucka.pdf", {"id":"oznamy"}) == "extract"
+        assert classify_attachment("List-otazky-Lietavska-Lucka.pdf", {"id":"oznamy","priority":"high"}) == "link"
+        assert classify_attachment("Statut obce Lietavska Lucka.pdf", {"id":"dokumenty_obce","priority":"normal"}) == "skip"
         assert classify_attachment("Ako postupovať pri vzniku požiaru.pdf", {"id":"uradna_tabula"}) == "skip"
         assert len(sha("test")) == 64
         print("SELF-TEST OK: HTML parser, menu exclusion, link context, date parsing, relevance filter and SHA-256.")
