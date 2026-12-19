@@ -656,3 +656,10 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 - Prvý test deployu 50478154509 potvrdil, že GitHub Pages pre repozitár nie je povolené (404 Get Pages site). Workflow bol upravený tak, aby watchdog zostal aktívny a deploy preskočil, kým Pages nebude aktivované.
 - Na zverejnenie stránky treba raz v GitHub Settings → Pages nastaviť Source na GitHub Actions. Po tejto zmene ďalší 15-minútový beh vykoná deploy.
 - Upozornenie je GitHub Issue priradená vlastníkovi repozitára; email/push doručenie závisí od používateľských GitHub notifikácií.
+
+
+### 24.3 Ochrana diagnostických výstupov
+
+- Z verejného diagnostického JSON bol odstránený výpis routovacej tabuľky, aby sa interné LAN adresy nedostávali do Actions logov/artifactov.
+- Staršie probe/watchdog behy s týmto diagnostickým výpisom boli odstránené vrátane logov a artifactov; ponechaný je iba úspešný probe po sanitizácii (run 50478683254).
+- Jednorazový cleanup workflow bol po použití odstránený.
