@@ -421,6 +421,7 @@ def main():
         ITEM_DIR.mkdir(parents=True, exist_ok=True)
         STATE.parent.mkdir(parents=True, exist_ok=True)
         HISTORY.parent.mkdir(parents=True, exist_ok=True)
+        HISTORY.touch(exist_ok=True)
         first_run = not STATE.exists()
         registry = dict(old_items)
         if first_run:
