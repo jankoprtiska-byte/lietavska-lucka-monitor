@@ -6,6 +6,7 @@ on:
       - ".github/workflows/h96-dashboard-watchdog.yml"
       - "site/h96/index.html"
       - "scripts/build_h96_dashboard.py"
+      - "data/h96/metrics/**"
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
