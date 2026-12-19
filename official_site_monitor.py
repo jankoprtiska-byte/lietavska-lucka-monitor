@@ -156,10 +156,28 @@ def classify_attachment(label, source):
     text = norm(label).lower()
     if not text or text in SKIP_LABELS:
         return "skip"
+
+    # Do not seed generic public-safety leaflets as monitored documents.
+    generic_guidance = (
+        "ako postupovat", "odporucania pre obcanov", "pri vzniku poziaru",
+        "pri horucavach", "pri extremne nizkych teplotach", "pri snehovej kalamite",
+        "pri dopravnej nehode", "pri unik", "pri zosuvoch"
+    )
+    if any(term in text for term in generic_guidance):
+        return "skip"
+
+    # Historical budget and controller plans are not useful as individual
+    # monitored records. Keep only the current and immediately preceding year.
+    years = [int(y) for y in re.findall(r"20\\d{2}", text)]
+    if source["id"] in ("rozpocet", "hlavna_kontrolorka") and years and max(years) < 2025:
+        return "skip"
+
     if any(k in text for k in HIGH_VALUE):
         return "extract"
-    if source["priority"] == "high" and len(text) >= 12 and not text.lower().endswith((".jpg", ".png")):
-        # Keep as a link-only candidate; do not download unless clearly relevant.
+    if source["id"] in ("oznamy", "uradna_tabula", "zasadnutia", "vzn",
+                        "stavebny_urad", "ochrana_ovzdusia"):
+        return "link"
+    if source["priority"] == "high" and len(text) >= 12:
         return "link"
     return "skip"
 
