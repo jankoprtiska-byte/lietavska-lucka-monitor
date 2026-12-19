@@ -188,9 +188,9 @@ def main():
     catalog_items = []
     for key, item in merged.items():
         haystack = norm(" ".join((item.get("title", ""), item.get("description", ""), item.get("content", ""))))
-        if item.get("is_cement_plant") or item.get("is_location_related"):
+        if item.get("is_cement_plant") or (item.get("is_location_related") and item.get("is_air_quality_related")):
             relevance = "relevant"
-            reason = "cement_or_lietavska_lucka"
+            reason = "cement_or_local_air_quality"
         elif any(term in haystack for term in ("ovzdus", "prach", "emisi", "znecisten", "azbest", "cement")):
             relevance = "review"
             reason = "environment_or_cement_keyword_without_local_match"
