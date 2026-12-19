@@ -627,3 +627,12 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 - Monitor beží na H96 self-hosted runneri a pri kompletnom behu používa `--apply`, teda zapíše potvrdený stav a JSON záznamy. Pri neúplnom zbere alebo rate limite sa baseline nesmie posunúť.
 - Názov workflowu bol zmenený z „pilot“ na „daily JSON monitor“, aby zodpovedal jeho produkčnému dennému účelu.
 - Prvé automatické spustenie vyvolané zmenou workflowu treba skontrolovať v GitHub Actions; až jeho výsledok potvrdí, že H96 runner vykonal nový plánovač bez chyby.
+
+
+## 24. Príprava monitorovania H96 (19. 12. 2026)
+
+- Pridaný read-only diagnostický skript h96_health_probe.py a workflow .github/workflows/h96-health-probe.yml. Workflow sa spúšťa po zmene diagnostiky alebo manuálne na H96 runneri; vytvára artifact h96-health-capabilities.
+- Probe zisťuje model/OS/kernel/architektúru, uptime, load average, RAM, disk, teplotné zóny, sieťové počítadlá a link state, stav systemd služby GitHub runnera, dostupnosť neinteraktívneho sudo, systemd linger a routovaciu tabuľku.
+- Dokumentácia architektúry: docs/h96-monitoring-architecture.md. Aktualizované README.md a docs/repository-operations.md.
+- Prvý diagnostický beh: 50477801693 (commit 6f736c50e4311ee5de78a8110e8bba55c57199e7); pri zápise do statusu je beh ešte rozpracovaný. Výsledky a možnosti H96 sa musia overiť pred inštaláciou služby.
+- Zatiaľ NIE JE nasadená trvalá monitorovacia služba, historický export, verejný dashboard ani upozornenie pri výpadku. Ďalší krok: vyhodnotiť probe, potom pripraviť minimálny zásah do H96 a nezávislý cloud watchdog.
