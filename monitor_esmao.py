@@ -1,4 +1,5 @@
 """Denný prírastkový monitor eSMAO: hlási len položky, ktoré ešte nepozná."""
+# Baselines are canonical readable JSON; validate them before any network request.
 import json
 import re
 from datetime import datetime, timezone
