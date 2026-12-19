@@ -4,6 +4,15 @@
 
 Poskytnúť aktuálny stav H96 Max X3, historické merania a upozornenie pri výpadku. Monitorovanie musí fungovať nezávisle od samotného zariadenia: lokálny proces nemôže oznámiť vlastné vypnutie.
 
+## Implementované komponenty
+
+- h96_health_probe.py: read-only diagnostika zariadenia a runnera.
+- h96_monitor.py: nízkozaťažový zberač, každých 5 minút zapisuje JSONL, latest.json a predchádzajúce počítadlá; lokálna retencia 30 dní.
+- scripts/install_h96_monitor.sh: root-only inštalátor systemd oneshot služby a 5-minútového timeru. Zberač beží pod používateľom github-runner a zapisuje do /var/lib/h96-monitor.
+- scripts/archive_h96_metrics.py a h96-telemetry-archive.yml: hodinový export jednej vzorky za hodinu do data/h96/metrics/; plánovaný beh je o HH:05 UTC.
+- scripts/build_h96_dashboard.py a site/h96/index.html: statický dashboard s dostupnosťou, teplotou, CPU, RAM, diskom a sieťovými počítadlami.
+- h96-dashboard-watchdog.yml: cloudová kontrola každých 15 minút. Kontrolný job sa zaradí na H96; cloudová časť zistí, či sa job spustil, a vytvorí/uzavrie incident v GitHub Issues. Nepoužíva runner API endpoint, ktorý vyžaduje administration:read.
+
 ## Navrhovaná architektúra
 
 1. **Lokálny zberač na H96** – systemd služba/timer, interval 5 minút. Zapisuje kompaktné JSONL merania a posledný stav.
@@ -33,7 +42,9 @@ Teploty, napájanie a throttling budú zobrazované iba vtedy, ak ich H96 reáln
 
 ## Nasadenie – aktuálny stav
 
-Zatiaľ je pridaný iba read-only diagnostický probe workflow. Jeho výstup overí dostupné senzory, práva runner používateľa, systemd a sieťové rozhrania. Trvalú službu ani verejný dashboard nemožno bezpečne zapnúť pred týmto overením a kontrolou spôsobu publikovania GitHub Pages.
+Kód a workflowy sú uložené v repozitári. Read-only probe úspešne prešiel na H96. Collector, systemd jednotky vytvárané inštalátorom, hodinový archív, dashboard a cloud watchdog sú pripravené, ale trvalá služba ešte nie je nainštalovaná na hoste. Dashboard sa publikuje cez GitHub Pages; prvý deploy musí potvrdiť, či je Pages v nastaveniach repozitára povolené. Upozornenie pri výpadku používa GitHub Issue a závisí od nastavení GitHub notifikácií používateľa.
+
+Inštalátor sa musí spustiť ako root z checkoutu repozitára. GitHub Actions runner beží ako github-runner; probe potvrdil, že nemá sudo a systemd user lingering je vypnutý. Inštalácia preto vyžaduje existujúce root SSH prihlásenie. Inštalátor nemení OS ani boot konfiguráciu a nevstupuje do Android/eMMC časti zariadenia.
 
 ## Prvé overenie
 
