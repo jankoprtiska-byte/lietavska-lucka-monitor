@@ -105,11 +105,15 @@ jobs:
             },null,2)+'\\n');
       - name: Build dashboard history
         run: python3 scripts/build_h96_dashboard.py
-      - name: Configure GitHub Pages
+      - name: Configure GitHub Pages when enabled
+        id: pages
+        continue-on-error: true
         uses: actions/configure-pages@v5
       - name: Upload dashboard
+        if: steps.pages.outcome == 'success'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - name: Publish dashboard
+        if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
