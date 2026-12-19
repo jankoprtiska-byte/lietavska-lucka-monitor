@@ -50,6 +50,11 @@ def sha(text):
 def norm(text):
     return re.sub(r"\s+", " ", text or "").strip()
 
+def fold(text):
+    value = unicodedata.normalize("NFKD", text or "")
+    value = "".join(c for c in value if not unicodedata.combining(c))
+    return re.sub(r"\s+", " ", value.casefold()).strip()
+
 class PageParser(HTMLParser):
     DROP = {"script", "style", "noscript", "svg", "nav", "footer", "header"}
     BLOCK = {"p", "li", "tr", "article", "section", "h1", "h2", "h3", "h4", "br"}
