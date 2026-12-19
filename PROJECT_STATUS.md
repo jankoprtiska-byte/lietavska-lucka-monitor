@@ -527,8 +527,33 @@ Cieľom je mať dva samostatné baseline registre. Prvé načítanie sa nesmie i
 - Tento beh bol stále iba `dry_run`; produkčný baseline sa ním nemenil.
 - Kód prvého zápisu je nastavený na tichú inicializáciu: `change.kind = baseline`, nulový zoznam nových udalostí a vytvorenie prázdneho histórického JSONL súboru. Tým sa prvý import nepremení na hromadné upozornenie.
 - Workflow má teraz `contents: write`, plnú históriu Git checkoutu a po úspešnom úplnom zbere vykoná `--apply`, následne commitne registre a JSON položky. Beh `50469174100` bol spustený ešte pred poslednou opravou vytvorenia prázdneho histórického súboru; po ňom čaká novší beh `50469228316` s opravou a bezpečným rebase pushom.
-- Produkčný zápis obecného baseline ešte nie je potvrdený. Čaká sa na úspešný beh `50469228316` a kontrolu vytvorených súborov.
+- Beh `50469228316` skončil úspešne a vytvoril trvalý baseline. Commit `d46f112cd98a5442c3a131aba2aae16c59e8d830` obsahuje 55 JSON záznamov v `data/official_site/items/`, register `state/official_site_seen.json` (55 položiek), `state/official_site_latest.json` (úplný beh, `baseline_initialized=true`, 55 inicializovaných položiek, 0 zmien) a prázdny `state/official_site_history.jsonl`.
+- Predchádzajúci beh `50469174100` úspešne vygeneroval baseline, ale commit zlyhal, pretože prázdny JSONL súbor ešte neexistoval. Oprava `HISTORY.touch(exist_ok=True)` a checkout s `fetch-depth: 0` sú overené v úspešnom behu `50469228316`.
 
 ### Zásada výsledného stavu
 
 ŽSK má už zachovaný deduplikačný baseline 63 URL a prázdny, prísne tematický katalóg. Obecný web má overený čistý pilot, ale jeho trvalý baseline sa považuje za hotový až po úspešnom commite `state/official_site_seen.json`, `state/official_site_latest.json`, `state/official_site_history.jsonl` a `data/official_site/items/*.json`.
+
+
+## 20. Potvrdenie čistých počiatočných databáz (19. 12. 2026)
+
+### Obecný web – baseline aktívny
+
+- Úplný zber cez H96: 12/12 zdrojov HTTP 200, bez zlyhaní, `complete=true`.
+- Inicializovaných 55 položiek: 12 stránok a 43 unikátnych príloh.
+- Stav obsahu v registri: 17 `text_extracted` (12 stránok + 5 extrahovaných príloh), 38 `link_only`.
+- `state/official_site_seen.json`: 55 položiek.
+- `data/official_site/items/`: 55 samostatných JSON súborov.
+- `state/official_site_latest.json`: `baseline_initialized=true`, `baseline_items_initialized=55`, `changes_detected=0`.
+- `state/official_site_history.jsonl`: vytvorený prázdny súbor; historický inventár sa nezapisuje ako zmeny.
+- Potvrdzujúci commit: [d46f112](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/commit/d46f112cd98a5442c3a131aba2aae16c59e8d830).
+- Úspešný workflow: [50469228316](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50469228316).
+
+### ŽSK – baseline a tematický katalóg aktívne
+
+- `state/zsk_rss_seen.json`: 63 známych URL; baseline od 18. 12. 2026 zachovaný.
+- Posledná úplná kontrola: 10/10 feedov, 63 unikátnych položiek, 0 nových položiek.
+- `state/zsk_rss_catalog.json`: 0 priamych zhôd podľa titulku a RSS výňatku. To znamená, že v kontrolovaných feedoch momentálne nie je titulok/výňatok priamo spájajúci Lietavskú Lúčku s cementárňou alebo kvalitou ovzdušia. Široké historické zhody sa nezaraďujú do relevantných upozornení.
+- Úspešný workflow: [50468996851](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50468996851).
+
+**Výsledok:** oba zdroje majú čistý východiskový stav. Prvé načítanie obecného webu nevytvorilo žiadne nové upozornenia; ďalšie behy majú porovnávať iba zmeny oproti tomuto baseline. ŽSK si zachováva všetky známe URL na deduplikáciu, ale do tematického katalógu a upozornení sa dostanú iba priame zhody.
