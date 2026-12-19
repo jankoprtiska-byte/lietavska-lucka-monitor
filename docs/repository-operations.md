@@ -10,6 +10,8 @@ Aktualizované: 19. 12. 2026
 | zsk-rss-monitor.yml | H96 self-hosted | denne 03:30 UTC + manuálne + zmena skriptu | ŽSK RSS; state/zsk_rss_* |
 | official-site-json-monitor.yml | H96 self-hosted | denne 02:30 UTC + manuálne + zmena kódu/konfigurácie | Oficiálny web; state/official_site_* a data/official_site/items/ |
 | h96-health-probe.yml | H96 self-hosted | manuálne + zmena probe/workflow | Read-only diagnostika hardvérových a systémových možností H96; Actions artifact |
+| h96-telemetry-archive.yml | H96 self-hosted | každú hodinu o HH:05 UTC + manuálne | Export hodinových vzoriek z lokálnej histórie do data/h96/metrics/ |
+| h96-dashboard-watchdog.yml | cloud ubuntu-24.04 + H96 canary | každých 15 minút + manuálne + zmena dashboardu/workflow | Kontrola dostupnosti, GitHub Issue incidenty a GitHub Pages dashboard |
 | official-site-h96-access-probe.yml | H96 self-hosted | manuálne + zmena diagnostiky | Diagnostika prístupu na obecný web |
 | council-2026-archive.yml | H96 + cloud | manuálne + zmena archivačného skriptu | Archív PDF a extrahovaný text |
 | esmao-news-archive-audit.yml | ubuntu-24.04 | manuálne + zmena skriptu | Historický inventár eSMAO |
