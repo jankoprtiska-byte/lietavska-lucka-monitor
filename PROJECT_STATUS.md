@@ -477,3 +477,33 @@ Vytvorený prvý zberač `official_site_monitor.py`, konfiguračný allow-list 1
 - Artifact: `official-site-json-pilot`, ID `17294549392`; report má 92 754 bajtov. Overené počty: 152 položiek zostalo iba ako odkazy, 5 položiek má extrahovaný text.
 - Následný beh `50452085227` už použil `--max-sources 1`: prvá stránka vrátila HTTP 200, ale workflow skončil ako failure, pretože diagnostický čiastočný beh je správne označený `complete: false` a skript vracia nenulový kód. Tento beh nemenil baseline. Pred ďalším testom upraviť workflow, aby očakávaný neúplný diagnostický beh nebol vykazovaný ako chyba, alebo používať plný read-only pilot.
 - **Záver:** H96 má aktuálne funkčný prístup k všetkým 12 prioritným sekciám obecného webu. Produkčné zapisovanie JSON záznamov ani denný monitoring zatiaľ nie sú aktivované; baseline nebola zmenená.
+
+
+## 18. Príprava čistých počiatočných databáz – obecný web a ŽSK (19. 12. 2026)
+
+Cieľom je mať dva samostatné baseline registre. Prvé načítanie sa nesmie interpretovať ako stovky nových udalostí.
+
+### Obecný web
+
+- Pilotný inventár z 19. 12. 2026 potvrdil 12/12 prioritných stránok dostupných cez H96, 157 kandidátnych odkazov na prílohy a 5 úspešne extrahovaných PDF. Ide o inventár, nie o zoznam nových udalostí.
+- Skript `official_site_monitor.py` dostal prísnejší filter: všeobecné bezpečnostné letáky sa vynechajú; historické rozpočty a plány hlavnej kontrolórky pred rokom 2025 sa nezaraďujú do baseline. Zachovávajú sa relevantné oznamy, úradné dokumenty, stavebné a environmentálne položky a novšie rozpočtové/kontrolné dokumenty.
+- Diagnostický workflow bol zmenený z čiastočného testu jednej stránky na úplný read-only prechod všetkých 12 stránok. Stále nepoužíva `--apply`, takže baseline nemení.
+- Po úprave filtra prvý beh zlyhal iba v offline self-teste pre nekompatibilný testovací vstup; kompatibilita bola opravená. Nový beh je vo fronte H96. Ďalší krok: skontrolovať úplný report a počty po filtri; až potom spustiť samostatný plný `--apply` baseline.
+- Trvalé súbory `state/official_site_seen.json` a `data/official_site/items/*.json` zatiaľ neboli vytvorené. Produkčný baseline obecného webu teda ešte nie je aktivovaný.
+
+### ŽSK
+
+- Existujúci `state/zsk_rss_seen.json` zostáva zachovaný; obsahuje 63 unikátnych RSS URL z prvého kompletného načítania 10 feedov.
+- Skript `zsk_rss_monitor.py` teraz pripravuje doplnkový kompaktný `state/zsk_rss_catalog.json`: iba názov, URL, dátum, zdrojové feedy a tematická klasifikácia (`relevant` / `review`). Plné RSS texty sa do katalógu nekopírujú.
+- Položky bez väzby na Lietavskú Lúčku, cementáreň alebo environmentálne témy sa nezaraďujú do tematického katalógu, ale zostávajú v existujúcom deduplikačnom registri, aby sa historické články znovu nehlásili.
+- Workflow bol upravený tak, aby nový katalóg po úspešnom behu uložil do repozitára. Prvý beh s touto úpravou ešte prebieha/čaká na H96; existencia a obsah katalógu sa potvrdia až po jeho úspešnom dokončení.
+
+### Bezpečnostné pravidlá pre oba baseline
+
+1. Prvé úplné načítanie sa označí ako baseline, nie ako nové udalosti.
+2. Pri neúplnom behu, HTTP 429 alebo CAPTCHA sa baseline neposúva.
+3. Nearchivujú sa hromadne originálne PDF/DOCX; prednosť majú URL a stručné metadáta.
+4. Text sa ukladá iba pri relevantných dokumentoch a až po overení kvality extrakcie.
+5. Existujúci archív 25 PDF zo zasadnutí OZ za rok 2026 sa nemení.
+
+**Stav k tejto aktualizácii:** logika filtrov a generovania katalógu je pripravená v kóde. ŽSK katalóg ešte čaká na potvrdenie živým behom; obecný baseline ešte nebol zapísaný. Neoznačovať prípravu za dokončenú, kým nebudú skontrolované výstupy a úspešné zápisy.
