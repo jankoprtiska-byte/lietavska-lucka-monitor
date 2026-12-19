@@ -590,7 +590,7 @@ Cieľom je mať dva samostatné baseline registre. Prvé načítanie sa nesmie i
 - Posledný beh `50471433695` z 19. 12. 2026 zlyhal v kroku `Validate baseline files` ešte pred otvorením webového prehliadača. Validátor hlásil 197 položiek bez platnej URL v súbore `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64`.
 - Kontrola kanonického súboru `data/esmao_noticeboard_baseline_2026-12-17.json` potvrdila 197 položiek a 0 neplatných URL. Historický inventár aktualít má 113 položiek a 0 neplatných URL.
 - `monitor_esmao.py` bol upravený tak, aby validoval kanonický čitateľný JSON namiesto duplicitnej gzip+Base64 reprezentácie. Dokumentácia baseline bola aktualizovaná a chybná duplicitná reprezentácia odstránená.
-- **Stav opravy:** krok `Validate baseline files` úspešne prešiel v behu [50474114456](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50474114456). Inštalácia Playwrightu tiež prešla; v čase poslednej kontroly ešte prebiehal krok `Check eSMAO`, takže úplný výsledok živého zberu zatiaľ nie je potvrdený.
+- **Stav opravy:** celý beh [50474114456](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50474114456) skončil úspešne. Baseline validácia aj živý zber prešli; report má `complete=true`, aktuality 9, úradná tabuľa 198, 0 chýb a 1 novú položku. Nový záznam: „Zmeny a Doplnky č. 1 Územného plánu obce Turie“ (zverejnené 18. 12. 2026). Register má 311 známych položiek a história jednu novú udalosť.
 - Pri upratovaní bol obnovený `municipality_crawl.py`, pretože ide o importovanú závislosť eSMAO monitora.
 
 ### Aktuálny inventár workflowov
