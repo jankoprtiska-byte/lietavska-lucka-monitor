@@ -28,7 +28,9 @@ if live_path.exists():
             samples=[x for x in samples if x.get("timestamp_utc")!=live["timestamp_utc"]]
             samples.append(live)
             samples.sort(key=lambda x:x.get("timestamp_utc",""))
-            latest=live
+            # The live collector may lag behind the archived history. Always
+            # publish the newest timestamp, regardless of which source supplied it.
+            latest=samples[-1] if samples else None
     except Exception:
         pass
     finally:
