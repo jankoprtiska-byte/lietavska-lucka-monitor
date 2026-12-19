@@ -15,7 +15,7 @@ Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PR
 
 | Workflow | Spúšťanie | Účel |
 |---|---|---|
-| [eSMAO daily monitor](.github/workflows/esmao-daily-monitor.yml) | denne 03:30 UTC, manuálne | Nové aktuality a položky úradnej tabule |
+| [eSMAO daily monitor](.github/workflows/esmao-daily-monitor.yml) | denne 03:30 UTC, manuálne a pri zmene kódu/baseline | Nové aktuality a položky úradnej tabule |
 | [ŽSK RSS monitor](.github/workflows/zsk-rss-monitor.yml) | denne 03:30 UTC, manuálne, pri zmene skriptu | Deduplikácia 10 RSS feedov a tematické zmeny |
 | [Official website JSON monitor](.github/workflows/official-site-json-monitor.yml) | manuálne a pri zmene monitorovacieho kódu/konfigurácie | Úplný zber 12 prioritných sekcií, porovnanie s baseline a zápis JSON |
 | [Official website H96 access probe](.github/workflows/official-site-h96-access-probe.yml) | manuálne a pri zmene diagnostického skriptu | Read-only diagnostika prístupu na obecný web |
