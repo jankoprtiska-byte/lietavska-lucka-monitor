@@ -18,7 +18,7 @@ footer{color:var(--muted);font-size:.8rem;margin-top:20px}
 <h1>H96 Max X3 – monitorovanie</h1><p class="sub">Aktuálny stav zariadenia a história meraní</p>
 <div class="grid">
 <div class="card"><div class="k">Dostupnosť GitHub runnera</div><div id="runner" class="v">Načítavam…</div><div id="runner-meta" class="small"></div></div>
-<div class="card"><div class="k">Posledné meranie</div><div id="last" class="v">—</div><div class="small">UTC</div></div>
+<div class="card"><div class="k">Posledné meranie</div><div id="last" class="v">—</div><div id="last-meta" class="small">slovenský čas</div></div>
 <div class="card"><div class="k">Uptime</div><div id="uptime" class="v">—</div><div class="small">Čas od posledného štartu</div></div>
 <div class="card"><div class="k">Teplota CPU</div><div id="cpu-temp" class="v">—</div><div id="ddr-temp" class="small">DDR: —</div></div>
 <div class="card"><div class="k">CPU zaťaženie</div><div id="cpu" class="v">—</div><div class="small">Posledný interval</div></div>
@@ -42,6 +42,9 @@ async function load(){
   el.className="v status "+(state==="online"?"online":state==="busy"?"unknown":"offline");
   document.getElementById("runner-meta").textContent=s.runner?.name||"Runner h96-home";
   document.getElementById("last").textContent=m.timestamp_utc?new Date(m.timestamp_utc).toLocaleString("sk-SK"):"Zatiaľ bez dát";
+  const measuredAt=m.timestamp_utc?new Date(m.timestamp_utc).getTime():NaN;
+  const ageMinutes=Number.isFinite(measuredAt)?Math.floor((Date.now()-measuredAt)/60000):null;
+  document.getElementById("last-meta").textContent=ageMinutes==null?"Bez časovej pečiatky":(ageMinutes<0?"čas v budúcnosti":ageMinutes===0?"práve teraz":"slovenský čas · pred "+ageMinutes+" min");
   document.getElementById("uptime").textContent=dur(m.uptime_seconds);
   const temps=m.temperatures||[];const t=temps.find(x=>(x.type||"").includes("cpu"))||temps[0];const d=temps.find(x=>(x.type||"").includes("ddr"));
   document.getElementById("cpu-temp").textContent=t?t.celsius.toFixed(1)+" °C":"Nedostupné";
