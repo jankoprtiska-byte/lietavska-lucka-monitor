@@ -415,17 +415,26 @@ def main():
         HISTORY.parent.mkdir(parents=True, exist_ok=True)
         first_run = not STATE.exists()
         registry = dict(old_items)
+        if first_run:
+            # First complete application is a silent baseline, never a batch of new alerts.
+            for item in observed.values():
+                item["change"] = {"kind": "baseline", "detected_at": now}
+            report["changes_detected"] = []
+            report["baseline_initialized"] = True
+            report["baseline_items_initialized"] = len(observed)
+        else:
+            report["baseline_initialized"] = False
         for iid, item in observed.items():
             registry[iid] = {k: item.get(k) for k in ("item_id","source_url","title","first_seen_at","last_seen_at","text_sha256","content_status","record_type","category")}
             (ITEM_DIR / f"{iid}.json").write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         STATE.write_text(json.dumps({"schema_version":"1.0","updated_at":now,"items":registry},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         LATEST.parent.mkdir(parents=True, exist_ok=True)
         LATEST.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         if not first_run and changes:
             with HISTORY.open("a",encoding="utf-8") as fh:
                 for change in changes:
                     fh.write(json.dumps({"detected_at":now,**change},ensure_ascii=False)+"\n")
-        report["baseline_initialized"] = first_run
         print("BASELINE " + ("initialized" if first_run else "updated"), flush=True)
     if rate_limited:
         raise SystemExit("HTTP 429: zdroj obmedzil požiadavky; ďalšie URL sa v tomto behu nekontaktovali.")
