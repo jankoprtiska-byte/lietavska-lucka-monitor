@@ -77,6 +77,8 @@ result = {
     "network_counters": bytes_from_netdev(),
     "runner_service": command(["systemctl","show","actions.runner.jankoprtiska-byte-lietavska-lucka-monitor.h96-max-x3.service",
                                "--property=ActiveState,SubState,MainPID,ActiveEnterTimestamp","--no-pager"]),
+    "monitor_timer": command(["systemctl","is-active","h96-monitor.timer"]),
+    "monitor_service": command(["systemctl","is-active","h96-monitor.service"]),
     "sudo_noninteractive": command(["sudo","-n","true"]),
     "systemd_user_linger": command(["loginctl","show-user","github-runner","--property=Linger","--no-pager"]),
     "route": command(["ip","route"]),
