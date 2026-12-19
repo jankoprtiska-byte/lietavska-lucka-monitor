@@ -1,0 +1,26 @@
+name: H96 hardware capability probe
+
+on:
+  push:
+    paths:
+      - "h96_health_probe.py"
+      - ".github/workflows/h96-health-probe.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: [self-hosted, linux, ARM64, h96-home]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect read-only H96 diagnostics
+        run: python3 h96_health_probe.py | tee h96-health-probe.json
+      - name: Upload diagnostics
+        uses: actions/upload-artifact@v4
+        with:
+          name: h96-health-capabilities
+          path: h96-health-probe.json
+          retention-days: 7
