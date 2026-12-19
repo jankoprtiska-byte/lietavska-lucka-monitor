@@ -2,9 +2,9 @@
 
 > **Účel dokumentu:** Toto je hlavný priebežne aktualizovaný prehľad projektu. Má umožniť pokračovať v práci aj po strate pôvodnej konverzácie a slúžiť ako vstupný dokument pre nových spolupracovníkov.
 >
-> **Posledná aktualizácia:** 19. 12. 2026  
+> **Posledná aktualizácia:** 19. 12. 2026 (po vyčistení repozitára)  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
-> **Stav:** eSMAO denný monitor je aktívny na cloudovom runneri. Denný RSS monitoring ŽSK je nasadený na domácom H96 Max X3 s Debianom 13 a self-hosted GitHub Actions runnerom. Archív zasadnutí OZ za rok 2026 je kompletne stiahnutý a textovo spracovaný: 25/25 PDF, 162 strán, bez chýb. Výsledok ŽSK monitoringu je integrovaný do existujúcej rannej úlohy ChatGPT; prvé reálne ranné načítanie ešte treba overiť.
+> **Stav:** ŽSK RSS monitor má potvrdený úspešný beh. JSON-first monitor obecného webu má aktívny 55-položkový baseline a posledný overený beh skončil úspešne. eSMAO denný monitor je naplánovaný, ale posledný beh zlyhal pri validácii duplicitného gzip+Base64 baseline; kód bol upravený tak, aby používal kanonický čitateľný JSON baseline, a čaká sa na potvrdenie ďalším behom. Archív zasadnutí OZ za rok 2026 je kompletný: 25/25 PDF a 162 strán textu. H96 používa self-hosted runner s labelmi `self-hosted, linux, ARM64, h96-home`; presný operačný systém sa tu nepredpokladá.
 
 ---
 
@@ -311,8 +311,8 @@ Preferovaný smer:
 
 - [x] Skontrolovať všetkých 12 zostávajúcich workflow a súvisiace hlavné skripty (17. 12. 2026).
 - [x] Roztriediť ich na znovupoužiteľné časti, archivačné úlohy a diagnostické experimenty.
-- [ ] Prejsť historických 12 archívnych/diagnostických workflow a rozhodnúť, ktoré možno bezpečne odstrániť po zachovaní potrebných výstupov.
-- [ ] Opraviť zastarané komentáre a popisy workflow (najmä eSMAO schedule).
+- [x] Prejsť historické archívne/diagnostické workflowy a odstrániť tie, ktoré už nemajú prevádzkový účel; užitočné výstupy zostali zachované.
+- [x] Zjednodušiť README a doplniť `docs/repository-operations.md` s inventárom aktívnych workflowov, závislosťami a pravidlami údržby.
 - [ ] Zjednotiť spôsob ukladania výstupov a ochranu pred súbežnými zápismi do `main`.
 
 ## 9. Nová architektúra: JSON textový index namiesto hromadného archívu
@@ -568,3 +568,52 @@ Cieľom je mať dva samostatné baseline registre. Prvé načítanie sa nesmie i
 - Pri súbežných aktualizáciách vznikol konflikt na rovnakých generovaných JSON súboroch. Workflow bol upravený na `git pull --rebase -X theirs`; toto pravidlo sa vzťahuje na commit vytvorený z aktuálneho úplného zberu JSON dát.
 - Overovací beh `50470352253` skončil úspešne: 12/12 zdrojov HTTP 200, úplný zber, 55 položiek, 0 zmien, prázdna história. Otázkový PDF je `link_only`, prachová štúdia `Prasnost-CLL.pdf` je `text_extracted` (618 znakov). Vyradených päť širokých zhôd sa nevrátilo.
 - Potvrdzujúci commit registra: [836b393](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/commit/836b3936dc7e541f0c6c5a5190a8f76bb7afc403). Úspešný workflow: [50470352253](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50470352253).
+
+
+## 22. Vyčistenie repozitára a aktualizácia prevádzkovej dokumentácie (19. 12. 2026)
+
+### Odstránené
+
+- Odstránených 13 dokončených alebo nahradených GitHub Actions workflowov: jednorazové mapovanie/audit zasadnutí, import baseline, starý kompletný zber príloh obce, všeobecný portálový test, audit zrkadiel Pravenec/Tužina, Wayback experimenty a jednorazové diagnostiky ŽSK.
+- Odstránených 43 samostatných skriptov alebo pomocných súborov, ktoré už neboli súčasťou aktívnej architektúry. Odstránené boli aj staré OCR/HTTP/RSS/Wayback probe a test skripty bez väzby na aktívne workflowy.
+- Odstránený duplicitný gzip+Base64 baseline eSMAO, ktorý nevyhovoval tvaru záznamov očakávanému validátorom. Kanonickým zdrojom je teraz čitateľný `data/esmao_noticeboard_baseline_2026-12-17.json`.
+- Starý všeobecný `requirements.txt` bol odstránený; aktívne workflowy inštalujú svoje závislosti priamo a explicitne.
+
+### Zachované
+
+- Všetkých 7 zostávajúcich workflowov: dva denné monitory, JSON-first monitor obce, dve diagnostické úlohy H96, archív zasadnutí OZ 2026 a historický audit eSMAO aktualít.
+- Všetky historické dátové výstupy, JSON inventáre, diagnostické reporty, textové extrakcie, manifesty, baseline registre a archív 25 originálnych PDF.
+- `municipality_crawl.py` bol po kontrole závislostí obnovený: `monitor_esmao.py` ho importuje ako runtime knižnicu pre zoznamy a detailové stránky. Nesmie sa považovať za osamotený starý crawler. `municipality_documents.py` a `municipality_ocr.py` patrili iba k vyradenému jednorazovému auditu príloh.
+
+### Oprava zistená pri kontrole behov eSMAO
+
+- Posledný beh `50471433695` z 19. 12. 2026 zlyhal v kroku `Validate baseline files` ešte pred otvorením webového prehliadača. Validátor hlásil 197 položiek bez platnej URL v súbore `data/esmao_noticeboard_baseline_2026-12-17.json.gz.b64`.
+- Kontrola kanonického súboru `data/esmao_noticeboard_baseline_2026-12-17.json` potvrdila 197 položiek a 0 neplatných URL. Historický inventár aktualít má 113 položiek a 0 neplatných URL.
+- `monitor_esmao.py` bol upravený tak, aby validoval kanonický čitateľný JSON namiesto duplicitnej gzip+Base64 reprezentácie. Dokumentácia baseline bola aktualizovaná a chybná duplicitná reprezentácia odstránená.
+- **Stav opravy:** dátový vstup aj cesta v kóde sú skontrolované; úspešný beh po tejto oprave ešte nie je potvrdený. Ďalší plánovaný alebo manuálne vyvolaný beh musí potvrdiť krok `Validate baseline files` a následný zber.
+- Pri upratovaní bol obnovený `municipality_crawl.py`, pretože ide o importovanú závislosť eSMAO monitora.
+
+### Aktuálny inventár workflowov
+
+1. `.github/workflows/esmao-daily-monitor.yml` – denný eSMAO monitor, cloudový runner.
+2. `.github/workflows/zsk-rss-monitor.yml` – denný RSS monitor ŽSK, H96 self-hosted runner.
+3. `.github/workflows/official-site-json-monitor.yml` – manuálny/push JSON-first zber oficiálneho webu obce; bez denného schedule.
+4. `.github/workflows/official-site-h96-access-probe.yml` – diagnostika prístupu na oficiálny web obce.
+5. `.github/workflows/council-2026-archive.yml` – archív zasadnutí OZ 2026.
+6. `.github/workflows/council-h96-access-probe.yml` – diagnostika prístupu k PDF zasadnutí.
+7. `.github/workflows/esmao-news-archive-audit.yml` – historický inventár eSMAO aktualít.
+
+Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operations.md](docs/repository-operations.md). Stručný vstupný opis je v [README.md](README.md).
+
+### Commity čistenia a dokumentácie
+
+- `17c01ad` – odstránenie 13 zastaraných workflowov a ich súvisiacich jednorazových skriptov.
+- `d8e32a9` – odstránenie osamotených diagnostických experimentov.
+- `de0bcfe` – obnovenie runtime závislosti `municipality_crawl.py`.
+- `040099c` – oprava eSMAO baseline validácie na kanonický JSON.
+- `311f107` – dokumentácia formátu eSMAO baseline.
+- `9e4cc7f` – odstránenie duplicitnej gzip+Base64 reprezentácie.
+- `f399bbb` – nové stručné README.
+- `37742d0` – nová prevádzková dokumentácia.
+
+**Poznámka k počtom:** čistenie odstránilo 13 workflowov, 43 nepoužívaných skriptov/pomocných súborov a jednu duplicitnú baseline reprezentáciu. Všetky odstránenia sú dohľadateľné v Git histórii.
