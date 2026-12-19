@@ -652,7 +652,7 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 ### 24.2 Publikovanie dashboardu a watchdog
 
 - Cloudový watchdog používa Actions job na H96 ako canary; GITHUB_TOKEN nemá administration:read na priamy runner-list endpoint, preto sa dostupnosť overuje stavom canary jobu.
-- Pri nedostupnosti po 3 minútach vznikne jedna GitHub Issue priradená vlastníkovi repozitára; po úspešnom návrate H96 sa incident uzavrie.
+- Pri nedostupnosti po krátkom kontrolnom intervale vznikne jedna GitHub Issue priradená vlastníkovi repozitára; po úspešnom návrate H96 sa incident uzavrie.
 - Prvý test deployu 50478154509 potvrdil, že GitHub Pages pre repozitár nie je povolené (404 Get Pages site). Workflow bol upravený tak, aby watchdog zostal aktívny a deploy preskočil, kým Pages nebude aktivované.
 - Na zverejnenie stránky treba raz v GitHub Settings → Pages nastaviť Source na GitHub Actions. Po tejto zmene ďalší 15-minútový beh vykoná deploy.
 - Upozornenie je GitHub Issue priradená vlastníkovi repozitára; email/push doručenie závisí od používateľských GitHub notifikácií.
