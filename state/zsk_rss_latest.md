@@ -1,6 +1,6 @@
 # Denný monitoring ŽSK – Lietavská Lúčka / cementáreň
 
-- Kontrola: 2026-12-18T20:33:29.711423+00:00
+- Kontrola: 2026-12-19T09:05:16.255973+00:00
 - Stav: ok
 - Načítané feedy: 10/10
 - Unikátne články v kontrolovaných feedoch: 63
@@ -8,8 +8,6 @@
 - Nové články o cementárni: 0
 - Nové články spomínajúce Lietavskú Lúčku: 0
 - Nové články o kvalite ovzdušia: 0
-
-Prvá kontrola: vytvára sa východiskový zoznam už známych článkov; staršie články sa neoznačujú ako nové.
 
 ## Nové relevantné články
 
