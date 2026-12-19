@@ -53,8 +53,27 @@ jobs:
     if: always()
     steps:
       - uses: actions/checkout@v4
-      - name: Allow H96 probe time to be scheduled
-        run: sleep 15
+      - name: Wait for H96 probe or timeout
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const deadline = Date.now() + 90000;
+            while (Date.now() < deadline) {
+              const { data } = await github.rest.actions.listJobsForWorkflowRun({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                run_id: context.runId,
+                per_page: 100
+              });
+              const probe = data.jobs.find(j => j.name === 'h96-probe');
+              if (probe && probe.status === 'completed') {
+                core.info('H96 probe completed: ' + probe.conclusion);
+                return;
+              }
+              core.info('Waiting for H96 probe; current status: ' + (probe?.status || 'not found'));
+              await new Promise(resolve => setTimeout(resolve, 5000));
+            }
+            core.warning('H96 probe did not finish within 90 seconds; publishing current status without a fresh probe artifact.');
       - name: Evaluate H96 availability and manage incident
         uses: actions/github-script@v7
         with:
