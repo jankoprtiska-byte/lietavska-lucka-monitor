@@ -89,3 +89,15 @@ Prvý pilotný beh `50392138729` dostal HTTP 429 na prvej stránke. Následný t
 PyMuPDF 1.26.7 sa úspešne nainštaloval a importoval v izolovanom `.venv` prostredí na H96; systémový Debian sa nemení. Offline test parsera a filtra prešiel v run `50392711278`. OCR zatiaľ nie je povolené. Nasledujúci živý diagnostický beh bude obmedzený na jedinú prioritnú stránku (`--max-sources 1`); takýto čiastočný beh nemôže vytvoriť baseline. Workflow zatiaľ nemá denný cron – automatické plánovanie sa pridá až po úspešnom pilote a overení, že prístup na obecný web je stabilný a primerane šetrný.
 
 **Stav:** implementácia pilotu je uložená v GitHube; produkčný zber a baseline zatiaľ nie sú aktivované.
+
+
+## Súvisiaci tematický katalóg ŽSK
+
+ŽSK má vlastný RSS deduplikačný register `state/zsk_rss_seen.json`, ktorý zachováva všetky známe URL z kontrolovaných feedov. Vedľa neho sa vytvára menší tematický katalóg `state/zsk_rss_catalog.json`:
+
+- položky s priamou väzbou na cementáreň alebo Lietavskú Lúčku majú klasifikáciu `relevant`,
+- environmentálne/cementárske zhody bez potvrdenej lokálnej väzby majú klasifikáciu `review`,
+- ostatné položky sa do tematického katalógu nekopírujú, ale ostávajú v deduplikačnom registri,
+- katalóg obsahuje iba identifikátor, názov, URL, dátum, zdrojové feedy a dôvod klasifikácie; neukladá celé RSS texty.
+
+Tým sa zachová ochrana pred opakovaným hlásením historických článkov bez toho, aby sa vytváral veľký archív nesúvisiacich správ.
