@@ -20,6 +20,20 @@ samples.sort(key=lambda x:x.get("timestamp_utc",""))
 latest=samples[-1] if samples else None
 out=Path("site/h96")
 out.mkdir(parents=True,exist_ok=True)
+live_path=out/"live"/"h96-latest-metrics.json"
+if live_path.exists():
+    try:
+        live=json.loads(live_path.read_text())
+        if live.get("timestamp_utc"):
+            samples=[x for x in samples if x.get("timestamp_utc")!=live["timestamp_utc"]]
+            samples.append(live)
+            samples.sort(key=lambda x:x.get("timestamp_utc",""))
+            latest=live
+    except Exception:
+        pass
+    finally:
+        import shutil
+        shutil.rmtree(out/"live",ignore_errors=True)
 (out/"history.json").write_text(json.dumps({"generated_at_utc":datetime.now(timezone.utc).isoformat(),
                                              "samples":samples},separators=(",",":"))+"\n")
 (out/"latest-metrics.json").write_text(json.dumps(latest or {},separators=(",",":"))+"\n")
