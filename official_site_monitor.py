@@ -351,7 +351,9 @@ def main():
                 "importance": "high" if decision == "extract" else "normal",
                 "notes": old.get("notes") or [f"Odkaz objavený v sekcii {source['title']}."]
             }
+            download_attempted = False
             if decision == "extract" and old.get("content_status") not in ("text_extracted", "extraction_failed") and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
+                download_attempted = True
                 pdf_attempts += 1
                 pdf = fetch(url, timeout, max_bytes=max_pdf_bytes, referer=source["url"])
                 if pdf["ok"] and pdf["body"].startswith(b"%PDF-"):
@@ -378,7 +380,8 @@ def main():
             observed.setdefault(did, doc)
             candidate_links.append({
                 "item_id": did, "source_id": source["id"], "title": doc["title"],
-                "url": url, "decision": decision, "content_status": doc["content_status"]
+                "url": url, "decision": decision, "content_status": doc["content_status"],
+                "download_attempted": download_attempted
             })
         time.sleep(delay)
 
