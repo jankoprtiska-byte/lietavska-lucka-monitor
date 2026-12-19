@@ -2,7 +2,7 @@ name: H96 telemetry history archive
 
 on:
   schedule:
-    - cron: "5 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,9 +20,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Export hourly telemetry samples
+      - name: Export 15-minute telemetry samples
         run: python3 scripts/archive_h96_metrics.py
-      - name: Commit hourly history
+      - name: Commit 15-minute history
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -35,7 +35,7 @@ jobs:
             echo "No new H96 samples."
             exit 0
           fi
-          git commit -m "chore: archive hourly H96 telemetry"
+          git commit -m "chore: archive 15-minute H96 telemetry"
           for attempt in 1 2 3; do
             git pull --rebase origin main
             if git push origin HEAD:main; then exit 0; fi
