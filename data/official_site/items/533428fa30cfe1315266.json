@@ -3,9 +3,9 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2236870",
   "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2025",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:51:55.493810+00:00",
-  "text_sha256": null,
-  "content_status": "link_only",
+  "last_seen_at": "2026-12-19T09:54:24.911538+00:00",
+  "text_sha256": "e6c9019ba103fd8a12b13ff451f0b1c2bd6c5ff4f4a65435072f799e577dd4a4",
+  "content_status": "text_extracted",
   "record_type": "other",
   "category": "kontrola_hospodarenia",
   "schema_version": "1.0",
@@ -14,17 +14,17 @@
   "discovered_on": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
   "published_at": "2022-02-08T00:00:00Z",
   "source_status": "available",
-  "content_type": null,
-  "source_sha256": null,
-  "text": null,
-  "extraction_method": null,
-  "extracted_at": null,
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "2a8dfb59025cc7f7388f8ec2eb4283d4d62449f9b254678e4a87c7ef1a1ec8d1",
+  "text": "Plán kontrolnej činnosti hlavného kontrolóra Obce Lietavská Lúčka  \nna 2. polrok 2025 \n \n \nI. Výkon kontrol \n \n1. Kontrola plnenia uznesení Obecného zastupiteľstva v Lietavskej Lúčke schválených v prvom \npolroku 2025. \n \n2. Kontrola vybavovania sťažností za rok 2024 v súlade so zákonom č. 9/2010 Z. z. \no sťažnostiach v znení neskorších predpisov u subjektov: \n- Obec Lietavská Lúčka, \n- Základná škola Lietavská Lúčka, \n- Materská škola Lietavská Lúčka. \n \n3. Kontrola dodržiavania Zásad hospodárenia s majetkom Obce Lietavská Lúčka Základnou \nškolou Lietavská Lúčka pri nájomných zmluvách uzatvorených od 01.01.2024. \n \n4. Kontrola stavu a vývoja dlhu Obce Lietavská Lúčka. \n \nII. Stanoviská a iná činnosť hlavného kontrolóra \n \n1. Vypracovanie odborného stanoviska k návrhu rozpočtu Obce Lietavská Lúčka na rok 2026 \na k návrhu viacročného rozpočtu na roky 2027 – 2028. \n \n2. Aktívna účasť na zasadnutiach obecného zastupiteľstva. \n \n3. Vzdelávanie na odborných seminároch. \n \n4. Vypracovanie návrhu plánu kontrolnej činnosti hlavného kontrolóra na 1. polrok 2026. \n \n5. Plnenie úloh vyplývajúcich zo zákona č. 54/2019 Z. z. o ochrane oznamovateľov \nprotispoločenskej činnosti a o zmene a doplnení niektorých zákonov. \n \n6.Pravidelné predkladanie správy o výsledkoch kontrol obecnému zastupiteľstvu. \n \n \nLietavská Lúčka dňa 29.04.2025 \n \n \n \n \n \n \n \n \nJUDr. Erika Sandanusová \n \nhlavný kontrolór Obce Lietavská Lúčka",
+  "extraction_method": "pdftotext",
+  "extracted_at": "2026-12-19T09:54:24.911538+00:00",
   "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Hlavná kontrolórka."
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:51:55.493810+00:00"
+    "detected_at": "2026-12-19T09:54:24.911538+00:00"
   }
 }

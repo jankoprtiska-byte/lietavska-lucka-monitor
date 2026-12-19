@@ -3,9 +3,9 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2337734",
   "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2026",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:51:55.493810+00:00",
-  "text_sha256": null,
-  "content_status": "link_only",
+  "last_seen_at": "2026-12-19T09:54:24.911538+00:00",
+  "text_sha256": "dfe894beb744213184afe06d8f0bf002b910db7343c846e96bb20c6b0836ad0b",
+  "content_status": "text_extracted",
   "record_type": "other",
   "category": "kontrola_hospodarenia",
   "schema_version": "1.0",
@@ -14,17 +14,17 @@
   "discovered_on": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
   "published_at": "2022-02-08T00:00:00Z",
   "source_status": "available",
-  "content_type": null,
-  "source_sha256": null,
-  "text": null,
-  "extraction_method": null,
-  "extracted_at": null,
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "37485bb71acd84cfe0bcb14c32db2d211dcec05251024eda2ad169d3304245b0",
+  "text": "Plán kontrolnej činnosti hlavného kontrolóra Obce Lietavská Lúčka  \nna 1. polrok 2026 \n \nI. Výkon kontrol        \n \n1.Kontrola dodržania účelu dotácií poskytnutých obcou  občianskym združeniam a iným \nsubjektom v roku 2025: \n- Športový klub Cementáreň Lietavská Lúčka, \n- KLUB SLOVENSKÝCH TURISTOV LIETAVSKÁ LÚČKA, \n- Rímskokatolícka cirkev, farnosť Žilina – Bytčica, \n- Slovenský červený kríž, \n- Základná organizácia Jednota dôchodcov na Slovensku, \n- Rodinné centrum Lúčik, \n- Občianske združenie Obecný športový klub stolného tenisu Lietavská Lúčka, \n- LL Hokejový klub n.f., Lietavská Lúčka, \n- Občianske združenie Šachový klub BAUMIT Lietavská Lúčka, \n- Obecný športový klub Lietavská Lúčka. \n \n2.Kontrola plnenia uznesení Obecného zastupiteľstva v Lietavskej Lúčke schválených \nv 2.polroku 2025. \n \n3. Kontrola prevodov nehnuteľného majetku obce, ktorého všeobecná hodnota majetku \nprevýšila 20 000 eur v súlade s ustanovením § 18f odsek 1 písm. i) zákona č. 369/1990 Zb. \no obecnom zriadení v znení neskorších predpisov. \n \n4. Kontrola stavu a vývoja dlhu Obce Lietavská Lúčka. \n \n5. Kontrola vybavovania žiadostí o poskytnutie informácií podľa zákona č. 211/2000 Z. z. \no slobodnom prístupe k informáciám a o zmene a doplnení niektorých zákonov v znení \nneskorších v roku 2025 u subjektov: \n- Obec Lietavská Lúčka, \n- Základná škola Lietavská Lúčka, \n- Materská škola Lietavská Lúčka. \n \nII. Stanoviská a iná činnosť hlavného kontrolóra \n \n1. Vypracovanie súhrnnej záverečnej správy o kontrolnej činnosti hlavného kontrolóra  obce za \nrok 2025. \n \n2.Príprava a vypracovanie odborného stanoviska hlavného kontrolóra obce k záverečnému účtu \nobce za rok 2025. \n \n3.Aktívna účasť na zasadnutiach obecného zastupiteľstva. \n \n4.Vzdelávanie na odborných seminároch. \n \n5. Vypracovanie návrhu plánu kontrolnej činnosti hlavného kontrolóra na 2. polrok 2026. \n \n6. Metodická pomoc pri nakladaní s majetkom obce podľa zákona č. 138/1991 Zb. o majetku \nobcí v znení neskorších predpisov. \n\n\n \n7.Plnenie úloh vyplývajúcich zo zákona č. 54/2019 Z. z. o ochrane oznamovateľov \nprotispoločenskej činnosti a o zmene a doplnení niektorých zákonov. \n \n8.Pravidelné predkladanie správy o výsledkoch kontrol obecnému zastupiteľstvu. \n \nLietavská Lúčka dňa 18.11.2025 \n \n                                                                                            JUDr. Erika Sandanusová \n hlavný kontrolór Obce Lietavská Lúčka",
+  "extraction_method": "pdftotext",
+  "extracted_at": "2026-12-19T09:54:24.911538+00:00",
   "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Hlavná kontrolórka."
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:51:55.493810+00:00"
+    "detected_at": "2026-12-19T09:54:24.911538+00:00"
   }
 }

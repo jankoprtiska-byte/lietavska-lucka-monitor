@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T09:51:55.493810+00:00",
+  "checked_at_utc": "2026-12-19T09:54:24.911538+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
@@ -350,7 +350,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=581423",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "f25fb2197fe4a0031910",
@@ -386,7 +386,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500550",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "07f8d9fbc02c620d60c0",
@@ -395,7 +395,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432758",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "84a14a78e0676fe3b053",
@@ -403,8 +403,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2026",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2337734",
       "decision": "extract",
-      "content_status": "link_only",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "533428fa30cfe1315266",
@@ -412,8 +412,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2025",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2236870",
       "decision": "extract",
-      "content_status": "link_only",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "d37ac1ec27d7985fca7c",
@@ -421,8 +421,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2025",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2226639",
       "decision": "extract",
-      "content_status": "link_only",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     }
   ],
   "items_observed": 55,

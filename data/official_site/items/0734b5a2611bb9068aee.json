@@ -1,21 +1,21 @@
 {
-  "schema_version": "1.0",
   "item_id": "0734b5a2611bb9068aee",
-  "source": "official_site",
+  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399173",
+  "title": "Prasnost-CLL.pdf (PDF 107.9 kB)",
+  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
+  "last_seen_at": "2026-12-19T09:54:24.911538+00:00",
+  "text_sha256": "e749a27a6eb1acb1c40bd37cd31e0d042a5ebf6f941a4ced4ccb40ae262a4e9c",
+  "content_status": "text_extracted",
   "record_type": "notice",
   "category": "oznamy",
-  "title": "Prasnost-CLL.pdf (PDF 107.9 kB)",
-  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399173",
+  "schema_version": "1.0",
+  "source": "official_site",
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399173",
   "discovered_on": "https://www.lietavskalucka.sk/oznamy-0.html",
   "published_at": "2020-08-27T00:00:00Z",
-  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:51:55.493810+00:00",
   "source_status": "available",
-  "content_status": "text_extracted",
   "content_type": "application/pdf;charset=utf-8",
   "source_sha256": "712ba71a3a8c47c6ae33e2be33398d4434638ced98f1e6099550581b5b644fcc",
-  "text_sha256": "e749a27a6eb1acb1c40bd37cd31e0d042a5ebf6f941a4ced4ccb40ae262a4e9c",
   "text": "V roku 2025 došlo v Cementárni Lietavská Lúčka k zmene výrobného programu. Začali sme vyrábať \ncement z dovezených surovín. Pri manipulácii s materiálmi a pri výrobe sa prejavila zvýšená prašnosť. \nNa jej odstránení pracujeme. \n V mesiaci júl budeme inštalovať repasovaný filter na silách pri Rajčianke. Spracováva sa projektová \ndokumentácia na zakrytovaní miesta výsypu vagónov. \nV poslednom júnovom týždni sme inštalovali odprášenie nasýpacej hubice pri nasýpaní autocisterien. \nV letných mesiacoch sa snažíme znižovať prašnosť aj zvýšeným polievaním areálu závodu. \n \nZa vzniknuté nepríjemnosti sa ospravedlňujeme.",
   "extraction_method": "pdftotext",
   "extracted_at": "2026-12-19T09:23:48.157058+00:00",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:51:55.493810+00:00"
+    "detected_at": "2026-12-19T09:54:24.911538+00:00"
   }
 }
