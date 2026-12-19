@@ -2,6 +2,12 @@ name: eSMAO daily monitor
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "monitor_esmao.py"
+      - "municipality_crawl.py"
+      - "data/esmao_noticeboard_baseline_2026-12-17.json"
+      - "data/esmao_news_archive_inventory_2026.json"
   # Denné spúšťanie je aktívne.
   schedule:
    - cron: '30 3 * * *'   # 03:30 UTC
