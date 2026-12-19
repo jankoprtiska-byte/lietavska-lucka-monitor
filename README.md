@@ -37,7 +37,7 @@ Primárnym výstupom budú **odkazy na originály a štruktúrované textové z�
 - Workflow: [official-site-json-monitor.yml](.github/workflows/official-site-json-monitor.yml)
 - Výstup pilotu: `diagnostics/official_site_pilot.json` (Actions artifact)
 
-Pilot je zatiaľ iba v režime dry-run; baseline nemení. Aktuálny diagnostický workflow obmedzuje živý test na prvú prioritnú stránku (`--max-sources 1`), aby sa po predchádzajúcich HTTP 429 overoval prístup postupne a šetrne. Offline test parsera úspešne overil vynechanie navigácie, kontext odkazu, dátum a SHA-256 (Actions run `50392711278`). Pri HTTP 429 rešpektuje `Retry-After` a okamžite zastaví ďalšie požiadavky. Originálne prílohy sa neukladajú. Pred pravidelným plánovaným spúšťaním treba potvrdiť stabilný prístup, extrakciu PDF a kvalitu výberu relevantných odkazov.
+Pilot je zatiaľ iba v režime dry-run; baseline nemení. Po úspešnom jednorazovom teste prístupu 12/12 stránok sa pripravuje plný read-only prechod na všetkých 12 prioritných sekciách. Filter baseline vynecháva všeobecné bezpečnostné letáky a historické rozpočty/plány kontrolórky pred rokom 2025; zachováva len primerane relevantné odkazy a metadáta. Tento prechod zatiaľ nemení produkčný baseline. Pri HTTP 429 rešpektuje `Retry-After` a okamžite zastaví ďalšie požiadavky. Originálne prílohy sa nearchivujú.
 
 ## Denné monitory a výstupy
 
@@ -57,7 +57,7 @@ Monitor sleduje obecné novinky a úradnú tabuľu. Register známych položiek 
 - Skript: [zsk_rss_monitor.py](zsk_rss_monitor.py)
 - Posledný report v Markdown: [state/zsk_rss_latest.md](state/zsk_rss_latest.md)
 - Posledný report v JSON: [state/zsk_rss_latest.json](state/zsk_rss_latest.json)
-- Register spracovaných článkov: [state/zsk_rss_seen.json](state/zsk_rss_seen.json)
+- Register spracovaných článkov: [state/zsk_rss_seen.json](state/zsk_rss_seen.json)\n- Tematický katalóg relevantných a na kontrolu určených položiek: `state/zsk_rss_catalog.json` (metadáta bez plných RSS textov).
 
 Monitor kontroluje 10 RSS adries, deduplikuje články a porovnáva ich s trvalým registrom už spracovaných položiek.
 
