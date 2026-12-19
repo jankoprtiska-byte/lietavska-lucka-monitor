@@ -19,6 +19,8 @@ Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PR
 | ŽSK RSS monitor | denne 03:30 UTC, manuálne, pri zmene skriptu | Deduplikácia 10 RSS feedov a tematické zmeny |
 | Official website JSON monitor | denne 02:30 UTC, manuálne a pri zmene kódu/konfigurácie | Zber prioritných sekcií a porovnanie s baseline |
 | H96 hardware capability probe | pri zmene probe/workflow, manuálne | Read-only diagnostika možností H96; nie je to trvalý monitor |
+| H96 telemetry archive | každú hodinu o HH:05 UTC, manuálne | Archivácia hodinových vzoriek teploty, CPU, RAM, disku a siete |
+| H96 dashboard and outage watchdog | každých 15 minút, manuálne a pri zmene dashboardu | Kontrola dostupnosti H96 a incidentné upozornenia; publikovanie cez GitHub Pages po aktivácii |
 | Official website H96 access probe | manuálne a pri zmene diagnostického skriptu | Read-only diagnostika prístupu na obecný web |
 | Council 2026 archive | manuálne a pri zmene archivačného skriptu | Stiahnutie PDF cez H96 a extrakcia textu v cloude |
 | eSMAO news archive audit | manuálne a pri zmene archivačného skriptu | Obnova historického inventára aktualít |
