@@ -30,7 +30,7 @@ DOC_EXTS = (".pdf", ".docx", ".doc", ".odt", ".rtf", ".txt")
 HIGH_VALUE = (
     "vzn", "všeobecne záväz", "uznesen", "zápisnic", "zapisnic", "zasadnut",
     "rozpočet", "rozpocet", "záverečný účet", "zaverecny ucet", "audit",
-    "stavebn", "územn", "uzem", "invest", "ovzdu", "hluk", "odpad",
+    "stavebn", "územn", "uzem", "invest", "ovzdu", "hluk", "prach", "prasnost", "emisi", "odpad",
     "cement", "vyhlášk", "vyhlask", "rozhodnut", "verejné prerok",
     "verejne prerok", "posudz", "eia", "povolen", "doprava", "cesta",
     "kontrol", "obstarávan", "obstaravan", "zmluv"
@@ -380,7 +380,7 @@ def main():
         if prev and item["record_type"] != "web_page":
             item["first_seen_at"] = prev.get("first_seen_at", now)
             item["change"] = {"kind": "unchanged", "detected_at": now}
-            if prev.get("text_sha256") != item.get("text_sha256") and item.get("text_sha256"):
+            if prev.get("text_sha256") and prev.get("text_sha256") != item.get("text_sha256") and item.get("text_sha256"):
                 item["change"] = {"kind": "content_changed", "detected_at": now,
                                   "previous_text_sha256": prev.get("text_sha256")}
                 kind = "content_changed"
