@@ -23,7 +23,17 @@ H96 runner sa vyberá podľa labelov self-hosted, linux, ARM64, h96-home. Runner
 
 Pozri docs/h96-monitoring-architecture.md. Read-only probe h96_health_probe.py úspešne overil CPU/DDR teploty, RAM, disk, Ethernet a stav runnera. h96_monitor.py je pripravený na 5-minútový systemd timer; inštalátor scripts/install_h96_monitor.sh musí spustiť root cez SSH. Dáta sa ukladajú do /var/lib/h96-monitor pod používateľom github-runner. scripts/archive_h96_metrics.py a workflow h96-telemetry-archive.yml archivujú jednu vzorku za hodinu do data/h96/metrics/.
 
-Dashboard je v site/h96/index.html. Cloudový watchdog h96-dashboard-watchdog.yml každých 15 minút skúša kontrolný job na H96 a vytvorí/uzavrie incident v GitHub Issues. Publikovanie závisí od aktivácie GitHub Pages. Zatiaľ nie je potvrdené trvalé nasadenie zberača ani verejnej stránky.
+Dashboard je v site/h96/index.html. Cloudový watchdog h96-dashboard-watchdog.yml každých 15 minút skúša kontrolný job na H96 a vytvorí/uzavrie incident v GitHub Issues. Publikovanie závisí od aktivácie GitHub Pages (Settings → Pages → Source: GitHub Actions). Zatiaľ nie je potvrdené trvalé nasadenie zberača ani verejnej stránky.
+
+Jednorazová inštalácia zberača (SSH prihlásenie ako root):
+
+```bash
+cd /opt/actions-runner/_work/lietavska-lucka-monitor/lietavska-lucka-monitor
+git pull --ff-only origin main
+bash scripts/install_h96_monitor.sh
+```
+
+Inštalátor vytvorí /opt/h96-monitor, /var/lib/h96-monitor a systemd službu/timer. Proces beží ako github-runner; nevyžaduje sudo pre každé meranie. Overenie: systemctl status h96-monitor.timer a systemctl status h96-monitor.service.
 
 ## Zásady prevádzky
 
