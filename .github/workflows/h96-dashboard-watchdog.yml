@@ -103,6 +103,12 @@ jobs:
               runner:{status:otherH96JobActive?'busy':(online?'online':'offline'),
                       job_status:job?.status||'not_found',job_conclusion:job?.conclusion||null}
             },null,2)+'\n');
+      - name: Download current H96 telemetry sample
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: h96-live-probe
+          path: site/h96/live
       - name: Build dashboard history
         run: python3 scripts/build_h96_dashboard.py
       - name: Configure GitHub Pages when enabled
