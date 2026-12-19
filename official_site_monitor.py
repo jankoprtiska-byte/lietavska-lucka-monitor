@@ -169,12 +169,12 @@ def classify_attachment(label, source):
     # Historical budget and controller plans are not useful as individual
     # monitored records. Keep only the current and immediately preceding year.
     years = [int(y) for y in re.findall(r"20\d{2}", text)]
-    if source["id"] in ("rozpocet", "hlavna_kontrolorka") and years and max(years) < 2025:
+    if source.get("id") in ("rozpocet", "hlavna_kontrolorka") and years and max(years) < 2025:
         return "skip"
 
     if any(k in text for k in HIGH_VALUE):
         return "extract"
-    if source["id"] in ("oznamy", "uradna_tabula", "zasadnutia", "vzn",
+    if source.get("id") in ("oznamy", "uradna_tabula", "zasadnutia", "vzn",
                         "stavebny_urad", "ochrana_ovzdusia"):
         return "link"
     if source["priority"] == "high" and len(text) >= 12:
