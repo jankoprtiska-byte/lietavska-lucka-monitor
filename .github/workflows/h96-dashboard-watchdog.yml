@@ -22,38 +22,70 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  publish:
-    runs-on: ubuntu-24.04
+  h96-probe:
+    runs-on: [self-hosted, linux, ARM64, h96-home]
+    timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
-      - name: Check H96 runner and manage outage incident
+      - name: Collect current H96 state
+        run: |
+          python3 h96_health_probe.py | tee h96-health-probe.json
+          if [ -d /var/lib/h96-monitor ]; then
+            python3 h96_monitor.py
+            cp /var/lib/h96-monitor/latest.json h96-latest-metrics.json
+          else
+            echo "Persistent collector is not installed yet."
+            echo '{}' > h96-latest-metrics.json
+          fi
+      - name: Upload current probe
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: h96-live-probe
+          path: |
+            h96-health-probe.json
+            h96-latest-metrics.json
+          if-no-files-found: warn
+          retention-days: 2
+
+  publish:
+    runs-on: ubuntu-24.04
+    if: always()
+    steps:
+      - uses: actions/checkout@v4
+      - name: Allow H96 probe time to be scheduled
+        run: sleep 180
+      - name: Evaluate H96 availability and manage incident
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require('fs');
-            const path = require('path');
             const owner = context.repo.owner;
             const repo = context.repo.repo;
-            const { data } = await github.rest.actions.listSelfHostedRunnersForRepo({owner, repo, per_page: 100});
-            const runner = data.runners.find(r => (r.labels || []).some(l => l.name === 'h96-home'));
-            const online = !!runner && runner.status === 'online';
+            const { data } = await github.rest.actions.listJobsForWorkflowRun({
+              owner, repo, run_id: context.runId, per_page: 100
+            });
+            const job = data.jobs.find(j => j.name === 'h96-probe');
+            const online = !!job && (job.status === 'in_progress' ||
+              (job.status === 'completed' && job.conclusion === 'success'));
             const title = 'H96 offline – self-hosted runner nedostupný';
             const issues = await github.rest.issues.listForRepo({owner, repo, state:'open', per_page:100});
             const incident = issues.data.find(i => i.title === title && !i.pull_request);
             if (!online && !incident) {
               await github.rest.issues.create({owner, repo, title,
-                body: 'Cloudový dohľad nezistil online H96 runner s labelom h96-home.\n\nČas kontroly UTC: '+new Date().toISOString()+'\nRunner: '+(runner?.name || 'nenájdený')+'\nStav: '+(runner?.status || 'unknown')+'\n\nToto upozornenie sa vytvorí iba raz na jeden výpadok.'});
+                body: 'H96 runner neprijal kontrolnú úlohu ani po 3 minútach. Môže byť vypnutý, odpojený alebo obsadený inou úlohou.\\n\\nČas kontroly UTC: '+new Date().toISOString()+'\\nStav kontrolnej úlohy: '+(job?.status || 'not_found')+'\\nZáver: '+(job?.conclusion || 'none')+'\\n\\nUpozornenie sa vytvorí iba raz na jeden incident.'});
             } else if (online && incident) {
               await github.rest.issues.createComment({owner, repo, issue_number:incident.number,
-                body:'H96 runner je opäť online. Čas obnovenia UTC: '+new Date().toISOString()});
+                body:'H96 kontrolná úloha sa opäť úspešne spustila. Čas obnovenia UTC: '+new Date().toISOString()});
               await github.rest.issues.update({owner, repo, issue_number:incident.number, state:'closed'});
             }
             const out='site/h96';
             fs.mkdirSync(out,{recursive:true});
-            fs.writeFileSync(path.join(out,'status.json'), JSON.stringify({
+            fs.writeFileSync(out+'/status.json', JSON.stringify({
               generated_at_utc:new Date().toISOString(),
-              runner:{name:runner?.name || null,status:runner?.status || 'not_found',busy:runner?.busy ?? null}
-            },null,2)+'\n');
+              runner:{status:online?'online':(job?.status==='in_progress'?'busy':'offline'),
+                      job_status:job?.status||'not_found',job_conclusion:job?.conclusion||null}
+            },null,2)+'\\n');
       - name: Build dashboard history
         run: python3 scripts/build_h96_dashboard.py
       - name: Configure GitHub Pages
@@ -63,5 +95,4 @@ jobs:
         with:
           path: site
       - name: Publish dashboard
-        id: deployment
         uses: actions/deploy-pages@v4
