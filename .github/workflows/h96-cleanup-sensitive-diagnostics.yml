@@ -1,0 +1,44 @@
+name: One-time cleanup of H96 diagnostic logs
+
+on:
+  push:
+    paths:
+      - ".github/workflows/h96-cleanup-sensitive-diagnostics.yml"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Remove earlier H96 probe runs containing private route diagnostics
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const ids = [
+              50477801693, 50478071715,
+              50478489425, 50478492860, 50478496643,
+              50478154509, 50478231113,
+              50478500892, 50478514033, 50478533408,
+              50478616390, 50478638694
+            ];
+            const removed = [];
+            const failed = [];
+            for (const run_id of ids) {
+              try {
+                try {
+                  await github.rest.actions.cancelWorkflowRun({owner:context.repo.owner,repo:context.repo.repo,run_id});
+                  await new Promise(resolve => setTimeout(resolve,1500));
+                } catch (e) {
+                  if (![409, 422].includes(e.status)) throw e;
+                }
+                await github.rest.actions.deleteWorkflowRun({owner:context.repo.owner,repo:context.repo.repo,run_id});
+                removed.push(run_id);
+              } catch (e) {
+                failed.push({run_id,status:e.status||null,message:e.message});
+              }
+            }
+            core.info('Deleted runs: '+removed.join(', '));
+            if (failed.length) core.warning(JSON.stringify(failed));
