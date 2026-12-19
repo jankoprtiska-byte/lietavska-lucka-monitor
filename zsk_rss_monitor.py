@@ -187,16 +187,22 @@ def main():
     # This separates topical baseline records from the broad feed de-duplication set.
     catalog_items = []
     for key, item in merged.items():
-        haystack = norm(" ".join((item.get("title", ""), item.get("description", ""), item.get("content", ""))))
-        if item.get("is_cement_plant") or (item.get("is_location_related") and item.get("is_air_quality_related")):
+        # Classify from the headline and RSS excerpt only. Full article bodies can
+        # contain unrelated site-wide references and create misleading matches.
+        headline_excerpt = norm(" ".join((item.get("title", ""), item.get("description", ""))))
+        topical = norm(headline_excerpt)
+        has_local = "lietavska lucka" in topical
+        has_cement = any(term in topical for term in ("cementar", "cement"))
+        has_air = any(term in topical for term in ("ovzdus", "prach", "emisi", "znecisten"))
+        if has_local and (has_cement or has_air):
             relevance = "relevant"
-            reason = "cement_or_local_air_quality"
-        elif any(term in haystack for term in ("ovzdus", "prach", "emisi", "znecisten", "azbest", "cement")):
+            reason = "local_reference_with_cement_or_air_quality_topic"
+        elif has_cement and has_air:
             relevance = "review"
-            reason = "environment_or_cement_keyword_without_local_match"
+            reason = "cement_and_air_quality_without_local_reference"
         else:
             relevance = "out_of_scope"
-            reason = "no_project_topic_match"
+            reason = "no_direct_topic_match_in_title_or_excerpt"
         if relevance != "out_of_scope":
             catalog_items.append({
                 "item_id": key,
