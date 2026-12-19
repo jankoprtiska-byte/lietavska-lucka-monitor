@@ -346,7 +346,7 @@ def main():
                 "importance": "high" if decision == "extract" else "normal",
                 "notes": [f"Odkaz objavený v sekcii {source['title']}."]
             }
-            if decision == "extract" and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
+            if decision == "extract" and old.get("content_status") not in ("text_extracted", "extraction_failed") and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
                 pdf_attempts += 1
                 pdf = fetch(url, timeout, max_bytes=max_pdf_bytes, referer=source["url"])
                 if pdf["ok"] and pdf["body"].startswith(b"%PDF-"):
