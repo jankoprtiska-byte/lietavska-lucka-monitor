@@ -6,7 +6,7 @@ Repozitár na prírastkové sledovanie obecných oznamov, úradných dokumentov 
 
 - **eSMAO:** denný monitor je naplánovaný na 03:30 UTC na cloudovom GitHub Actions runneri. Po oprave baseline prešiel beh [50474114456](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50474114456) úspešne: 9 aktualít, 198 položiek úradnej tabule, 0 chýb a 1 nová položka.
 - **ŽSK RSS:** denný monitor beží o 03:30 UTC na self-hosted runneri H96. Posledný overený beh 19. 12. 2026: 10/10 feedov, 63 unikátnych položiek, bez nových článkov a bez chyby.
-- **Oficiálny web obce:** JSON-first monitor má aktívny baseline s 55 položkami. Posledný overený beh 19. 12. 2026 skončil úspešne. Workflow zatiaľ nemá denný plánovač; spúšťa sa manuálne alebo pri zmene sledovaného kódu/konfigurácie.
+- **Oficiálny web obce:** JSON-first monitor má aktívny baseline s 55 položkami. Posledný overený beh 19. 12. 2026 skončil úspešne. Od 19. 12. 2026 je nastavený denný plánovač o 02:30 UTC (03:30 v zime / 04:30 v lete, Europe/Bratislava), okrem manuálneho spustenia a spustenia pri zmene kódu/konfigurácie.
 - **Zasadnutia OZ 2026:** historický archív je kompletný – 25 PDF, 162 strán textu. Denné sledovanie budúcich zasadnutí zatiaľ nie je nasadené.
 
 Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PROJECT_STATUS.md). Praktické informácie o spúšťaní a súboroch sú v [prevádzkovej dokumentácii](docs/repository-operations.md).
@@ -17,7 +17,7 @@ Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PR
 |---|---|---|
 | [eSMAO daily monitor](.github/workflows/esmao-daily-monitor.yml) | denne 03:30 UTC, manuálne a pri zmene kódu/baseline | Nové aktuality a položky úradnej tabule |
 | [ŽSK RSS monitor](.github/workflows/zsk-rss-monitor.yml) | denne 03:30 UTC, manuálne, pri zmene skriptu | Deduplikácia 10 RSS feedov a tematické zmeny |
-| [Official website JSON monitor](.github/workflows/official-site-json-monitor.yml) | manuálne a pri zmene monitorovacieho kódu/konfigurácie | Úplný zber 12 prioritných sekcií, porovnanie s baseline a zápis JSON |
+| [Official website JSON monitor](.github/workflows/official-site-json-monitor.yml) | denne 02:30 UTC, manuálne a pri zmene monitorovacieho kódu/konfigurácie | Úplný zber 12 prioritných sekcií, porovnanie s baseline a zápis JSON |
 | [Official website H96 access probe](.github/workflows/official-site-h96-access-probe.yml) | manuálne a pri zmene diagnostického skriptu | Read-only diagnostika prístupu na obecný web |
 | [Council 2026 archive](.github/workflows/council-2026-archive.yml) | manuálne a pri zmene archivačného skriptu | Stiahnutie overených PDF cez H96 a extrakcia textu na cloudovom runneri |
 | [eSMAO news archive audit](.github/workflows/esmao-news-archive-audit.yml) | manuálne a pri zmene archivačného skriptu | Obnova historického inventára aktualít |
