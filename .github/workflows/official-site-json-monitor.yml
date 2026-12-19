@@ -1,6 +1,8 @@
-name: Official municipal website JSON-first pilot (H96)
+name: Official municipal website daily JSON monitor (H96)
 
 on:
+  schedule:
+    - cron: "30 2 * * *" # denne 03:30 v zime / 04:30 v lete (Europe/Bratislava)
   workflow_dispatch:
   push:
     paths:
@@ -32,7 +34,7 @@ jobs:
         run: .venv/bin/python -c "import fitz; print('PyMuPDF:', fitz.VersionBind)"
       - name: Run offline parser and filter tests
         run: .venv/bin/python official_site_monitor.py --self-test
-      - name: Initialize clean municipal baseline
+      - name: Run full municipal monitoring and persist successful results
         run: .venv/bin/python official_site_monitor.py --apply
       - name: Upload pilot report
         if: always()
