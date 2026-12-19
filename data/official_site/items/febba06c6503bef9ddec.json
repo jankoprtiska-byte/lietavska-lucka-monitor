@@ -10,21 +10,21 @@
   "discovered_on": "https://www.lietavskalucka.sk/rozpocet-obce.html",
   "published_at": null,
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:23:48.157058+00:00",
+  "last_seen_at": "2026-12-19T09:26:29.506079+00:00",
   "source_status": "available",
-  "content_status": "link_only",
-  "content_type": null,
-  "source_sha256": null,
-  "text_sha256": null,
-  "text": null,
-  "extraction_method": null,
-  "extracted_at": null,
+  "content_status": "text_extracted",
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "f6ffaee39f9143e5fd35b9e2f30a757b22ebe9c17520b1ed5837d4cba08ae5d2",
+  "text_sha256": "cb44b6569cbb4ff947032a5e4720fd46fdd3541a107d5b11c636acb6db3c6e66",
+  "text": "Schválený rozpočet obce Lietavská Lúčka na rok 2026 s výhľadom na roky 2027, 2028 vrátane rozpočtových organizácií\nDruh\nOrganizácia\nTrieda \nČerpanie \nČerpanie \nSchválený\nOčak.skut.\nNávrh \nNávrh \nNávrh \nEK\n2023\n2024\n2025\n2025\n2026\n2027\n2028\nPRÍJMY\nOBEC\n1\n1-bežný rozpočet\nDaňové príjmy\n100\n1 869 258 \n    \n1 924 647 \n     \n1 685 193 \n     \n1 691 180 \n    \n1 829 175 \n      \n1 876 974 \n   \n1 962 386 \n   \nNedaňové príjmy\n200\n115 734 \n       \n152 184 \n        \n113 460 \n        \n152 106 \n       \n123 390 \n         \n123 390 \n      \n123 390 \n      \nGranty a transfery\n300\n1 116 321 \n    \n1 253 747 \n     \n1 527 349 \n     \n1 626 432 \n    \n1 625 615 \n      \n1 613 615 \n   \n1 553 615 \n   \n*1\n \n3 101 313 \n    \n3 330 578 \n     \n3 326 002 \n     \n3 469 718 \n    \n3 578 180 \n      \n3 613 979 \n   \n3 639 391 \n   \n2\n2-kapitálový rozpočet\nNedaňové príjmy\n200\n830 \n              \n300 \n               \n- \n                    \n10 500 \n         \n- \n                     \n- \n                  \n- \n                  \nGranty a transfery\n300\n84 449 \n         \n10 577 \n          \n200 857 \n        \n58 676 \n         \n646 000 \n         \n- \n                  \n- \n                  \n*2\n \n85 279 \n         \n10 877 \n          \n200 857 \n        \n69 176 \n         \n646 000 \n         \n- \n                  \n- \n                  \n3\n3-finančné operácie\nPríjmy z transakcií\n400\n119 381 \n       \n177 754 \n        \n- \n                    \n33 471 \n         \n118 000 \n         \n- \n                  \n- \n                  \nPríjaté úvery\n500\n100 000 \n       \n- \n                    \n80 000 \n          \n153 000 \n       \n60 000 \n           \n- \n                  \n- \n                  \n*3\n \n219 381 \n       \n177 754 \n        \n80 000 \n          \n186 471 \n       \n178 000 \n         \n- \n                  \n- \n                  \nSpolu\n3 405 973 \n    \n3 519 208 \n     \n3 606 859 \n     \n3 725 365 \n    \n4 402 180 \n      \n3 613 979 \n   \n3 639 391 \n   \nZÁKLADNÁ ŠKOLA\n200\n110 446 \n       \n166 789 \n        \n176 000 \n        \n178 700 \n       \n178 670 \n         \n178 670 \n      \n178 670 \n      \nMATERSKÁ ŠKOLA\n200\n9 746 \n           \n9 250 \n            \n20 000 \n          \n17 000 \n         \n17 000 \n           \n17 000 \n        \n17 000 \n        \nSpolu\n120 192 \n       \n176 039 \n        \n196 000 \n        \n195 700 \n       \n195 670 \n         \n195 670 \n      \n195 670 \n      \nSPOLU OCU+ZŠ+MŠ\n1\n1-bežný rozpočet\n \n3 221 505 \n    \n3 506 617 \n     \n3 522 002 \n     \n3 665 418 \n    \n3 773 850 \n      \n3 809 649 \n   \n3 835 061 \n   \n2\n2-kapitálový rozpočet\n \n85 279 \n         \n10 877 \n          \n200 857 \n        \n69 176 \n         \n646 000 \n         \n- \n                  \n- \n                  \n3\n3-finančné operácie\n \n219 381 \n       \n177 754 \n        \n80 000 \n          \n186 471 \n       \n178 000 \n         \n- \n                  \n- \n                  \nSpolu\n3 526 165 \n    \n3 695 247 \n     \n3 802 859 \n     \n3 921 065 \n    \n4 597 850 \n      \n3 809 649 \n   \n3 835 061 \n   \nV Lietavskej Lúčke dňa 17. 11. 2025\nPredložil: Mgr. Ján Čerňan\nVypracovala: Kőhlerová\nSchválené OZ dňa 17. 11. 2025",
+  "extraction_method": "pdftotext",
+  "extracted_at": "2026-12-19T09:26:29.506079+00:00",
   "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Rozpočet obce."
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:23:48.157058+00:00"
+    "detected_at": "2026-12-19T09:26:29.506079+00:00"
   }
 }

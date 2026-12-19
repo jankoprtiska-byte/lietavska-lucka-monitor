@@ -10,7 +10,7 @@
   "discovered_on": "https://www.lietavskalucka.sk/oznamy-0.html",
   "published_at": "2026-12-16T00:00:00Z",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:23:48.157058+00:00",
+  "last_seen_at": "2026-12-19T09:26:29.506079+00:00",
   "source_status": "available",
   "content_status": "link_only",
   "content_type": null,
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:23:48.157058+00:00"
+    "detected_at": "2026-12-19T09:26:29.506079+00:00"
   }
 }

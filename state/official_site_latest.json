@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T09:23:48.157058+00:00",
+  "checked_at_utc": "2026-12-19T09:26:29.506079+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
@@ -73,7 +73,7 @@
       "title": "Prasnost-CLL.pdf (PDF 107.9 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399173",
       "decision": "extract",
-      "content_status": "text_extracted"
+      "content_status": "link_only"
     },
     {
       "item_id": "82799af34e00fc9d66aa",
@@ -121,7 +121,7 @@
       "title": "verejna-vyhlaska-L-Lucka-pokracovanie-v-pracach.pdf (PDF 163.3 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517054",
       "decision": "extract",
-      "content_status": "text_extracted"
+      "content_status": "link_only"
     },
     {
       "item_id": "9a67d372af5939838f5f",
@@ -137,7 +137,7 @@
       "title": "Rozhodnutie.pdf (PDF 252.1 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2514936",
       "decision": "extract",
-      "content_status": "text_extracted"
+      "content_status": "link_only"
     },
     {
       "item_id": "e60624aca04954eae042",
@@ -145,7 +145,7 @@
       "title": "OU-ZA-OCDPK-2026-070677-9-KRI-Kolaudacne-rozhodnutie-stavby-I-64-Porubka.pdf (PDF 189.9 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2510444",
       "decision": "extract",
-      "content_status": "text_extracted"
+      "content_status": "link_only"
     },
     {
       "item_id": "1d9619c73307d971e7bf",
@@ -185,7 +185,7 @@
       "title": "Lietavska-Lucka-Oznamenie-o-zacati-stavby-Vyhlaska.pdf (PDF 126.6 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2358209",
       "decision": "extract",
-      "content_status": "text_extracted"
+      "content_status": "link_only"
     },
     {
       "item_id": "e41f43482b7fe03102a1",
@@ -209,7 +209,7 @@
       "title": "Schválený rozpočet obce na rok 2026",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329332",
       "decision": "extract",
-      "content_status": "link_only"
+      "content_status": "text_extracted"
     },
     {
       "item_id": "febba06c6503bef9ddec",
@@ -217,7 +217,7 @@
       "title": "Schválený rozpočet obce na rok 2026",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329331",
       "decision": "extract",
-      "content_status": "link_only"
+      "content_status": "text_extracted"
     },
     {
       "item_id": "929b51505da474bdc7f9",
@@ -225,7 +225,7 @@
       "title": "Záverečný účet obce za rok 2025",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2454883",
       "decision": "extract",
-      "content_status": "link_only"
+      "content_status": "text_extracted"
     },
     {
       "item_id": "62026dac6843669955eb",
@@ -233,7 +233,7 @@
       "title": "Schválený rozpočet obce na rok 2025",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2158196",
       "decision": "extract",
-      "content_status": "link_only"
+      "content_status": "text_extracted"
     },
     {
       "item_id": "ca857955e13234768840",
@@ -257,7 +257,7 @@
       "title": "Rozpočet - dôvodová správa",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1240991",
       "decision": "extract",
-      "content_status": "link_only"
+      "content_status": "text_extracted"
     },
     {
       "item_id": "729d6cf3814cb27d04ea",
