@@ -9,14 +9,14 @@ Poskytnúť aktuálny stav H96 Max X3, historické merania a upozornenie pri vý
 - h96_health_probe.py: read-only diagnostika zariadenia a runnera.
 - h96_monitor.py: nízkozaťažový zberač, každých 5 minút zapisuje JSONL, latest.json a predchádzajúce počítadlá; lokálna retencia 30 dní.
 - scripts/install_h96_monitor.sh: root-only inštalátor systemd oneshot služby a 5-minútového timeru. Zberač beží pod používateľom github-runner a zapisuje do /var/lib/h96-monitor.
-- scripts/archive_h96_metrics.py a h96-telemetry-archive.yml: hodinový export jednej vzorky za hodinu do data/h96/metrics/; plánovaný beh je o HH:05 UTC.
+- scripts/archive_h96_metrics.py a h96-telemetry-archive.yml: export najnovšej vzorky z každého 15-minútového intervalu do data/h96/metrics/; plánovaný beh je každých 15 minút.
 - scripts/build_h96_dashboard.py a site/h96/index.html: statický dashboard s dostupnosťou, teplotou, CPU, RAM, diskom a sieťovými počítadlami.
 - h96-dashboard-watchdog.yml: cloudová kontrola každých 15 minút. Kontrolný job sa zaradí na H96; cloudová časť zistí, či sa job spustil, a vytvorí/uzavrie incident v GitHub Issues. Nepoužíva runner API endpoint, ktorý vyžaduje administration:read.
 
 ## Navrhovaná architektúra
 
 1. **Lokálny zberač na H96** – systemd služba/timer, interval 5 minút. Zapisuje kompaktné JSONL merania a posledný stav.
-2. **Prenos histórie** – dávkový export (najviac raz za hodinu) do dátového úložiska; nie commit každých 5 minút. Denné JSONL súbory a automatická retencia.
+2. **Prenos histórie** – dávkový export raz za 15 minút, jedna najnovšia vzorka z každého 15-minútového intervalu; nie commit každých 5 minút. Denné JSONL súbory a automatická retencia.
 3. **Nezávislý watchdog v GitHub-hosted cloude** – každých 15 minút spustí krátky canary job na H96 a v cloude vyhodnotí jeho stav. Nepotrebuje administračný prístup k runner API. Pri nedostupnosti vytvorí jednu otvorenú incidentnú udalosť; po obnovení ju uzavrie.
 4. **Dashboard** – statická webová stránka s aktuálnym stavom, poslednou aktualizáciou, grafmi a zoznamom incidentov. Hosting cez GitHub Pages, ak je pre repozitár dostupný; inak treba zvoliť existujúci verejný hosting.
 5. **Upozornenia** – prvá bezpečná verzia cez GitHub Actions failure/issue notifications. Priame push/SMS upozornenie vyžaduje používateľom zvolený kanál a jeho token/konfiguráciu.
@@ -36,13 +36,13 @@ Teploty, napájanie a throttling budú zobrazované iba vtedy, ak ich H96 reáln
 
 - žiadne heslá, tokeny, MAC adresy ani interné IP adresy vo verejnom dashboarde,
 - nesledovať obsah sieťovej komunikácie; iba počítadlá bajtov,
-- uchovávať surové merania lokálne, exportovať agregované hodinové vzorky,
+- uchovávať surové merania lokálne, exportovať jednu vzorku za 15-minútový interval,
 - história s retenciou (navrhovane 12 mesiacov), incidenty uchovávať samostatne,
 - jeden otvorený incident na jeden výpadok, aby nevznikali opakované upozornenia.
 
 ## Nasadenie – aktuálny stav
 
-Kód a workflowy sú uložené v repozitári. Read-only probe úspešne prešiel na H96. Collector, systemd jednotky vytvárané inštalátorom, hodinový archív, dashboard a cloud watchdog sú pripravené, ale trvalá služba ešte nie je nainštalovaná na hoste. Dashboard sa aktualizuje každých 15 minút; aktuálne metriky preberá z posledného záznamu lokálneho 5-minútového zberača a historické grafy z hodinového archívu. Publikuje sa cez GitHub Pages. Prvý pokus o deploy (run 50478154509) potvrdil, že Pages zatiaľ nie je v repozitári aktivované; workflow je upravený tak, aby cloudový watchdog pokračoval aj bez Pages. Na zverejnenie treba v Settings → Pages nastaviť Build and deployment → Source: GitHub Actions. Po aktivácii sa dashboard automaticky publikuje pri ďalšom 15-minútovom behu. Upozornenie pri výpadku používa GitHub Issue priradenú vlastníkovi repozitára, aby prišla notifikácia; závisí od GitHub notifikačných nastavení.
+Kód a workflowy sú uložené v repozitári. Read-only probe úspešne prešiel na H96. Collector, systemd jednotky vytvárané inštalátorom, hodinový archív, dashboard a cloud watchdog sú pripravené, ale trvalá služba ešte nie je nainštalovaná na hoste. Dashboard sa aktualizuje každých 15 minút; aktuálne metriky preberá z posledného záznamu lokálneho 5-minútového zberača a historické grafy z 15-minútového archívu. Publikuje sa cez GitHub Pages. Prvý pokus o deploy (run 50478154509) potvrdil, že Pages zatiaľ nie je v repozitári aktivované; workflow je upravený tak, aby cloudový watchdog pokračoval aj bez Pages. Na zverejnenie treba v Settings → Pages nastaviť Build and deployment → Source: GitHub Actions. Po aktivácii sa dashboard automaticky publikuje pri ďalšom 15-minútovom behu. Upozornenie pri výpadku používa GitHub Issue priradenú vlastníkovi repozitára, aby prišla notifikácia; závisí od GitHub notifikačných nastavení.
 
 Inštalátor sa musí spustiť ako root z checkoutu repozitára. GitHub Actions runner beží ako github-runner; probe potvrdil, že nemá sudo a systemd user lingering je vypnutý. Inštalácia preto vyžaduje existujúce root SSH prihlásenie. Inštalátor nemení OS ani boot konfiguráciu a nevstupuje do Android/eMMC časti zariadenia.
 
