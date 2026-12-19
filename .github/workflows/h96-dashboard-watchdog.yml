@@ -89,7 +89,7 @@ jobs:
             const issues = await github.rest.issues.listForRepo({owner, repo, state:'open', per_page:100});
             const incident = issues.data.find(i => i.title === title && !i.pull_request);
             if (!online && !incident) {
-              await github.rest.issues.create({owner, repo, title,
+              await github.rest.issues.create({owner, repo, title, assignees:[owner],
                 body: 'H96 runner neprijal kontrolnú úlohu ani po 3 minútach. Môže byť vypnutý, odpojený alebo obsadený inou úlohou.\\n\\nČas kontroly UTC: '+new Date().toISOString()+'\\nStav kontrolnej úlohy: '+(job?.status || 'not_found')+'\\nZáver: '+(job?.conclusion || 'none')+'\\n\\nUpozornenie sa vytvorí iba raz na jeden incident.'});
             } else if (online && incident) {
               await github.rest.issues.createComment({owner, repo, issue_number:incident.number,
