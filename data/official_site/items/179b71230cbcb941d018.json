@@ -1,21 +1,21 @@
 {
-  "schema_version": "1.0",
   "item_id": "179b71230cbcb941d018",
-  "source": "official_site",
+  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161422",
+  "title": "ziadost_uzivanie_stavby_MZZ.odt (ODT 10.2 kB)",
+  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
+  "last_seen_at": "2026-12-19T09:48:37.256679+00:00",
+  "text_sha256": null,
+  "content_status": "link_only",
   "record_type": "other",
   "category": "zivotne_prostredie",
-  "title": "ziadost_uzivanie_stavby_MZZ.odt (ODT 10.2 kB)",
-  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161422",
+  "schema_version": "1.0",
+  "source": "official_site",
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161422",
   "discovered_on": "https://www.lietavskalucka.sk/ochrana-ovzdusia.html",
   "published_at": "2024-01-01T00:00:00Z",
-  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:26:29.506079+00:00",
   "source_status": "available",
-  "content_status": "link_only",
   "content_type": null,
   "source_sha256": null,
-  "text_sha256": null,
   "text": null,
   "extraction_method": null,
   "extracted_at": null,
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:26:29.506079+00:00"
+    "detected_at": "2026-12-19T09:48:37.256679+00:00"
   }
 }

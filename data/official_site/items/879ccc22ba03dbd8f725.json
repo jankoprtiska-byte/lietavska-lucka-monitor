@@ -1,21 +1,21 @@
 {
-  "schema_version": "1.0",
   "item_id": "879ccc22ba03dbd8f725",
-  "source": "official_site",
+  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359311",
+  "title": "Čerpanie rozpočtu k 31. 12. 2025",
+  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
+  "last_seen_at": "2026-12-19T09:48:37.256679+00:00",
+  "text_sha256": null,
+  "content_status": "link_only",
   "record_type": "budget",
   "category": "rozpocet",
-  "title": "Čerpanie rozpočtu k 31. 12. 2025",
-  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359311",
+  "schema_version": "1.0",
+  "source": "official_site",
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359311",
   "discovered_on": "https://www.lietavskalucka.sk/rozpocet-obce.html",
   "published_at": "2025-12-31T00:00:00Z",
-  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:26:29.506079+00:00",
   "source_status": "available",
-  "content_status": "link_only",
   "content_type": null,
   "source_sha256": null,
-  "text_sha256": null,
   "text": null,
   "extraction_method": null,
   "extracted_at": null,
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:26:29.506079+00:00"
+    "detected_at": "2026-12-19T09:48:37.256679+00:00"
   }
 }

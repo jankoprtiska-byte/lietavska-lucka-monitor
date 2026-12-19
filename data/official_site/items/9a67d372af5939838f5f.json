@@ -1,21 +1,21 @@
 {
-  "schema_version": "1.0",
   "item_id": "9a67d372af5939838f5f",
-  "source": "official_site",
+  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517053",
+  "title": "Situacia-LL.pdf (PDF 330.8 kB)",
+  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
+  "last_seen_at": "2026-12-19T09:48:37.256679+00:00",
+  "text_sha256": null,
+  "content_status": "link_only",
   "record_type": "official_notice",
   "category": "uradna_tabula",
-  "title": "Situacia-LL.pdf (PDF 330.8 kB)",
-  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517053",
+  "schema_version": "1.0",
+  "source": "official_site",
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517053",
   "discovered_on": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
   "published_at": "2026-12-18T00:00:00Z",
-  "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T09:26:29.506079+00:00",
   "source_status": "available",
-  "content_status": "link_only",
   "content_type": null,
   "source_sha256": null,
-  "text_sha256": null,
   "text": null,
   "extraction_method": null,
   "extracted_at": null,
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T09:26:29.506079+00:00"
+    "detected_at": "2026-12-19T09:48:37.256679+00:00"
   }
 }
