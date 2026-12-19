@@ -102,7 +102,10 @@ def fetch_feed(session, name, path, params):
         content = plain_text(encoded.text if encoded is not None and encoded.text else "")
         categories = [(c.text or "").strip() for c in node.findall("category") if (c.text or "").strip()]
         full_text = " ".join(x for x in (title, description, content) if x)
-        normalized = norm(full_text)
+        # Alert classification is based on headline + RSS excerpt, not the full
+        # body where unrelated footer/archive references can cause false matches.
+        summary_text = " ".join(x for x in (title, description) if x)
+        normalized = norm(summary_text)
         key = link or guid
         if not key:
             key = f"{title}|{pub_date}"
