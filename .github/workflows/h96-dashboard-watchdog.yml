@@ -1,6 +1,11 @@
 name: H96 status dashboard and outage watchdog
 
 on:
+  push:
+    paths:
+      - ".github/workflows/h96-dashboard-watchdog.yml"
+      - "site/h96/index.html"
+      - "scripts/build_h96_dashboard.py"
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
