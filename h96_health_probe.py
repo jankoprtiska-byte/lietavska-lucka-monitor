@@ -81,7 +81,6 @@ result = {
     "monitor_service": command(["systemctl","is-active","h96-monitor.service"]),
     "sudo_noninteractive": command(["sudo","-n","true"]),
     "systemd_user_linger": command(["loginctl","show-user","github-runner","--property=Linger","--no-pager"]),
-    "route": command(["ip","route"]),
     "thermal_zones_raw": command(["sh","-c","for f in /sys/class/thermal/thermal_zone*/type; do echo \"$f: $(cat \"$f\")\"; done"]),
 }
 print(json.dumps(result, indent=2, ensure_ascii=False))
