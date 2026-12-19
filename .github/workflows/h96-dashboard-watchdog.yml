@@ -30,8 +30,7 @@ jobs:
       - name: Collect current H96 state
         run: |
           python3 h96_health_probe.py | tee h96-health-probe.json
-          if [ -d /var/lib/h96-monitor ]; then
-            python3 h96_monitor.py
+          if [ -f /var/lib/h96-monitor/latest.json ]; then
             cp /var/lib/h96-monitor/latest.json h96-latest-metrics.json
           else
             echo "Persistent collector is not installed yet."
