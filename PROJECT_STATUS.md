@@ -557,3 +557,13 @@ Cieľom je mať dva samostatné baseline registre. Prvé načítanie sa nesmie i
 - Úspešný workflow: [50468996851](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50468996851).
 
 **Výsledok:** oba zdroje majú čistý východiskový stav. Prvé načítanie obecného webu nevytvorilo žiadne nové upozornenia; ďalšie behy majú porovnávať iba zmeny oproti tomuto baseline. ŽSK si zachováva všetky známe URL na deduplikáciu, ale do tematického katalógu a upozornení sa dostanú iba priame zhody.
+
+
+## 21. Doladenie relevance dokumentov a odstránenie falošných zhôd (19. 12. 2026)
+
+- Pri doplnení priority pre lokálne dokumenty sa ukázalo, že všeobecné pravidlo „názov obsahuje Lietavskú Lúčku“ je príliš široké: do registra pridalo päť starších všeobecných dokumentov zo sekcie Dokumenty obce.
+- Týchto päť položiek bolo odstránených z `state/official_site_seen.json`, ich samostatné JSON súbory boli odstránené a falošné udalosti boli vyčistené z `state/official_site_history.jsonl`. Register aj adresár položiek sa vrátili na 55 záznamov.
+- Pravidlo sa zúžilo: všeobecná zmienka o Lietavskej Lúčke už nespôsobí extrakciu ani zaradenie do monitorovaného katalógu. Dokument `List-otazky-Lietavska-Lucka.pdf` zostáva iba ako odkaz (textová extrakcia zlyhala); `Prasnost-CLL.pdf` je textovo extrahovaný a zostáva v JSON.
+- Prvé načítanie textu dokumentu, ktorý bol predtým iba `link_only`, sa nepovažuje za zmenu obsahu a nevytvára upozornenie. Skutočná zmena sa vyhodnocuje až vtedy, keď existoval predchádzajúci textový hash.
+- Pri súbežných aktualizáciách vznikol konflikt na rovnakých generovaných JSON súboroch. Workflow bol upravený na `git pull --rebase -X theirs`; toto pravidlo sa vzťahuje na commit vytvorený z aktuálneho úplného zberu JSON dát.
+- Overovací beh po poslednom zúžení filtra: `50470352253` (v čase zápisu tejto poznámky prebieha). Produkčný baseline zostáva zachovaný; ďalší beh má potvrdiť 55 položiek, nulové falošné novinky a správny stav otázkového PDF ako `link_only`.
