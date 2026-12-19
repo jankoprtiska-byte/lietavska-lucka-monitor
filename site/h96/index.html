@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>H96 – stav zariadenia</title>
+<style>
+:root{color-scheme:dark;--bg:#101820;--panel:#1b2935;--muted:#a9bac8;--line:#344957;--ok:#4bd19b;--bad:#ff7777;--warn:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#edf4f8;font:16px system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:24px 16px 48px}h1{font-size:1.65rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.k{color:var(--muted);font-size:.85rem}.v{font-size:1.55rem;font-weight:650;margin-top:5px}.small{color:var(--muted);font-size:.82rem;margin-top:5px}
+.status{display:inline-block;border-radius:20px;padding:5px 10px;font-weight:650}.online{background:#123d32;color:var(--ok)}.offline{background:#49272b;color:var(--bad)}.unknown{background:#473b1f;color:var(--warn)}
+section{margin-top:22px}h2{font-size:1.1rem;margin:0 0 10px}.chart{width:100%;height:230px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+canvas{width:100%;height:100%}.table{width:100%;border-collapse:collapse}.table td{padding:9px 5px;border-bottom:1px solid var(--line)}.table td:first-child{color:var(--muted)}
+footer{color:var(--muted);font-size:.8rem;margin-top:20px}
+</style></head>
+<body><main>
+<h1>H96 Max X3 – monitorovanie</h1><p class="sub">Aktuálny stav zariadenia a história meraní</p>
+<div class="grid">
+<div class="card"><div class="k">Dostupnosť GitHub runnera</div><div id="runner" class="v">Načítavam…</div><div id="runner-meta" class="small"></div></div>
+<div class="card"><div class="k">Posledné meranie</div><div id="last" class="v">—</div><div class="small">UTC</div></div>
+<div class="card"><div class="k">Uptime</div><div id="uptime" class="v">—</div><div class="small">Čas od posledného štartu</div></div>
+<div class="card"><div class="k">Teplota CPU</div><div id="cpu-temp" class="v">—</div><div id="ddr-temp" class="small">DDR: —</div></div>
+<div class="card"><div class="k">CPU zaťaženie</div><div id="cpu" class="v">—</div><div class="small">Posledný interval</div></div>
+<div class="card"><div class="k">RAM dostupná</div><div id="ram" class="v">—</div><div class="small">Z celkovej pamäte</div></div>
+<div class="card"><div class="k">Úložisko /</div><div id="disk" class="v">—</div><div class="small">Obsadené miesto</div></div>
+<div class="card"><div class="k">Ethernet prenos</div><div id="net" class="v">—</div><div class="small">Súhrn RX + TX od štartu počítadiel</div></div>
+</div>
+<section><h2>Teplota CPU – história (30 dní)</h2><div class="chart"><canvas id="chart"></canvas></div></section>
+<section><h2>Podrobnosti</h2><div class="card"><table class="table" id="details"></table></div></section>
+<footer id="updated">Stav sa aktualizuje automaticky. Verejná stránka nezobrazuje IP adresy, MAC adresy ani prihlasovacie údaje.</footer>
+</main>
+<script>
+const fmtBytes=n=>{if(n==null)return"—";let u=["B","kB","MB","GB","TB"],i=0;while(n>=1000&&i<u.length-1){n/=1000;i++}return n.toFixed(i?1:0)+" "+u[i]};
+const dur=s=>{if(!Number.isFinite(s))return"—";let d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?d+" d ":"")+h+" h "+m+" min"};
+async function load(){
+ try{
+  const [s,m,h]=await Promise.all(["status.json","latest-metrics.json","history.json"].map(x=>fetch(x+"?v="+Date.now()).then(r=>r.json())));
+  const online=s.runner&&s.runner.status==="online";
+  const el=document.getElementById("runner");el.textContent=online?"ONLINE":"OFFLINE";el.className="v status "+(online?"online":"offline");
+  document.getElementById("runner-meta").textContent=s.runner?.name||"Runner h96-home";
+  document.getElementById("last").textContent=m.timestamp_utc?new Date(m.timestamp_utc).toLocaleString("sk-SK"):"Zatiaľ bez dát";
+  document.getElementById("uptime").textContent=dur(m.uptime_seconds);
+  const temps=m.temperatures||[];const t=temps.find(x=>(x.type||"").includes("cpu"))||temps[0];const d=temps.find(x=>(x.type||"").includes("ddr"));
+  document.getElementById("cpu-temp").textContent=t?t.celsius.toFixed(1)+" °C":"Nedostupné";
+  document.getElementById("ddr-temp").textContent="DDR: "+(d?d.celsius.toFixed(1)+" °C":"—");
+  document.getElementById("cpu").textContent=m.cpu_usage_percent==null?"—":m.cpu_usage_percent.toFixed(1)+" %";
+  const mem=m.memory_bytes||{};document.getElementById("ram").textContent=fmtBytes(mem.MemAvailable);
+  document.getElementById("disk").textContent=m.disk_root?.used_percent==null?"—":m.disk_root.used_percent.toFixed(1)+" %";
+  const n=Object.values(m.network_counters||{}).reduce((a,x)=>({rx:a.rx+x.rx_bytes,tx:a.tx+x.tx_bytes}),{rx:0,tx:0});
+  document.getElementById("net").textContent=fmtBytes(n.rx+n.tx);
+  const rows=[["Model",m.model||"H96 Max X3"],["Kernel",m.kernel||"—"],["Architektúra",m.architecture||"—"],["Zaťaženie systému",(m.loadavg||[]).join(" / ")],["Runner služba",m.runner_service||"—"],["Dostupná RAM",fmtBytes(mem.MemAvailable)+" / "+fmtBytes(mem.MemTotal)],["Disk – voľné",fmtBytes(m.disk_root?.free_bytes)],["Ethernet RX",fmtBytes(m.network_counters?.eth0?.rx_bytes)],["Ethernet TX",fmtBytes(m.network_counters?.eth0?.tx_bytes)]];
+  document.getElementById("details").innerHTML=rows.map(x=>"<tr><td>"+x[0]+"</td><td>"+x[1]+"</td></tr>").join("");
+  draw(h.samples||[]);document.getElementById("updated").textContent="Dashboard vytvorený: "+new Date(s.generated_at_utc).toLocaleString("sk-SK")+". Merania: "+(h.samples||[]).length+" vzoriek za posledných 30 dní.";
+ }catch(e){document.getElementById("runner").textContent="Dáta sa nepodarilo načítať";document.getElementById("runner").className="v status unknown";document.getElementById("runner-meta").textContent=String(e)}
+}
+function draw(samples){
+ const c=document.getElementById("chart"),r=c.getBoundingClientRect(),dpr=devicePixelRatio||1;c.width=r.width*dpr;c.height=r.height*dpr;
+ const x=c.getContext("2d");x.scale(dpr,dpr);const w=r.width,hh=r.height,p=30;
+ x.strokeStyle="#344957";x.lineWidth=1;for(let i=0;i<5;i++){let y=p+(hh-2*p)*i/4;x.beginPath();x.moveTo(p,y);x.lineTo(w-p,y);x.stroke()}
+ const vals=samples.map(s=>({t:new Date(s.timestamp_utc).getTime(),v:(s.temperatures||[]).find(z=>(z.type||"").includes("cpu"))?.celsius})).filter(a=>Number.isFinite(a.v));
+ if(vals.length<2){x.fillStyle="#a9bac8";x.fillText("Historické merania sa zobrazia po nasadení zberača.",p,hh/2);return}
+ const min=Math.min(...vals.map(a=>a.v))-3,max=Math.max(...vals.map(a=>a.v))+3,span=max-min||1;
+ x.strokeStyle="#4bd19b";x.lineWidth=2;x.beginPath();vals.forEach((a,i)=>{let xx=p+(w-2*p)*i/(vals.length-1),yy=hh-p-(a.v-min)/span*(hh-2*p);if(i)x.lineTo(xx,yy);else x.moveTo(xx,yy)});x.stroke();
+ x.fillStyle="#a9bac8";x.fillText(max.toFixed(0)+" °C",4,p+3);x.fillText(min.toFixed(0)+" °C",4,hh-p);
+}
+load();setInterval(load,60000);addEventListener("resize",()=>load());
+</script></body></html>
