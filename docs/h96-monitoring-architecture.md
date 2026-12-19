@@ -42,7 +42,7 @@ Teploty, napájanie a throttling budú zobrazované iba vtedy, ak ich H96 reáln
 
 ## Nasadenie – aktuálny stav
 
-Kód a workflowy sú uložené v repozitári. Read-only probe úspešne prešiel na H96. Collector, systemd jednotky vytvárané inštalátorom, hodinový archív, dashboard a cloud watchdog sú pripravené, ale trvalá služba ešte nie je nainštalovaná na hoste. Dashboard sa publikuje cez GitHub Pages; prvý deploy musí potvrdiť, či je Pages v nastaveniach repozitára povolené. Upozornenie pri výpadku používa GitHub Issue a závisí od nastavení GitHub notifikácií používateľa.
+Kód a workflowy sú uložené v repozitári. Read-only probe úspešne prešiel na H96. Collector, systemd jednotky vytvárané inštalátorom, hodinový archív, dashboard a cloud watchdog sú pripravené, ale trvalá služba ešte nie je nainštalovaná na hoste. Dashboard sa publikuje cez GitHub Pages. Prvý pokus o deploy (run 50478154509) potvrdil, že Pages zatiaľ nie je v repozitári aktivované; workflow je upravený tak, aby cloudový watchdog pokračoval aj bez Pages. Na zverejnenie treba v Settings → Pages nastaviť Build and deployment → Source: GitHub Actions. Po aktivácii sa dashboard automaticky publikuje pri ďalšom 15-minútovom behu. Upozornenie pri výpadku používa GitHub Issue priradenú vlastníkovi repozitára, aby prišla notifikácia; závisí od GitHub notifikačných nastavení.
 
 Inštalátor sa musí spustiť ako root z checkoutu repozitára. GitHub Actions runner beží ako github-runner; probe potvrdil, že nemá sudo a systemd user lingering je vypnutý. Inštalácia preto vyžaduje existujúce root SSH prihlásenie. Inštalátor nemení OS ani boot konfiguráciu a nevstupuje do Android/eMMC časti zariadenia.
 
