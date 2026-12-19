@@ -489,6 +489,7 @@ Cieľom je mať dva samostatné baseline registre. Prvé načítanie sa nesmie i
 - Skript `official_site_monitor.py` dostal prísnejší filter: všeobecné bezpečnostné letáky sa vynechajú; historické rozpočty a plány hlavnej kontrolórky pred rokom 2025 sa nezaraďujú do baseline. Zachovávajú sa relevantné oznamy, úradné dokumenty, stavebné a environmentálne položky a novšie rozpočtové/kontrolné dokumenty.
 - Diagnostický workflow bol zmenený z čiastočného testu jednej stránky na úplný read-only prechod všetkých 12 stránok. Stále nepoužíva `--apply`, takže baseline nemení.
 - Po úprave filtra prvý beh zlyhal iba v offline self-teste pre nekompatibilný testovací vstup; kompatibilita bola opravená. Nový beh je vo fronte H96. Ďalší krok: skontrolovať úplný report a počty po filtri; až potom spustiť samostatný plný `--apply` baseline.
+- Prvá aplikácia baseline bude explicitne tichá: všetky existujúce položky dostanú `change.kind = baseline`, report nebude obsahovať hromadný zoznam „nových“ položiek a história zmien sa nezačne plniť historickým inventárom. Túto logiku som doplnil do `official_site_monitor.py`.
 - Trvalé súbory `state/official_site_seen.json` a `data/official_site/items/*.json` zatiaľ neboli vytvorené. Produkčný baseline obecného webu teda ešte nie je aktivovaný.
 
 ### ŽSK
