@@ -636,3 +636,14 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 - Dokumentácia architektúry: docs/h96-monitoring-architecture.md. Aktualizované README.md a docs/repository-operations.md.
 - Prvý diagnostický beh: 50477801693 (commit 6f736c50e4311ee5de78a8110e8bba55c57199e7); pri zápise do statusu je beh ešte rozpracovaný. Výsledky a možnosti H96 sa musia overiť pred inštaláciou služby.
 - Zatiaľ NIE JE nasadená trvalá monitorovacia služba, historický export, verejný dashboard ani upozornenie pri výpadku. Ďalší krok: vyhodnotiť probe, potom pripraviť minimálny zásah do H96 a nezávislý cloud watchdog.
+
+
+### 24.1 Výsledok H96 diagnostiky a pripravené monitorovanie (19. 12. 2026)
+
+- Probe run 50477801693 a rozšírený test run 50478071715 skončili úspešne na H96. H96 Max X3, Debian 13 / kernel 6.18.64-meson64 / ARM64. CPU thermal a DDR thermal senzory sú dostupné; Ethernet eth0 hlási link up 1000 Mb/s. Dostupné sú load average, uptime, RAM, disk a RX/TX počítadlá. Runner systemd service je active/running.
+- Pri prvom probe bola teplota CPU 48,9 °C a DDR 50,5 °C; ide o jednorazovú hodnotu, nie dlhodobý priemer.
+- Runner používateľ github-runner nemá sudo (sudo príkaz nie je nainštalovaný) a systemd user lingering je vypnutý. Z toho vyplýva, že trvalú systemd službu musí jednorazovo nainštalovať root cez SSH.
+- Pripravený collector h96_monitor.py, root inštalátor scripts/install_h96_monitor.sh, systemd oneshot/timer generovaný inštalátorom (interval 5 minút), archivátor scripts/archive_h96_metrics.py a workflow .github/workflows/h96-telemetry-archive.yml (každú hodinu o HH:05 UTC). Lokálne raw dáta majú 30-dňovú retenciu; do GitHubu sa exportuje najviac jedna vzorka za hodinu.
+- Pripravený dashboard site/h96/index.html a cloudový watchdog .github/workflows/h96-dashboard-watchdog.yml (každých 15 minút). Watchdog používa H96 canary job + cloudový job; vyhýba sa runner-list API, ktoré GITHUB_TOKEN nemá oprávnenie volať. Pri dlhšie nedostupnom canary jobe vytvorí jednu GitHub Issue a pri obnovení ju uzavrie.
+- Dashboard deploy cez GitHub Pages ešte čaká na potvrdenie, že Pages je pre repozitár povolené. Priame push/SMS upozornenie zatiaľ nie je nakonfigurované; prvá verzia používa GitHub Issues notifikácie.
+- Kód bol pridaný do repozitára. Collector a archivačný skript prešli testom v H96 workflow run 50478071715; samotná trvalá služba ešte nie je nainštalovaná. Ďalší krok: overiť cloud watchdog/deploy a potom jednorazová root inštalácia cez SSH.
