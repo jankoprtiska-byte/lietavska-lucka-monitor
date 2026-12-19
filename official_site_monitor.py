@@ -30,7 +30,7 @@ DOC_EXTS = (".pdf", ".docx", ".doc", ".odt", ".rtf", ".txt")
 HIGH_VALUE = (
     "vzn", "všeobecne záväz", "uznesen", "zápisnic", "zapisnic", "zasadnut",
     "rozpočet", "rozpocet", "záverečný účet", "zaverecny ucet", "audit",
-    "stavebn", "územn", "uzem", "invest", "ovzdu", "hluk", "prach", "prasnost", "emisi", "odpad",
+    "stavebn", "územn", "uzem", "invest", "ovzdu", "hluk", "prach", "prasnost", "emisi", "lietavska", "odpad",
     "cement", "vyhlášk", "vyhlask", "rozhodnut", "verejné prerok",
     "verejne prerok", "posudz", "eia", "povolen", "doprava", "cesta",
     "kontrol", "obstarávan", "obstaravan", "zmluv"
@@ -53,7 +53,8 @@ def norm(text):
 def fold(text):
     value = unicodedata.normalize("NFKD", text or "")
     value = "".join(c for c in value if not unicodedata.combining(c))
-    return re.sub(r"\s+", " ", value.casefold()).strip()
+    value = re.sub(r"[-_]+", " ", value.casefold())
+    return re.sub(r"\s+", " ", value).strip()
 
 class PageParser(HTMLParser):
     DROP = {"script", "style", "noscript", "svg", "nav", "footer", "header"}
@@ -234,6 +235,7 @@ def main():
         assert date_hint(context) == "2026-12-15T00:00:00Z"
         assert classify_attachment("VZN 2/2026", {"priority":"high"}) == "extract"
         assert classify_attachment("Prasnost-CLL.pdf", {"id":"oznamy"}) == "extract"
+        assert classify_attachment("List-otazky-Lietavska-Lucka.pdf", {"id":"oznamy"}) == "extract"
         assert classify_attachment("Ako postupovať pri vzniku požiaru.pdf", {"id":"uradna_tabula"}) == "skip"
         assert len(sha("test")) == 64
         print("SELF-TEST OK: HTML parser, menu exclusion, link context, date parsing, relevance filter and SHA-256.")
