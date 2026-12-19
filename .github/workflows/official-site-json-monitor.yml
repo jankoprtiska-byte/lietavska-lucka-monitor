@@ -31,7 +31,7 @@ jobs:
       - name: Run offline parser and filter tests
         run: .venv/bin/python official_site_monitor.py --self-test
       - name: Run read-only JSON-first pilot
-        run: .venv/bin/python official_site_monitor.py --max-sources 1
+        run: .venv/bin/python official_site_monitor.py
       - name: Upload pilot report
         if: always()
         uses: actions/upload-artifact@v4
