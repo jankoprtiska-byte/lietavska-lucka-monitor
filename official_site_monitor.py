@@ -332,7 +332,12 @@ def main():
                 continue
             url = absolute
             did = item_id(source["id"], url)
-            old = old_items.get(did, {})
+            old_summary = old_items.get(did, {})
+            old_path = ITEM_DIR / f"{did}.json"
+            old_record = load_json(old_path, {}) if old_path.exists() else {}
+            # The state index is intentionally compact; the item JSON is the source of full text.
+            # Merge the full item record so a skipped download cannot replace it with a text-less summary.
+            old = {**old_summary, **old_record}
             # Preserve previously fetched/extracted content when no new download is needed.
             # Rebuilding this record from link_only defaults would erase the stored PDF text.
             doc = {
