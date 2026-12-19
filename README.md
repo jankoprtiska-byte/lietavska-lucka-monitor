@@ -4,7 +4,7 @@ Repozitár na prírastkové sledovanie obecných oznamov, úradných dokumentov 
 
 ## Aktuálny stav
 
-- **eSMAO:** denný monitor je naplánovaný na 03:30 UTC na cloudovom GitHub Actions runneri. Dňa 19. 12. 2026 zlyhala predbežná kontrola baseline pre nesúlad medzi duplicitným gzip+Base64 súborom a očakávaným formátom. Kód už používa kanonický čitateľný JSON baseline; opravu treba potvrdiť nasledujúcim behom.
+- **eSMAO:** denný monitor je naplánovaný na 03:30 UTC na cloudovom GitHub Actions runneri. Po oprave baseline prešiel beh [50474114456](https://github.com/jankoprtiska-byte/lietavska-lucka-monitor/actions/runs/50474114456) úspešne: 9 aktualít, 198 položiek úradnej tabule, 0 chýb a 1 nová položka.
 - **ŽSK RSS:** denný monitor beží o 03:30 UTC na self-hosted runneri H96. Posledný overený beh 19. 12. 2026: 10/10 feedov, 63 unikátnych položiek, bez nových článkov a bez chyby.
 - **Oficiálny web obce:** JSON-first monitor má aktívny baseline s 55 položkami. Posledný overený beh 19. 12. 2026 skončil úspešne. Workflow zatiaľ nemá denný plánovač; spúšťa sa manuálne alebo pri zmene sledovaného kódu/konfigurácie.
 - **Zasadnutia OZ 2026:** historický archív je kompletný – 25 PDF, 162 strán textu. Denné sledovanie budúcich zasadnutí zatiaľ nie je nasadené.
