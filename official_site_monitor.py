@@ -233,6 +233,8 @@ def main():
         assert "VZN 2/2026" in context
         assert date_hint(context) == "2026-12-15T00:00:00Z"
         assert classify_attachment("VZN 2/2026", {"priority":"high"}) == "extract"
+        assert classify_attachment("Prasnost-CLL.pdf", {"id":"oznamy"}) == "extract"
+        assert classify_attachment("Ako postupovať pri vzniku požiaru.pdf", {"id":"uradna_tabula"}) == "skip"
         assert len(sha("test")) == 64
         print("SELF-TEST OK: HTML parser, menu exclusion, link context, date parsing, relevance filter and SHA-256.")
         return
