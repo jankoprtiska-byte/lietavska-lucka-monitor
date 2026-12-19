@@ -92,7 +92,9 @@ def main():
       "cpu_usage_percent":cpu_pct,"cpu_frequency_hz":freq,
       "temperatures":temperatures(),"memory_bytes":memory(),"disk_root":disk(),
       "network_counters":net,"network_rates":rates,
-      "runner_service":runner
+      "runner_service":runner,
+      "monitor_timer":run(["systemctl","is-active","h96-monitor.timer"]) or "not-installed",
+      "monitor_service":run(["systemctl","is-active","h96-monitor.service"]) or "not-installed"
     }
     day=now.strftime("%Y-%m-%d")
     with (STATE/(day+".jsonl")).open("a",encoding="utf-8") as f:
