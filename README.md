@@ -7,7 +7,7 @@ Repozitár na prírastkové sledovanie obecných oznamov, úradných dokumentov 
 - **eSMAO:** denný monitor je naplánovaný na 03:30 UTC na cloudovom GitHub Actions runneri.
 - **ŽSK RSS:** denný monitor beží o 03:30 UTC na self-hosted runneri H96.
 - **Oficiálny web obce:** JSON-first monitor má aktívny baseline; denný plánovač je nastavený na 02:30 UTC (03:30 v zime / 04:30 v lete).
-- **H96:** pripravuje sa samostatné monitorovanie hardvéru a dostupnosti. Pridaný je read-only diagnostický probe, ktorý overuje senzory, sieť, úložisko a práva používateľa runnera. Trvalý zber, dashboard a watchdog ešte nie sú nasadené.
+- **H96:** pripravený je zberač metrík každých 5 minút, hodinový export histórie, statický dashboard a cloudový watchdog s GitHub Issue upozornením. Read-only probe už úspešne overil CPU/DDR teploty, Ethernet, RAM, disk a stav runnera. Trvalý zberač ešte treba nainštalovať cez root SSH a potvrdiť prvé nasadenie GitHub Pages.
 
 Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PROJECT_STATUS.md). Praktické informácie o spúšťaní a súboroch sú v [prevádzkovej dokumentácii](docs/repository-operations.md).
 
@@ -26,7 +26,7 @@ Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PR
 
 ## H96 – monitoring
 
-Architektúra, metriky, ochrana dát a plán nasadenia sú v [dokumentácii monitorovania H96](docs/h96-monitoring-architecture.md). Diagnostický skript je [h96_health_probe.py](h96_health_probe.py); jeho workflow vytvára krátkodobý artifact s výsledkami. Zatiaľ sa nezverejňuje verejný stav zariadenia a neodosielajú sa upozornenia na výpadok.
+Architektúra a inštalačné pokyny sú v [dokumentácii monitorovania H96](docs/h96-monitoring-architecture.md). Zberač: [h96_monitor.py](h96_monitor.py); inštalátor: [scripts/install_h96_monitor.sh](scripts/install_h96_monitor.sh); hodinový archív: [scripts/archive_h96_metrics.py](scripts/archive_h96_metrics.py); dashboard: [site/h96/index.html](site/h96/index.html). Nasadenie na samotnom boxe a publikovanie GitHub Pages ešte čaká na overenie.
 
 ## Hlavné dátové výstupy
 
