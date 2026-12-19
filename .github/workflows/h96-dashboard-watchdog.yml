@@ -66,8 +66,25 @@ jobs:
               owner, repo, run_id: context.runId, per_page: 100
             });
             const job = data.jobs.find(j => j.name === 'h96-probe');
+            let otherH96JobActive = false;
+            if (job?.status === 'queued') {
+              const activeRuns = await github.rest.actions.listWorkflowRunsForRepo({
+                owner, repo, status:'in_progress', per_page:20
+              });
+              for (const activeRun of activeRuns.data.workflow_runs) {
+                if (activeRun.id === context.runId) continue;
+                const activeJobs = await github.rest.actions.listJobsForWorkflowRun({
+                  owner, repo, run_id:activeRun.id, per_page:100
+                });
+                if (activeJobs.data.jobs.some(j => j.status === 'in_progress' &&
+                    ((j.labels || []).includes('h96-home') || (j.runner_name || '').toLowerCase().includes('h96')))) {
+                  otherH96JobActive = true;
+                  break;
+                }
+              }
+            }
             const online = !!job && (job.status === 'in_progress' ||
-              (job.status === 'completed' && job.conclusion === 'success'));
+              (job.status === 'completed' && job.conclusion === 'success') || otherH96JobActive);
             const title = 'H96 offline – self-hosted runner nedostupný';
             const issues = await github.rest.issues.listForRepo({owner, repo, state:'open', per_page:100});
             const incident = issues.data.find(i => i.title === title && !i.pull_request);
@@ -83,7 +100,7 @@ jobs:
             fs.mkdirSync(out,{recursive:true});
             fs.writeFileSync(out+'/status.json', JSON.stringify({
               generated_at_utc:new Date().toISOString(),
-              runner:{status:online?'online':(job?.status==='in_progress'?'busy':'offline'),
+              runner:{status:otherH96JobActive?'busy':(online?'online':'offline'),
                       job_status:job?.status||'not_found',job_conclusion:job?.conclusion||null}
             },null,2)+'\\n');
       - name: Build dashboard history
