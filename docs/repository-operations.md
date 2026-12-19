@@ -19,9 +19,9 @@ H96 runner sa vyberá podľa labelov self-hosted, linux, ARM64, h96-home. Runner
 
 ## H96 – monitorovanie
 
-Pozri docs/h96-monitoring-architecture.md. Aktuálne je nasadený iba read-only probe h96_health_probe.py, ktorý zisťuje dostupné teplotné zóny, RAM, úložisko, sieťové počítadlá, stav runner služby, routovaciu tabuľku, neinteraktívne sudo a systemd linger. Workflow h96-health-probe.yml vytvára artifact h96-health-capabilities.
+Pozri docs/h96-monitoring-architecture.md. Read-only probe h96_health_probe.py úspešne overil CPU/DDR teploty, RAM, disk, Ethernet a stav runnera. h96_monitor.py je pripravený na 5-minútový systemd timer; inštalátor scripts/install_h96_monitor.sh musí spustiť root cez SSH. Dáta sa ukladajú do /var/lib/h96-monitor pod používateľom github-runner. scripts/archive_h96_metrics.py a workflow h96-telemetry-archive.yml archivujú jednu vzorku za hodinu do data/h96/metrics/.
 
-Probe nemení konfiguráciu zariadenia, neinštaluje službu a nezapisuje trvalú históriu. Pred inštaláciou systemd monitorovacej služby treba vyhodnotiť probe a oprávnenia používateľa. Verejný dashboard a nezávislý watchdog zatiaľ nie sú zapnuté.
+Dashboard je v site/h96/index.html. Cloudový watchdog h96-dashboard-watchdog.yml každých 15 minút skúša kontrolný job na H96 a vytvorí/uzavrie incident v GitHub Issues. Publikovanie závisí od aktivácie GitHub Pages. Zatiaľ nie je potvrdené trvalé nasadenie zberača ani verejnej stránky.
 
 ## Zásady prevádzky
 
