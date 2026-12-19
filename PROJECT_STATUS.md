@@ -647,3 +647,12 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 - Pripravený dashboard site/h96/index.html a cloudový watchdog .github/workflows/h96-dashboard-watchdog.yml (každých 15 minút). Watchdog používa H96 canary job + cloudový job; vyhýba sa runner-list API, ktoré GITHUB_TOKEN nemá oprávnenie volať. Pri dlhšie nedostupnom canary jobe vytvorí jednu GitHub Issue a pri obnovení ju uzavrie.
 - Dashboard deploy cez GitHub Pages ešte čaká na potvrdenie, že Pages je pre repozitár povolené. Priame push/SMS upozornenie zatiaľ nie je nakonfigurované; prvá verzia používa GitHub Issues notifikácie.
 - Kód bol pridaný do repozitára. Collector a archivačný skript prešli testom v H96 workflow run 50478071715; samotná trvalá služba ešte nie je nainštalovaná. Ďalší krok: overiť cloud watchdog/deploy a potom jednorazová root inštalácia cez SSH.
+
+
+### 24.2 Publikovanie dashboardu a watchdog
+
+- Cloudový watchdog používa Actions job na H96 ako canary; GITHUB_TOKEN nemá administration:read na priamy runner-list endpoint, preto sa dostupnosť overuje stavom canary jobu.
+- Pri nedostupnosti po 3 minútach vznikne jedna GitHub Issue priradená vlastníkovi repozitára; po úspešnom návrate H96 sa incident uzavrie.
+- Prvý test deployu 50478154509 potvrdil, že GitHub Pages pre repozitár nie je povolené (404 Get Pages site). Workflow bol upravený tak, aby watchdog zostal aktívny a deploy preskočil, kým Pages nebude aktivované.
+- Na zverejnenie stránky treba raz v GitHub Settings → Pages nastaviť Source na GitHub Actions. Po tejto zmene ďalší 15-minútový beh vykoná deploy.
+- Upozornenie je GitHub Issue priradená vlastníkovi repozitára; email/push doručenie závisí od používateľských GitHub notifikácií.
