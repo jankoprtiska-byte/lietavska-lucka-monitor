@@ -408,6 +408,22 @@ def main():
             changes.append({"item_id": iid, "title": item["title"], "url": item["source_url"],
                             "record_type": item["record_type"], "kind": item["change"]["kind"]})
 
+    # A disappearance is meaningful only after every configured page was fetched.
+    # Keep removed entries in the registry as tombstones so they are reported once,
+    # remain auditable, and can be marked available again if they reappear.
+    removed = []
+    if all_pages_ok and STATE.exists():
+        for iid, prev in old_items.items():
+            if iid not in observed and prev.get("source_status") != "removed":
+                removed.append({
+                    "item_id": iid,
+                    "title": prev.get("title") or iid,
+                    "url": prev.get("source_url", ""),
+                    "record_type": prev.get("record_type", "unknown"),
+                    "kind": "removed"
+                })
+        changes.extend(removed)
+
     report = {
         "checked_at_utc": now, "runner_expected": "H96 Max X3 home runner",
         "mode": "apply" if args.apply else "dry_run",
@@ -425,6 +441,9 @@ def main():
         "candidate_attachments": len(candidate_links),
         "attachment_candidates": candidate_links,
         "items_observed": len(observed), "changes_detected": changes,
+        "items_removed": len(removed),
+        "baseline_active": STATE.exists(),
+        "baseline_item_count": sum(1 for x in old_items.values() if x.get("source_status") != "removed"),
         "complete": all_pages_ok,
         "pages": page_results
     }
@@ -442,6 +461,12 @@ def main():
         HISTORY.touch(exist_ok=True)
         first_run = not STATE.exists()
         registry = dict(old_items)
+        # Mark missing entries as removed only after a complete source scan.
+        for change in removed:
+            old_entry = dict(registry.get(change["item_id"], {}))
+            old_entry["source_status"] = "removed"
+            old_entry["removed_at"] = now
+            registry[change["item_id"]] = old_entry
         if first_run:
             # First complete application is a silent baseline, never a batch of new alerts.
             for item in observed.values():
@@ -453,8 +478,13 @@ def main():
             report["baseline_initialized"] = False
         for iid, item in observed.items():
             registry[iid] = {k: item.get(k) for k in ("item_id","source_url","title","first_seen_at","last_seen_at","text_sha256","content_status","record_type","category")}
+            registry[iid]["source_status"] = "available"
+            registry[iid].pop("removed_at", None)
             (ITEM_DIR / f"{iid}.json").write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        STATE.write_text(json.dumps({"schema_version":"1.0","updated_at":now,"items":registry},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        STATE.write_text(json.dumps({"schema_version":"1.1","updated_at":now,"items":registry},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        report["baseline_active"] = True
+        report["baseline_item_count"] = sum(1 for x in registry.values() if x.get("source_status") != "removed")
+        report["baseline_removed_count"] = sum(1 for x in registry.values() if x.get("source_status") == "removed")
         LATEST.parent.mkdir(parents=True, exist_ok=True)
         LATEST.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
