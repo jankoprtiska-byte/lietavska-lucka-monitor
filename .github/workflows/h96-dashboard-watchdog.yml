@@ -39,6 +39,7 @@ jobs:
           H96_MONITOR_STATE_DIR=/var/lib/h96-monitor python3 h96_monitor.py
           test -s /var/lib/h96-monitor/latest.json
           python3 -c "import json; d=json.load(open('/var/lib/h96-monitor/latest.json')); assert d.get('timestamp_utc'), 'timestamp_utc missing'"
+          cp /var/lib/h96-monitor/latest.json h96-latest-metrics.json
 
       - name: Upload current probe
         if: always()
@@ -47,7 +48,7 @@ jobs:
           name: h96-live-probe
           path: |
             h96-health-probe.json
-            /var/lib/h96-monitor/latest.json
+            h96-latest-metrics.json
           if-no-files-found: warn
           retention-days: 2
 
