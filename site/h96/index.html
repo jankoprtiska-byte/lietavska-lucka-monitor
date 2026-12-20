@@ -45,8 +45,6 @@ async function load(){
   el.className="v status "+(!runnerFresh?"stale":state==="online"?"online":"offline");
   document.getElementById("runner-meta").textContent="Runner h96-home · meranie pred "+(ageMinutes===null?"neznáme":ageMinutes+" min");
   document.getElementById("last").textContent=m.timestamp_utc?new Date(m.timestamp_utc).toLocaleString("sk-SK"):"Zatiaľ bez dát";
-  const measuredAt=m.timestamp_utc?new Date(m.timestamp_utc).getTime():NaN;
-  const ageMinutes=Number.isFinite(measuredAt)?Math.floor((Date.now()-measuredAt)/60000):null;
   const lastMeta=document.getElementById("last-meta");
   lastMeta.textContent=ageMinutes==null?"Bez časovej pečiatky":ageMinutes<0?"čas v budúcnosti":ageMinutes===0?"práve teraz":(ageMinutes>20?"ZASTARANÉ MERANIE · ":"slovenský čas · pred ")+ageMinutes+" min";
   lastMeta.className="small"+(ageMinutes!==null&&ageMinutes>20?" stale":"");
