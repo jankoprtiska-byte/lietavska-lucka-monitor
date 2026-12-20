@@ -1,6 +1,11 @@
 name: H96 – zber meraní a publikovanie stránky
 
 on:
+  push:
+    paths:
+      - ".github/workflows/h96-single-source.yml"
+      - "h96_monitor.py"
+      - "site/h96/index.html"
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
