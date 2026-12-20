@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-20T10:27:09Z",
+  "hostname": "tvbox",
+  "model": "H96 Max X3",
+  "kernel": "6.18.64-meson64",
+  "architecture": "aarch64",
+  "uptime_seconds": 139801,
+  "loadavg": [0.42, 0.15, 0.1],
+  "cpu_usage_percent": 7.4,
+  "cpu_frequency_hz": 1908000000,
+  "temperatures": [
+    {"zone":"thermal_zone0","type":"cpu-thermal","celsius":50.1},
+    {"zone":"thermal_zone1","type":"ddr-thermal","celsius":51.4}
+  ],
+  "memory_bytes":{"MemTotal":3487195136,"MemAvailable":3071795200,"SwapTotal":0,"SwapFree":0},
+  "disk_root":{"total_bytes":30256050176,"used_bytes":1472073728,"free_bytes":27528675328,"used_percent":4.9},
+  "network_counters":{"eth0":{"rx_bytes":627653387,"tx_bytes":76148689},"wlan0":{"rx_bytes":0,"tx_bytes":0}},
+  "network_rates":{"eth0":{"rx_bytes_per_sec":21965.2,"tx_bytes_per_sec":2118.2},"wlan0":{"rx_bytes_per_sec":0.0,"tx_bytes_per_sec":0.0}},
+  "runner_service":"MainPID=4665\nActiveState=active\nSubState=running",
+  "monitor_timer":"active",
+  "monitor_service":"LoadState=loaded\nActiveState=inactive\nSubState=dead"
+}
