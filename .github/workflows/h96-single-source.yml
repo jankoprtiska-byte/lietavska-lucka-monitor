@@ -81,6 +81,9 @@ jobs:
           mkdir -p site/h96
           cp /tmp/h96-measurements.json site/h96/measurements.json
 
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           # Udržujeme samostatnú dátovú vetvu s jediným súborom.
           # Každý nový snapshot nahradí predchádzajúci commit; história je v JSON (90 dní),
           # nie v tisícoch plných Git commitov.
