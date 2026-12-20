@@ -1,0 +1,101 @@
+name: H96 – zber meraní a publikovanie stránky
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: h96-single-source
+  cancel-in-progress: false
+
+jobs:
+  collect-and-publish:
+    runs-on: [self-hosted, linux, ARM64, h96-home]
+    timeout-minutes: 8
+    steps:
+      - name: Checkout web page
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Read local collector and update the single JSON
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s /var/lib/h96-monitor/latest.json
+          git fetch origin h96-data:refs/remotes/origin/h96-data
+          git show origin/h96-data:measurements.json > /tmp/h96-measurements.json
+          python3 - <<'PY'
+          import json
+          from datetime import datetime, timezone, timedelta
+          from pathlib import Path
+
+          source = Path("/var/lib/h96-monitor/latest.json")
+          target = Path("/tmp/h96-measurements.json")
+          sample = json.loads(source.read_text(encoding="utf-8"))
+          stamp = sample.get("timestamp_utc")
+          if not stamp:
+              raise SystemExit("Meranie neobsahuje timestamp_utc.")
+          measured = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+          now = datetime.now(timezone.utc)
+          age = (now - measured).total_seconds()
+          if age < -60 or age > 15 * 60:
+              raise SystemExit(f"Posledné meranie je neaktuálne: {age/60:.1f} min.")
+
+          data = json.loads(target.read_text(encoding="utf-8"))
+          samples = data.get("samples", [])
+          by_stamp = {x.get("timestamp_utc"): x for x in samples if x.get("timestamp_utc")}
+          by_stamp[stamp] = sample
+          cutoff = now - timedelta(days=90)
+          samples = []
+          for item in by_stamp.values():
+              try:
+                  dt = datetime.fromisoformat(item["timestamp_utc"].replace("Z", "+00:00"))
+              except Exception:
+                  continue
+              if dt >= cutoff:
+                  samples.append(item)
+          samples.sort(key=lambda x: x["timestamp_utc"])
+          if not samples:
+              raise SystemExit("Po aktualizácii nezostali žiadne platné vzorky.")
+          data["device"] = "H96 Max X3"
+          data["retention_days"] = 90
+          data["updated_at_utc"] = now.isoformat(timespec="seconds").replace("+00:00", "Z")
+          data["latest"] = samples[-1]
+          data["samples"] = samples
+          target.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+          print(json.dumps({"latest": stamp, "samples": len(samples), "age_minutes": round(age/60, 1)}))
+          PY
+
+          mkdir -p site/h96
+          cp /tmp/h96-measurements.json site/h96/measurements.json
+
+          # Udržujeme samostatnú dátovú vetvu s jediným súborom.
+          # Každý nový snapshot nahradí predchádzajúci commit; história je v JSON (90 dní),
+          # nie v tisícoch plných Git commitov.
+          blob="$(git hash-object -w /tmp/h96-measurements.json)"
+          tree="$(printf '100644 blob %s\tmeasurements.json\n' "$blob" | git mktree)"
+          commit="$(printf 'H96 telemetry snapshot\n' | git commit-tree "$tree")"
+          git push --force origin "$commit:refs/heads/h96-data"
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: collect-and-publish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4
