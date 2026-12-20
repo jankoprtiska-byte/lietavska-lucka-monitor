@@ -16,6 +16,7 @@ on:
 permissions:
   actions: read
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -99,6 +100,45 @@ jobs:
           fi
           printf '{"generated_at_utc":"%s","runner":{"status":"%s","job_status":"completed","job_conclusion":"%s"}}\n' \
             "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$STATUS" "$PROBE_RESULT" > site/h96/status.json
+
+      - name: Manage runner outage incident
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const { data } = await github.rest.actions.listJobsForWorkflowRun({
+              owner, repo, run_id: context.runId, per_page: 100
+            });
+            const probe = data.jobs.find(j => j.name === 'h96-probe');
+            const online = probe?.status === 'completed' && probe?.conclusion === 'success';
+            const title = 'H96 offline – self-hosted runner nedostupný';
+            const issues = await github.rest.issues.listForRepo({
+              owner, repo, state: 'open', per_page: 100
+            });
+            const incident = issues.data.find(i => i.title === title && !i.pull_request);
+            if (!online && !incident) {
+              const body = [
+                'H96 runner neprijal kontrolnú úlohu alebo kontrolná úloha zlyhala.',
+                '',
+                'Čas kontroly UTC: ' + new Date().toISOString(),
+                'Stav úlohy: ' + (probe?.status || 'not_found'),
+                'Záver: ' + (probe?.conclusion || 'none'),
+                '',
+                'Upozornenie sa vytvorí iba raz na jeden incident.'
+              ].join('\\n');
+              await github.rest.issues.create({
+                owner, repo, title, assignees: [owner], body
+              });
+            } else if (online && incident) {
+              await github.rest.issues.createComment({
+                owner, repo, issue_number: incident.number,
+                body: 'H96 kontrolná úloha sa opäť úspešne spustila. Čas obnovenia UTC: ' + new Date().toISOString()
+              });
+              await github.rest.issues.update({
+                owner, repo, issue_number: incident.number, state: 'closed'
+              });
+            }
 
       - name: Download current H96 telemetry sample
         uses: actions/download-artifact@v4
