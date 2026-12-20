@@ -120,13 +120,13 @@ jobs:
             const incident = issues.data.find(i => i.title === title && !i.pull_request);
             if (!online && !incident) {
               await github.rest.issues.create({owner, repo, title, assignees:[owner],
-                body: 'H96 runner neprijal kontrolnú úlohu ani po krátkom kontrolnom intervale. Môže byť vypnutý, odpojený alebo obsadený inou úlohou.
+                body: `H96 runner neprijal kontrolnú úlohu ani po krátkom kontrolnom intervale. Môže byť vypnutý, odpojený alebo obsadený inou úlohou.
 
-Čas kontroly UTC: '+new Date().toISOString()+'
-Stav kontrolnej úlohy: '+(job?.status || 'not_found')+'
-Záver: '+(job?.conclusion || 'none')+'
+Čas kontroly UTC: ${new Date().toISOString()}
+Stav kontrolnej úlohy: ${job?.status || 'not_found'}
+Záver: ${job?.conclusion || 'none'}
 
-Upozornenie sa vytvorí iba raz na jeden incident.'});
+Upozornenie sa vytvorí iba raz na jeden incident.`});
             } else if (online && incident) {
               await github.rest.issues.createComment({owner, repo, issue_number:incident.number,
                 body:'H96 kontrolná úloha sa opäť úspešne spustila. Čas obnovenia UTC: '+new Date().toISOString()});
