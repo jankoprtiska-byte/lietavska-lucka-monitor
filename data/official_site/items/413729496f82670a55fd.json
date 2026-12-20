@@ -3,17 +3,17 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517054",
   "title": "verejna-vyhlaska-L-Lucka-pokracovanie-v-pracach.pdf (PDF 163.3 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-20T06:01:45.696725+00:00",
+  "last_seen_at": "2026-12-20T08:29:34.953341+00:00",
   "text_sha256": "fa9d4b55b946af859cb8127360dd78f20d1f813e12b64eb4792f7bce7b82b645",
   "content_status": "text_extracted",
   "record_type": "official_notice",
   "category": "uradna_tabula",
+  "source_status": "available",
   "schema_version": "1.0",
   "source": "official_site",
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517054",
   "discovered_on": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
   "published_at": "2026-12-18T00:00:00Z",
-  "source_status": "available",
   "content_type": null,
   "source_sha256": null,
   "text": null,
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-20T06:01:45.696725+00:00"
+    "detected_at": "2026-12-20T08:29:34.953341+00:00"
   }
 }
