@@ -35,7 +35,7 @@ const fmtBytes=n=>{if(n==null)return"—";let u=["B","kB","MB","GB","TB"],i=0;wh
 const dur=s=>{if(!Number.isFinite(s))return"—";let d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?d+" d ":"")+h+" h "+m+" min"};
 async function load(){
  try{
-  const [s,m,h]=await Promise.all([fetch("status.json?v="+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch("https://raw.githubusercontent.com/jankoprtiska-byte/lietavska-lucka-monitor/main/data/h96/latest.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Aktuálne JSON nie je dostupné ("+r.status+")");return r.json()}),fetch("history.json?v="+Date.now()).then(r=>r.ok?r.json():{samples:[]}).catch(()=>({samples:[]}))]);
+  const [s,m,h]=await Promise.all([fetch("status.json?v="+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch("latest-metrics.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Aktuálne JSON nie je dostupné ("+r.status+")");return r.json()}),fetch("history.json?v="+Date.now()).then(r=>r.ok?r.json():{samples:[]}).catch(()=>({samples:[]}))]);
   const state=(m.runner_service||"").includes("ActiveState=active")?"online":"offline";
   const el=document.getElementById("runner");
   const measuredAt=m.timestamp_utc?new Date(m.timestamp_utc).getTime():NaN;
