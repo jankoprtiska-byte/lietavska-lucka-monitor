@@ -78,7 +78,7 @@ result = {
     "runner_service": command(["systemctl","show","actions.runner.jankoprtiska-byte-lietavska-lucka-monitor.h96-max-x3.service",
                                "--property=ActiveState,SubState,MainPID,ActiveEnterTimestamp","--no-pager"]),
     "monitor_timer": command(["systemctl","is-active","h96-monitor.timer"]),
-    "monitor_service": command(["systemctl","is-active","h96-monitor.service"]),
+    "monitor_service": command(["systemctl","is-active","h96-monitor.service"]),\n    "publisher_timer": command(["systemctl","is-active","h96-publish.timer"]),\n    "publisher_token_readable": Path("/etc/h96-monitor/github-token").is_file() and os.access("/etc/h96-monitor/github-token", os.R_OK),
     "sudo_noninteractive": command(["sudo","-n","true"]),
     "systemd_user_linger": command(["loginctl","show-user","github-runner","--property=Linger","--no-pager"]),
     "thermal_zones_raw": command(["sh","-c","for f in /sys/class/thermal/thermal_zone*/type; do echo \"$f: $(cat \"$f\")\"; done"]),
