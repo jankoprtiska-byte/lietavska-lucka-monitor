@@ -6,7 +6,10 @@ on:
       - ".github/workflows/h96-dashboard-watchdog.yml"
       - "site/h96/index.html"
       - "scripts/build_h96_dashboard.py"
-      - "data/h96/metrics/**"\n      - "data/h96/latest.json"\n      - "scripts/publish_h96_telemetry.py"\n      - "scripts/install_h96_monitor.sh"
+      - "data/h96/metrics/**"
+      - "data/h96/latest.json"
+      - "scripts/publish_h96_telemetry.py"
+      - "scripts/install_h96_monitor.sh"
   schedule:
     - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch:
@@ -56,6 +59,7 @@ jobs:
       - name: Archive local 15-minute telemetry
         run: |
           python3 scripts/archive_h96_metrics.py
+          if [ -f /var/lib/h96-monitor/latest.json ]; then cp /var/lib/h96-monitor/latest.json data/h96/latest.json; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/h96/metrics/ data/h96/latest.json
@@ -116,7 +120,13 @@ jobs:
             const incident = issues.data.find(i => i.title === title && !i.pull_request);
             if (!online && !incident) {
               await github.rest.issues.create({owner, repo, title, assignees:[owner],
-                body: 'H96 runner neprijal kontrolnú úlohu ani po krátkom kontrolnom intervale. Môže byť vypnutý, odpojený alebo obsadený inou úlohou.\n\nČas kontroly UTC: '+new Date().toISOString()+'\nStav kontrolnej úlohy: '+(job?.status || 'not_found')+'\nZáver: '+(job?.conclusion || 'none')+'\n\nUpozornenie sa vytvorí iba raz na jeden incident.'});
+                body: 'H96 runner neprijal kontrolnú úlohu ani po krátkom kontrolnom intervale. Môže byť vypnutý, odpojený alebo obsadený inou úlohou.
+
+Čas kontroly UTC: '+new Date().toISOString()+'
+Stav kontrolnej úlohy: '+(job?.status || 'not_found')+'
+Záver: '+(job?.conclusion || 'none')+'
+
+Upozornenie sa vytvorí iba raz na jeden incident.'});
             } else if (online && incident) {
               await github.rest.issues.createComment({owner, repo, issue_number:incident.number,
                 body:'H96 kontrolná úloha sa opäť úspešne spustila. Čas obnovenia UTC: '+new Date().toISOString()});
@@ -128,7 +138,8 @@ jobs:
               generated_at_utc:new Date().toISOString(),
               runner:{status:otherH96JobActive?'busy':(online?'online':'offline'),
                       job_status:job?.status||'not_found',job_conclusion:job?.conclusion||null}
-            },null,2)+'\n');
+            },null,2)+'
+');
       - name: Download current H96 telemetry sample
         uses: actions/download-artifact@v4
         continue-on-error: true
