@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T10:33:53.869192+00:00",
+  "checked_at_utc": "2026-12-20T06:00:13.060063+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
@@ -426,7 +426,25 @@
     }
   ],
   "items_observed": 55,
-  "changes_detected": [],
+  "changes_detected": [
+    {
+      "item_id": "21f5d7f8aad6833132cf",
+      "title": "Oznamy | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    },
+    {
+      "item_id": "0fa192de9e5daae7b20d",
+      "title": "VZN | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/vzn-0.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    }
+  ],
+  "items_removed": 0,
+  "baseline_active": true,
+  "baseline_item_count": 55,
   "complete": true,
   "pages": [
     {
@@ -538,5 +556,6 @@
       "error": null
     }
   ],
-  "baseline_initialized": false
+  "baseline_initialized": false,
+  "baseline_removed_count": 0
 }

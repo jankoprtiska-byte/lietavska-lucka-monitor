@@ -1,611 +1,666 @@
 {
-  "schema_version": "1.0",
-  "updated_at": "2026-12-19T10:33:53.869192+00:00",
+  "schema_version": "1.1",
+  "updated_at": "2026-12-20T06:00:13.060063+00:00",
   "items": {
     "21f5d7f8aad6833132cf": {
       "item_id": "21f5d7f8aad6833132cf",
       "source_url": "https://www.lietavskalucka.sk/oznamy-0.html",
       "title": "Oznamy | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
-      "text_sha256": "f2e75f3b77e6df6daafd837bcf9d2022bd7b43f77cee8cffafddcb0ffea050c3",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
+      "text_sha256": "d32946168b2a4a896b8423fd8ad05d069f0344f2652ab558141e439496c7610e",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "ef64cb13a4416795af06": {
       "item_id": "ef64cb13a4416795af06",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515733",
       "title": "prerusena_el_energia_14_01_2027.pdf (PDF 530.4 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "1d956973df4eccfa6b63": {
       "item_id": "1d956973df4eccfa6b63",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2514753",
       "title": "prerusena_el_energia_12_01_2027.pdf (PDF 520.1 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "7e7afbcfa2877944cc8d": {
       "item_id": "7e7afbcfa2877944cc8d",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2514067",
       "title": "2027_01_13_prerusenie_el_energie.pdf (PDF 535 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "ca8299501eede4eb56a5": {
       "item_id": "ca8299501eede4eb56a5",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2512381",
       "title": "Priloha-c-1-Oznamenie-o-zmene-ceny.pdf (PDF 421.8 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "f89f93dc9a28749dae90": {
       "item_id": "f89f93dc9a28749dae90",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2512380",
       "title": "Priloha-c-2-Informacie-o-odpocte-vodomeru.pdf (PDF 383.9 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "f17e5b9be376a2b4f948": {
       "item_id": "f17e5b9be376a2b4f948",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
       "title": "List-otazky-Lietavska-Lucka.pdf (PDF 1.3 MB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "0734b5a2611bb9068aee": {
       "item_id": "0734b5a2611bb9068aee",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399173",
       "title": "Prasnost-CLL.pdf (PDF 107.9 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "e749a27a6eb1acb1c40bd37cd31e0d042a5ebf6f941a4ced4ccb40ae262a4e9c",
       "content_status": "text_extracted",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "82799af34e00fc9d66aa": {
       "item_id": "82799af34e00fc9d66aa",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1362320",
       "title": "registracny_formular.pdf (PDF 197.5 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "d6196f5106230dcd278f": {
       "item_id": "d6196f5106230dcd278f",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2196121",
       "title": "clanok_optika-vo-vasej-obci_febr25.pdf (PDF 118.7 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "94b0e0a08856bd21fa4a": {
       "item_id": "94b0e0a08856bd21fa4a",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1294663",
       "title": "potvrdenia_vypisy.pdf (PDF 370.6 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "7853327660170be5bdad": {
       "item_id": "7853327660170be5bdad",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1560646",
       "title": "Narok-na-dotaciu-na-stravu-a-danovy-bonus.pdf (PDF 353.2 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "notice",
-      "category": "oznamy"
+      "category": "oznamy",
+      "source_status": "available"
     },
     "eb9477e1dc6b49ea443d": {
       "item_id": "eb9477e1dc6b49ea443d",
       "source_url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
       "title": "Úradná tabuľa | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "e3b35d56d9e6d1dafe696e67605465dff290b0f7fd1daaf7f62dea77ade91860",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "aa50696c49b7c1e30c3d": {
       "item_id": "aa50696c49b7c1e30c3d",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2519008",
       "title": "informacia-pre-verejnost-turie-pdf.pdf (PDF 102 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "413729496f82670a55fd": {
       "item_id": "413729496f82670a55fd",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517054",
       "title": "verejna-vyhlaska-L-Lucka-pokracovanie-v-pracach.pdf (PDF 163.3 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "fa9d4b55b946af859cb8127360dd78f20d1f813e12b64eb4792f7bce7b82b645",
       "content_status": "text_extracted",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "9a67d372af5939838f5f": {
       "item_id": "9a67d372af5939838f5f",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517053",
       "title": "Situacia-LL.pdf (PDF 330.8 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "511ca9af2067bf3a6e39": {
       "item_id": "511ca9af2067bf3a6e39",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2514936",
       "title": "Rozhodnutie.pdf (PDF 252.1 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "c0fd308747374de01fc4f07c56368a08feebda6eb622abc689d7530325c69c8c",
       "content_status": "text_extracted",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "e60624aca04954eae042": {
       "item_id": "e60624aca04954eae042",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2510444",
       "title": "OU-ZA-OCDPK-2026-070677-9-KRI-Kolaudacne-rozhodnutie-stavby-I-64-Porubka.pdf (PDF 189.9 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "580bad600c2cd96322f441a4c39b3fa5691d4e50d102b49a10e25ead82644cf5",
       "content_status": "text_extracted",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "1d9619c73307d971e7bf": {
       "item_id": "1d9619c73307d971e7bf",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2510442",
       "title": "01_predl-pr-uz-34596.pdf (PDF 357.8 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "1ae25e1501a1cf88e7e4": {
       "item_id": "1ae25e1501a1cf88e7e4",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2497246",
       "title": "2027_priloha_navrh.pdf (PDF 129.6 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "13fbed03c67ed7c88c1c": {
       "item_id": "13fbed03c67ed7c88c1c",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2497244",
       "title": "dovodova-sprava-2027.pdf (PDF 413.2 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "cc55c61ffd95f04b7f77": {
       "item_id": "cc55c61ffd95f04b7f77",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482633",
       "title": "zverejnenie_zameru_nebusova.pdf (PDF 202.5 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "5b8dce785fecb00e90cb": {
       "item_id": "5b8dce785fecb00e90cb",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2358209",
       "title": "Lietavska-Lucka-Oznamenie-o-zacati-stavby-Vyhlaska.pdf (PDF 126.6 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "763e3a30150295137fdcf0fef8290a355f9e179c78197d78cea7e1e21c0b0cbe",
       "content_status": "text_extracted",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "e41f43482b7fe03102a1": {
       "item_id": "e41f43482b7fe03102a1",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329664",
       "title": "stat_zistovanie_RU_25.pdf (PDF 939.8 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "official_notice",
-      "category": "uradna_tabula"
+      "category": "uradna_tabula",
+      "source_status": "available"
     },
     "4e59b7df673e1f161221": {
       "item_id": "4e59b7df673e1f161221",
       "source_url": "https://www.lietavskalucka.sk/zasadnutie.html",
       "title": "Zasadnutie | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "5f5496e5634a9bbbfe315a46d64fbf3eb5cb52af4d2a870e83ccdb32edca4acd",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "zastupitelstvo"
+      "category": "zastupitelstvo",
+      "source_status": "available"
     },
     "0fa192de9e5daae7b20d": {
       "item_id": "0fa192de9e5daae7b20d",
       "source_url": "https://www.lietavskalucka.sk/vzn-0.html",
       "title": "VZN | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
-      "text_sha256": "55391cee5af611b7f282ea28c9e040d69108e7110c5b9982a434aa9af6049b54",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
+      "text_sha256": "d859455d17b1e88c261cd6b99383762fef634dd4d234327dea0d473152e469e1",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "vzn"
+      "category": "vzn",
+      "source_status": "available"
     },
     "8355d9de0a18a1b83ac9": {
       "item_id": "8355d9de0a18a1b83ac9",
       "source_url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
       "title": "Rozpočet obce | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "e1a5d305a36824137b91eee4961e4d5da41b2b93243b1266554e3d793923d6f3",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "312dd12ae8950cab6bca": {
       "item_id": "312dd12ae8950cab6bca",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2474918",
       "title": "Rozpočtový harmonogram na rok 2026",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "7add552a6700df28d08b": {
       "item_id": "7add552a6700df28d08b",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329332",
       "title": "Schválený rozpočet obce na rok 2026",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "985aa6a6c9bef5e9dc742bff43fb25735d19e3238180e02c8358c3ebf82dd251",
       "content_status": "text_extracted",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "febba06c6503bef9ddec": {
       "item_id": "febba06c6503bef9ddec",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329331",
       "title": "Schválený rozpočet obce na rok 2026",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "cb44b6569cbb4ff947032a5e4720fd46fdd3541a107d5b11c636acb6db3c6e66",
       "content_status": "text_extracted",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "929b51505da474bdc7f9": {
       "item_id": "929b51505da474bdc7f9",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2454883",
       "title": "Záverečný účet obce za rok 2025",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "ecc9c3b5a6238f55ab86e6baf2285f59a0172f471bf6b353edbae437c951b433",
       "content_status": "text_extracted",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "62026dac6843669955eb": {
       "item_id": "62026dac6843669955eb",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2158196",
       "title": "Schválený rozpočet obce na rok 2025",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "5504b4b2e2c588018f929097829808d5ed6f2f4bbda7dfd03203ca0a0b7a4b6c",
       "content_status": "text_extracted",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "ca857955e13234768840": {
       "item_id": "ca857955e13234768840",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2251781",
       "title": "Rozpočtový harmonogram na rok 2025",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "879ccc22ba03dbd8f725": {
       "item_id": "879ccc22ba03dbd8f725",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359311",
       "title": "Čerpanie rozpočtu k 31. 12. 2025",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "cb179798e85129a13c63": {
       "item_id": "cb179798e85129a13c63",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1240991",
       "title": "Rozpočet - dôvodová správa",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "fcdd32203ae91be40f08982ace206fda9a6bdb7c66e32baf484d640572a48e1f",
       "content_status": "text_extracted",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "729d6cf3814cb27d04ea": {
       "item_id": "729d6cf3814cb27d04ea",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1238180",
       "title": "Hodnotiaca správa rozpočtu obce",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "b078e769292214708626": {
       "item_id": "b078e769292214708626",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1238183",
       "title": "Rozpočtový harmonogram",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "budget",
-      "category": "rozpocet"
+      "category": "rozpocet",
+      "source_status": "available"
     },
     "0f94b607c220003c12e7": {
       "item_id": "0f94b607c220003c12e7",
       "source_url": "https://www.lietavskalucka.sk/dokumenty-obce.html",
       "title": "Dokumenty obce | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "30ebda46bc1229285bf828c215f788546b6aa18e85eb0e088a88845cec751990",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "dokumenty_obce"
+      "category": "dokumenty_obce",
+      "source_status": "available"
     },
     "f4dc0f9bc88c503f4335": {
       "item_id": "f4dc0f9bc88c503f4335",
       "source_url": "https://www.lietavskalucka.sk/stavebny-urad.html",
       "title": "Stavebný úrad | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "c925efa688cf01fde8a9a6bcd6eeb411fc7cf4ac8366a37cb525189257e78352",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "stavebne_konania"
+      "category": "stavebne_konania",
+      "source_status": "available"
     },
     "19ef244c99298060c05f": {
       "item_id": "19ef244c99298060c05f",
       "source_url": "https://www.lietavskalucka.sk/ochrana-ovzdusia.html",
       "title": "Ochrana ovzdušia | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "2bef002cd5870ecdcbfa03cedd9f3a43ff1ef3c47121172ec5cfcbfdfe004e3d",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "zivotne_prostredie"
+      "category": "zivotne_prostredie",
+      "source_status": "available"
     },
     "1e9f2d5389cbbbd6c053": {
       "item_id": "1e9f2d5389cbbbd6c053",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=581422",
       "title": "Žiadosť o súhlas na vydanie povolenia stavby stacionárneho zdroja (DOCX 16.8 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "other",
-      "category": "zivotne_prostredie"
+      "category": "zivotne_prostredie",
+      "source_status": "available"
     },
     "221888c6b41ecf7d1da2": {
       "item_id": "221888c6b41ecf7d1da2",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161421",
       "title": "ziadost_povolenie_stavby_MZZ.odt (ODT 9.8 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "other",
-      "category": "zivotne_prostredie"
+      "category": "zivotne_prostredie",
+      "source_status": "available"
     },
     "9c9cfb278a300834df04": {
       "item_id": "9c9cfb278a300834df04",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=581423",
       "title": "ziadost_povolenie_stavby_MZZ.pdf (PDF 207.6 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "198a5ca6dbba176cb9c04250ee86566fdda3704a1c0415f83426b48aae10d987",
       "content_status": "text_extracted",
       "record_type": "other",
-      "category": "zivotne_prostredie"
+      "category": "zivotne_prostredie",
+      "source_status": "available"
     },
     "f25fb2197fe4a0031910": {
       "item_id": "f25fb2197fe4a0031910",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=563778",
       "title": "Žiadosť o súhlas na trvalé užívanie stacionárneho zdroja (DOCX 16.7 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "other",
-      "category": "zivotne_prostredie"
+      "category": "zivotne_prostredie",
+      "source_status": "available"
     },
     "179b71230cbcb941d018": {
       "item_id": "179b71230cbcb941d018",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161422",
       "title": "ziadost_uzivanie_stavby_MZZ.odt (ODT 10.2 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "other",
-      "category": "zivotne_prostredie"
+      "category": "zivotne_prostredie",
+      "source_status": "available"
     },
     "5d3a8a53caa5aef09c85": {
       "item_id": "5d3a8a53caa5aef09c85",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=563777",
       "title": "ziadost_uzivanie_stavby_MZZ.pdf (PDF 204 kB)",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": null,
       "content_status": "link_only",
       "record_type": "other",
-      "category": "zivotne_prostredie"
+      "category": "zivotne_prostredie",
+      "source_status": "available"
     },
     "ba363ef94b760fe79324": {
       "item_id": "ba363ef94b760fe79324",
       "source_url": "https://www.lietavskalucka.sk/informacie.html",
       "title": "Informácie | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "abc529e92398712aa09c8595ae57f5e519b4400c4d77ef48a3146e0ce87e3d4d",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "informacie"
+      "category": "informacie",
+      "source_status": "available"
     },
     "a8cd6678d519ecfe6c40": {
       "item_id": "a8cd6678d519ecfe6c40",
       "source_url": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
       "title": "Hlavná kontrolórka | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "153e9a8352ae582aba20cba4de810d3d427b7be3cee158b6b868bec651fb4ad0",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "kontrola_hospodarenia"
+      "category": "kontrola_hospodarenia",
+      "source_status": "available"
     },
     "ae05802df1b55ac99dbf": {
       "item_id": "ae05802df1b55ac99dbf",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2500550",
       "title": "Návrh plánu kontrolnej činnosti hlavného kontrolóra na 1. polrok 2027",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "107b986b7ca51ceacdc1a1fdb9e0fe7d3a0a944cafed7c6b03391ea47dc98b65",
       "content_status": "text_extracted",
       "record_type": "other",
-      "category": "kontrola_hospodarenia"
+      "category": "kontrola_hospodarenia",
+      "source_status": "available"
     },
     "07f8d9fbc02c620d60c0": {
       "item_id": "07f8d9fbc02c620d60c0",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2432758",
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2026",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "8698d585ee7563585981536cc448b4ab0b00e63d2b4cbb12cebe3655b1fc58c1",
       "content_status": "text_extracted",
       "record_type": "other",
-      "category": "kontrola_hospodarenia"
+      "category": "kontrola_hospodarenia",
+      "source_status": "available"
     },
     "84a14a78e0676fe3b053": {
       "item_id": "84a14a78e0676fe3b053",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2337734",
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2026",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "dfe894beb744213184afe06d8f0bf002b910db7343c846e96bb20c6b0836ad0b",
       "content_status": "text_extracted",
       "record_type": "other",
-      "category": "kontrola_hospodarenia"
+      "category": "kontrola_hospodarenia",
+      "source_status": "available"
     },
     "533428fa30cfe1315266": {
       "item_id": "533428fa30cfe1315266",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2236870",
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2025",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "e6c9019ba103fd8a12b13ff451f0b1c2bd6c5ff4f4a65435072f799e577dd4a4",
       "content_status": "text_extracted",
       "record_type": "other",
-      "category": "kontrola_hospodarenia"
+      "category": "kontrola_hospodarenia",
+      "source_status": "available"
     },
     "d37ac1ec27d7985fca7c": {
       "item_id": "d37ac1ec27d7985fca7c",
       "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2226639",
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2025",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "97ca7f63f48c2140e3eb70a5bd1e74278131253a849a6cc6e7d5a606b5f28111",
       "content_status": "text_extracted",
       "record_type": "other",
-      "category": "kontrola_hospodarenia"
+      "category": "kontrola_hospodarenia",
+      "source_status": "available"
     },
     "14269d9697ca79e434d4": {
       "item_id": "14269d9697ca79e434d4",
       "source_url": "https://www.lietavskalucka.sk/zmluvy.html",
       "title": "Zmluvy | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "fc3148dc6d82a234e55110e9f733770ed49997b137adc98fa443092b861f3d46",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "zmluvy"
+      "category": "zmluvy",
+      "source_status": "available"
     },
     "0207d2a6ec86ba664a83": {
       "item_id": "0207d2a6ec86ba664a83",
       "source_url": "https://www.lietavskalucka.sk/profil-verejneho-obstaravatela-1.html",
       "title": "Profil verejného obstarávateľa | Lietavská Lúčka",
       "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-      "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+      "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
       "text_sha256": "47485a386ea42edbec384c2211faed2bbfe1e9e05f071461288f7d18438c56e9",
       "content_status": "text_extracted",
       "record_type": "web_page",
-      "category": "verejne_obstaravanie"
+      "category": "verejne_obstaravanie",
+      "source_status": "available"
     }
   }
 }

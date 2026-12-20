@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1240991",
   "title": "Rozpočet - dôvodová správa",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-19T10:33:53.869192+00:00",
+  "last_seen_at": "2026-12-20T06:00:13.060063+00:00",
   "text_sha256": "fcdd32203ae91be40f08982ace206fda9a6bdb7c66e32baf484d640572a48e1f",
   "content_status": "text_extracted",
   "record_type": "budget",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-19T10:33:53.869192+00:00"
+    "detected_at": "2026-12-20T06:00:13.060063+00:00"
   }
 }
