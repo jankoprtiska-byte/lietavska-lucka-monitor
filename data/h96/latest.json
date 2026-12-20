@@ -1,45 +1,45 @@
 {
-  "timestamp_utc": "2026-12-20T13:39:38Z",
+  "timestamp_utc": "2026-12-20T13:40:55Z",
   "hostname": "tvbox",
   "model": "H96 Max X3",
   "kernel": "6.18.64-meson64",
   "architecture": "aarch64",
-  "uptime_seconds": 151350,
+  "uptime_seconds": 151427,
   "loadavg": [
-    0.47,
-    0.21,
-    0.07
+    0.52,
+    0.28,
+    0.11
   ],
-  "cpu_usage_percent": 8.7,
+  "cpu_usage_percent": 11.8,
   "cpu_frequency_hz": 1908000000,
   "temperatures": [
     {
       "zone": "thermal_zone0",
       "type": "cpu-thermal",
-      "celsius": 50.0
+      "celsius": 50.3
     },
     {
       "zone": "thermal_zone1",
       "type": "ddr-thermal",
-      "celsius": 51.3
+      "celsius": 51.4
     }
   ],
   "memory_bytes": {
     "MemTotal": 3487195136,
-    "MemAvailable": 3058970624,
+    "MemAvailable": 3062829056,
     "SwapTotal": 0,
     "SwapFree": 0
   },
   "disk_root": {
     "total_bytes": 30256050176,
-    "used_bytes": 1481519104,
-    "free_bytes": 27519229952,
+    "used_bytes": 1481756672,
+    "free_bytes": 27518992384,
     "used_percent": 4.9
   },
   "network_counters": {
     "eth0": {
-      "rx_bytes": 649361437,
-      "tx_bytes": 78269817
+      "rx_bytes": 652440344,
+      "tx_bytes": 78607254
     },
     "wlan0": {
       "rx_bytes": 0,
@@ -48,8 +48,8 @@
   },
   "network_rates": {
     "eth0": {
-      "rx_bytes_per_sec": 29700.1,
-      "tx_bytes_per_sec": 3344.8
+      "rx_bytes_per_sec": 39989.2,
+      "tx_bytes_per_sec": 4382.7
     },
     "wlan0": {
       "rx_bytes_per_sec": 0.0,
