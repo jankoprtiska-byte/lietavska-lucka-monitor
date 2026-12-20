@@ -33,6 +33,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          # Spusti skutočné meranie cez systémovú službu H96.
+          # systemctl start počká na dokončenie oneshot služby.
+          sudo -n systemctl start h96-monitor.service
           test -s /var/lib/h96-monitor/latest.json
           git fetch origin h96-data:refs/remotes/origin/h96-data
           git show origin/h96-data:measurements.json > /tmp/h96-measurements.json
