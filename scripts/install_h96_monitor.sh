@@ -7,7 +7,7 @@ fi
 REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 id github-runner >/dev/null 2>&1 || { echo "Používateľ github-runner neexistuje."; exit 1; }
 install -d -o github-runner -g github-runner -m 0750 /opt/h96-monitor /var/lib/h96-monitor
-install -o root -g root -m 0755 "$REPO_DIR/h96_monitor.py" /opt/h96-monitor/h96_monitor.py
+install -o root -g root -m 0755 "$REPO_DIR/h96_monitor.py" /opt/h96-monitor/h96_monitor.py\ninstall -o root -g root -m 0755 "$REPO_DIR/scripts/publish_h96_telemetry.py" /opt/h96-monitor/publish_h96_telemetry.py
 cat >/etc/systemd/system/h96-monitor.service <<'UNIT'
 [Unit]
 Description=H96 hardware telemetry collector
