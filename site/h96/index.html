@@ -64,7 +64,7 @@ async function load(){
   setText("net-meta","RX "+fmtBytes(rate.rx_bytes_per_sec)+"/s · TX "+fmtBytes(rate.tx_bytes_per_sec)+"/s");
   const rows=[
    ["Model",m.model||data.device||"H96 Max X3"],["Kernel",m.kernel],["Architektúra",m.architecture],
-   ["Zaťaženie systému",(m.loadavg||[]).join(" / ")],["CPU frekvencia",m.cpu_frequency_hz?fmtBytes(m.cpu_frequency_hz)+"Hz":"—"],
+   ["Zaťaženie systému",(m.loadavg||[]).join(" / ")],["CPU frekvencia",m.cpu_frequency_hz?(m.cpu_frequency_hz/1e9).toFixed(2)+" GHz":"—"],
    ["Monitorovací timer",m.monitor_timer],["Runner služba",m.runner_service],
    ["RAM celkom",fmtBytes(mem.MemTotal)],["Swap",fmtBytes(mem.SwapTotal)],
    ["Disk celkom",fmtBytes(disk.total_bytes)],["Ethernet RX",fmtBytes(net.rx_bytes)],["Ethernet TX",fmtBytes(net.tx_bytes)]
