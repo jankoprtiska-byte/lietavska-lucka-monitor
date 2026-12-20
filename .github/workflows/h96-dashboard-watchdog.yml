@@ -1,4 +1,4 @@
-name: H96 status dashboard and outage watchdog
+name: H96 status dashboard and telemetry publisher
 
 on:
   push:
@@ -6,10 +6,9 @@ on:
       - ".github/workflows/h96-dashboard-watchdog.yml"
       - "site/h96/index.html"
       - "scripts/build_h96_dashboard.py"
+      - "scripts/archive_h96_metrics.py"
       - "data/h96/metrics/**"
       - "data/h96/latest.json"
-      - "scripts/publish_h96_telemetry.py"
-      - "scripts/install_h96_monitor.sh"
   schedule:
     - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch:
@@ -17,7 +16,6 @@ on:
 permissions:
   actions: read
   contents: write
-  issues: write
   pages: write
   id-token: write
 
@@ -28,24 +26,20 @@ concurrency:
 jobs:
   h96-probe:
     runs-on: [self-hosted, linux, ARM64, h96-home]
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
       - name: Collect current H96 state
         run: |
+          set -euo pipefail
           python3 h96_health_probe.py | tee h96-health-probe.json
-          # Take a fresh telemetry sample during every watchdog run.
-          # This prevents the public dashboard from relying on a stale
-          # systemd-timer snapshot if that timer has stopped or lagged.
           H96_MONITOR_STATE_DIR=/var/lib/h96-monitor python3 h96_monitor.py
-          if [ -f /var/lib/h96-monitor/latest.json ]; then
-            cp /var/lib/h96-monitor/latest.json h96-latest-metrics.json
-          else
-            echo "Persistent collector is not installed yet."
-            echo '{}' > h96-latest-metrics.json
-          fi
+          test -s /var/lib/h96-monitor/latest.json
+          python3 -c "import json; d=json.load(open('/var/lib/h96-monitor/latest.json')); assert d.get('timestamp_utc'), 'timestamp_utc missing'"
+
       - name: Upload current probe
         if: always()
         uses: actions/upload-artifact@v4
@@ -53,29 +47,34 @@ jobs:
           name: h96-live-probe
           path: |
             h96-health-probe.json
-            h96-latest-metrics.json
+            /var/lib/h96-monitor/latest.json
           if-no-files-found: warn
           retention-days: 2
-      - name: Archive local 15-minute telemetry
+
+      - name: Archive telemetry and publish latest.json
         run: |
+          set -euo pipefail
+          mkdir -p data/h96
+          cp /var/lib/h96-monitor/latest.json data/h96/latest.json
           python3 scripts/archive_h96_metrics.py
-          if [ -f /var/lib/h96-monitor/latest.json ]; then cp /var/lib/h96-monitor/latest.json data/h96/latest.json; fi
+          python3 -c "import json; d=json.load(open('data/h96/latest.json')); print('Publishing sample:', d['timestamp_utc'])"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/h96/metrics/ data/h96/latest.json
+          git add data/h96/latest.json data/h96/metrics/
           if git diff --cached --quiet; then
-            echo "No new 15-minute telemetry samples."
-          else
-            git commit -m "chore: archive 15-minute H96 telemetry"
-            for attempt in 1 2 3; do
-              git pull --rebase origin main
-              if git push origin HEAD:main; then
-                exit 0
-              fi
-              if [ "$attempt" -eq 3 ]; then exit 1; fi
-              sleep 2
-            done
+            echo "No telemetry changes to publish."
+            exit 0
           fi
+          git commit -m "chore: publish latest H96 telemetry"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              echo "Telemetry successfully published to GitHub."
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            sleep 3
+          done
 
   publish:
     runs-on: ubuntu-24.04
@@ -85,78 +84,43 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Evaluate H96 availability and manage incident
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const fs = require('fs');
-            const owner = context.repo.owner;
-            const repo = context.repo.repo;
-            const { data } = await github.rest.actions.listJobsForWorkflowRun({
-              owner, repo, run_id: context.runId, per_page: 100
-            });
-            const job = data.jobs.find(j => j.name === 'h96-probe');
-            let otherH96JobActive = false;
-            if (job?.status === 'queued') {
-              const activeRuns = await github.rest.actions.listWorkflowRunsForRepo({
-                owner, repo, status:'in_progress', per_page:20
-              });
-              for (const activeRun of activeRuns.data.workflow_runs) {
-                if (activeRun.id === context.runId) continue;
-                const activeJobs = await github.rest.actions.listJobsForWorkflowRun({
-                  owner, repo, run_id:activeRun.id, per_page:100
-                });
-                if (activeJobs.data.jobs.some(j => j.status === 'in_progress' &&
-                    ((j.labels || []).includes('h96-home') || (j.runner_name || '').toLowerCase().includes('h96')))) {
-                  otherH96JobActive = true;
-                  break;
-                }
-              }
-            }
-            const online = !!job && (job.status === 'in_progress' ||
-              (job.status === 'completed' && job.conclusion === 'success') || otherH96JobActive);
-            const title = 'H96 offline – self-hosted runner nedostupný';
-            const issues = await github.rest.issues.listForRepo({owner, repo, state:'open', per_page:100});
-            const incident = issues.data.find(i => i.title === title && !i.pull_request);
-            if (!online && !incident) {
-              await github.rest.issues.create({owner, repo, title, assignees:[owner],
-                body: `H96 runner neprijal kontrolnú úlohu ani po krátkom kontrolnom intervale. Môže byť vypnutý, odpojený alebo obsadený inou úlohou.
 
-Čas kontroly UTC: ${new Date().toISOString()}
-Stav kontrolnej úlohy: ${job?.status || 'not_found'}
-Záver: ${job?.conclusion || 'none'}
+      - name: Create runner status
+        env:
+          PROBE_RESULT: ${{ needs.h96-probe.result }}
+        run: |
+          set -euo pipefail
+          mkdir -p site/h96
+          if [ "$PROBE_RESULT" = "success" ]; then
+            STATUS="online"
+          else
+            STATUS="offline"
+          fi
+          printf '{"generated_at_utc":"%s","runner":{"status":"%s","job_status":"completed","job_conclusion":"%s"}}\n' \
+            "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$STATUS" "$PROBE_RESULT" > site/h96/status.json
 
-Upozornenie sa vytvorí iba raz na jeden incident.`});
-            } else if (online && incident) {
-              await github.rest.issues.createComment({owner, repo, issue_number:incident.number,
-                body:'H96 kontrolná úloha sa opäť úspešne spustila. Čas obnovenia UTC: '+new Date().toISOString()});
-              await github.rest.issues.update({owner, repo, issue_number:incident.number, state:'closed'});
-            }
-            const out='site/h96';
-            fs.mkdirSync(out,{recursive:true});
-            fs.writeFileSync(out+'/status.json', JSON.stringify({
-              generated_at_utc:new Date().toISOString(),
-              runner:{status:otherH96JobActive?'busy':(online?'online':'offline'),
-                      job_status:job?.status||'not_found',job_conclusion:job?.conclusion||null}
-            },null,2)+'\n');
       - name: Download current H96 telemetry sample
         uses: actions/download-artifact@v4
         continue-on-error: true
         with:
           name: h96-live-probe
           path: site/h96/live
+
       - name: Build dashboard history
         run: python3 scripts/build_h96_dashboard.py
+
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
+
       - name: Upload dashboard
         if: steps.pages.outcome == 'success'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
       - name: Publish dashboard
         if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
