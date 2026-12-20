@@ -35,7 +35,7 @@ const fmtBytes=n=>{if(n==null)return"—";let u=["B","kB","MB","GB","TB"],i=0;wh
 const dur=s=>{if(!Number.isFinite(s))return"—";let d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?d+" d ":"")+h+" h "+m+" min"};
 async function load(){
  try{
-  const [s,m,h]=await Promise.all([fetch("status.json?v="+Date.now()).then(r=>r.json()),fetch("https://raw.githubusercontent.com/jankoprtiska-byte/lietavska-lucka-monitor/main/data/h96/latest.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Aktuálne JSON nie je dostupné ("+r.status+")");return r.json()}),fetch("history.json?v="+Date.now()).then(r=>r.json())]);
+  const [s,m,h]=await Promise.all([fetch("status.json?v="+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch("https://raw.githubusercontent.com/jankoprtiska-byte/lietavska-lucka-monitor/main/data/h96/latest.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Aktuálne JSON nie je dostupné ("+r.status+")");return r.json()}),fetch("history.json?v="+Date.now()).then(r=>r.ok?r.json():{samples:[]}).catch(()=>({samples:[]}))]);
   const state=(m.runner_service||"").includes("ActiveState=active")?"online":"offline";
   const el=document.getElementById("runner");
   const measuredAt=m.timestamp_utc?new Date(m.timestamp_utc).getTime():NaN;
@@ -61,7 +61,7 @@ async function load(){
   document.getElementById("net-meta").textContent="RX "+fmtBytes(rate.rx_bytes_per_sec)+"/s · TX "+fmtBytes(rate.tx_bytes_per_sec)+"/s";
   const rows=[["Model",m.model||"H96 Max X3"],["Kernel",m.kernel||"—"],["Architektúra",m.architecture||"—"],["Zaťaženie systému",(m.loadavg||[]).join(" / ")],["Runner služba",m.runner_service||"—"],["Monitorovací timer",m.monitor_timer||"neinštalovaný"],["Dostupná RAM",fmtBytes(mem.MemAvailable)+" / "+fmtBytes(mem.MemTotal)],["Disk – voľné",fmtBytes(m.disk_root?.free_bytes)],["Ethernet RX",fmtBytes(m.network_counters?.eth0?.rx_bytes)],["Ethernet TX",fmtBytes(m.network_counters?.eth0?.tx_bytes)]];
   document.getElementById("details").innerHTML=rows.map(x=>"<tr><td>"+x[0]+"</td><td>"+x[1]+"</td></tr>").join("");
-  draw(h.samples||[]);document.getElementById("updated").textContent="Dashboard vytvorený: "+new Date(s.generated_at_utc).toLocaleString("sk-SK")+". Merania: "+(h.samples||[]).length+" vzoriek za posledných 30 dní.";
+  draw(h.samples||[]);document.getElementById("updated").textContent="Dashboard vytvorený: "+(s.generated_at_utc?new Date(s.generated_at_utc).toLocaleString("sk-SK"):"stav stránky zatiaľ nie je dostupný")+". Merania: "+(h.samples||[]).length+" vzoriek za posledných 30 dní.";
  }catch(e){document.getElementById("runner").textContent="Dáta sa nepodarilo načítať";document.getElementById("runner").className="v status unknown";document.getElementById("runner-meta").textContent=String(e)}
 }
 function draw(samples){
