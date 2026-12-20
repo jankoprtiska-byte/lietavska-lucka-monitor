@@ -9,7 +9,7 @@
 main{max-width:1050px;margin:auto;padding:24px 16px 48px}h1{font-size:1.65rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 22px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
 .k{color:var(--muted);font-size:.85rem}.v{font-size:1.55rem;font-weight:650;margin-top:5px}.small{color:var(--muted);font-size:.82rem;margin-top:5px}
-.status{display:inline-block;border-radius:20px;padding:5px 10px;font-weight:650}.online{background:#123d32;color:var(--ok)}.offline{background:#49272b;color:var(--bad)}.unknown{background:#473b1f;color:var(--warn)}
+.status{display:inline-block;border-radius:20px;padding:5px 10px;font-weight:650}.online{background:#123d32;color:var(--ok)}.offline{background:#49272b;color:var(--bad)}.unknown,.stale{background:#473b1f;color:var(--warn)}
 section{margin-top:22px}h2{font-size:1.1rem;margin:0 0 10px}.chart{width:100%;height:230px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
 canvas{width:100%;height:100%}.table{width:100%;border-collapse:collapse}.table td{padding:9px 5px;border-bottom:1px solid var(--line)}.table td:first-child{color:var(--muted)}
 footer{color:var(--muted);font-size:.8rem;margin-top:20px}
@@ -38,13 +38,18 @@ async function load(){
   const [s,m,h]=await Promise.all(["status.json","latest-metrics.json","history.json"].map(x=>fetch(x+"?v="+Date.now()).then(r=>r.json())));
   const state=s.runner?.status||"unknown";
   const el=document.getElementById("runner");
-  el.textContent=state==="online"?"ONLINE":state==="busy"?"OBSAĎENÝ":"OFFLINE";
-  el.className="v status "+(state==="online"?"online":state==="busy"?"unknown":"offline");
-  document.getElementById("runner-meta").textContent=s.runner?.name||"Runner h96-home";
+  const statusAt=s.generated_at_utc?new Date(s.generated_at_utc).getTime():NaN;
+  const statusAge=Number.isFinite(statusAt)?Math.max(0,Math.floor((Date.now()-statusAt)/60000)):null;
+  const runnerFresh=statusAge!==null&&statusAge<=20;
+  el.textContent=!runnerFresh?"NEOVERENÉ":state==="online"?"ONLINE":state==="busy"?"OBSAĎENÝ":"OFFLINE";
+  el.className="v status "+(!runnerFresh?"stale":state==="online"?"online":state==="busy"?"unknown":"offline");
+  document.getElementById("runner-meta").textContent=(s.runner?.name||"Runner h96-home")+" · "+(statusAge===null?"bez času kontroly":"kontrola pred "+statusAge+" min");
   document.getElementById("last").textContent=m.timestamp_utc?new Date(m.timestamp_utc).toLocaleString("sk-SK"):"Zatiaľ bez dát";
   const measuredAt=m.timestamp_utc?new Date(m.timestamp_utc).getTime():NaN;
   const ageMinutes=Number.isFinite(measuredAt)?Math.floor((Date.now()-measuredAt)/60000):null;
-  document.getElementById("last-meta").textContent=ageMinutes==null?"Bez časovej pečiatky":(ageMinutes<0?"čas v budúcnosti":ageMinutes===0?"práve teraz":"slovenský čas · pred "+ageMinutes+" min");
+  const lastMeta=document.getElementById("last-meta");
+  lastMeta.textContent=ageMinutes==null?"Bez časovej pečiatky":ageMinutes<0?"čas v budúcnosti":ageMinutes===0?"práve teraz":(ageMinutes>20?"ZASTARANÉ MERANIE · ":"slovenský čas · pred ")+ageMinutes+" min";
+  lastMeta.className="small"+(ageMinutes!==null&&ageMinutes>20?" stale":"");
   document.getElementById("uptime").textContent=dur(m.uptime_seconds);
   const temps=m.temperatures||[];const t=temps.find(x=>(x.type||"").includes("cpu"))||temps[0];const d=temps.find(x=>(x.type||"").includes("ddr"));
   document.getElementById("cpu-temp").textContent=t?t.celsius.toFixed(1)+" °C":"Nedostupné";
