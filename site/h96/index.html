@@ -35,15 +35,15 @@ const fmtBytes=n=>{if(n==null)return"—";let u=["B","kB","MB","GB","TB"],i=0;wh
 const dur=s=>{if(!Number.isFinite(s))return"—";let d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?d+" d ":"")+h+" h "+m+" min"};
 async function load(){
  try{
-  const [s,m,h]=await Promise.all(["status.json","latest-metrics.json","history.json"].map(x=>fetch(x+"?v="+Date.now()).then(r=>r.json())));
-  const state=s.runner?.status||"unknown";
+  const [s,m,h]=await Promise.all([fetch("status.json?v="+Date.now()).then(r=>r.json()),fetch("https://raw.githubusercontent.com/jankoprtiska-byte/lietavska-lucka-monitor/main/data/h96/latest.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Aktuálne JSON nie je dostupné ("+r.status+")");return r.json()}),fetch("history.json?v="+Date.now()).then(r=>r.json())]);
+  const state=(m.runner_service||"").includes("ActiveState=active")?"online":"offline";
   const el=document.getElementById("runner");
-  const statusAt=s.generated_at_utc?new Date(s.generated_at_utc).getTime():NaN;
-  const statusAge=Number.isFinite(statusAt)?Math.max(0,Math.floor((Date.now()-statusAt)/60000)):null;
-  const runnerFresh=statusAge!==null&&statusAge<=20;
-  el.textContent=!runnerFresh?"NEOVERENÉ":state==="online"?"ONLINE":state==="busy"?"OBSAĎENÝ":"OFFLINE";
-  el.className="v status "+(!runnerFresh?"stale":state==="online"?"online":state==="busy"?"unknown":"offline");
-  document.getElementById("runner-meta").textContent=(s.runner?.name||"Runner h96-home")+" · "+(statusAge===null?"bez času kontroly":"kontrola pred "+statusAge+" min");
+  const measuredAt=m.timestamp_utc?new Date(m.timestamp_utc).getTime():NaN;
+  const ageMinutes=Number.isFinite(measuredAt)?Math.floor((Date.now()-measuredAt)/60000):null;
+  const runnerFresh=ageMinutes!==null&&ageMinutes<=20;
+  el.textContent=!runnerFresh?"NEOVERENÉ":state==="online"?"ONLINE":"OFFLINE";
+  el.className="v status "+(!runnerFresh?"stale":state==="online"?"online":"offline");
+  document.getElementById("runner-meta").textContent="Runner h96-home · meranie pred "+(ageMinutes===null?"neznáme":ageMinutes+" min");
   document.getElementById("last").textContent=m.timestamp_utc?new Date(m.timestamp_utc).toLocaleString("sk-SK"):"Zatiaľ bez dát";
   const measuredAt=m.timestamp_utc?new Date(m.timestamp_utc).getTime():NaN;
   const ageMinutes=Number.isFinite(measuredAt)?Math.floor((Date.now()-measuredAt)/60000):null;
