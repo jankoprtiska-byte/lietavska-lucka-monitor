@@ -138,8 +138,7 @@ Upozornenie sa vytvorí iba raz na jeden incident.`});
               generated_at_utc:new Date().toISOString(),
               runner:{status:otherH96JobActive?'busy':(online?'online':'offline'),
                       job_status:job?.status||'not_found',job_conclusion:job?.conclusion||null}
-            },null,2)+'
-');
+            },null,2)+'\n');
       - name: Download current H96 telemetry sample
         uses: actions/download-artifact@v4
         continue-on-error: true
