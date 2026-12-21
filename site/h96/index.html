@@ -41,7 +41,7 @@ const localTime=s=>s?new Date(s).toLocaleString("sk-SK",{timeZone:"Europe/Bratis
 function setText(id,value){$(id).textContent=value??"—"}
 async function load(){
  try{
-  const response=await fetch("measurements.json?v="+Date.now(),{cache:"no-store"});
+  const response=await fetch("https://raw.githubusercontent.com/jankoprtiska-byte/lietavska-lucka-monitor/h96-data/measurements.json?v="+Date.now(),{cache:"no-store"});
   if(!response.ok)throw new Error("JSON nie je dostupný ("+response.status+")");
   const data=await response.json(),m=data.latest||{},samples=data.samples||[];
   const measured=Date.parse(m.timestamp_utc||"");
