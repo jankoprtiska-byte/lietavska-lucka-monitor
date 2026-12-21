@@ -1,0 +1,12 @@
+[Unit]
+Description=Publish H96 telemetry to GitHub
+Wants=network-online.target
+After=network-online.target h96-monitor.service
+
+[Service]
+Type=oneshot
+User=github-runner
+Group=github-runner
+Environment=HOME=/home/github-runner
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 /usr/local/bin/publish_h96_metrics.py
