@@ -82,10 +82,24 @@ def main():
     freq=read("/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq")
     try: freq=int(freq)*1000 if freq else None
     except ValueError: freq=None
-    cron_status={}
-    try: cron_status=json.loads(Path("/var/lib/h96-monitor/cron-status.json").read_text(encoding="utf-8"))
-    except Exception: pass
     cron_service=run(["systemctl","is-active","cron"]) or "unknown"
+    cron_info={"journal_access":"unavailable","last_kodi_backup_start_utc":None,"last_kodi_backup_command":None}
+    try:
+        jp=subprocess.run(["journalctl","-t","CRON","-n","300","--no-pager","-o","json"],
+                          capture_output=True,text=True,timeout=4)
+        if jp.returncode==0:
+            cron_info["journal_access"]="available"
+            for line in jp.stdout.splitlines():
+                try: entry=json.loads(line)
+                except Exception: continue
+                message=entry.get("MESSAGE","")
+                if "favourites.xml" in message or ("scp" in message and "192.168.18.70" in message):
+                    raw=entry.get("__REALTIME_TIMESTAMP")
+                    if raw:
+                        cron_info["last_kodi_backup_start_utc"]=datetime.fromtimestamp(
+                            int(raw)/1000000,timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+                    cron_info["last_kodi_backup_command"]=message
+    except Exception: pass
     runner=run(["systemctl","show","actions.runner.jankoprtiska-byte-lietavska-lucka-monitor.h96-max-x3.service",
                 "--property=ActiveState,SubState,MainPID","--no-pager"]) or ""
     result={
@@ -98,7 +112,7 @@ def main():
       "network_counters":net,"network_rates":rates,
       "runner_service":runner,
       "cron_service":cron_service,
-      "cron_job":cron_status,
+      "cron_info":cron_info,
       "monitor_timer":run(["systemctl","is-active","h96-monitor.timer"]) or "not-installed",
       "monitor_service":(run(["systemctl","show","h96-monitor.service","--property=LoadState,ActiveState,SubState","--no-pager"]) or "not-installed")
     }
