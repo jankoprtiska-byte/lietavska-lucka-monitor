@@ -1,8 +1,6 @@
 name: Official municipal website daily change monitor (H96)
 
 on:
-  schedule:
-    - cron: "30 2 * * *" # denne 03:30 v zime / 04:30 v lete (Europe/Bratislava)
   workflow_dispatch:
   push:
     paths:
