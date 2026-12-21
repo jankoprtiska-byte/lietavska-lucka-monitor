@@ -5,8 +5,8 @@ Repozitár na prírastkové sledovanie obecných oznamov, úradných dokumentov 
 ## Aktuálny stav
 
 - **eSMAO:** denný monitor je naplánovaný na 03:30 UTC na cloudovom GitHub Actions runneri.
-- **ŽSK RSS:** denný monitor beží o 03:30 UTC na self-hosted runneri H96.
-- **Oficiálny web obce:** JSON-first monitor má aktívny baseline; denný plánovač je nastavený na 02:30 UTC (03:30 v zime / 04:30 v lete).
+- **ŽSK RSS:** denný beh spúšťa lokálny systemd timer na H96 o 04:30 (Europe/Bratislava); výsledok sa kontroluje a pri chybe sa opakuje.
+- **Oficiálny web obce:** JSON-first monitor má aktívny baseline; lokálny systemd timer na H96 ho spúšťa o 03:30 (Europe/Bratislava).
 - **H96:** pripravený je zberač metrík každých 5 minút, hodinový export histórie, statický dashboard a cloudový watchdog s GitHub Issue upozornením. Read-only probe už úspešne overil CPU/DDR teploty, Ethernet, RAM, disk a stav runnera. Trvalý zberač ešte treba nainštalovať cez root SSH. GitHub Pages zatiaľ nie je aktivované; po nastavení Settings → Pages → Source: GitHub Actions sa dashboard automaticky publikuje.
 
 Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PROJECT_STATUS.md). Praktické informácie o spúšťaní a súboroch sú v [prevádzkovej dokumentácii](docs/repository-operations.md).
@@ -16,8 +16,8 @@ Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PR
 | Workflow | Spúšťanie | Účel |
 |---|---|---|
 | eSMAO daily monitor | denne 03:30 UTC, manuálne a pri zmene kódu/baseline | Nové aktuality a položky úradnej tabule |
-| ŽSK RSS monitor | denne 03:30 UTC, manuálne, pri zmene skriptu | Deduplikácia 10 RSS feedov a tematické zmeny |
-| Official website JSON monitor | denne 02:30 UTC, manuálne a pri zmene kódu/konfigurácie | Zber prioritných sekcií a porovnanie s baseline |
+| ŽSK RSS monitor | H96 systemd timer 04:30 Europe/Bratislava, manuálne, pri zmene skriptu | Deduplikácia 10 RSS feedov a tematické zmeny |
+| Official website JSON monitor | H96 systemd timer 03:30 Europe/Bratislava, manuálne a pri zmene kódu/konfigurácie | Zber prioritných sekcií a porovnanie s baseline |
 | H96 hardware capability probe | pri zmene probe/workflow, manuálne | Read-only diagnostika možností H96; nie je to trvalý monitor |
 | H96 telemetry archive | každú hodinu o HH:05 UTC, manuálne | Archivácia hodinových vzoriek teploty, CPU, RAM, disku a siete |
 | H96 dashboard and outage watchdog | každých 15 minút, manuálne a pri zmene dashboardu | Kontrola dostupnosti H96 a incidentné upozornenia; publikovanie cez GitHub Pages po aktivácii |
