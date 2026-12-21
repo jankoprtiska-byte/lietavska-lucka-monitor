@@ -60,13 +60,11 @@ def main():
             "latest": kept[-1],
             "samples": kept,
         }
-        run(["git", "checkout", "--orphan", "publish"], cwd=tmp)
-        run(["git", "rm", "-rf", "."], cwd=tmp)
         path.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         run(["git", "add", "measurements.json"], cwd=tmp)
         run(["git", "-c", "user.name=H96 telemetry", "-c", "user.email=h96-telemetry@users.noreply.github.com",
              "commit", "-m", f"H96 telemetry {stamp}"], cwd=tmp)
-        run(["git", "push", "--quiet", "--force", "origin", "HEAD:" + BRANCH], cwd=tmp)
+        run(["git", "push", "--quiet", "origin", "HEAD:" + BRANCH], cwd=tmp)
         print(json.dumps({"published": stamp, "samples": len(kept), "age_minutes": round(age / 60, 1)}))
 
 if __name__ == "__main__":
