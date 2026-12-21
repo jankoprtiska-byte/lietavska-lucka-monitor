@@ -60,7 +60,7 @@ def main():
             "latest": kept[-1],
             "samples": kept,
         }
-        run(["git", "checkout", "--orphan", "publish"])
+        run(["git", "checkout", "--orphan", "publish"], cwd=tmp)
         run(["git", "rm", "-rf", "."], cwd=tmp)
         path.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         run(["git", "add", "measurements.json"], cwd=tmp)
