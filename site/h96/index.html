@@ -63,8 +63,14 @@ async function load(){
   const net=m.network_counters?.eth0||{},rate=m.network_rates?.eth0||{};
   setText("net",fmtBytes((net.rx_bytes||0)+(net.tx_bytes||0)));
   setText("net-meta","RX "+fmtBytes(rate.rx_bytes_per_sec)+"/s · TX "+fmtBytes(rate.tx_bytes_per_sec)+"/s");
-  const cj=m.cron_job||{};
-  const cronRows=[["Služba Cron",m.cron_service||"—"],["Plánovaná úloha","Každý deň o 20:00 – záloha Kodi favourites.xml"],["Výsledok posledného behu",cj.status==="success"?"Úspešný":cj.status==="error"?"Chyba":cj.status==="running"?"Prebieha":"Zatiaľ bez zaznamenaného behu"],["Posledné spustenie",localTime(cj.last_run_utc)],["Dokončené",localTime(cj.finished_utc)],["Návratový kód",cj.exit_code==null?"—":String(cj.exit_code)],["Správa",cj.message||"—"]];
+  const ci=m.cron_info||{};
+  const cronRows=[["Služba Cron",m.cron_service==="active"?"Aktívna":(m.cron_service||"Neznámy stav")],
+   ["Plánovaná úloha","Každý deň o 20:00 – záloha Kodi favourites.xml"],
+   ["Posledné zaznamenané spustenie",localTime(ci.last_kodi_backup_start_utc)],
+   ["Stav zálohy",ci.last_kodi_backup_start_utc?"Spustenie zaznamenané – Cron log potvrdzuje odovzdanie príkazu":"Čaká na prvé zaznamenané spustenie"],
+   ["Prístup k záznamom",ci.journal_access==="available"?"Dostupný":"Nedostupný"],
+   ["Príkaz",ci.last_kodi_backup_command||"Zatiaľ bez záznamu"]];
+
   $("cron-details").replaceChildren(...cronRows.map(([k,v])=>{const tr=document.createElement("tr"),a=document.createElement("td"),b=document.createElement("td");a.textContent=k;b.textContent=v??"—";tr.append(a,b);return tr}));
   const rows=[
    ["Model",m.model||data.device||"H96 Max X3"],["Kernel",m.kernel],["Architektúra",m.architecture],
