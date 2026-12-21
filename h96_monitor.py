@@ -101,6 +101,11 @@ def main():
                     if "=" in item:
                         k,v=item.split("=",1); values[k]=v
                 next_value=values.get("NextElapseUSecRealtime","")
+                if next_value:
+                    try:
+                        parsed=datetime.strptime(next_value[:23],"%a %Y-%m-%d %H:%M:%S").replace(tzinfo=ZoneInfo("Europe/Bratislava"))
+                        next_value=parsed.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+                    except Exception: pass
                 if not next_value:
                     # Monotonic timers expose a remaining duration, not a wall-clock date.
                     raw=values.get("NextElapseUSecMonotonic","")
@@ -114,7 +119,7 @@ def main():
                 last_value=values.get("LastTriggerUSec","")
                 if last_value:
                     try:
-                        parsed=datetime.strptime(last_value,"%a %Y-%m-%d %H:%M:%S %Z").replace(tzinfo=ZoneInfo("Europe/Bratislava"))
+                        parsed=datetime.strptime(last_value[:23],"%a %Y-%m-%d %H:%M:%S").replace(tzinfo=ZoneInfo("Europe/Bratislava"))
                         last_value=parsed.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
                     except Exception: pass
                 system_timers.append({
