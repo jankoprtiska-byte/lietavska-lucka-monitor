@@ -1,0 +1,12 @@
+[Unit]
+Description=Dispatch and verify ŽSK RSS monitor
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=github-runner
+Environment=WORKFLOW_FILE=zsk-rss-monitor.yml
+Environment=TIMEOUT_SECONDS=1200
+Environment=MAX_ATTEMPTS=3
+ExecStart=/opt/h96-monitor-jobs/dispatch-monitor.sh
