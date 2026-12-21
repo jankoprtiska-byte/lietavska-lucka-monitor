@@ -15,7 +15,10 @@ KEEP_DAYS = 90
 def run(args, cwd=None):
     env = os.environ.copy()
     env["GIT_TERMINAL_PROMPT"] = "0"
-    subprocess.run(args, cwd=cwd, env=env, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    result = subprocess.run(args, cwd=cwd, env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    if result.returncode:
+        raise RuntimeError(result.stderr.strip() or f"Príkaz zlyhal: {' '.join(args)}")
+    return result
 
 def parse_time(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc)
