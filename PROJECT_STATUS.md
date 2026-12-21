@@ -2,7 +2,7 @@
 
 > **Účel dokumentu:** Toto je hlavný priebežne aktualizovaný prehľad projektu. Má umožniť pokračovať v práci aj po strate pôvodnej konverzácie a slúžiť ako vstupný dokument pre nových spolupracovníkov.
 >
-> **Posledná aktualizácia:** 19. 12. 2026 (po vyčistení repozitára)  
+> **Posledná aktualizácia:** 21. 12. 2026 (presun denného spúšťania obce a ŽSK na H96)  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
 > **Stav:** ŽSK RSS monitor má potvrdený úspešný beh. JSON-first monitor obecného webu má aktívny 55-položkový baseline a posledný overený beh skončil úspešne. eSMAO denný monitor je naplánovaný, ale posledný beh zlyhal pri validácii duplicitného gzip+Base64 baseline; kód bol upravený tak, aby používal kanonický čitateľný JSON baseline, a čaká sa na potvrdenie ďalším behom. Archív zasadnutí OZ za rok 2026 je kompletný: 25/25 PDF a 162 strán textu. H96 používa self-hosted runner s labelmi `self-hosted, linux, ARM64, h96-home`; presný operačný systém sa tu nepredpokladá.
 
@@ -671,3 +671,32 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 - Cloud watchdog run 50478895127 skončil úspešne. Pages deploy sa preskočil, pretože GitHub Pages ešte nie je aktivované.
 - Dashboard teraz preberá aktuálny latest.json z H96 canary artifactu (ak je trvalý zberač nainštalovaný) a dopĺňa ho hodinovou históriou. Bez nainštalovaného zberača zobrazí poslednú archivovanú vzorku alebo stav bez dát.
 - H96 stále potrebuje jednorazovú root inštaláciu cez SSH; verejná stránka potrebuje aktiváciu GitHub Pages.
+
+## 25. Presun denného spúšťania obecného webu a ŽSK na H96 (21. 12. 2026)
+
+### Dôvod zmeny
+- GitHub schedule pre obecný monitor (30 2 * * *) aj ŽSK RSS (30 3 * * *) spúšťal behy s približne šesťhodinovým oneskorením; 21. 12. neboli včas dostupné nové plánované behy.
+- H96 runner bol pritom aktívny a prijímal iné úlohy. Problém bol v spoľahlivosti GitHub plánovača, nie v samotných zberných skriptoch.
+
+### Zmeny v repozitári
+- Odstránené schedule udalosti z .github/workflows/official-site-json-monitor.yml a .github/workflows/zsk-rss-monitor.yml.
+- Zachované workflow_dispatch aj automatické spustenie pri relevantnej zmene kódu.
+- Pridaný scripts/h96-dispatch-monitor.sh: spustí konkrétny workflow cez GitHub CLI, vyhľadá ID nového behu, čaká na jeho dokončenie, kontroluje success a pri zlyhaní/timeout opakuje spustenie najviac 3-krát.
+- Pridaný scripts/install_h96_job_timers.sh a štyri systemd jednotky.
+- official-site-monitor.timer – denne 03:30 Europe/Bratislava.
+- zsk-rss-monitor.timer – denne 04:30 Europe/Bratislava.
+- Timeout jedného pokusu: 40 minút pre obec, 20 minút pre ŽSK. Medzi opakovanými pokusmi je 60 sekúnd.
+- Persistent=true umožní vykonať zmeškaný beh po reštarte H96.
+- Aktualizované README a prevádzková dokumentácia.
+
+### Nasadenie – čaká na vykonanie na H96
+- Súbory a workflow zmeny sú uložené vo vetve main.
+- Na H96 treba zabezpečiť GitHub CLI (gh) a autentifikáciu používateľa github-runner s oprávnením Actions: write pre tento repozitár. Token sa nesmie ukladať do repozitára ani posielať v chate.
+- Potom ako root spustiť:
+  cd /opt/actions-runner/_work/lietavska-lucka-monitor/lietavska-lucka-monitor
+  git pull --ff-only origin main
+  bash scripts/install_h96_job_timers.sh
+- Kým sa inštalácia na boxe a autentifikácia nepotvrdia, nové časovače ešte nemožno považovať za aktívne. Po nasadení overiť systemctl list-timers a skúšobne spustiť obe service jednotky; následne kontrolovať GitHub Actions run IDs a ich výsledok.
+
+### Dôležité prevádzkové rozlíšenie
+Tieto dva časovače riadia výhradne zber JSON údajov z oficiálneho webu obce a RSS ŽSK. Nesúvisia s päťminútovým H96 telemetrickým timerom ani so samostatným JSON senzorov kvality ovzdušia.
