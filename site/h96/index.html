@@ -29,7 +29,7 @@ footer{color:var(--muted);font-size:.8rem;margin-top:20px}
   <div class="card"><div class="k">Obsadenie disku /</div><div id="disk" class="v">—</div><div id="disk-meta" class="small"></div></div>
   <div class="card"><div class="k">Ethernet prenos</div><div id="net" class="v">—</div><div id="net-meta" class="small"></div></div>
 </div>
-<section><h2>Cron – plánovaná úloha</h2><div class="card"><table class="table" id="cron-details"></table></div></section>
+<section><h2>Cron – plánovaná úloha</h2><div class="card"><table class="table" id="cron-details"></table></div></section>\n<section><h2>Systémové časovače (systemd)</h2><div class="card"><table class="table" id="timer-details"></table></div></section>
 <section><h2>Teplota CPU – história 90 dní</h2><div class="chart"><canvas id="chart"></canvas></div></section>
 <section><h2>Podrobnosti</h2><div class="card"><table class="table" id="details"></table></div></section>
 <footer id="updated">Údaje sa načítavajú z jedného JSON súboru.</footer>
@@ -72,6 +72,16 @@ async function load(){
    ["Príkaz",ci.last_kodi_backup_command||"Zatiaľ bez záznamu"]];
 
   $("cron-details").replaceChildren(...cronRows.map(([k,v])=>{const tr=document.createElement("tr"),a=document.createElement("td"),b=document.createElement("td");a.textContent=k;b.textContent=v??"—";tr.append(a,b);return tr}));
+  const timers=m.system_timers||[];
+  const timerRows=timers.map(t=>[t.name,t.state==="active"?"Aktívny":t.state,t.service||"—",t.next||"—",t.last||"Zatiaľ nespustený"]);
+  const timerTable=$("timer-details");
+  timerTable.replaceChildren();
+  const head=document.createElement("tr");
+  ["Časovač","Stav","Spúšťaná služba","Najbližšie spustenie","Posledné spustenie"].forEach(v=>{const th=document.createElement("td");th.textContent=v;th.style.fontWeight="700";head.append(th)});
+  timerTable.append(head);
+  timerRows.forEach(row=>{const tr=document.createElement("tr");row.forEach((v,i)=>{const td=document.createElement("td");td.textContent=i>=3&&v!=="—"&&v!=="Zatiaľ nespustený"?localTime(v):v;tr.append(td)});timerTable.append(tr)});
+  if(!timerRows.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=5;td.textContent="Žiadne systémové časovače sa nepodarilo načítať.";tr.append(td);timerTable.append(tr)}
+
   const rows=[
    ["Model",m.model||data.device||"H96 Max X3"],["Kernel",m.kernel],["Architektúra",m.architecture],
    ["Zaťaženie systému",(m.loadavg||[]).join(" / ")],["CPU frekvencia",m.cpu_frequency_hz?(m.cpu_frequency_hz/1e9).toFixed(2)+" GHz":"—"],
