@@ -106,17 +106,23 @@ def main():
                     raw=values.get("NextElapseUSecMonotonic","")
                     if raw:
                         import re
-                        matches=re.findall(r"(\\d+(?:\\.\\d+)?)\\s*(d|h|min|s)",raw)
+                        matches=re.findall(r"(\d+(?:\.\d+)?)\s*(d|h|min|s)",raw)
                         factors={"d":86400,"h":3600,"min":60,"s":1}
                         seconds=sum(float(n)*factors[u] for n,u in matches)
                         if matches:
                             next_value=(datetime.now(timezone.utc)+timedelta(seconds=seconds)).isoformat(timespec="seconds").replace("+00:00","Z")
+                last_value=values.get("LastTriggerUSec","")
+                if last_value:
+                    try:
+                        parsed=datetime.strptime(last_value,"%a %Y-%m-%d %H:%M:%S %Z").replace(tzinfo=ZoneInfo("Europe/Bratislava"))
+                        last_value=parsed.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
+                    except Exception: pass
                 system_timers.append({
                     "name":unit,
                     "state":values.get("ActiveState","unknown"),
                     "service":values.get("Unit",""),
                     "next":next_value,
-                    "last":values.get("LastTriggerUSec","")
+                    "last":last_value
                 })
     except Exception: pass
     cron_info={"journal_access":"unavailable","last_kodi_backup_start_utc":None,"last_kodi_backup_command":None}
