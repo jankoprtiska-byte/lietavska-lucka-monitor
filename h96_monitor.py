@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Low-overhead H96 telemetry collector. No network calls; standard library only."""
 import json, os, platform, shutil, socket, subprocess, time
-from datetime import datetime, timezone, timedelta\nfrom zoneinfo import ZoneInfo
+from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 STATE = Path(os.environ.get("H96_MONITOR_STATE_DIR", "/var/lib/h96-monitor"))
@@ -158,7 +159,8 @@ def main():
       "temperatures":temperatures(),"memory_bytes":memory(),"disk_root":disk(),
       "network_counters":net,"network_rates":rates,
       "runner_service":runner,
-      "cron_service":cron_service,\n      "system_timers":system_timers,
+      "cron_service":cron_service,
+      "system_timers":system_timers,
       "cron_info":cron_info,
       "monitor_timer":run(["systemctl","is-active","h96-monitor.timer"]) or "not-installed",
       "monitor_service":(run(["systemctl","show","h96-monitor.service","--property=LoadState,ActiveState,SubState","--no-pager"]) or "not-installed")
