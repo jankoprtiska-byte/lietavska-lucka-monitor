@@ -83,6 +83,31 @@ def main():
     try: freq=int(freq)*1000 if freq else None
     except ValueError: freq=None
     cron_service=run(["systemctl","is-active","cron"]) or "unknown"
+    system_timers=[]
+    try:
+        listed=subprocess.run(["systemctl","list-units","--type=timer","--all","--no-legend","--plain","--no-pager"],
+                              capture_output=True,text=True,timeout=4)
+        if listed.returncode==0:
+            for line in listed.stdout.splitlines():
+                bits=line.split()
+                if not bits or not bits[0].endswith(".timer"): continue
+                unit=bits[0]
+                props=subprocess.run(["systemctl","show",unit,
+                    "--property=ActiveState,Unit,NextElapseUSecRealtime,LastTriggerUSec"],
+                    capture_output=True,text=True,timeout=2)
+                if props.returncode!=0: continue
+                values={}
+                for item in props.stdout.splitlines():
+                    if "=" in item:
+                        k,v=item.split("=",1); values[k]=v
+                system_timers.append({
+                    "name":unit,
+                    "state":values.get("ActiveState","unknown"),
+                    "service":values.get("Unit",""),
+                    "next":values.get("NextElapseUSecRealtime",""),
+                    "last":values.get("LastTriggerUSec","")
+                })
+    except Exception: pass
     cron_info={"journal_access":"unavailable","last_kodi_backup_start_utc":None,"last_kodi_backup_command":None}
     try:
         jp=subprocess.run(["journalctl","-t","CRON","-n","300","--no-pager","-o","json"],
@@ -111,7 +136,7 @@ def main():
       "temperatures":temperatures(),"memory_bytes":memory(),"disk_root":disk(),
       "network_counters":net,"network_rates":rates,
       "runner_service":runner,
-      "cron_service":cron_service,
+      "cron_service":cron_service,\n      "system_timers":system_timers,
       "cron_info":cron_info,
       "monitor_timer":run(["systemctl","is-active","h96-monitor.timer"]) or "not-installed",
       "monitor_service":(run(["systemctl","show","h96-monitor.service","--property=LoadState,ActiveState,SubState","--no-pager"]) or "not-installed")
