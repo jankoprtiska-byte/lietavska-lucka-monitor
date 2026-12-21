@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329331",
   "title": "Schválený rozpočet obce na rok 2026",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-21T06:16:58.960242+00:00",
+  "last_seen_at": "2026-12-21T06:26:32.996226+00:00",
   "text_sha256": "cb44b6569cbb4ff947032a5e4720fd46fdd3541a107d5b11c636acb6db3c6e66",
   "content_status": "text_extracted",
   "record_type": "budget",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-21T06:16:58.960242+00:00"
+    "detected_at": "2026-12-21T06:26:32.996226+00:00"
   }
 }
