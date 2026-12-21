@@ -1,0 +1,11 @@
+[Unit]
+Description=Check for new H96 telemetry to publish
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=2min
+AccuracySec=15s
+Unit=h96-publish.service
+
+[Install]
+WantedBy=timers.target
