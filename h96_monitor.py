@@ -82,6 +82,10 @@ def main():
     freq=read("/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq")
     try: freq=int(freq)*1000 if freq else None
     except ValueError: freq=None
+    cron_status={}
+    try: cron_status=json.loads(Path("/var/lib/h96-monitor/cron-status.json").read_text(encoding="utf-8"))
+    except Exception: pass
+    cron_service=run(["systemctl","is-active","cron"]) or "unknown"
     runner=run(["systemctl","show","actions.runner.jankoprtiska-byte-lietavska-lucka-monitor.h96-max-x3.service",
                 "--property=ActiveState,SubState,MainPID","--no-pager"]) or ""
     result={
@@ -93,6 +97,8 @@ def main():
       "temperatures":temperatures(),"memory_bytes":memory(),"disk_root":disk(),
       "network_counters":net,"network_rates":rates,
       "runner_service":runner,
+      "cron_service":cron_service,
+      "cron_job":cron_status,
       "monitor_timer":run(["systemctl","is-active","h96-monitor.timer"]) or "not-installed",
       "monitor_service":(run(["systemctl","show","h96-monitor.service","--property=LoadState,ActiveState,SubState","--no-pager"]) or "not-installed")
     }
