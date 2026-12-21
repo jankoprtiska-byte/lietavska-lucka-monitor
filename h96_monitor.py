@@ -93,18 +93,29 @@ def main():
                 if not bits or not bits[0].endswith(".timer"): continue
                 unit=bits[0]
                 props=subprocess.run(["systemctl","show",unit,
-                    "--property=ActiveState,Unit,NextElapseUSecRealtime,LastTriggerUSec"],
+                    "--property=ActiveState,Unit,NextElapseUSecRealtime,NextElapseUSecMonotonic,LastTriggerUSec"],
                     capture_output=True,text=True,timeout=2)
                 if props.returncode!=0: continue
                 values={}
                 for item in props.stdout.splitlines():
                     if "=" in item:
                         k,v=item.split("=",1); values[k]=v
+                next_value=values.get("NextElapseUSecRealtime","")
+                if not next_value:
+                    # Monotonic timers expose a remaining duration, not a wall-clock date.
+                    raw=values.get("NextElapseUSecMonotonic","")
+                    if raw:
+                        import re
+                        matches=re.findall(r"(\\d+(?:\\.\\d+)?)\\s*(d|h|min|s)",raw)
+                        factors={"d":86400,"h":3600,"min":60,"s":1}
+                        seconds=sum(float(n)*factors[u] for n,u in matches)
+                        if matches:
+                            next_value=(datetime.now(timezone.utc)+timedelta(seconds=seconds)).isoformat(timespec="seconds").replace("+00:00","Z")
                 system_timers.append({
                     "name":unit,
                     "state":values.get("ActiveState","unknown"),
                     "service":values.get("Unit",""),
-                    "next":values.get("NextElapseUSecRealtime",""),
+                    "next":next_value,
                     "last":values.get("LastTriggerUSec","")
                 })
     except Exception: pass
