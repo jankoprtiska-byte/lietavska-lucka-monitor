@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Low-overhead H96 telemetry collector. No network calls; standard library only."""
 import json, os, platform, shutil, socket, subprocess, time
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone, timedelta\nfrom zoneinfo import ZoneInfo
 from pathlib import Path
 
 STATE = Path(os.environ.get("H96_MONITOR_STATE_DIR", "/var/lib/h96-monitor"))
