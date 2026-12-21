@@ -7,8 +7,8 @@ Aktualizované: 19. 12. 2026
 | Súbor workflow | Runner | Spustenie | Účel / výstup |
 |---|---|---|---|
 | esmao-daily-monitor.yml | ubuntu-24.04 | denne 03:30 UTC + manuálne + zmena kódu/baseline | eSMAO; data/monitor/ |
-| zsk-rss-monitor.yml | H96 self-hosted | denne 03:30 UTC + manuálne + zmena skriptu | ŽSK RSS; state/zsk_rss_* |
-| official-site-json-monitor.yml | H96 self-hosted | denne 02:30 UTC + manuálne + zmena kódu/konfigurácie | Oficiálny web; state/official_site_* a data/official_site/items/ |
+| zsk-rss-monitor.yml | H96 self-hosted | H96 systemd timer 04:30 Europe/Bratislava + manuálne + zmena skriptu | ŽSK RSS; state/zsk_rss_* |
+| official-site-json-monitor.yml | H96 self-hosted | H96 systemd timer 03:30 Europe/Bratislava + manuálne + zmena kódu/konfigurácie | Oficiálny web; state/official_site_* a data/official_site/items/ |
 | h96-health-probe.yml | H96 self-hosted | manuálne + zmena probe/workflow | Read-only diagnostika hardvérových a systémových možností H96; Actions artifact |
 | h96-telemetry-archive.yml | H96 self-hosted | každú hodinu o HH:05 UTC + manuálne | Export hodinových vzoriek z lokálnej histórie do data/h96/metrics/ |
 | h96-dashboard-watchdog.yml | cloud ubuntu-24.04 + H96 canary | každých 15 minút + manuálne + zmena dashboardu/workflow | Kontrola dostupnosti, GitHub Issue incidenty a GitHub Pages dashboard |
@@ -35,7 +35,7 @@ bash scripts/install_h96_monitor.sh
 
 Inštalátor vytvorí /opt/h96-monitor, /var/lib/h96-monitor a systemd službu/timer. Proces beží ako github-runner; nevyžaduje sudo pre každé meranie. Overenie: systemctl status h96-monitor.timer a systemctl status h96-monitor.service.
 
-## Zásady prevádzky
+## Denné spúšťanie obce a ŽSK z H96\n\nGitHub `schedule` bol odstránený z oboch workflowov, pretože GitHub plánovač spúšťal behy s veľkým oneskorením. Časovanie teraz riadi lokálny systemd na H96:\n\n- `official-site-monitor.timer`: denne 03:30 Europe/Bratislava.\n- `zsk-rss-monitor.timer`: denne 04:30 Europe/Bratislava.\n- Príslušné `.service` jednotky spúšťajú `scripts/h96-dispatch-monitor.sh`, ktorý cez GitHub CLI vyvolá `workflow_dispatch`, čaká na konkrétny beh, overuje jeho výsledok a pri chybe/timeout opakuje celý beh najviac 3-krát.\n- Pre obecný monitor je timeout jedného pokusu 40 minút; pre ŽSK 20 minút.\n- `Persistent=true` zabezpečí dobehnutie zmeškaného timeru po štarte H96.\n\nInštalácia (root SSH na H96, po nastavení autentifikácie GitHub CLI pre používateľa `github-runner`):\n\n```bash\ncd /opt/actions-runner/_work/lietavska-lucka-monitor/lietavska-lucka-monitor\ngit pull --ff-only origin main\nbash scripts/install_h96_job_timers.sh\n```\n\nGitHub CLI musí byť nainštalované a prihlásené pod používateľom `github-runner` s oprávnením Actions: write pre tento repozitár. Overenie: `sudo -u github-runner -H gh auth status`. Token sa nesmie ukladať do repozitára ani posielať v chate. Stav timerov: `systemctl list-timers official-site-monitor.timer zsk-rss-monitor.timer`; logy: `journalctl -u official-site-monitor.service -u zsk-rss-monitor.service`.\n\n## Zásady prevádzky
 
 1. Pred zmenou systému H96 najprv overiť práva a dostupné rozhrania.
 2. Nikdy nezverejniť interné IP/MAC adresy, tokeny ani heslá.
