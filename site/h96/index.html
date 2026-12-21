@@ -29,6 +29,7 @@ footer{color:var(--muted);font-size:.8rem;margin-top:20px}
   <div class="card"><div class="k">Obsadenie disku /</div><div id="disk" class="v">—</div><div id="disk-meta" class="small"></div></div>
   <div class="card"><div class="k">Ethernet prenos</div><div id="net" class="v">—</div><div id="net-meta" class="small"></div></div>
 </div>
+<section><h2>Cron – plánovaná úloha</h2><div class="card"><table class="table" id="cron-details"></table></div></section>
 <section><h2>Teplota CPU – história 90 dní</h2><div class="chart"><canvas id="chart"></canvas></div></section>
 <section><h2>Podrobnosti</h2><div class="card"><table class="table" id="details"></table></div></section>
 <footer id="updated">Údaje sa načítavajú z jedného JSON súboru.</footer>
@@ -62,6 +63,9 @@ async function load(){
   const net=m.network_counters?.eth0||{},rate=m.network_rates?.eth0||{};
   setText("net",fmtBytes((net.rx_bytes||0)+(net.tx_bytes||0)));
   setText("net-meta","RX "+fmtBytes(rate.rx_bytes_per_sec)+"/s · TX "+fmtBytes(rate.tx_bytes_per_sec)+"/s");
+  const cj=m.cron_job||{};
+  const cronRows=[["Služba Cron",m.cron_service||"—"],["Plánovaná úloha","Každý deň o 20:00 – záloha Kodi favourites.xml"],["Výsledok posledného behu",cj.status==="success"?"Úspešný":cj.status==="error"?"Chyba":cj.status==="running"?"Prebieha":"Zatiaľ bez zaznamenaného behu"],["Posledné spustenie",localTime(cj.last_run_utc)],["Dokončené",localTime(cj.finished_utc)],["Návratový kód",cj.exit_code==null?"—":String(cj.exit_code)],["Správa",cj.message||"—"]];
+  $("cron-details").replaceChildren(...cronRows.map(([k,v])=>{const tr=document.createElement("tr"),a=document.createElement("td"),b=document.createElement("td");a.textContent=k;b.textContent=v??"—";tr.append(a,b);return tr}));
   const rows=[
    ["Model",m.model||data.device||"H96 Max X3"],["Kernel",m.kernel],["Architektúra",m.architecture],
    ["Zaťaženie systému",(m.loadavg||[]).join(" / ")],["CPU frekvencia",m.cpu_frequency_hz?(m.cpu_frequency_hz/1e9).toFixed(2)+" GHz":"—"],
