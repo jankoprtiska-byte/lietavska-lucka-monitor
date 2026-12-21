@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily ŽSK RSS monitor trigger (Europe/Bratislava)
+
+[Timer]
+OnCalendar=*-*-* 04:30:00 Europe/Bratislava
+Persistent=true
+RandomizedDelaySec=0
+Unit=zsk-rss-monitor.service
+
+[Install]
+WantedBy=timers.target
