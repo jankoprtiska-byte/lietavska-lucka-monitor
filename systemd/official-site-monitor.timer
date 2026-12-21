@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily municipal website monitor trigger (Europe/Bratislava)
+
+[Timer]
+OnCalendar=*-*-* 03:30:00 Europe/Bratislava
+Persistent=true
+RandomizedDelaySec=0
+Unit=official-site-monitor.service
+
+[Install]
+WantedBy=timers.target
