@@ -708,7 +708,7 @@ Tieto dva časovače riadia výhradne zber JSON údajov z oficiálneho webu obce
 - Pridaná spoločná knižnica `ocr_fallback.py`: kontrola kvality textu, Tesseract OCR pre obrázkové bajty a OCR po jednotlivých stranách PDF s renderovaním cez PyMuPDF.
 - Jazykový model `slk+eng`. Natívny text sa zachováva; OCR sa spúšťa iba na stranách, kde natívna extrakcia chýba alebo je zjavne nekvalitná. Čiastočný výsledok sa označuje ako `text_partial`, nie ako plne úspešná extrakcia.
 - `official_site_monitor.py`: Tesseract fallback pre prioritné PDF a vybrané obrázkové prílohy; `ocr_enabled` sa mení na true a report uvádza engine/jazyk/politiku.
-- `enrich_esmao_documents.py`: rovnaký fallback pri nových PDF prílohách eSMAO.
+- `enrich_esmao_documents.py`: rovnaký fallback pri nových PDF aj obrázkových prílohách eSMAO.
 - `council_2026_archive.py`: existujúci RapidOCR zostáva prvou OCR metódou; Tesseract je nezávislá záloha pri chybe alebo nízkej kvalite výsledku RapidOCR.
 - ŽSK RSS monitor v aktuálnom rozsahu spracúva HTML/RSS text a nemá PDF/obrázkovú OCR vetvu, preto sa nemenil.
 
