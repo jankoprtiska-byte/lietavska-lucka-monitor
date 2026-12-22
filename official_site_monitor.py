@@ -33,7 +33,7 @@ HIGH_VALUE = (
     "stavebn", "územn", "uzem", "invest", "ovzdu", "hluk", "prach", "prasnost", "emisi", "odpad",
     "cement", "vyhlášk", "vyhlask", "rozhodnut", "verejné prerok",
     "verejne prerok", "posudz", "eia", "povolen", "doprava", "cesta",
-    "kontrol", "obstarávan", "obstaravan", "zmluv"
+    "kontrol", "obstarávan", "obstaravan", "zmluv", "rozpoct", "dovodova sprava"
 )
 SKIP_LABELS = {
     "viac", "čítať viac", "citat viac", "detail", "stiahnuť", "stiahnut",
@@ -181,6 +181,12 @@ def classify_attachment(label, source):
     if source.get("id") == "hlavna_kontrolorka" and years and max(years) < 2025:
         return "skip"
 
+    # Budget-page attachment labels are often only filenames (e.g. 2027_priloha_navrh.pdf).
+    # Classify the whole nearby link context and explicitly include the 2027 budget package.
+    if source.get("id") == "rozpocet" and any(y >= 2027 for y in years) and any(
+        term in text for term in ("navrh", "dovodova", "rozpoct", "schvalen")
+    ):
+        return "extract"
     if any(k in text for k in (fold(x) for x in HIGH_VALUE)):
         return "extract"
     if source.get("id") in ("oznamy", "uradna_tabula", "zasadnutia", "vzn",
@@ -234,6 +240,8 @@ def main():
         assert "VZN 2/2026" in context
         assert date_hint(context) == "2026-12-15T00:00:00Z"
         assert classify_attachment("VZN 2/2026", {"priority":"high"}) == "extract"
+        assert classify_attachment("2027_priloha_navrh.pdf", {"id":"rozpocet"}) == "extract"
+        assert classify_attachment("dovodova-sprava-2027.pdf", {"id":"rozpocet"}) == "extract"
         assert classify_attachment("Prasnost-CLL.pdf", {"id":"oznamy"}) == "extract"
         assert classify_attachment("List-otazky-Lietavska-Lucka.pdf", {"id":"oznamy","priority":"high"}) == "link"
         assert classify_attachment("Statut obce Lietavska Lucka.pdf", {"id":"dokumenty_obce","priority":"normal"}) == "skip"
@@ -327,7 +335,8 @@ def main():
             is_doc = path.endswith(DOC_EXTS)
             if not (is_download or is_doc):
                 continue
-            decision = classify_attachment(label, source)
+            classification_text = " ".join((label, context, link.get("title_attr", "")))
+            decision = classify_attachment(classification_text, source)
             if decision == "skip":
                 continue
             url = absolute
