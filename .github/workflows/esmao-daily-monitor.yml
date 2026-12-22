@@ -6,6 +6,7 @@ on:
     paths:
       - "monitor_esmao.py"
       - "enrich_esmao_documents.py"
+      - "ocr_fallback.py"
       - ".github/workflows/esmao-daily-monitor.yml"
       - "municipality_crawl.py"
       - "data/esmao_noticeboard_baseline_2026-12-17.json"
@@ -37,8 +38,13 @@ jobs:
           playwright install --with-deps chromium
       - name: Check eSMAO
         run: python monitor_esmao.py
-      - name: Install PDF text extractor
-        run: pip install PyMuPDF==1.26.7
+      - name: Install PDF and OCR extractors
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-slk
+          pip install PyMuPDF==1.26.7
+          tesseract --list-langs | grep -Fx slk
+          python ocr_fallback.py
       - name: Extract text from new eSMAO PDF attachments
         run: python enrich_esmao_documents.py
       - name: Save results
