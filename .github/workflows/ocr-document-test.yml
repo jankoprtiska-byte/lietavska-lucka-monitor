@@ -11,12 +11,12 @@ jobs:
     runs-on: [self-hosted, linux, ARM64, h96-home]
     timeout-minutes: 10
     steps:
-      - name: Install Tesseract and Slovak language data
+      - name: Check OCR tools on H96
         run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-slk poppler-utils
-          tesseract --version
-          tesseract --list-langs
+          id
+          command -v tesseract || true
+          command -v pdftoppm || true
+          if command -v tesseract >/dev/null 2>&1; then tesseract --version; tesseract --list-langs; fi
       - name: Download and inspect the problematic PDF
         run: |
           mkdir -p work/pages
