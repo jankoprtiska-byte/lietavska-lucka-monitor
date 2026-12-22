@@ -3,9 +3,9 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2474918",
   "title": "Rozpočtový harmonogram na rok 2026",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T10:53:28.502432+00:00",
-  "text_sha256": null,
-  "content_status": "link_only",
+  "last_seen_at": "2026-12-22T10:55:12.587915+00:00",
+  "text_sha256": "7ae485d25d9a87316d9bf0d1bbba380e45e74b7364af57753df7fb1f1ea525cf",
+  "content_status": "text_extracted",
   "record_type": "budget",
   "category": "rozpocet",
   "source_status": "available",
@@ -14,17 +14,17 @@
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2474918",
   "discovered_on": "https://www.lietavskalucka.sk/rozpocet-obce.html",
   "published_at": null,
-  "content_type": null,
-  "source_sha256": null,
-  "text": null,
-  "extraction_method": null,
-  "extracted_at": null,
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "213893c67e7c6035f57f46fa34e6bb7e4d181c11ebb304e0b46ffe4e7abd5467",
+  "text": "OBEC Lietavská Lúčka\n \n Rozpočtový harmonogram k zostaveniu rozpočtu obce na rok 2026\nRozpočtový proces\nČinnosť\nZodpovedný\nKedy\nSchválenie rozpočtového harmonogramu\nStarosta \n8/2026\nZverejnenie rozpočtového haromonogramu\nFinančné oddelenie\n8/2026\nZaslanie výziev na vypracovanie a\nFinančné oddelenie\n9/2026\npredloženie rozpočtových požiadaviek\nPoskytovanie odbornej a metodickej pomoci\nFinančné oddelenie\npriebežne\nsubjektom rozpočtového procesu\nPredloženie rozpočtových požiadaviek na\nSubjekty RP\n9/2026\nfinančné oddelenie\nSpracovanie rozpočtových požiadaviek\nFinančné oddelenie\n10/2026\nVypracovanie návrhu rozpočtu\nFinančné oddelenie\n11/2026\nPredloženie návrhu rozpočtu starostovi\nFinančné oddelenie\n11/2026\nZverejnenie návrhu rozpočtu\nFinančné oddelenie\n11/2026\nSchválenie návrhu rozpočtu\nstarosta\n11/2026\nVypracovanie stanoviska k návrhu rozpočtu\nHlavný kontrolór\n11/2026\nSchválenie návrhu rozpočtu\nObecné zastupiteľstvo\n12/2026\nZverejnenie rozpočtu\nFinančné oddelenie\n12/2026\nVedenie účtovníctva a výkazníctva\nFinančné oddelenie\npriebežne\nHlavný kontrolór\npriebežne\nZverejnenie výzvy na predloženie podkladov \nFinančné oddelenie\npodľa potreby\nk zmene rozpočtu\nPoskytovanie odbornej a metodickej pomoci\nFinančné oddelenie\npriebežne\nsubjektom rozpočtového procesu\nPredloženie návrhov na zmenu rozpočtu\nSubjekty RP\npriebežne\nna finančné oddelenie\nVypracovanie návrhu zmeny rozpočtu\nFinančné oddelenie\npriebežne\nPredloženie návrhu zmeny rozpočtu starostovi\nFinančné oddelenie\npriebežne\nSchválenie návrhu zmeny rozpočtu\nStarosta\npriebežne\nZverejnenie návrhu zmeny rozpočtu\nFinančné oddelenie\npriebežne\nHodnotenie rozpočtu\nSumarizácia podkladov  na vypracovanie\nFinančné oddelenie\n3/2027\nhodnotiacej správy k záverečnému účtu za predch.obd.\nPoskytovanie odbornej a metodickej pomoci\nFinančné oddelenie\npriebežne\nsubjektom rozpočtového procesu\nSpracovanie hodnotiacej správy a záverečného účtu\nFinančné oddelenie\n4/2027\nSchválenie hodnotiacej správy a záverečného účtu\nstarosta\n6/2027\nVypracovanie stanoviska k záverečnému účtu \nHlavný kontrolór\na hodnotiacej správe\nZverejnenie návrhu záverečného účtu\nFinančné oddelenie\n6/2027\nPredloženie záverečného účtu na zasadnutie OZ\nstarosta\n6/2027\nSchválenie záverečného účtu a hodnotiacej správy\nObecné zastupiteľstvo\n6/2027\nZverejnenie záverečného účtu a hodnotiacej správy\nFinančné oddelenie\n6/2027\nV Lietavskej Lúčke dňa \n12.8.2026\nMgr. Ján Čerňan, starosta obce\n6/2027\nRozpočtový \nharmonogram \nZostavovanie rozpočtu\nSchvaľovanie rozpočtu\nPlnenie rozpočtu\nKontrola hospodárenia s finančnými \nZmeny rozpočtu",
+  "extraction_method": "pdftotext",
+  "extracted_at": "2026-12-22T10:55:12.587915+00:00",
   "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Rozpočet obce."
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T10:53:28.502432+00:00"
+    "detected_at": "2026-12-22T10:55:12.587915+00:00"
   }
 }
