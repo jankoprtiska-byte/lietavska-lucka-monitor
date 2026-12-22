@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-22T11:43:08.327989+00:00",
+  "checked_at_utc": "2026-12-22T13:20:35.811693+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
     "original_files_persisted": false,
     "max_pdf_downloads": 12,
     "pdf_download_attempts": 12,
-    "pdf_downloads_succeeded": 10,
+    "pdf_downloads_succeeded": 8,
     "ocr_enabled": false
   },
   "rate_limited": false,
@@ -260,7 +260,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2454883",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "62026dac6843669955eb",
@@ -269,7 +269,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2158196",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "ca857955e13234768840",
@@ -278,7 +278,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2251781",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "879ccc22ba03dbd8f725",
@@ -287,7 +287,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359311",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "0b60b403132be016f6cb",
@@ -296,7 +296,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2117111",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "77654230571819299d69",
@@ -305,7 +305,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962882",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "069e3f105698978dda60",
@@ -314,7 +314,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962695",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "17315e04d65337ed4420",
@@ -323,7 +323,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2322517",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "dcd0e1b94a051391a1b5",
@@ -332,7 +332,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2024135",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "1e9f2d5389cbbbd6c053",
@@ -368,7 +368,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=563778",
       "decision": "extract",
       "content_status": "extraction_failed",
-      "download_attempted": false
+      "download_attempted": true
     },
     {
       "item_id": "179b71230cbcb941d018",
@@ -377,7 +377,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161422",
       "decision": "extract",
       "content_status": "extraction_failed",
-      "download_attempted": false
+      "download_attempted": true
     },
     {
       "item_id": "5d3a8a53caa5aef09c85",
@@ -385,8 +385,8 @@
       "title": "ziadost_uzivanie_stavby_MZZ.pdf (PDF 204 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=563777",
       "decision": "extract",
-      "content_status": "extraction_failed",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "ae05802df1b55ac99dbf",
@@ -439,8 +439,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2024",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2050193",
       "decision": "extract",
-      "content_status": "extraction_failed",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "26daca1b7223a3cff1a5",
@@ -448,8 +448,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2024",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962344",
       "decision": "extract",
-      "content_status": "extraction_failed",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "5a45259d211af3f7629b",
@@ -457,8 +457,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2023",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1868128",
       "decision": "extract",
-      "content_status": "extraction_failed",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "e2b4354ccba4f724c69b",
@@ -466,8 +466,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2023",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1779778",
       "decision": "extract",
-      "content_status": "extraction_failed",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "17cc32fcc652e5a66324",
@@ -475,8 +475,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2022",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1724794",
       "decision": "extract",
-      "content_status": "extraction_failed",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "d0518741cbc68c3841d2",
@@ -484,8 +484,8 @@
       "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2022",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1660230",
       "decision": "extract",
-      "content_status": "extraction_failed",
-      "download_attempted": false
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "dee1988c59dd294a2726",
@@ -596,63 +596,14 @@
       "title": "Žiadosť o súhlas na trvalé užívanie stacionárneho zdroja (DOCX 16.7 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=563778",
       "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
+      "reason": "Text sa nezískal: 200."
     },
     {
       "item_id": "179b71230cbcb941d018",
       "title": "ziadost_uzivanie_stavby_MZZ.odt (ODT 10.2 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161422",
       "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
-    },
-    {
-      "item_id": "5d3a8a53caa5aef09c85",
-      "title": "ziadost_uzivanie_stavby_MZZ.pdf (PDF 204 kB)",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=563777",
-      "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
-    },
-    {
-      "item_id": "64333a2b5b9c66b3d28e",
-      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2024",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2050193",
-      "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
-    },
-    {
-      "item_id": "26daca1b7223a3cff1a5",
-      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2024",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962344",
-      "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
-    },
-    {
-      "item_id": "5a45259d211af3f7629b",
-      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2023",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1868128",
-      "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
-    },
-    {
-      "item_id": "e2b4354ccba4f724c69b",
-      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2023",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1779778",
-      "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
-    },
-    {
-      "item_id": "17cc32fcc652e5a66324",
-      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2022",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1724794",
-      "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
-    },
-    {
-      "item_id": "d0518741cbc68c3841d2",
-      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2022",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1660230",
-      "status": "extraction_failed",
-      "reason": "Text dokumentu sa nepodarilo získať."
+      "reason": "Text sa nezískal: 200."
     },
     {
       "item_id": "dee1988c59dd294a2726",
@@ -719,7 +670,29 @@
     }
   ],
   "items_observed": 73,
-  "changes_detected": [],
+  "changes_detected": [
+    {
+      "item_id": "21f5d7f8aad6833132cf",
+      "title": "Oznamy | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    },
+    {
+      "item_id": "0fa192de9e5daae7b20d",
+      "title": "VZN | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/vzn-0.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    },
+    {
+      "item_id": "14269d9697ca79e434d4",
+      "title": "Zmluvy | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/zmluvy.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    }
+  ],
   "items_removed": 0,
   "baseline_active": true,
   "baseline_item_count": 73,

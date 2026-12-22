@@ -3,9 +3,9 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1660230",
   "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2022",
   "first_seen_at": "2026-12-22T10:55:12.587915+00:00",
-  "last_seen_at": "2026-12-22T11:43:08.327989+00:00",
-  "text_sha256": null,
-  "content_status": "extraction_failed",
+  "last_seen_at": "2026-12-22T13:20:35.811693+00:00",
+  "text_sha256": "ca55dd427ff5d63f4a60cb636f3900be0fe6cbfbcedf4cfa4e5912d2a5fcc1f9",
+  "content_status": "text_extracted",
   "record_type": "other",
   "category": "kontrola_hospodarenia",
   "source_status": "available",
@@ -14,11 +14,11 @@
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1660230",
   "discovered_on": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
   "published_at": null,
-  "content_type": null,
-  "source_sha256": null,
-  "text": null,
-  "extraction_method": null,
-  "extracted_at": null,
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "145da1711e5ee3e9b3154ef47a5b253b36e2f10627eda3ae87a8bb60b25f28c1",
+  "text": "Plán kontrolnej činnosti hlavného kontrolóra Obce Lietavská Lúčka  \nna 1. polrok 2022 \n \n \n \n \nI. Výkon kontrol        \n \n1.Kontrola dodržania účelu dotácií poskytnutých obcou vybraným občianskym združeniam  \na iným subjektom v roku 2021. \n \n2.Kontrola plnenia uznesení Obecného zastupiteľstva v Lietavskej Lúčke schválených \nv druhom polroku 2021. \n \n3.Náhodná kontrola pokladničnej hotovosti v zmysle zákona č. 431/2002 Z. z. zákona \no účtovníctve  v znení neskorších predpisov. \n \n4.Kontrola základnej finančnej kontroly a administratívnej finančnej kontroly pri úhradách \ndošlých faktúr v roku 2021 podľa zákona č. 357/2015 Z. z. o finančnej kontrole a audite a o \nzmene a doplnení niektorých zákonov v znení neskorších predpisov. \n \nII. Stanoviská a iná činnosť hlavného kontrolóra \n \n1. Vypracovanie súhrnnej záverečnej správy o kontrolnej činnosti hlavného kontrolóra  obce za \nrok 2021. \n \n2.Príprava a vypracovanie odborného stanoviska hlavného kontrolóra obce k záverečnému účtu \nobce za rok 2021. \n \n3.Aktívna účasť na zasadnutiach obecného zastupiteľstva. \n \n4.Vzdelávanie na odborných seminároch. \n \n5. Vypracovanie návrhu plánu kontrolnej činnosti hlavného kontrolóra na 2. polrok 2022. \n \n6. Metodická pomoc pri nakladaní s majetkom obce podľa zákona č. 138/1991 Zb. o majetku \nobcí v znení neskorších predpisov. \n \n7. Plnenie úloh vyplývajúcich zo zákona č. 307/2014 Z. z. o niektorých opatreniach súvisiacich \ns oznamovaním protispoločenskej činnosti a o zmene a doplnení niektorých zákonov. \n \n8.Pravidelné predkladanie správy o výsledkoch kontrol obecnému zastupiteľstvu. \n \nLietavská Lúčka dňa 6.12.2021 \n \n \n \n                                                                                            JUDr. Erika Sandanusová \n hlavný kontrolór Obce Lietavská Lúčka",
+  "extraction_method": "pdftotext",
+  "extracted_at": "2026-12-22T13:20:35.811693+00:00",
   "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Hlavná kontrolórka.",
@@ -26,6 +26,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T11:43:08.327989+00:00"
+    "detected_at": "2026-12-22T13:20:35.811693+00:00"
   }
 }

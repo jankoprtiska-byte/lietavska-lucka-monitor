@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2515733",
   "title": "prerusena_el_energia_14_01_2027.pdf (PDF 530.4 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T11:43:08.327989+00:00",
+  "last_seen_at": "2026-12-22T13:20:35.811693+00:00",
   "text_sha256": null,
   "content_status": "link_only",
   "record_type": "notice",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T11:43:08.327989+00:00"
+    "detected_at": "2026-12-22T13:20:35.811693+00:00"
   }
 }

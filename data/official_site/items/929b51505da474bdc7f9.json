@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2454883",
   "title": "Záverečný účet obce za rok 2025",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T11:43:08.327989+00:00",
+  "last_seen_at": "2026-12-22T13:20:35.811693+00:00",
   "text_sha256": "ecc9c3b5a6238f55ab86e6baf2285f59a0172f471bf6b353edbae437c951b433",
   "content_status": "text_extracted",
   "record_type": "budget",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T11:43:08.327989+00:00"
+    "detected_at": "2026-12-22T13:20:35.811693+00:00"
   }
 }

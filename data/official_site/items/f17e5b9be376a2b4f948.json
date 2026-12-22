@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
   "title": "List-otazky-Lietavska-Lucka.pdf (PDF 1.3 MB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T11:43:08.327989+00:00",
+  "last_seen_at": "2026-12-22T13:20:35.811693+00:00",
   "text_sha256": null,
   "content_status": "extraction_failed",
   "record_type": "notice",
@@ -23,10 +23,11 @@
   "notes": [
     "Odkaz objavený v sekcii Oznamy.",
     "Extrakcia: scanned_pdf_ocr_not_enabled",
+    "Extrakcia: scanned_pdf_ocr_not_enabled",
     "Extrakcia: scanned_pdf_ocr_not_enabled"
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T11:43:08.327989+00:00"
+    "detected_at": "2026-12-22T13:20:35.811693+00:00"
   }
 }

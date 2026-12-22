@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359311",
   "title": "Čerpanie rozpočtu k 31. 12. 2025",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T11:43:08.327989+00:00",
+  "last_seen_at": "2026-12-22T13:20:35.811693+00:00",
   "text_sha256": "0e936cbf44f4183936f5b76f98f71799144254869249770df5c32597b6e20631",
   "content_status": "text_extracted",
   "record_type": "budget",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T11:43:08.327989+00:00"
+    "detected_at": "2026-12-22T13:20:35.811693+00:00"
   }
 }
