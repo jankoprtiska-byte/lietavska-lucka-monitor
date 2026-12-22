@@ -17,7 +17,8 @@ jobs:
           set -eux
           mkdir -p .tools/tesseract/debs .tools/tesseract/root
           cd .tools/tesseract/debs
-          apt-get download tesseract-ocr tesseract-ocr-slk libtesseract5 libleptonica6 libarchive13t64
+          PACKAGES="$(apt-cache depends --recurse --no-recommends --no-suggests --no-conflicts --no-breaks --no-replaces --no-enhances tesseract-ocr tesseract-ocr-slk | awk '/Depends:/{print $2}' | grep -v '^[<]' | sort -u)"
+          apt-get download tesseract-ocr tesseract-ocr-slk libtesseract5 libleptonica6 libarchive13t64 $PACKAGES
           for package in ./*.deb; do dpkg-deb -x "$package" ../root; done
           BIN="$(find ../root -type f -path '*/bin/tesseract' | head -1)"
           test -n "$BIN"
