@@ -56,5 +56,14 @@ jobs:
           git add data/monitor
           git diff --cached --quiet && exit 0
           git commit -m "eSMAO monitor: update results"
-          git pull --rebase
-          git push
+          for attempt in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push; then
+              exit 0
+            fi
+            git rebase --abort || true
+            if [ "$attempt" -eq 3 ]; then
+              echo "Could not synchronize eSMAO results after three attempts."
+              exit 1
+            fi
+            sleep 2
+          done
