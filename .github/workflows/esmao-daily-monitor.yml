@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - "monitor_esmao.py"
+      - "enrich_esmao_documents.py"
       - "municipality_crawl.py"
       - "data/esmao_noticeboard_baseline_2026-12-17.json"
       - "data/esmao_news_archive_inventory_2026.json"
@@ -35,6 +36,10 @@ jobs:
           playwright install --with-deps chromium
       - name: Check eSMAO
         run: python monitor_esmao.py
+      - name: Install PDF text extractor
+        run: pip install PyMuPDF==1.26.7
+      - name: Extract text from new eSMAO PDF attachments
+        run: python enrich_esmao_documents.py
       - name: Save results
         if: always()
         run: |
