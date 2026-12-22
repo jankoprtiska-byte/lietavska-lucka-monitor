@@ -3,9 +3,9 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2519008",
   "title": "informacia-pre-verejnost-turie-pdf.pdf (PDF 102 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T10:14:27.080630+00:00",
-  "text_sha256": null,
-  "content_status": "link_only",
+  "last_seen_at": "2026-12-22T10:53:28.502432+00:00",
+  "text_sha256": "02363aa02d2f09bdd3b78c472159adb7b901f20b91731cb5e885a12ad2809a43",
+  "content_status": "text_extracted",
   "record_type": "official_notice",
   "category": "uradna_tabula",
   "source_status": "available",
@@ -14,17 +14,17 @@
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2519008",
   "discovered_on": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
   "published_at": null,
-  "content_type": null,
-  "source_sha256": null,
-  "text": null,
-  "extraction_method": null,
-  "extracted_at": null,
-  "importance": "normal",
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "87047c33f50b86420904c2f044087cd3c449c628bdf5b53c9d14fa9ef6c14ecf",
+  "text": "Okresný úrad Žilina, odbor starostlivosti o životné prostredie na úseku posudzovania vplyvov \nna životné prostredie, ako príslušný orgán štátnej správy podľa § 1 a § 5 zákona č. 525/2003 \nZ. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých \nzákonov v znení neskorších predpisov, podľa § 3 písm. l) a § 56 písm. b) zákona č. 24/2006 \nZ. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v \nznení neskorších predpisov ( ďalej len „zákon EIA)  informuje verejnosť podľa  § 6 zákona \nEIA, že doručením Oznámenia o strategickom dokumente „Zmeny a Doplnky č.1 \nÚzemného   plánu  obce Turie“ dňa 04.12.2026 začalo  zisťovacie konanie o posudzovaní \nvplyvov strategického dokumentu na životné prostredie.  \n \nRelevantné informácie sú sprístupnené v centrálnom informačnom systéme EIA/SEA na \nadrese: https://www.enviroportal.sk/eia/detail/zmeny-doplnky-c-1-uzemneho-planu-obce-turie \n \nVerejnosť môže doručiť svoje písomné stanoviská k predmetnému strategickému dokumentu \ndo 15 dní od zverejnenia oznámenia dotknutou obcou v súlade s § 6 ods. 5 zákona EIA na \nadresu: \nOkresný úrad Žilina  \nOdbor starostlivosti o životné prostredie  \nVysokoškolákov 8556/33B  \n010 08 Žilina  \n \n \nKonzultácie podľa § 63 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie \na o zmene a doplnení niektorých zákonov v znení neskorších predpisov je možné uskutočniť \npočas celého procesu posudzovania vplyvov strategického dokumentu na Okresnom úrade v \nŽiline, odbore starostlivosti o životné prostredie, Vysokoškolákov 8556/33B, 010 08 Žilina, v \npracovných dňoch v čase od 8:00 hod do 14:00 hod. vo vopred dohodnutom termíne, v \nklientskom centre.",
+  "extraction_method": "pdftotext",
+  "extracted_at": "2026-12-22T10:53:28.502432+00:00",
+  "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Úradná tabuľa."
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T10:14:27.080630+00:00"
+    "detected_at": "2026-12-22T10:53:28.502432+00:00"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T10:14:27.080630+00:00",
+  "checked_at_utc": "2026-12-22T10:53:28.502432+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
@@ -17,7 +17,7 @@
   "sources_ok": 12,
   "sources_failed": [],
   "pages_with_text": 12,
-  "candidate_attachments": 46,
+  "candidate_attachments": 61,
   "attachment_candidates": [
     {
       "item_id": "ef64cb13a4416795af06",
@@ -69,9 +69,9 @@
       "source_id": "oznamy",
       "title": "List-otazky-Lietavska-Lucka.pdf (PDF 1.3 MB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
+      "decision": "extract",
+      "content_status": "extraction_failed",
+      "download_attempted": true
     },
     {
       "item_id": "0734b5a2611bb9068aee",
@@ -123,9 +123,9 @@
       "source_id": "uradna_tabula",
       "title": "informacia-pre-verejnost-turie-pdf.pdf (PDF 102 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2519008",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
+      "decision": "extract",
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "413729496f82670a55fd",
@@ -134,16 +134,16 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517054",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "9a67d372af5939838f5f",
       "source_id": "uradna_tabula",
       "title": "Situacia-LL.pdf (PDF 330.8 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517053",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
+      "decision": "extract",
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "511ca9af2067bf3a6e39",
@@ -152,7 +152,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2514936",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "e60624aca04954eae042",
@@ -161,25 +161,25 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2510444",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "1d9619c73307d971e7bf",
       "source_id": "uradna_tabula",
       "title": "01_predl-pr-uz-34596.pdf (PDF 357.8 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2510442",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
+      "decision": "extract",
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "cc55c61ffd95f04b7f77",
       "source_id": "uradna_tabula",
       "title": "zverejnenie_zameru_nebusova.pdf (PDF 202.5 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482633",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
+      "decision": "extract",
+      "content_status": "text_extracted",
+      "download_attempted": true
     },
     {
       "item_id": "5b8dce785fecb00e90cb",
@@ -188,32 +188,32 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2358209",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "e41f43482b7fe03102a1",
       "source_id": "uradna_tabula",
       "title": "stat_zistovanie_RU_25.pdf (PDF 939.8 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329664",
-      "decision": "link",
+      "decision": "extract",
       "content_status": "link_only",
       "download_attempted": false
     },
     {
-      "item_id": "88d190360fdb4514733f",
+      "item_id": "5d14c34b30e33051c899",
       "source_id": "rozpocet",
       "title": "Schválený rozpočet na rok 2027",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522360",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522474",
       "decision": "extract",
-      "content_status": "text_extracted",
-      "download_attempted": true
+      "content_status": "link_only",
+      "download_attempted": false
     },
     {
       "item_id": "3d8dbe86d8e3e2ca00f2",
       "source_id": "rozpocet",
       "title": "Návrh rozpočtu na rok 2027",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522385",
-      "decision": "link",
+      "decision": "extract",
       "content_status": "link_only",
       "download_attempted": false
     },
@@ -222,7 +222,7 @@
       "source_id": "rozpocet",
       "title": "Dôvodová správa k návrhu rozpočtu na rok 2027",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522383",
-      "decision": "link",
+      "decision": "extract",
       "content_status": "link_only",
       "download_attempted": false
     },
@@ -231,7 +231,7 @@
       "source_id": "rozpocet",
       "title": "Rozpočtový harmonogram na rok 2026",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2474918",
-      "decision": "link",
+      "decision": "extract",
       "content_status": "link_only",
       "download_attempted": false
     },
@@ -276,7 +276,7 @@
       "source_id": "rozpocet",
       "title": "Rozpočtový harmonogram na rok 2025",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2251781",
-      "decision": "link",
+      "decision": "extract",
       "content_status": "link_only",
       "download_attempted": false
     },
@@ -285,53 +285,53 @@
       "source_id": "rozpocet",
       "title": "Čerpanie rozpočtu k 31. 12. 2025",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2359311",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
-    },
-    {
-      "item_id": "cb179798e85129a13c63",
-      "source_id": "rozpocet",
-      "title": "Rozpočet - dôvodová správa",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1240991",
       "decision": "extract",
-      "content_status": "text_extracted",
-      "download_attempted": false
-    },
-    {
-      "item_id": "729d6cf3814cb27d04ea",
-      "source_id": "rozpocet",
-      "title": "Hodnotiaca správa rozpočtu obce",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1238180",
-      "decision": "link",
       "content_status": "link_only",
       "download_attempted": false
     },
     {
-      "item_id": "b078e769292214708626",
-      "source_id": "rozpocet",
-      "title": "Rozpočtový harmonogram",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1238183",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
-    },
-    {
-      "item_id": "312dd12ae8950cab6bca",
-      "source_id": "rozpocet",
-      "title": "Rozpočtový harmonogram na rok 2026",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2474918",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
-    },
-    {
-      "item_id": "929b51505da474bdc7f9",
-      "source_id": "rozpocet",
-      "title": "Záverečný účet obce za rok 2025",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2454883",
+      "item_id": "0b60b403132be016f6cb",
+      "source_id": "dokumenty_obce",
+      "title": "Spoločný Program hospodárskeho rozvoja a sociálneho rozvoja mesta Žilina a obcí Bitarová, Divinka, Horný Hričov, Hôrky, Lietavská Lúčka, Mojš, Ovčiarsko, Teplička nad Váhom, Višňové na programovacie obdobie 2023-2032",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2117111",
       "decision": "extract",
-      "content_status": "text_extracted",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "77654230571819299d69",
+      "source_id": "dokumenty_obce",
+      "title": "Komunitný plán sociálnych služieb obce Lietavská Lúčka na roky 2024-2030",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962882",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "069e3f105698978dda60",
+      "source_id": "dokumenty_obce",
+      "title": "Zásady hospodárenia s majetkom obce",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962695",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "17315e04d65337ed4420",
+      "source_id": "dokumenty_obce",
+      "title": "Dodatok č. 1 k Zásadám hospodárenia obce",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2322517",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "dcd0e1b94a051391a1b5",
+      "source_id": "dokumenty_obce",
+      "title": "Doplnenie zásad hospodárenia s majetkom obce",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2024135",
+      "decision": "extract",
+      "content_status": "link_only",
       "download_attempted": false
     },
     {
@@ -366,7 +366,7 @@
       "source_id": "ochrana_ovzdusia",
       "title": "Žiadosť o súhlas na trvalé užívanie stacionárneho zdroja (DOCX 16.7 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=563778",
-      "decision": "link",
+      "decision": "extract",
       "content_status": "link_only",
       "download_attempted": false
     },
@@ -375,7 +375,7 @@
       "source_id": "ochrana_ovzdusia",
       "title": "ziadost_uzivanie_stavby_MZZ.odt (ODT 10.2 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161422",
-      "decision": "link",
+      "decision": "extract",
       "content_status": "link_only",
       "download_attempted": false
     },
@@ -384,7 +384,7 @@
       "source_id": "ochrana_ovzdusia",
       "title": "ziadost_uzivanie_stavby_MZZ.pdf (PDF 204 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=563777",
-      "decision": "link",
+      "decision": "extract",
       "content_status": "link_only",
       "download_attempted": false
     },
@@ -432,63 +432,324 @@
       "decision": "extract",
       "content_status": "text_extracted",
       "download_attempted": false
-    }
-  ],
-  "items_observed": 56,
-  "changes_detected": [
-    {
-      "item_id": "eb9477e1dc6b49ea443d",
-      "title": "Úradná tabuľa | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
     },
     {
-      "item_id": "8355d9de0a18a1b83ac9",
-      "title": "Rozpočet obce | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
+      "item_id": "64333a2b5b9c66b3d28e",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2024",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2050193",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "26daca1b7223a3cff1a5",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2024",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962344",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "5a45259d211af3f7629b",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1868128",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "e2b4354ccba4f724c69b",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1779778",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "17cc32fcc652e5a66324",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2022",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1724794",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "d0518741cbc68c3841d2",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2022",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1660230",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "dee1988c59dd294a2726",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2021",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1527042",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "0e17921023ff114def7b",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Stanovisko hlavného kontrolóra k návrhu rozpočtu na roky 2021, 2022, 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571488",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "3f3ac905ea581cba8806",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2021",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1456350",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "7fe13b9509108c882af5",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Stanovisko hlavnej kontrolórky k dodržaniu podmienok na prijatie návratných zdrojov financovania rok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571487",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "9e19755927dba04dbdc0",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1358240",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "0cbd4c8dd89b4d74e366",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1277689",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "8d864c12f8cf3caaf765",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Stanovisko hlavnej kontrolórky k dodržaniu podmienok na prijatie návratných zdrojov financovania rok 2019",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571486",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "98a271f1c961dbe04269",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Stanovisko k záverečnému účtu obce za rok 2018",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1141998",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "f6f7e4d15acac02f6b1e",
+      "source_id": "hlavna_kontrolorka",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2019",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1140941",
+      "decision": "extract",
+      "content_status": "link_only",
+      "download_attempted": false
+    }
+  ],
+  "items_observed": 73,
+  "changes_detected": [
+    {
+      "item_id": "5d14c34b30e33051c899",
+      "title": "Schválený rozpočet na rok 2027",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522474",
+      "record_type": "budget",
+      "kind": "new"
+    },
+    {
+      "item_id": "0b60b403132be016f6cb",
+      "title": "Spoločný Program hospodárskeho rozvoja a sociálneho rozvoja mesta Žilina a obcí Bitarová, Divinka, Horný Hričov, Hôrky, Lietavská Lúčka, Mojš, Ovčiarsko, Teplička nad Váhom, Višňové na programovacie obdobie 2023-2032",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2117111",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "77654230571819299d69",
+      "title": "Komunitný plán sociálnych služieb obce Lietavská Lúčka na roky 2024-2030",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962882",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "069e3f105698978dda60",
+      "title": "Zásady hospodárenia s majetkom obce",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962695",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "17315e04d65337ed4420",
+      "title": "Dodatok č. 1 k Zásadám hospodárenia obce",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2322517",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "dcd0e1b94a051391a1b5",
+      "title": "Doplnenie zásad hospodárenia s majetkom obce",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2024135",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "64333a2b5b9c66b3d28e",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2024",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2050193",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "26daca1b7223a3cff1a5",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2024",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962344",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "5a45259d211af3f7629b",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1868128",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "e2b4354ccba4f724c69b",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1779778",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "17cc32fcc652e5a66324",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2022",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1724794",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "d0518741cbc68c3841d2",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2022",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1660230",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "dee1988c59dd294a2726",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2021",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1527042",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "0e17921023ff114def7b",
+      "title": "Stanovisko hlavného kontrolóra k návrhu rozpočtu na roky 2021, 2022, 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571488",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "3f3ac905ea581cba8806",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2021",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1456350",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "7fe13b9509108c882af5",
+      "title": "Stanovisko hlavnej kontrolórky k dodržaniu podmienok na prijatie návratných zdrojov financovania rok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571487",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "9e19755927dba04dbdc0",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1358240",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "0cbd4c8dd89b4d74e366",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1277689",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "8d864c12f8cf3caaf765",
+      "title": "Stanovisko hlavnej kontrolórky k dodržaniu podmienok na prijatie návratných zdrojov financovania rok 2019",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571486",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "98a271f1c961dbe04269",
+      "title": "Stanovisko k záverečnému účtu obce za rok 2018",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1141998",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "f6f7e4d15acac02f6b1e",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2019",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1140941",
+      "record_type": "other",
+      "kind": "new"
+    },
+    {
+      "item_id": "cb179798e85129a13c63",
+      "title": "Rozpočet - dôvodová správa",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1240991",
+      "record_type": "budget",
+      "kind": "removed"
+    },
+    {
+      "item_id": "729d6cf3814cb27d04ea",
+      "title": "Hodnotiaca správa rozpočtu obce",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1238180",
+      "record_type": "budget",
+      "kind": "removed"
+    },
+    {
+      "item_id": "b078e769292214708626",
+      "title": "Rozpočtový harmonogram",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1238183",
+      "record_type": "budget",
+      "kind": "removed"
     },
     {
       "item_id": "88d190360fdb4514733f",
       "title": "Schválený rozpočet na rok 2027",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522360",
       "record_type": "budget",
-      "kind": "new"
-    },
-    {
-      "item_id": "3d8dbe86d8e3e2ca00f2",
-      "title": "Návrh rozpočtu na rok 2027",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522385",
-      "record_type": "budget",
-      "kind": "new"
-    },
-    {
-      "item_id": "0cd30c0e16ac9425631f",
-      "title": "Dôvodová správa k návrhu rozpočtu na rok 2027",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522383",
-      "record_type": "budget",
-      "kind": "new"
-    },
-    {
-      "item_id": "1ae25e1501a1cf88e7e4",
-      "title": "2027_priloha_navrh.pdf (PDF 129.6 kB)",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2497246",
-      "record_type": "official_notice",
-      "kind": "removed"
-    },
-    {
-      "item_id": "13fbed03c67ed7c88c1c",
-      "title": "dovodova-sprava-2027.pdf (PDF 413.2 kB)",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2497244",
-      "record_type": "official_notice",
       "kind": "removed"
     }
   ],
-  "items_removed": 2,
+  "items_removed": 4,
   "baseline_active": true,
-  "baseline_item_count": 56,
+  "baseline_item_count": 73,
   "complete": true,
   "pages": [
     {
@@ -601,5 +862,5 @@
     }
   ],
   "baseline_initialized": false,
-  "baseline_removed_count": 2
+  "baseline_removed_count": 6
 }
