@@ -19,7 +19,7 @@ concurrency:
 jobs:
   monitor:
     runs-on: [self-hosted, linux, ARM64, h96-home]
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -34,6 +34,11 @@ jobs:
 
       - name: Prepare Tesseract OCR (user-space, no sudo)
         run: bash scripts/bootstrap_tesseract.sh
+
+      - name: Validate Python and PDF-link discovery
+        run: |
+          .venv/bin/python -m py_compile zsk_rss_monitor.py ocr_fallback.py
+          .venv/bin/python -c "from zsk_rss_monitor import extract_pdf_links; assert extract_pdf_links('<a href=/files/test.pdf>Dokument</a>', 'https://zilinskazupa.sk/novinky/') == ['https://zilinskazupa.sk/files/test.pdf']; print('PDF-link discovery OK')"
 
       - name: Check ŽSK RSS feeds, linked PDFs and OCR fallback
         run: .venv/bin/python zsk_rss_monitor.py
