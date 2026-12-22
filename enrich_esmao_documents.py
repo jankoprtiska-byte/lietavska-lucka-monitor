@@ -7,6 +7,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
+from ocr_fallback import extract_pdf_text_with_fallback
 
 ROOT = Path("data/monitor")
 OUT = ROOT / "documents"
@@ -38,14 +39,10 @@ def fetch_pdf(url):
 
 
 def extract(body):
-    import fitz
-    doc = fitz.open(stream=body, filetype="pdf")
-    try:
-        pages = [page.get_text("text").strip() for page in doc]
-        text = "\n\n".join(x for x in pages if x).strip()
-        return text, len(doc)
-    finally:
-        doc.close()
+    text, method, complete, pages = extract_pdf_text_with_fallback(
+        body, language="slk+eng", dpi=300
+    )
+    return text, len(pages), method, complete
 
 
 def main():
@@ -97,19 +94,21 @@ def main():
         }
         try:
             body, content_type = fetch_pdf(attachment["url"])
-            text, pages = extract(body)
+            text, pages, method, complete = extract(body)
             record["content_type"] = content_type or "application/pdf"
             record["source_sha256"] = hashlib.sha256(body).hexdigest()
             record["page_count"] = pages
             if text:
                 record["text"] = text
                 record["text_sha256"] = hashlib.sha256(text.encode("utf-8")).hexdigest()
-                record["content_status"] = "text_extracted"
-                record["extraction_method"] = "pymupdf"
+                record["content_status"] = "text_extracted" if complete else "text_partial"
+                record["extraction_method"] = method
+                if not complete:
+                    record["notes"].append("OCR poskytlo iba čiastočný text; dokument zostáva označený na opakované spracovanie.")
             else:
                 record["content_status"] = "extraction_failed"
-                record["extraction_method"] = "none"
-                record["notes"].append("PDF neobsahuje textovú vrstvu; OCR zatiaľ nie je zapnuté.")
+                record["extraction_method"] = method
+                record["notes"].append("Natívna extrakcia ani záložné OCR neposkytli použiteľný text.")
         except Exception as exc:
             record["content_status"] = "extraction_failed"
             record["notes"].append(str(exc)[:300])
@@ -118,7 +117,7 @@ def main():
         if record["content_status"] != "text_extracted":
             failed += 1
 
-    report = {"checked_at_utc": now, "attachments_seen": len(unique), "results": results, "failed_or_unreadable": failed}
+    report = {"checked_at_utc": now, "attachments_seen": len(unique), "results": results, "failed_or_unreadable": failed, "ocr_engine": "tesseract", "ocr_language": "slk+eng", "ocr_policy": "native_text_first_then_tesseract_fallback"}
     (OUT / "latest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     if failed:
