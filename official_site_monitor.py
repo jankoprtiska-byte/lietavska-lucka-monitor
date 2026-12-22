@@ -12,6 +12,9 @@ import json
 import re
 import unicodedata
 import time
+import io
+import zipfile
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -222,6 +225,38 @@ def extract_pdf_text(body):
     except Exception as exc:
         return None, "pdf_extraction_error:" + str(exc)[:180]
 
+def extract_office_text(body, extension):
+    try:
+        with zipfile.ZipFile(io.BytesIO(body)) as archive:
+            member = 'word/document.xml' if extension == '.docx' else 'content.xml'
+            root = ET.fromstring(archive.read(member))
+        chunks = []
+        if extension == '.docx':
+            for paragraph in root.iter():
+                if paragraph.tag.endswith('}p'):
+                    value = ''.join(node.text or '' for node in paragraph.iter() if node.tag.endswith('}t'))
+                    if value.strip(): chunks.append(value)
+        else:
+            for paragraph in root.iter():
+                if paragraph.tag.endswith('}p') or paragraph.tag.endswith('}h'):
+                    value = ''.join(paragraph.itertext()).strip()
+                    if value: chunks.append(value)
+        value = '\n'.join(chunks).strip()
+        return (value, 'docx_xml' if extension == '.docx' else 'odt_xml') if value else (None, 'office_document_contains_no_text')
+    except KeyError:
+        return None, 'office_document_missing_main_text_part'
+    except (zipfile.BadZipFile, ET.ParseError, OSError) as exc:
+        return None, 'office_document_parse_error:' + str(exc)[:160]
+
+def extract_attachment_text(body, title, content_type):
+    low = (title or '').lower()
+    kind = (content_type or '').lower()
+    if body.startswith(b'%PDF-') or '.pdf' in low or 'application/pdf' in kind:
+        return extract_pdf_text(body)
+    if body.startswith(b'PK') or '.docx' in low or '.odt' in low:
+        extension = '.odt' if '.odt' in low or 'opendocument' in kind else '.docx'
+        return extract_office_text(body, extension)
+    return None, 'unsupported_or_unknown_document_format'
 def load_json(path, default):
     if not path.exists():
         return default
