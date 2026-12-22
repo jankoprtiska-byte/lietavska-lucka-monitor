@@ -700,3 +700,27 @@ Prevádzkové podrobnosti a mapovanie závislostí sú v [docs/repository-operat
 
 ### Dôležité prevádzkové rozlíšenie
 Tieto dva časovače riadia výhradne zber JSON údajov z oficiálneho webu obce a RSS ŽSK. Nesúvisia s päťminútovým H96 telemetrickým timerom ani so samostatným JSON senzorov kvality ovzdušia.
+
+## 26. Spoločná záložná OCR vrstva Tesseract (22. 12. 2026)
+
+### Rozsah nasadenia
+
+- Pridaná spoločná knižnica `ocr_fallback.py`: kontrola kvality textu, Tesseract OCR pre obrázkové bajty a OCR po jednotlivých stranách PDF s renderovaním cez PyMuPDF.
+- Jazykový model `slk+eng`. Natívny text sa zachováva; OCR sa spúšťa iba na stranách, kde natívna extrakcia chýba alebo je zjavne nekvalitná. Čiastočný výsledok sa označuje ako `text_partial`, nie ako plne úspešná extrakcia.
+- `official_site_monitor.py`: Tesseract fallback pre prioritné PDF a vybrané obrázkové prílohy; `ocr_enabled` sa mení na true a report uvádza engine/jazyk/politiku.
+- `enrich_esmao_documents.py`: rovnaký fallback pri nových PDF prílohách eSMAO.
+- `council_2026_archive.py`: existujúci RapidOCR zostáva prvou OCR metódou; Tesseract je nezávislá záloha pri chybe alebo nízkej kvalite výsledku RapidOCR.
+- ŽSK RSS monitor v aktuálnom rozsahu spracúva HTML/RSS text a nemá PDF/obrázkovú OCR vetvu, preto sa nemenil.
+
+### Nasadenie runtime
+
+- H96 nemá sudo a systémový Debian sa nesmie meniť. Pridaný `scripts/bootstrap_tesseract.sh` rozbaľuje Debian balíky Tesseract, slovenské tréningové dáta a závislosti do používateľského adresára bez root práv.
+- Overovací Actions beh `51073567429` na H96 potvrdil Tesseract 5.5.0, Leptonica 1.84.1 a dostupné jazyky `eng`, `osd`, `slk`. Inštalácia je v používateľskom priestore; systémové balíky H96 sa nemenili.
+- Cloudové workflowy eSMAO a archívu zasadnutí inštalujú `tesseract-ocr` a `tesseract-ocr-slk` cez apt.
+- Samostatný Google Apps Script a samostatný GitHub účet/repozitár `prachvlucke` nie sú dostupné cez aktuálne pripojenie; tieto zdroje neboli zmenené. Ranný dátový repozitár obsahuje výstupné JSON, nie zdrojový extrakčný skript.
+
+### Overenie a otvorené body
+
+- Reálny problémový skenovaný PDF „List otázok – Lietavská Lúčka“ bol úspešne prečítaný Tesseractom na cloudovom runneri: 2/2 strany, približne 4 510 znakov, slovenčina `slk+eng`.
+- H96 runtime test potvrdil dostupnosť Tesseractu a slovenského modelu bez sudo. Nasledujúce produkčné behy musia ešte potvrdiť integráciu v obecnom a eSMAO monitoringu a druhú zálohu v archíve OZ.
+- OCR nie je bezchybný pre právne citlivé čísla, tabuľky, pečiatky a podpisy. Zdrojový PDF zostáva autoritatívny; pri neúplnom OCR sa zachová dôvod, názov a originálny odkaz.
