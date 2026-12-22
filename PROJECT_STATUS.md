@@ -744,3 +744,13 @@ Tieto dva časovače riadia výhradne zber JSON údajov z oficiálneho webu obce
 - Workflow `.github/workflows/zsk-rss-monitor.yml` pripravuje Tesseract v používateľskom priestore H96 bez sudo, inštaluje PyMuPDF a vykonáva syntax/PDF-link self-test. Časový limit jobu je 20 minút.
 - Extrahované texty, URL originálov, stav a metóda extrakcie sa ukladajú do `state/zsk_rss_documents.json` (max. 500 posledných dokumentov); denný report JSON/Markdown uvádza nájdené PDF a text. Nový text dokumentu sa zohľadňuje aj pri tematickej klasifikácii článku.
 - Zmeny v kóde: `zsk_rss_monitor.py`, workflow `.github/workflows/zsk-rss-monitor.yml`. Prvý produkčný beh po zmene je vo fronte GitHub Actions; až po jeho úspešnom dokončení bude možné potvrdiť živé overenie PDF toku. Bežný RSS zber a existujúci baseline zostávajú zachované.
+
+
+## 27. Spoločná fronta a časový odstup dátových zberov (22. 12. 2026)
+
+- Všetkých päť aktívnych workflowov, ktoré zbierajú alebo zapisujú monitorovacie/archívne dáta, používa spoločnú workflow-level concurrency skupinu `lietavska-lucka-data-collection`: ŽSK RSS, obecný JSON monitoring, eSMAO denný monitor, historický audit eSMAO a archív zasadnutí OZ 2026.
+- Nastavenie `queue: max` zachováva až 100 čakajúcich behov namiesto predvoleného nahrádzania čakajúceho behu novším. GitHub ich spracúva postupne; poradie je podľa času zaradenia do concurrency skupiny, nie je garantované podľa času dispatchu.
+- Každý workflow po získaní spoločného zámku čaká 90 sekúnd pred prvým dátovým krokom. Tým je medzi začiatkom dátových zberov minimálne 90-sekundový odstup a počas celého behu sa ďalší zber nepustí.
+- Archív zasadnutí OZ drží zámok počas oboch nadväzujúcich jobov (stiahnutie PDF aj extrakcia/OCR), aby sa do toho nevložil iný zapisujúci proces.
+- Diagnostické access-probe workflowy a H96 Pages deploy nemenia monitorovacie dáta, preto nie sú súčasťou tejto fronty.
+- Overenie konfigurácie: všetkých päť YAML súborov bolo aktualizovaných v jednom commite `efd96f2`. Ďalšie spustené behy treba skontrolovať v Actions, aby sa potvrdilo správanie fronty aj časového odstupu naživo.
