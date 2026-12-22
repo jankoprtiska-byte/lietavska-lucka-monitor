@@ -1,0 +1,30 @@
+name: Tesseract runtime probe
+on:
+  push:
+    paths:
+      - ".github/workflows/tesseract-runtime-probe.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: [self-hosted, linux, ARM64, h96-home]
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack Tesseract without root access
+        run: |
+          set -eux
+          mkdir -p .tools/tesseract/debs .tools/tesseract/root
+          cd .tools/tesseract/debs
+          apt-get download tesseract-ocr tesseract-ocr-slk libtesseract5 liblept5
+          for package in ./*.deb; do dpkg-deb -x "$package" ../root; done
+          BIN="$(find ../root -type f -path '*/bin/tesseract' | head -1)"
+          test -n "$BIN"
+          echo "TESSERACT_BIN=$PWD/../root/usr/bin/tesseract"
+          ldd "$BIN" || true
+          export TESSDATA_PREFIX="$PWD/../root/usr/share/tesseract-ocr/5/tessdata"
+          "$BIN" --version
+          "$BIN" --list-langs
+          echo "TESSDATA_PREFIX=$TESSDATA_PREFIX" >> "$GITHUB_ENV"
+          echo "$(dirname "$(realpath "$BIN")")" >> "$GITHUB_PATH"
