@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
   "dataset": "lietavska_lucka_council_2026_full_text",
-  "checked_at_utc": "2026-12-18T21:06:18Z",
+  "checked_at_utc": "2026-12-22T13:54:52Z",
   "complete": true,
   "expected_documents": 25,
   "processed_documents": 25,
   "documents_with_full_text": 25,
   "documents_failed_or_partial": 0,
+  "pages_using_tesseract_fallback": 0,
   "total_pages": 162,
-  "total_characters": 286226,
+  "total_characters": 286004,
   "documents": [
     {
       "meeting_date": "2026-02-09",
@@ -27,6 +28,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -53,6 +56,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -121,6 +126,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -166,9 +173,9 @@
         },
         {
           "page": 8,
-          "text": "\n\n8\n \n \n \nLietavská Lúčka, 9. februára 2026 \nZapísala: Ing. Viera Šimalová \n \n \n \n \n \n \n \nMgr. Ján Čerňan \n \nstarosta obce \n \n \nOverovatelia: \nPavol Papuga \n .......................................................  \n \n \nIng. Peter Rosinčin \n .......................................................",
-          "chars": 299,
-          "method": "embedded_text"
+          "text": "Lietavská Lúčka, 9. februára 2026\nZapísala: Ing. Viera Šimalová\nMgr. Ján Čerňan\nstarosta obce\nOverovatelia:\nPavol Papuga\nIng. Peter Rosinčin\n8",
+          "chars": 142,
+          "method": "rapidocr_ppocrv6_sk"
         }
       ]
     },
@@ -189,6 +196,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -215,6 +224,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -307,6 +318,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -381,6 +394,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -407,6 +422,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -469,6 +486,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -519,6 +538,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -545,6 +566,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -613,6 +636,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -681,6 +706,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -707,6 +734,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -817,6 +846,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -909,6 +940,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -935,6 +968,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -962,9 +997,9 @@
         },
         {
           "page": 5,
-          "text": "5 \n \n \n \n \n \n \n \n \n \n ....................................  \n \nMgr. Ján Čerňan \n \nstarosta obce \nLietavská Lúčka, 12.10.2026",
-          "chars": 124,
-          "method": "embedded_text"
+          "text": "Mgr. Ján Čerňan\nstarosta obce\nLietavská Lúčka, 12.10.2026\n5",
+          "chars": 59,
+          "method": "rapidocr_ppocrv6_sk"
         },
         {
           "page": 6,
@@ -1027,6 +1062,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -1095,6 +1132,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -1121,6 +1160,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -1207,6 +1248,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -1233,6 +1276,8 @@
       "expected_page_count": null,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -1325,6 +1370,8 @@
       "expected_page_count": 2,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -1357,6 +1404,8 @@
       "expected_page_count": 16,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
@@ -1473,6 +1522,8 @@
       "expected_page_count": 1,
       "page_count_matches": true,
       "extraction_status": "text_extracted",
+      "ocr_fallback_engine": "tesseract",
+      "ocr_fallback_language": "slk+eng",
       "pages": [
         {
           "page": 1,
