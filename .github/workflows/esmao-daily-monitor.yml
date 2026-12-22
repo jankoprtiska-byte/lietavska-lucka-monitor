@@ -6,6 +6,7 @@ on:
     paths:
       - "monitor_esmao.py"
       - "enrich_esmao_documents.py"
+      - ".github/workflows/esmao-daily-monitor.yml"
       - "municipality_crawl.py"
       - "data/esmao_noticeboard_baseline_2026-12-17.json"
       - "data/esmao_news_archive_inventory_2026.json"
