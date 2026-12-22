@@ -23,8 +23,6 @@ concurrency:
   group: lietavska-lucka-data-collection
   queue: max
 
-concurrency:
-  group: esmao-daily-monitor
 
 jobs:
   monitor:

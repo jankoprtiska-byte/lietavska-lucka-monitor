@@ -17,9 +17,6 @@ concurrency:
   group: lietavska-lucka-data-collection
   queue: max
 
-concurrency:
-  group: zsk-daily-rss-monitor
-  cancel-in-progress: false
 
 jobs:
   monitor:

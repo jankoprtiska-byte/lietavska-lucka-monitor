@@ -18,9 +18,6 @@ concurrency:
   group: lietavska-lucka-data-collection
   queue: max
 
-concurrency:
-  group: official-site-json-monitor
-  cancel-in-progress: false
 
 jobs:
   monitor:
