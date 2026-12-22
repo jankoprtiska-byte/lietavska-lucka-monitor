@@ -21,6 +21,7 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
+from ocr_fallback import extract_pdf_text_with_fallback, extract_image_text, is_usable_text
 
 CONFIG = Path("config/official_site_monitor.json")
 STATE = Path("state/official_site_seen.json")
@@ -30,6 +31,8 @@ HISTORY = Path("state/official_site_history.jsonl")
 REPORT = Path("diagnostics/official_site_pilot.json")
 UA = "Lietavska-Lucka-Information-Monitor/1.0 (+public read-only monitoring; no CAPTCHA automation)"
 DOC_EXTS = (".pdf", ".docx", ".doc", ".odt", ".rtf", ".txt")
+IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".tif", ".tiff", ".bmp", ".webp")
+ATTACHMENT_EXTS = DOC_EXTS + IMAGE_EXTS
 HIGH_VALUE = (
     "vzn", "všeobecne záväz", "uznesen", "zápisnic", "zapisnic", "zasadnut",
     "rozpočet", "rozpocet", "záverečný účet", "zaverecny ucet", "audit",
@@ -218,16 +221,10 @@ def clear_extraction_failure_notes(notes):
 
 def extract_pdf_text(body):
     try:
-        import fitz
-        doc = fitz.open(stream=body, filetype="pdf")
-        pages = []
-        for page in doc:
-            pages.append(page.get_text("text"))
-        doc.close()
-        text = "\n\n".join(pages).strip()
+        text, method, complete, _pages = extract_pdf_text_with_fallback(body, language="slk+eng", dpi=300)
         if text:
-            return text, "pdftotext"
-        return None, "scanned_pdf_ocr_not_enabled"
+            return text, method
+        return None, method
     except ImportError:
         return None, "pdf_text_extractor_unavailable"
     except Exception as exc:
@@ -264,6 +261,8 @@ def extract_attachment_text(body, title, content_type):
     if body.startswith(b'PK') or '.docx' in low or '.odt' in low:
         extension = '.odt' if '.odt' in low or 'opendocument' in kind else '.docx'
         return extract_office_text(body, extension)
+    if kind.startswith("image/") or any(low.endswith(ext) for ext in IMAGE_EXTS):
+        return extract_image_text(body, language="slk+eng")[:2]
     return None, 'unsupported_or_unknown_document_format'
 def load_json(path, default):
     if not path.exists():
@@ -313,6 +312,9 @@ def main():
                 archive.writestr(member, xml)
             extracted, method = extract_office_text(buffer.getvalue(), ext)
             assert extracted and "Test" in extracted and method in ("docx_xml", "odt_xml")
+        assert is_usable_text("Toto je dostatočne dlhý slovenský text na test.")
+        assert not is_usable_text("")
+        assert not is_usable_text("123 !!! ###")
         assert len(sha("test")) == 64
         print("SELF-TEST OK: parser, filters, PDF/DOCX/ODT extraction, validation and SHA-256.")
         return
@@ -399,7 +401,7 @@ def main():
                 continue
             path = parsed.path.lower()
             is_download = "download_file_f.php" in path
-            is_doc = path.endswith(DOC_EXTS)
+            is_doc = path.endswith(ATTACHMENT_EXTS)
             if not (is_download or is_doc):
                 continue
             classification_text = " ".join((label, context, link.get("title_attr", "")))
@@ -435,7 +437,7 @@ def main():
             if has_extracted_text(doc):
                 doc["notes"] = clear_extraction_failure_notes(doc.get("notes"))
             download_attempted = False
-            if decision == "extract" and not has_extracted_text(old) and document_attempts < max_documents and (path.endswith(DOC_EXTS) or is_download):
+            if decision == "extract" and not has_extracted_text(old) and document_attempts < max_documents and (path.endswith(ATTACHMENT_EXTS) or is_download):
                 download_attempted = True
                 document_attempts += 1
                 download = fetch(url, timeout, max_bytes=max_document_bytes, referer=source["url"])
@@ -448,9 +450,11 @@ def main():
                         doc["notes"] = clear_extraction_failure_notes(doc.get("notes"))
                         doc["text"] = text
                         doc["text_sha256"] = sha(norm(text))
-                        doc["content_status"] = "text_extracted"
+                        doc["content_status"] = "text_partial" if method.endswith("_partial") else "text_extracted"
                         doc["extraction_method"] = method
                         doc["extracted_at"] = now
+                        if doc["content_status"] == "text_partial":
+                            doc["notes"].append("Extrakcia: OCR alebo natívna extrakcia poskytla iba čiastočný text; dokument sa skúsi spracovať znova.")
                     else:
                         doc["content_status"] = "extraction_failed"
                         doc["text"] = None
@@ -521,7 +525,7 @@ def main():
         "mode": "apply" if args.apply else "dry_run",
         "policy": {"original_files_persisted": False, "max_document_downloads": max_documents,
                    "document_download_attempts": document_attempts, "document_downloads_succeeded": documents_downloaded,
-                   "ocr_enabled": False},
+                   "ocr_enabled": True, "ocr_engine": "tesseract", "ocr_language": "slk+eng", "ocr_policy": "native_text_first_then_tesseract_fallback"},
         "rate_limited": rate_limited,
         "sources_configured": len(cfg["sources"]),
         "sources_selected": len(selected_sources),
