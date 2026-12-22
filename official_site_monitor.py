@@ -357,7 +357,7 @@ def main():
                 "notes": old.get("notes") or [f"Odkaz objavený v sekcii {source['title']}."]
             }
             download_attempted = False
-            if decision == "extract" and old.get("content_status") not in ("text_extracted", "extraction_failed") and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
+            if decision == "extract" and (old.get("content_status") != "text_extracted" or not isinstance(old.get("text"), str) or not old.get("text", "").strip()) and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
                 download_attempted = True
                 pdf_attempts += 1
                 pdf = fetch(url, timeout, max_bytes=max_pdf_bytes, referer=source["url"])
