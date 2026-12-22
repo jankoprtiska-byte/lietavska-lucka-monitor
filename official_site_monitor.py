@@ -255,8 +255,12 @@ def main():
         assert classify_attachment("List-otazky-Lietavska-Lucka.pdf", {"id":"oznamy","priority":"high"}) == "link"
         assert classify_attachment("Statut obce Lietavska Lucka.pdf", {"id":"dokumenty_obce","priority":"normal"}) == "skip"
         assert classify_attachment("Ako postupovať pri vzniku požiaru.pdf", {"id":"uradna_tabula"}) == "skip"
+        assert has_extracted_text({"content_status":"text_extracted","text":"Obsah dokumentu"})
+        assert not has_extracted_text({"content_status":"text_extracted","text":""})
+        assert not has_extracted_text({"content_status":"text_extracted","text":"   "})
+        assert not has_extracted_text({"content_status":"link_only","text":"Obsah dokumentu"})
         assert len(sha("test")) == 64
-        print("SELF-TEST OK: HTML parser, menu exclusion, link context, date parsing, relevance filter and SHA-256.")
+        print("SELF-TEST OK: parser, filters, extraction validation and SHA-256.")
         return
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     policy = cfg["policy"]
@@ -469,6 +473,7 @@ def main():
         "pages_with_text": sum(x["record_type"] == "web_page" and x["content_status"] == "text_extracted" for x in observed.values()),
         "candidate_attachments": len(candidate_links),
         "attachment_candidates": candidate_links,
+        "extraction_failures": [{"item_id": x["item_id"], "title": x["title"], "url": x["url"], "status": x["content_status"], "reason": extraction_failure_reason(observed.get(x["item_id"], {}))} for x in candidate_links if x["decision"] == "extract" and not has_extracted_text(observed.get(x["item_id"], {}))],
         "items_observed": len(observed), "changes_detected": changes,
         "items_removed": len(removed),
         "baseline_active": STATE.exists(),
