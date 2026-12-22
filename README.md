@@ -33,7 +33,7 @@ Architektúra a inštalačné pokyny sú v [dokumentácii monitorovania H96](doc
 ## Hlavné dátové výstupy
 
 - eSMAO: data/monitor/
-- ŽSK: state/zsk_rss_*.json/md
+- ŽSK RSS + PDF/OCR: state/zsk_rss_*.json/md (vrátane state/zsk_rss_documents.json – texty a metadáta PDF)
 - Oficiálny web obce: state/official_site_* a data/official_site/items/
 - Archív zasadnutí OZ 2026: data/council_2026_pdfs_2026.zip, data/council_2026_text.json, data/council_2026_seed.json
 
