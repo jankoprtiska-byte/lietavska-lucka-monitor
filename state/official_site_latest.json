@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-22T13:55:28.977094+00:00",
+  "checked_at_utc": "2026-12-22T13:59:14.459291+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
     "original_files_persisted": false,
     "max_document_downloads": 20,
-    "document_download_attempts": 1,
-    "document_downloads_succeeded": 1,
+    "document_download_attempts": 0,
+    "document_downloads_succeeded": 0,
     "ocr_enabled": true,
     "ocr_engine": "tesseract",
     "ocr_language": "slk+eng",
@@ -74,7 +74,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "0734b5a2611bb9068aee",
@@ -574,22 +574,7 @@
   ],
   "extraction_failures": [],
   "items_observed": 73,
-  "changes_detected": [
-    {
-      "item_id": "21f5d7f8aad6833132cf",
-      "title": "Oznamy | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    },
-    {
-      "item_id": "0fa192de9e5daae7b20d",
-      "title": "VZN | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/vzn-0.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    }
-  ],
+  "changes_detected": [],
   "items_removed": 0,
   "baseline_active": true,
   "baseline_item_count": 73,
