@@ -294,23 +294,32 @@ def main():
         assert not has_extracted_text({"content_status":"text_extracted","text":""})
         assert not has_extracted_text({"content_status":"text_extracted","text":"   "})
         assert not has_extracted_text({"content_status":"link_only","text":"Obsah dokumentu"})
+        for ext, member, xml in (
+            (".docx", "word/document.xml", b'<w:document xmlns:w="urn:w"><w:body><w:p><w:r><w:t>Test DOCX text</w:t></w:r></w:p></w:body></w:document>'),
+            (".odt", "content.xml", b'<office:document-content xmlns:office="urn:o" xmlns:text="urn:t"><text:p>Test ODT text</text:p></office:document-content>')
+        ):
+            buffer = io.BytesIO()
+            with zipfile.ZipFile(buffer, "w") as archive:
+                archive.writestr(member, xml)
+            extracted, method = extract_office_text(buffer.getvalue(), ext)
+            assert extracted and "Test" in extracted and method in ("docx_xml", "odt_xml")
         assert len(sha("test")) == 64
-        print("SELF-TEST OK: parser, filters, extraction validation and SHA-256.")
+        print("SELF-TEST OK: parser, filters, PDF/DOCX/ODT extraction, validation and SHA-256.")
         return
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     policy = cfg["policy"]
     timeout = int(policy.get("timeout_seconds", 35))
     delay = float(policy.get("request_delay_seconds", 0.4))
-    max_pdf = int(policy.get("max_pdf_downloads_per_run", 5))
-    max_pdf_bytes = int(policy.get("max_pdf_bytes", 15_000_000))
+    max_documents = int(policy.get("max_document_downloads_per_run", policy.get("max_pdf_downloads_per_run", 12)))
+    max_document_bytes = int(policy.get("max_pdf_bytes", 15_000_000))
     now = utcnow()
     old_state = load_json(STATE, {"schema_version": "1.0", "items": {}})
     old_items = old_state.get("items", {})
     observed = {}
     page_results = []
     candidate_links = []
-    pdf_downloads = 0
-    pdf_attempts = 0
+    documents_downloaded = 0
+    document_attempts = 0
     rate_limited = False
 
     selected_sources = cfg["sources"][:args.max_sources] if args.max_sources else cfg["sources"]
@@ -414,15 +423,15 @@ def main():
                 "notes": old.get("notes") or [f"Odkaz objavený v sekcii {source['title']}."]
             }
             download_attempted = False
-            if decision == "extract" and not has_extracted_text(old) and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
+            if decision == "extract" and not has_extracted_text(old) and document_attempts < max_documents and (path.endswith(DOC_EXTS) or is_download):
                 download_attempted = True
-                pdf_attempts += 1
-                pdf = fetch(url, timeout, max_bytes=max_pdf_bytes, referer=source["url"])
-                if pdf["ok"] and pdf["body"].startswith(b"%PDF-"):
-                    pdf_downloads += 1
-                    text, method = extract_pdf_text(pdf["body"])
-                    doc["content_type"] = pdf["content_type"] or "application/pdf"
-                    doc["source_sha256"] = hashlib.sha256(pdf["body"]).hexdigest()
+                document_attempts += 1
+                download = fetch(url, timeout, max_bytes=max_document_bytes, referer=source["url"])
+                if download["ok"] and not is_captcha(download):
+                    documents_downloaded += 1
+                    text, method = extract_attachment_text(download["body"], doc["title"], download["content_type"])
+                    doc["content_type"] = download["content_type"] or doc.get("content_type")
+                    doc["source_sha256"] = hashlib.sha256(download["body"]).hexdigest()
                     if text:
                         doc["text"] = text
                         doc["text_sha256"] = sha(norm(text))
@@ -431,9 +440,11 @@ def main():
                         doc["extracted_at"] = now
                     else:
                         doc["content_status"] = "extraction_failed"
-                        doc["extraction_method"] = "none"
+                        doc["text"] = None
+                        doc["text_sha256"] = None
+                        doc["extraction_method"] = method
                         doc["notes"].append("Extrakcia: " + method)
-                elif is_captcha(pdf):
+                elif is_captcha(download):
                     doc["content_status"] = "extraction_failed"
                     doc["text"] = None
                     doc["text_sha256"] = None
@@ -444,12 +455,12 @@ def main():
                     doc["text"] = None
                     doc["text_sha256"] = None
                     doc["extraction_method"] = "download_failed"
-                    doc["notes"].append(f"Text sa nezískal: {pdf.get('error') or pdf['status']}.")
-            elif decision == "extract" and not has_extracted_text(old) and (path.endswith(".pdf") or is_download):
+                    doc["notes"].append(f"Text sa nezískal: {download.get('error') or download['status']}.")
+            elif decision == "extract" and not has_extracted_text(old) and (path.endswith(DOC_EXTS) or is_download):
                 doc["content_status"] = "extraction_failed"
                 doc["text"] = None
                 doc["text_sha256"] = None
-                doc["notes"].append(f"Extrakcia zatiaľ nevykonaná: dosiahnutý limit {max_pdf} PDF za jeden beh; skúsi sa pri ďalšej kontrole.")
+                doc["notes"].append(f"Extrakcia zatiaľ nevykonaná: dosiahnutý limit {max_documents} dokumentov za jeden beh; skúsi sa pri ďalšej kontrole.")
             observed.setdefault(did, doc)
             candidate_links.append({
                 "item_id": did, "source_id": source["id"], "title": doc["title"],
@@ -495,8 +506,8 @@ def main():
     report = {
         "checked_at_utc": now, "runner_expected": "H96 Max X3 home runner",
         "mode": "apply" if args.apply else "dry_run",
-        "policy": {"original_files_persisted": False, "max_pdf_downloads": max_pdf,
-                   "pdf_download_attempts": pdf_attempts, "pdf_downloads_succeeded": pdf_downloads,
+        "policy": {"original_files_persisted": False, "max_document_downloads": max_documents,
+                   "document_download_attempts": document_attempts, "document_downloads_succeeded": documents_downloaded,
                    "ocr_enabled": False},
         "rate_limited": rate_limited,
         "sources_configured": len(cfg["sources"]),
