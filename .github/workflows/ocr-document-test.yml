@@ -1,0 +1,46 @@
+name: OCR document test
+on:
+  push:
+    paths:
+      - ".github/workflows/ocr-document-test.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Install Tesseract and Slovak language data
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-slk poppler-utils
+          tesseract --version
+          tesseract --list-langs
+      - name: Download and inspect the problematic PDF
+        run: |
+          mkdir -p work/pages
+          curl -fL --retry 3 --retry-delay 2 -A "Mozilla/5.0" \
+            "https://www.lietavskalucka.sk/download_file_f.php?id=2399172" \
+            -o work/problem.pdf
+          file work/problem.pdf
+          pdfinfo work/problem.pdf | head -20
+          pdftotext work/problem.pdf work/native.txt || true
+          echo "Native PDF text characters: $(wc -m < work/native.txt)"
+      - name: Render pages and run Slovak OCR
+        run: |
+          pdftoppm -r 300 -png work/problem.pdf work/pages/page
+          for page in work/pages/page-*.png; do
+            echo "=== OCR: $page ==="
+            tesseract "$page" stdout -l slk+eng --oem 1 --psm 3
+          done | tee work/ocr-output.txt
+          echo "OCR characters: $(wc -m < work/ocr-output.txt)"
+          echo "=== OCR PREVIEW ==="
+          sed -n '1,180p' work/ocr-output.txt
+      - name: Upload OCR text result
+        uses: actions/upload-artifact@v4
+        with:
+          name: slovak-ocr-test
+          path: work/ocr-output.txt
+          if-no-files-found: error
+          retention-days: 7
