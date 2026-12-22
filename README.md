@@ -43,6 +43,8 @@ Architektúra a inštalačné pokyny sú v [dokumentácii monitorovania H96](doc
 - Workflowy ŽSK a obecného webu používajú self-hosted runner na H96 Max X3 s labelmi self-hosted, linux, ARM64, h96-home.
 - H96 používa samostatný Debian 13 na USB; Android/eMMC zostáva nedotknuté. Runner služba beží pod používateľom github-runner.
 - Závislosti sú definované priamo v jednotlivých workflowoch.
+- Zdieľaná OCR záloha: `ocr_fallback.py` (Tesseract 5 + slovenčina `slk`, s angličtinou `eng`). Obecný monitor a eSMAO používajú OCR až po neúspechu alebo nízkej kvalite natívnej extrakcie; archív zasadnutí OZ používa RapidOCR a Tesseract ako druhú zálohu.
+- H96 runner pripravuje Tesseract do používateľského adresára cez `scripts/bootstrap_tesseract.sh` bez sudo a bez zmeny systémového Debianu; cloudové workflowy inštalujú Tesseract cez apt.
 
 ## Zásady a bezpečnosť
 
