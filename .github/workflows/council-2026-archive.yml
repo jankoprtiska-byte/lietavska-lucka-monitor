@@ -13,12 +13,20 @@ on:
 permissions:
   contents: write
 
+# Jeden zámok pre všetky workflowy, ktoré zbierajú alebo zapisujú monitoringové dáta.
+concurrency:
+  group: lietavska-lucka-data-collection
+  queue: max
+
 jobs:
   download-pdfs:
     name: Download official PDFs from H96 home network
     runs-on: [self-hosted, linux, ARM64, h96-home]
     timeout-minutes: 30
     steps:
+      - name: Časový odstup po predchádzajúcom dátovom zbere
+        run: sleep 90
+
       - name: Checkout repository
         uses: actions/checkout@v4
         with:

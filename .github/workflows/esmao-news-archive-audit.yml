@@ -7,10 +7,18 @@ on:
       - ".github/workflows/esmao-news-archive-audit.yml"
 permissions:
   contents: write
+
+# Jeden zámok pre všetky workflowy, ktoré zbierajú alebo zapisujú monitoringové dáta.
+concurrency:
+  group: lietavska-lucka-data-collection
+  queue: max
 jobs:
   audit:
     runs-on: ubuntu-24.04
     steps:
+      - name: Časový odstup po predchádzajúcom dátovom zbere
+        run: sleep 90
+
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:

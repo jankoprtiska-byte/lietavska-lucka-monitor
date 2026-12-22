@@ -12,6 +12,11 @@ on:
 permissions:
   contents: write
 
+# Jeden zámok pre všetky workflowy, ktoré zbierajú alebo zapisujú monitoringové dáta.
+concurrency:
+  group: lietavska-lucka-data-collection
+  queue: max
+
 concurrency:
   group: zsk-daily-rss-monitor
   cancel-in-progress: false
@@ -21,6 +26,9 @@ jobs:
     runs-on: [self-hosted, linux, ARM64, h96-home]
     timeout-minutes: 20
     steps:
+      - name: Časový odstup po predchádzajúcom dátovom zbere
+        run: sleep 90
+
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
