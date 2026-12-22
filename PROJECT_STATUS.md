@@ -4,7 +4,7 @@
 >
 > **Posledná aktualizácia:** 22. 12. 2026 (nasadenie a overenie spoločnej záložnej OCR vrstvy Tesseract)  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
-> **Stav:** ŽSK RSS monitor má potvrdený úspešný beh. JSON-first monitor obecného webu má aktívny 55-položkový baseline a posledný overený beh skončil úspešne. eSMAO denný monitor po oprave synchronizácie výsledkov skončil úspešne (run `51075128966`). Archív zasadnutí OZ za rok 2026 je kompletný: 25/25 PDF a 162 strán textu. Spoločná záložná OCR vrstva Tesseract so slovenčinou je nasadená v obecnom a eSMAO monitoringu; archív OZ používa RapidOCR s Tesseract zálohou. Problematický skenovaný obecný PDF bol úspešne spracovaný priamo na H96. H96 používa self-hosted runner s labelmi `self-hosted, linux, ARM64, h96-home`.
+> **Stav:** ŽSK RSS monitor má potvrdený úspešný beh. JSON-first monitor obecného webu má aktívny 55-položkový baseline a posledný overený beh skončil úspešne. eSMAO denný monitor po oprave synchronizácie výsledkov a doplnení podpory obrázkových príloh skončil úspešne (run `51076589056`). Archív zasadnutí OZ za rok 2026 je kompletný: 25/25 PDF a 162 strán textu. Spoločná záložná OCR vrstva Tesseract so slovenčinou je nasadená v obecnom a eSMAO monitoringu; archív OZ používa RapidOCR s Tesseract zálohou. Problematický skenovaný obecný PDF bol úspešne spracovaný priamo na H96. H96 používa self-hosted runner s labelmi `self-hosted, linux, ARM64, h96-home`.
 
 ---
 
@@ -730,7 +730,7 @@ Tieto dva časovače riadia výhradne zber JSON údajov z oficiálneho webu obce
 
 - **Obecný web / H96:** workflow `51074366836` skončil úspešne. Tesseract 5.5.0 a jazyk `slk` boli dostupné na H96 bez sudo; PyMuPDF 1.26.7 a offline self-test prešli. Problematický skenovaný dokument `List-otazky-Lietavska-Lucka.pdf` (originál `https://www.lietavskalucka.sk/download_file_f.php?id=2399172`) bol spracovaný priamo na H96: `content_status=text_extracted`, `extraction_method=tesseract`, 4 440 znakov, bez zvyšných chybových poznámok. Záznam: `data/official_site/items/f17e5b9be376a2b4f948.json`.
 - **Obecný web / následná kontrola:** workflow `51075753389` skončil úspešne; opravený self-test aj celý monitorovací beh prešli. Dokument už bol uložený a ďalší beh ho nemusel opätovne sťahovať.
-- **eSMAO:** workflow `51075128966` skončil úspešne. Tesseract 5.3.4 a `slk` boli nainštalované na Ubuntu runneri; aktuálna príloha už mala platný text, preto OCR nebolo potrebné. Opravené aj bezpečné synchronizovanie commitov výsledkov po konflikte s paralelným H96 zápisom.
+- **eSMAO:** workflow `51076589056` skončil úspešne po doplnení podpory PDF aj obrázkových príloh. Tesseract 5.3.4 a `slk` boli nainštalované na Ubuntu runneri; jediná aktuálna príloha už mala platný text, preto OCR nebolo potrebné. Opravené aj bezpečné synchronizovanie commitov výsledkov po konflikte s paralelným H96 zápisom.
 - **Archív zasadnutí OZ 2026:** workflow `51074380716` skončil úspešne. Všetkých 25/25 dokumentov a 162/162 strán má úplný text (286 004 znakov). V tomto behu stačila natívna extrakcia na 160 stranách a RapidOCR na 2 stranách; Tesseract záloha bola pripravená, ale nebolo potrebné ju spustiť.
 - Dočasné diagnostické workflowy pre OCR runtime boli odstránené; zostali iba produkčné integračné zmeny.
 - Priame OCR obrázkov je dostupné cez spoločnú funkciu `extract_image_text`; v aktuálnych aktívnych monitorovacích dátach sa nenašla samostatná obrázková príloha, na ktorej by bolo potrebné vykonať produkčný test.
