@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-22T05:27:26.137056+00:00",
+  "checked_at_utc": "2026-12-22T10:14:27.080630+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
     "original_files_persisted": false,
     "max_pdf_downloads": 5,
-    "pdf_download_attempts": 2,
-    "pdf_downloads_succeeded": 0,
+    "pdf_download_attempts": 5,
+    "pdf_downloads_succeeded": 5,
     "ocr_enabled": false
   },
   "rate_limited": false,
@@ -17,7 +17,7 @@
   "sources_ok": 12,
   "sources_failed": [],
   "pages_with_text": 12,
-  "candidate_attachments": 45,
+  "candidate_attachments": 46,
   "attachment_candidates": [
     {
       "item_id": "ef64cb13a4416795af06",
@@ -134,7 +134,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2517054",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": false
+      "download_attempted": true
     },
     {
       "item_id": "9a67d372af5939838f5f",
@@ -152,7 +152,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2514936",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": false
+      "download_attempted": true
     },
     {
       "item_id": "e60624aca04954eae042",
@@ -161,31 +161,13 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2510444",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": false
+      "download_attempted": true
     },
     {
       "item_id": "1d9619c73307d971e7bf",
       "source_id": "uradna_tabula",
       "title": "01_predl-pr-uz-34596.pdf (PDF 357.8 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2510442",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
-    },
-    {
-      "item_id": "1ae25e1501a1cf88e7e4",
-      "source_id": "uradna_tabula",
-      "title": "2027_priloha_navrh.pdf (PDF 129.6 kB)",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2497246",
-      "decision": "link",
-      "content_status": "link_only",
-      "download_attempted": false
-    },
-    {
-      "item_id": "13fbed03c67ed7c88c1c",
-      "source_id": "uradna_tabula",
-      "title": "dovodova-sprava-2027.pdf (PDF 413.2 kB)",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2497244",
       "decision": "link",
       "content_status": "link_only",
       "download_attempted": false
@@ -206,13 +188,40 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2358209",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": false
+      "download_attempted": true
     },
     {
       "item_id": "e41f43482b7fe03102a1",
       "source_id": "uradna_tabula",
       "title": "stat_zistovanie_RU_25.pdf (PDF 939.8 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329664",
+      "decision": "link",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "88d190360fdb4514733f",
+      "source_id": "rozpocet",
+      "title": "Schválený rozpočet na rok 2027",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522360",
+      "decision": "extract",
+      "content_status": "text_extracted",
+      "download_attempted": true
+    },
+    {
+      "item_id": "3d8dbe86d8e3e2ca00f2",
+      "source_id": "rozpocet",
+      "title": "Návrh rozpočtu na rok 2027",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522385",
+      "decision": "link",
+      "content_status": "link_only",
+      "download_attempted": false
+    },
+    {
+      "item_id": "0cd30c0e16ac9425631f",
+      "source_id": "rozpocet",
+      "title": "Dôvodová správa k návrhu rozpočtu na rok 2027",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522383",
       "decision": "link",
       "content_status": "link_only",
       "download_attempted": false
@@ -332,7 +341,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=581422",
       "decision": "extract",
       "content_status": "link_only",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "221888c6b41ecf7d1da2",
@@ -341,7 +350,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161421",
       "decision": "extract",
       "content_status": "link_only",
-      "download_attempted": true
+      "download_attempted": false
     },
     {
       "item_id": "9c9cfb278a300834df04",
@@ -425,33 +434,12 @@
       "download_attempted": false
     }
   ],
-  "items_observed": 55,
+  "items_observed": 56,
   "changes_detected": [
-    {
-      "item_id": "21f5d7f8aad6833132cf",
-      "title": "Oznamy | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    },
     {
       "item_id": "eb9477e1dc6b49ea443d",
       "title": "Úradná tabuľa | Lietavská Lúčka",
       "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    },
-    {
-      "item_id": "4e59b7df673e1f161221",
-      "title": "Zasadnutie | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/zasadnutie.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    },
-    {
-      "item_id": "0fa192de9e5daae7b20d",
-      "title": "VZN | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/vzn-0.html",
       "record_type": "web_page",
       "kind": "content_changed"
     },
@@ -463,58 +451,44 @@
       "kind": "content_changed"
     },
     {
-      "item_id": "0f94b607c220003c12e7",
-      "title": "Dokumenty obce | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/dokumenty-obce.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
+      "item_id": "88d190360fdb4514733f",
+      "title": "Schválený rozpočet na rok 2027",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522360",
+      "record_type": "budget",
+      "kind": "new"
     },
     {
-      "item_id": "f4dc0f9bc88c503f4335",
-      "title": "Stavebný úrad | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/stavebny-urad.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
+      "item_id": "3d8dbe86d8e3e2ca00f2",
+      "title": "Návrh rozpočtu na rok 2027",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522385",
+      "record_type": "budget",
+      "kind": "new"
     },
     {
-      "item_id": "19ef244c99298060c05f",
-      "title": "Ochrana ovzdušia | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/ochrana-ovzdusia.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
+      "item_id": "0cd30c0e16ac9425631f",
+      "title": "Dôvodová správa k návrhu rozpočtu na rok 2027",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2522383",
+      "record_type": "budget",
+      "kind": "new"
     },
     {
-      "item_id": "ba363ef94b760fe79324",
-      "title": "Informácie | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/informacie.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
+      "item_id": "1ae25e1501a1cf88e7e4",
+      "title": "2027_priloha_navrh.pdf (PDF 129.6 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2497246",
+      "record_type": "official_notice",
+      "kind": "removed"
     },
     {
-      "item_id": "a8cd6678d519ecfe6c40",
-      "title": "Hlavná kontrolórka | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    },
-    {
-      "item_id": "14269d9697ca79e434d4",
-      "title": "Zmluvy | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/zmluvy.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    },
-    {
-      "item_id": "0207d2a6ec86ba664a83",
-      "title": "Profil verejného obstarávateľa | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/profil-verejneho-obstaravatela-1.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
+      "item_id": "13fbed03c67ed7c88c1c",
+      "title": "dovodova-sprava-2027.pdf (PDF 413.2 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2497244",
+      "record_type": "official_notice",
+      "kind": "removed"
     }
   ],
-  "items_removed": 0,
+  "items_removed": 2,
   "baseline_active": true,
-  "baseline_item_count": 55,
+  "baseline_item_count": 56,
   "complete": true,
   "pages": [
     {
@@ -627,5 +601,5 @@
     }
   ],
   "baseline_initialized": false,
-  "baseline_removed_count": 0
+  "baseline_removed_count": 2
 }
