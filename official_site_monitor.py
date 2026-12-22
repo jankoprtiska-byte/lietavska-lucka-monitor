@@ -187,6 +187,10 @@ def classify_attachment(label, source):
     if source.get("id") == "hlavna_kontrolorka" and years and max(years) < 2025:
         return "skip"
 
+    # This scanned, locally relevant cement-plant response is a priority OCR document.
+    if "list otazok" in text and "lietavska lucka" in text:
+        return "extract"
+
     # Budget-page attachment labels are often only filenames (e.g. 2027_priloha_navrh.pdf).
     # Classify the whole nearby link context and explicitly include the 2027 budget package.
     if source.get("id") == "rozpocet" and any(y >= 2027 for y in years) and any(
@@ -294,7 +298,7 @@ def main():
         assert classify_attachment("2027_priloha_navrh.pdf", {"id":"rozpocet"}) == "extract"
         assert classify_attachment("dovodova-sprava-2027.pdf", {"id":"rozpocet"}) == "extract"
         assert classify_attachment("Prasnost-CLL.pdf", {"id":"oznamy"}) == "extract"
-        assert classify_attachment("List-otazky-Lietavska-Lucka.pdf", {"id":"oznamy","priority":"high"}) == "link"
+        assert classify_attachment("List-otazky-Lietavska-Lucka.pdf", {"id":"oznamy","priority":"high"}) == "extract"
         assert classify_attachment("Statut obce Lietavska Lucka.pdf", {"id":"dokumenty_obce","priority":"normal"}) == "skip"
         assert classify_attachment("Ako postupovať pri vzniku požiaru.pdf", {"id":"uradna_tabula"}) == "skip"
         assert has_extracted_text({"content_status":"text_extracted","text":"Obsah dokumentu"})
