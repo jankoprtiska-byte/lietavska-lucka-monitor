@@ -432,6 +432,8 @@ def main():
                 "importance": "high" if decision == "extract" else "normal",
                 "notes": old.get("notes") or [f"Odkaz objavený v sekcii {source['title']}."]
             }
+            if has_extracted_text(doc):
+                doc["notes"] = clear_extraction_failure_notes(doc.get("notes"))
             download_attempted = False
             if decision == "extract" and not has_extracted_text(old) and document_attempts < max_documents and (path.endswith(DOC_EXTS) or is_download):
                 download_attempted = True
