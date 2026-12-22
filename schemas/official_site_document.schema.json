@@ -135,6 +135,18 @@
         "ocr",
         "manual",
         "none",
+        "docx_xml",
+        "odt_xml",
+        "pymupdf",
+        "pymupdf+tesseract",
+        "pymupdf+tesseract_partial",
+        "pymupdf_partial",
+        "tesseract",
+        "tesseract_partial",
+        "tesseract_unavailable_or_unreadable",
+        "tesseract_image",
+        "tesseract_image_partial",
+        "tesseract_image_failed",
         null
       ]
     },
@@ -209,6 +221,18 @@
               "ocr",
               "manual",
               "none",
+              "docx_xml",
+              "odt_xml",
+              "pymupdf",
+              "pymupdf+tesseract",
+              "pymupdf+tesseract_partial",
+              "pymupdf_partial",
+              "tesseract",
+              "tesseract_partial",
+              "tesseract_unavailable_or_unreadable",
+              "tesseract_image",
+              "tesseract_image_partial",
+              "tesseract_image_failed",
               null
             ]
           }
