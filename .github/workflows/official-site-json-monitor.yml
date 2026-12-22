@@ -5,6 +5,8 @@ on:
   push:
     paths:
       - "official_site_monitor.py"
+      - "ocr_fallback.py"
+      - "scripts/bootstrap_tesseract.sh"
       - "config/official_site_monitor.json"
       - ".github/workflows/official-site-json-monitor.yml"
 
@@ -24,12 +26,18 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Prepare Tesseract OCR fallback (user-space, no root required)
+        run: bash scripts/bootstrap_tesseract.sh "$HOME/.local/opt/tesseract"
       - name: Create isolated PDF extraction environment
         run: |
           python3 -m venv .venv
           .venv/bin/python -m pip install --disable-pip-version-check "PyMuPDF==1.26.7"
-      - name: Verify PDF text extractor
-        run: .venv/bin/python -c "import fitz; print('PyMuPDF:', fitz.VersionBind)"
+      - name: Verify PDF and OCR extractors
+        run: |
+          .venv/bin/python -c "import fitz; print('PyMuPDF:', fitz.VersionBind)"
+          tesseract --version
+          tesseract --list-langs | grep -Fx slk
+          .venv/bin/python ocr_fallback.py
       - name: Run offline parser and filter tests
         run: .venv/bin/python official_site_monitor.py --self-test
       - name: Run full municipal monitoring and persist successful results
