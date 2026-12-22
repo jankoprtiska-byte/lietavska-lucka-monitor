@@ -94,7 +94,9 @@ def extract_item_documents(session, item):
     links = list(item.get("attachment_links", []))
     discovery_error = None
     article_url = item.get("link")
-    if article_url:
+    if article_url and urlparse(article_url).path.casefold().endswith(".pdf") and article_url not in links:
+        links.append(article_url)
+    if article_url and not urlparse(article_url).path.casefold().endswith(".pdf"):
         try:
             page = session.get(
                 article_url,
@@ -318,8 +320,8 @@ def main():
     # This separates topical baseline records from the broad feed de-duplication set.
     catalog_items = []
     for key, item in merged.items():
-        # Classify from the headline and RSS excerpt only. Full article bodies can
-        # contain unrelated site-wide references and create misleading matches.
+        # Classify from the headline, RSS excerpt and any PDF attached to this item.
+        # Avoid crawling unrelated site-wide references from the article body.
         document_text = " ".join(d.get("text") or "" for d in item.get("documents", []))
         headline_excerpt = norm(" ".join((item.get("title", ""), item.get("description", ""), document_text)))
         topical = norm(headline_excerpt)
@@ -361,8 +363,9 @@ def main():
         Path("state/zsk_rss_catalog.json").write_text(
             json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
+        archive_generated_at = datetime.now(timezone.utc).isoformat()
         archive = {"schema_version": "1.0", "source": "zsk_rss_pdf_archive",
-                   "generated_at": report["generated_at"], "documents": []}
+                   "generated_at": archive_generated_at, "documents": []}
         if DOCUMENTS_PATH.exists():
             try:
                 archive = json.loads(DOCUMENTS_PATH.read_text(encoding="utf-8"))
@@ -374,10 +377,10 @@ def main():
                 archived[document["url"]] = {
                     **document, "parent_item_id": item.get("key"),
                     "parent_title": item.get("title"), "parent_url": item.get("link"),
-                    "first_seen_at": archived.get(document["url"], {}).get("first_seen_at", report["generated_at"]),
-                    "last_checked_at": report["generated_at"],
+                    "first_seen_at": archived.get(document["url"], {}).get("first_seen_at", archive_generated_at),
+                    "last_checked_at": archive_generated_at,
                 }
-        archive["generated_at"] = report["generated_at"]
+        archive["generated_at"] = archive_generated_at
         archive["documents"] = sorted(archived.values(), key=lambda d: d.get("last_checked_at", ""), reverse=True)[:500]
         DOCUMENTS_PATH.parent.mkdir(parents=True, exist_ok=True)
         DOCUMENTS_PATH.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
