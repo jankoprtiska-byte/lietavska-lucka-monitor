@@ -1,13 +1,16 @@
 {
-  "checked_at_utc": "2026-12-22T13:26:56.049001+00:00",
+  "checked_at_utc": "2026-12-22T13:51:47.394630+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
     "original_files_persisted": false,
     "max_document_downloads": 20,
-    "document_download_attempts": 2,
-    "document_downloads_succeeded": 2,
-    "ocr_enabled": false
+    "document_download_attempts": 1,
+    "document_downloads_succeeded": 1,
+    "ocr_enabled": true,
+    "ocr_engine": "tesseract",
+    "ocr_language": "slk+eng",
+    "ocr_policy": "native_text_first_then_tesseract_fallback"
   },
   "rate_limited": false,
   "sources_configured": 12,
@@ -566,7 +569,7 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1140941",
       "decision": "extract",
       "content_status": "text_extracted",
-      "download_attempted": true
+      "download_attempted": false
     }
   ],
   "extraction_failures": [
@@ -575,11 +578,26 @@
       "title": "List-otazky-Lietavska-Lucka.pdf (PDF 1.3 MB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
       "status": "extraction_failed",
-      "reason": "Extrakcia: scanned_pdf_ocr_not_enabled"
+      "reason": "Extrakcia: tesseract_unavailable_or_unreadable"
     }
   ],
   "items_observed": 73,
-  "changes_detected": [],
+  "changes_detected": [
+    {
+      "item_id": "21f5d7f8aad6833132cf",
+      "title": "Oznamy | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    },
+    {
+      "item_id": "0fa192de9e5daae7b20d",
+      "title": "VZN | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/vzn-0.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    }
+  ],
   "items_removed": 0,
   "baseline_active": true,
   "baseline_item_count": 73,
