@@ -7,7 +7,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
-from ocr_fallback import extract_pdf_text_with_fallback
+from ocr_fallback import extract_pdf_text_with_fallback, extract_image_text
 
 ROOT = Path("data/monitor")
 OUT = ROOT / "documents"
@@ -26,19 +26,26 @@ def slug(value):
     return re.sub(r"[^a-zA-Z0-9_-]+", "-", value).strip("-")[:80] or "document"
 
 
-def fetch_pdf(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/pdf,*/*"})
+def fetch_attachment(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/pdf,image/*,*/*"})
     with urllib.request.urlopen(req, timeout=35) as response:
         content_type = response.headers.get("Content-Type", "")
         body = response.read(MAX_BYTES + 1)
     if len(body) > MAX_BYTES:
         raise ValueError("PDF prekračuje limit 20 MB.")
-    if not body.startswith(b"%PDF-"):
-        raise ValueError(f"Odkaz nevrátil PDF (Content-Type: {content_type or 'neznámy'}).")
-    return body, content_type
+    if body.startswith(b"%PDF-"):
+        return body, content_type, "pdf"
+    path = urlparse(url).path.lower()
+    image_exts = (".png", ".jpg", ".jpeg", ".tif", ".tiff", ".bmp", ".webp")
+    if (content_type or "").lower().startswith("image/") or path.endswith(image_exts):
+        return body, content_type, "image"
+    raise ValueError(f"Odkaz nevrátil PDF ani podporovaný obrázok (Content-Type: {content_type or 'neznámy'}).")
 
 
-def extract(body):
+def extract(body, kind):
+    if kind == "image":
+        text, method, complete = extract_image_text(body, language="slk+eng")
+        return text, 1, method, complete
     text, method, complete, pages = extract_pdf_text_with_fallback(
         body, language="slk+eng", dpi=300
     )
@@ -93,9 +100,9 @@ def main():
             "notes": [],
         }
         try:
-            body, content_type = fetch_pdf(attachment["url"])
-            text, pages, method, complete = extract(body)
-            record["content_type"] = content_type or "application/pdf"
+            body, content_type, file_kind = fetch_attachment(attachment["url"])
+            text, pages, method, complete = extract(body, file_kind)
+            record["content_type"] = content_type or ("application/pdf" if file_kind == "pdf" else "image/unknown")
             record["source_sha256"] = hashlib.sha256(body).hexdigest()
             record["page_count"] = pages
             if text:
@@ -117,7 +124,7 @@ def main():
         if record["content_status"] != "text_extracted":
             failed += 1
 
-    report = {"checked_at_utc": now, "attachments_seen": len(unique), "results": results, "failed_or_unreadable": failed, "ocr_engine": "tesseract", "ocr_language": "slk+eng", "ocr_policy": "native_text_first_then_tesseract_fallback"}
+    report = {"checked_at_utc": now, "attachments_seen": len(unique), "results": results, "failed_or_unreadable": failed, "ocr_engine": "tesseract", "ocr_language": "slk+eng", "ocr_policy": "native_text_first_then_tesseract_fallback_for_pdf_and_images"}
     (OUT / "latest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     if failed:
