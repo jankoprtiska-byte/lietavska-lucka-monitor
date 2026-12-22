@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2358209",
   "title": "Lietavska-Lucka-Oznamenie-o-zacati-stavby-Vyhlaska.pdf (PDF 126.6 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T13:59:14.459291+00:00",
+  "last_seen_at": "2026-12-22T15:45:33.213288+00:00",
   "text_sha256": "763e3a30150295137fdcf0fef8290a355f9e179c78197d78cea7e1e21c0b0cbe",
   "content_status": "text_extracted",
   "record_type": "official_notice",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T13:59:14.459291+00:00"
+    "detected_at": "2026-12-22T15:45:33.213288+00:00"
   }
 }
