@@ -6,6 +6,7 @@ import requests
 import fitz
 from rapidocr import EngineType, ModelType, OCRVersion, RapidOCR
 import numpy as np
+from ocr_fallback import is_usable_text, ocr_image_bytes
 
 ROOT = Path(__file__).resolve().parent
 MANIFEST = ROOT / "data/council_2026_seed.json"
@@ -39,15 +40,32 @@ def get_ocr():
     return ocr
 
 def ocr_page(page):
-    pix = page.get_pixmap(matrix=fitz.Matrix(2.5, 2.5), alpha=False)
+    pix = page.get_pixmap(matrix=fitz.Matrix(300 / 72, 300 / 72), alpha=False)
+    image_bytes = pix.tobytes("png")
     from PIL import Image
     import io
-    img = Image.open(io.BytesIO(pix.tobytes("png"))).convert("RGB")
-    result = get_ocr()(img)
-    lines = []
-    if result and result.txts:
-        lines = [str(x).strip() for x in result.txts if str(x).strip()]
-    return "\n".join(lines)
+    img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
+    rapid_text = None
+    rapid_error = None
+    try:
+        result = get_ocr()(img)
+        lines = [str(x).strip() for x in (result.txts or []) if str(x).strip()] if result else []
+        rapid_text = "\n".join(lines).strip() or None
+    except Exception as exc:
+        rapid_error = str(exc)[:180]
+    if is_usable_text(rapid_text):
+        return rapid_text, "rapidocr_ppocrv6_sk"
+    # Tesseract is the independent fallback when RapidOCR errors or yields poor text.
+    tesseract_text = ocr_image_bytes(image_bytes, language="slk+eng", timeout=150)
+    if is_usable_text(tesseract_text):
+        return tesseract_text, "tesseract_fallback"
+    best = max((rapid_text or "", tesseract_text or ""), key=len).strip()
+    if best:
+        detail = "rapidocr_and_tesseract_partial"
+        if rapid_error:
+            detail += ":" + rapid_error
+        return best, detail
+    return "", "rapidocr_and_tesseract_failed"
 
 def github_put(path, content, message):
     if not TOKEN:
@@ -103,9 +121,8 @@ def main():
                 for n, page in enumerate(pdf, 1):
                     txt = page.get_text("text").strip()
                     method = "embedded_text"
-                    if len(re.sub(r"\s+", "", txt)) < 25:
-                        txt = ocr_page(page)
-                        method = "rapidocr_ppocrv6_sk"
+                    if not is_usable_text(txt):
+                        txt, method = ocr_page(page)
                     pages.append({"page": n, "text": txt, "chars": len(txt), "method": method})
                     print(f"  PAGE {n}/{len(pdf)} {method} chars={len(txt)}", flush=True)
                 expected_pages = item.get("pages")
@@ -120,7 +137,8 @@ def main():
                     "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw),
                     "page_count": len(pdf), "expected_page_count": expected_pages,
                     "page_count_matches": expected_pages in (None, len(pdf)),
-                    "extraction_status": "text_extracted" if all(p["text"] for p in pages) else "partial",
+                    "extraction_status": "text_extracted" if all(is_usable_text(p["text"]) for p in pages) else "partial",
+                    "ocr_fallback_engine": "tesseract", "ocr_fallback_language": "slk+eng",
                     "pages": pages,
                 }
                 docs.append(doc)
@@ -137,6 +155,7 @@ def main():
         "complete": complete, "expected_documents": expected, "processed_documents": len(docs),
         "documents_with_full_text": sum(d.get("extraction_status") == "text_extracted" for d in docs),
         "documents_failed_or_partial": sum(d.get("extraction_status") != "text_extracted" for d in docs),
+        "pages_using_tesseract_fallback": sum(p.get("method") == "tesseract_fallback" for d in docs for p in d.get("pages", [])),
         "total_pages": sum(d.get("page_count", 0) for d in docs),
         "total_characters": sum(sum(p.get("chars", 0) for p in d.get("pages", [])) for d in docs),
         "documents": docs, "errors": errors,
