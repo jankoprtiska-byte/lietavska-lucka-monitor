@@ -5,7 +5,7 @@
   "source": {
     "archive_url": "https://www.lietavskalucka.sk/zasadnutie.html",
     "year_archive_url": "https://www.lietavskalucka.sk/zasadnutie/mid/191663/ma0/2026/.html",
-    "note": "Updated 2026-12-18T21:05:12Z: all 25 official 2026 council PDFs were downloaded from the H96 home runner, verified by PDF signature and SHA-256, and stored in data/council_2026_pdfs_2026.zip. Text extraction is a separate completion stage.",
+    "note": "Updated 2026-12-22T13:53:13Z: all 25 official 2026 council PDFs were downloaded from the H96 home runner, verified by PDF signature and SHA-256, and stored in data/council_2026_pdfs_2026.zip. Text extraction is a separate completion stage.",
     "claimed_total_pages": 22,
     "claimed_total_documents": 8,
     "previous_unverified_claim_corrected": true
@@ -54,7 +54,7 @@
           "binary_sha256": "4c518d581144bc3639c7b82f4af63be03a7f5a326128509f0c2675ea48740990",
           "binary_bytes": 190406,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "uznesenia",
@@ -79,7 +79,7 @@
           "binary_sha256": "070195a7b54c7f04221cf2c6597856dba474280f2589fcf96ba149590765a79a",
           "binary_bytes": 396033,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "zapisnica",
@@ -104,7 +104,7 @@
           "binary_sha256": "8644995abd22e58b4620bede85761edd60f88f504ee352c50cfefe037d6646dc",
           "binary_bytes": 297502,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified",
@@ -178,7 +178,7 @@
           "binary_sha256": "e5af3976552ac487f7c33bf0dcca4acaa0143a2b853a4e004d8bcb8a2df1e15d",
           "binary_bytes": 194189,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "uznesenia",
@@ -203,7 +203,7 @@
           "binary_sha256": "5ca7fdfeb5ddbef68cd287fa6b5df40bb63b08b8dfd96c36a36b6018649057cc",
           "binary_bytes": 279179,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "zapisnica",
@@ -228,7 +228,7 @@
           "binary_sha256": "5cc1541da87b46a5999607f55043c0b4763292a06b51cc04e0144b89363befe6",
           "binary_bytes": 314813,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -273,7 +273,7 @@
           "binary_sha256": "5a01c4588e261a67a401aec7f0c2b6836dee539c6f217d8d986c5ae2088c561b",
           "binary_bytes": 191208,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "uznesenia",
@@ -298,7 +298,7 @@
           "binary_sha256": "be94af71df43b02501deb4ba39c6b2df579efa520fbbc0b04d617a2842002c07",
           "binary_bytes": 248334,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "zapisnica",
@@ -323,7 +323,7 @@
           "binary_sha256": "41ea1cf789cee8ee9fe9316c37f929b838d4ad588476e895592f2f723b330e83",
           "binary_bytes": 269563,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -356,7 +356,7 @@
           "binary_sha256": "f9c4c9612fb491456dfee592862e1ea791a836bce9ad4b2dabb8071927a1ec93",
           "binary_bytes": 203795,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "uznesenia",
@@ -381,7 +381,7 @@
           "binary_sha256": "e9b24d2f98ecc1fef26c1cce2d2cabbb7994a869d7341fa81e7eefda13366137",
           "binary_bytes": 263678,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "zapisnica",
@@ -406,7 +406,7 @@
           "binary_sha256": "af2eba85220d541cb0ffc42e0b6f1f283c75db324c995609340347d872bee23a",
           "binary_bytes": 405250,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -438,7 +438,7 @@
           "binary_sha256": "d0c6649a96e46d9708e111647800340ff5669f5aeec38012d6f0725593caeb73",
           "binary_bytes": 207121,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "uznesenia",
@@ -463,7 +463,7 @@
           "binary_sha256": "3e89b53d4d46284673c79a9aafe8e2905e2f70d564eed28e9926cff28dc0d41c",
           "binary_bytes": 315331,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "zapisnica",
@@ -491,7 +491,7 @@
           "binary_sha256": "8e313766ee7a76d2d507a43c61abf7d466586b37c37a1190085544153cae4bde",
           "binary_bytes": 455711,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -523,7 +523,7 @@
           "binary_sha256": "fbd9fe9d906a0dd7f5a4767efc38f09c179dd874012074612183bdc71f41d339",
           "binary_bytes": 203532,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "uznesenia",
@@ -548,7 +548,7 @@
           "binary_sha256": "6bf1ab013e32931007b969445ed97a70b4875e6b4bdddb3ddde75741f7ca0287",
           "binary_bytes": 304389,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "zapisnica",
@@ -573,7 +573,7 @@
           "binary_sha256": "5bcd5db2e67aea4fb1ddc52732131a9eb01552255928ea63b27fe8b66f488fc4",
           "binary_bytes": 313478,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -606,7 +606,7 @@
           "binary_sha256": "663664b14bc371534a390decfc98924f89c2e08dadaced6d5775784ce34a0880",
           "binary_bytes": 205619,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "uznesenia",
@@ -631,7 +631,7 @@
           "binary_sha256": "cc6a9e2f2534dc28839cfb34d8b866c04c4f3fa82bd5b4e1ee215718a1ae8269",
           "binary_bytes": 442741,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "dochadzka",
@@ -657,7 +657,7 @@
           "binary_sha256": "b49703478eb10c083f1f9428042e7c5393b14321329d2025c5a74eb5b8febf6a",
           "binary_bytes": 525497,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "zapisnica",
@@ -682,7 +682,7 @@
           "binary_sha256": "32d686b187c710a306d1834231cccb1b414f3c7c9835f44045e53b7d1d5e4af3",
           "binary_bytes": 421286,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         }
       ],
       "mapping_status": "item_pages_mapped_direct_pdf_links_unverified"
@@ -716,7 +716,7 @@
           "binary_sha256": "49176220c21a12ed2a7cd7190c7075abf10991e7cc6a2e7cf831ff98faff1cc0",
           "binary_bytes": 210334,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "uznesenia",
@@ -742,7 +742,7 @@
           "binary_sha256": "8e14550154d09424e5bc240d2f5d87f0aa0d4f19863be35e64a5ae3955f3f15f",
           "binary_bytes": 319139,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         },
         {
           "type": "dochadzka",
@@ -770,7 +770,7 @@
           "binary_sha256": "2a3304e8a37c05aa7ac69fa27b5c5cab2a7654a1f1fb9818f9d1ca72e0990a28",
           "binary_bytes": 528307,
           "binary_archive_status": "stored_in_git_zip",
-          "binary_archive_checked_at_utc": "2026-12-18T21:05:12Z"
+          "binary_archive_checked_at_utc": "2026-12-22T13:53:13Z"
         }
       ],
       "mapping_status": "3_documents_text_verified_via_official_archive",
@@ -823,11 +823,11 @@
     "text_extracted": 3,
     "report_file": "data/council_2026_wayback_availability_2026-12-17.json"
   },
-  "pdf_binary_archive_checked_at_utc": "2026-12-18T21:05:12Z",
+  "pdf_binary_archive_checked_at_utc": "2026-12-22T13:53:13Z",
   "pdf_binary_archive_documents": 25,
   "pdf_binary_archive_total_bytes": 7706435,
   "pdf_binary_archive_zip_bytes": 7247452,
-  "pdf_binary_archive_zip_sha256": "45b1a3cc35fb7a15faacc0cde22e210e23deb0bba468b749089b99bc46fdbaa6",
+  "pdf_binary_archive_zip_sha256": "cfcd6523799c0a5a644e0cb0c8c3e2b6b7539ddbf3f10488ac3a124a46c9736c",
   "pdf_binary_archive_path": "data/council_2026_pdfs_2026.zip",
   "content_archive": "data/council_2026_text.json",
   "content_archive_checked_at_utc": "2026-12-18T21:06:18Z"
