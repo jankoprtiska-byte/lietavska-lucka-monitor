@@ -9,8 +9,10 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin, urlparse
 
 import requests
+from ocr_fallback import extract_pdf_text_with_fallback
 
 BASE = "https://zilinskazupa.sk"
 FEEDS = {
@@ -34,6 +36,7 @@ TIMEOUT = 35
 STATE_PATH = Path("state/zsk_rss_seen.json")
 REPORT_JSON = Path("state/zsk_rss_latest.json")
 REPORT_MD = Path("state/zsk_rss_latest.md")
+DOCUMENTS_PATH = Path("state/zsk_rss_documents.json")
 NS = {"content": "http://purl.org/rss/1.0/modules/content/"}
 AIR_TERMS = ("ovzdus", "prach", "emisi", "znecisten", "kvalita ovzdusia", "monitorovan")
 TOPIC_TERMS = ("lietavska lucka", "cementar", "cement", "ovzdus", "prach", "emisi", "znecisten")
@@ -47,6 +50,105 @@ class TextExtractor(HTMLParser):
     def handle_data(self, data):
         if data and data.strip():
             self.parts.append(data.strip())
+
+
+class LinkExtractor(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "a":
+            return
+        attrs = dict(attrs)
+        href = (attrs.get("href") or "").strip()
+        if href:
+            self.links.append((href, ""))
+
+    def handle_data(self, data):
+        if data and data.strip() and self.links:
+            href, label = self.links[-1]
+            self.links[-1] = (href, (label + " " + data.strip()).strip())
+
+
+def extract_pdf_links(markup, base_url):
+    parser = LinkExtractor()
+    try:
+        parser.feed(markup or "")
+    except Exception:
+        return []
+    found = []
+    for href, label in parser.links:
+        absolute = urljoin(base_url or BASE, href)
+        parsed = urlparse(absolute)
+        if parsed.scheme not in ("http", "https"):
+            continue
+        if parsed.path.casefold().endswith(".pdf") or "pdf" in label.casefold():
+            if absolute not in found:
+                found.append(absolute)
+    return found
+
+
+def extract_item_documents(session, item):
+    """Discover PDF attachments on a new RSS item and extract searchable text."""
+    links = list(item.get("attachment_links", []))
+    discovery_error = None
+    article_url = item.get("link")
+    if article_url:
+        try:
+            page = session.get(
+                article_url,
+                headers={**HEADERS, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8"},
+                timeout=TIMEOUT,
+            )
+            page.raise_for_status()
+            for url in extract_pdf_links(page.text, page.url):
+                if url not in links:
+                    links.append(url)
+        except Exception as exc:
+            discovery_error = f"{type(exc).__name__}: {exc}"
+
+    documents = []
+    for url in links[:5]:
+        record = {
+            "url": url,
+            "title": urlparse(url).path.rsplit("/", 1)[-1] or item.get("title"),
+            "download_status": "pending",
+            "content_status": "not_extracted",
+            "extraction_method": None,
+            "text": None,
+            "pages": [],
+        }
+        try:
+            response = session.get(url, headers=HEADERS, timeout=TIMEOUT)
+            response.raise_for_status()
+            body = response.content
+            content_type = response.headers.get("Content-Type", "").casefold()
+            if len(body) > 25 * 1024 * 1024:
+                record["download_status"] = "too_large"
+                record["error"] = "PDF prekračuje limit 25 MiB."
+            elif "pdf" not in content_type and not body.lstrip().startswith(b"%PDF"):
+                record["download_status"] = "not_pdf"
+                record["error"] = f"Adresa nevrátila PDF (Content-Type: {content_type or 'neuvedený'})."
+            else:
+                record["download_status"] = "downloaded"
+                text, method, complete, pages = extract_pdf_text_with_fallback(
+                    body, language="slk+eng", max_pages=40
+                )
+                record.update({
+                    "content_status": "text_extracted" if complete else ("text_partial" if text else "extraction_failed"),
+                    "extraction_method": method,
+                    "text": text,
+                    "pages": pages,
+                    "page_count": len(pages),
+                    "characters": len(text or ""),
+                })
+        except Exception as exc:
+            record["download_status"] = "failed"
+            record["content_status"] = "extraction_failed"
+            record["error"] = f"{type(exc).__name__}: {exc}"
+        documents.append(record)
+    return documents, discovery_error
 
 
 def plain_text(value):
@@ -97,9 +199,15 @@ def fetch_feed(session, name, path, params):
         link = (node.findtext("link") or "").strip()
         guid = (node.findtext("guid") or "").strip()
         pub_date = (node.findtext("pubDate") or "").strip()
-        description = plain_text(node.findtext("description") or "")
+        raw_description = node.findtext("description") or ""
+        description = plain_text(raw_description)
         encoded = node.find("content:encoded", NS)
-        content = plain_text(encoded.text if encoded is not None and encoded.text else "")
+        raw_content = encoded.text if encoded is not None and encoded.text else ""
+        content = plain_text(raw_content)
+        raw_pdf_links = extract_pdf_links(raw_description, link)
+        attachment_links = raw_pdf_links + [
+            u for u in extract_pdf_links(raw_content, link) if u not in raw_pdf_links
+        ]
         categories = [(c.text or "").strip() for c in node.findall("category") if (c.text or "").strip()]
         full_text = " ".join(x for x in (title, description, content) if x)
         # Alert classification is based on headline + RSS excerpt, not the full
@@ -119,6 +227,7 @@ def fetch_feed(session, name, path, params):
             "categories": categories,
             "description": description,
             "content": content,
+            "attachment_links": attachment_links,
             "is_cement_plant": "cementar" in normalized,
             "is_location_related": "lietavska lucka" in normalized,
             "is_air_quality_related": any(term in normalized for term in AIR_TERMS),
@@ -167,6 +276,9 @@ def main():
                 for field in ("description", "content"):
                     if len(item.get(field, "")) > len(merged[key].get(field, "")):
                         merged[key][field] = item[field]
+                for attachment in item.get("attachment_links", []):
+                    if attachment not in merged[key].setdefault("attachment_links", []):
+                        merged[key]["attachment_links"].append(attachment)
 
     try:
         baseline_dt = datetime.fromisoformat(baseline_at.replace("Z", "+00:00")).astimezone(timezone.utc)
@@ -186,13 +298,30 @@ def main():
                 pass
         new_items.append(item)
 
+    # Inspect only newly published article pages; extract linked PDFs with
+    # native text first and Tesseract fallback for scanned pages.
+    document_errors = []
+    for item in new_items:
+        documents, discovery_error = extract_item_documents(session, item)
+        item["documents"] = documents
+        if discovery_error:
+            item["document_discovery_error"] = discovery_error
+            document_errors.append({"item": item.get("title"), "error": discovery_error})
+        document_text = " ".join(d.get("text") or "" for d in documents)
+        combined = norm(" ".join((item.get("title", ""), item.get("description", ""), document_text)))
+        item["is_cement_plant"] = "cementar" in combined
+        item["is_location_related"] = "lietavska lucka" in combined
+        item["is_air_quality_related"] = any(term in combined for term in AIR_TERMS)
+        item["matched_terms"] = [term for term in TOPIC_TERMS if norm(term) in combined]
+
     # Compact curated catalogue: preserve only metadata, never full RSS bodies.
     # This separates topical baseline records from the broad feed de-duplication set.
     catalog_items = []
     for key, item in merged.items():
         # Classify from the headline and RSS excerpt only. Full article bodies can
         # contain unrelated site-wide references and create misleading matches.
-        headline_excerpt = norm(" ".join((item.get("title", ""), item.get("description", ""))))
+        document_text = " ".join(d.get("text") or "" for d in item.get("documents", []))
+        headline_excerpt = norm(" ".join((item.get("title", ""), item.get("description", ""), document_text)))
         topical = norm(headline_excerpt)
         has_local = "lietavska lucka" in topical
         has_cement = any(term in topical for term in ("cementar", "cement"))
@@ -232,6 +361,26 @@ def main():
         Path("state/zsk_rss_catalog.json").write_text(
             json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
+        archive = {"schema_version": "1.0", "source": "zsk_rss_pdf_archive",
+                   "generated_at": report["generated_at"], "documents": []}
+        if DOCUMENTS_PATH.exists():
+            try:
+                archive = json.loads(DOCUMENTS_PATH.read_text(encoding="utf-8"))
+            except Exception:
+                pass
+        archived = {d.get("url"): d for d in archive.get("documents", []) if d.get("url")}
+        for item in new_items:
+            for document in item.get("documents", []):
+                archived[document["url"]] = {
+                    **document, "parent_item_id": item.get("key"),
+                    "parent_title": item.get("title"), "parent_url": item.get("link"),
+                    "first_seen_at": archived.get(document["url"], {}).get("first_seen_at", report["generated_at"]),
+                    "last_checked_at": report["generated_at"],
+                }
+        archive["generated_at"] = report["generated_at"]
+        archive["documents"] = sorted(archived.values(), key=lambda d: d.get("last_checked_at", ""), reverse=True)[:500]
+        DOCUMENTS_PATH.parent.mkdir(parents=True, exist_ok=True)
+        DOCUMENTS_PATH.write_text(json.dumps(archive, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     new_items.sort(key=lambda x: x.get("published_at") or "", reverse=True)
     new_cement = [x for x in new_items if x["is_cement_plant"]]
@@ -253,6 +402,11 @@ def main():
         "new_location_items_count": len(new_location),
         "new_air_quality_items_count": len(new_air),
         "new_relevant_items_count": len(new_relevant),
+        "documents_discovered_count": sum(len(x.get("documents", [])) for x in new_items),
+        "documents_extracted_count": sum(1 for x in new_items for d in x.get("documents", []) if d.get("content_status") == "text_extracted"),
+        "documents_partial_count": sum(1 for x in new_items for d in x.get("documents", []) if d.get("content_status") == "text_partial"),
+        "document_errors": document_errors,
+        "documents": [d for x in new_items for d in x.get("documents", [])],
         "new_items": new_items,
         "new_cement_plant_items": new_cement,
         "new_location_items": new_location,
@@ -274,8 +428,23 @@ def main():
         f"- Nové články o cementárni: {len(new_cement)}",
         f"- Nové články spomínajúce Lietavskú Lúčku: {len(new_location)}",
         f"- Nové články o kvalite ovzdušia: {len(new_air)}",
+        f"- Nájdené PDF prílohy: {report['documents_discovered_count']}",
+        f"- PDF s úplným textom: {report['documents_extracted_count']}",
+        f"- PDF s čiastočným textom: {report['documents_partial_count']}",
         "",
     ]
+    if report["documents"]:
+        lines.extend(["## PDF dokumenty a extrahovaný text", ""])
+        for document in report["documents"]:
+            lines.extend([
+                f"### {document.get('title') or 'PDF dokument'}",
+                f"- Odkaz na originál: {document['url']}",
+                f"- Stav: {document.get('content_status')} | metóda: {document.get('extraction_method') or '—'}",
+                f"- Strany: {document.get('page_count', 0)} | znakov: {document.get('characters', 0)}",
+                "",
+                (document.get("text") or document.get("error") or "Text sa nepodarilo získať.")[:5000],
+                "",
+            ])
     if baseline_mode:
         lines.extend(["Prvá kontrola: vytvára sa východiskový zoznam už známych článkov; staršie články sa neoznačujú ako nové.", ""])
     if new_relevant:
