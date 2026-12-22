@@ -196,6 +196,15 @@ def classify_attachment(label, source):
         return "link"
     return "skip"
 
+def has_extracted_text(item):
+    return (item.get("content_status") == "text_extracted" and isinstance(item.get("text"), str) and bool(item.get("text", "").strip()))
+
+def extraction_failure_reason(item):
+    for note in reversed(item.get("notes") or []):
+        if isinstance(note, str) and (note.startswith("Extrakcia:") or note.startswith("Extrakcia zlyhala:") or note.startswith("Text sa nezískal:")):
+            return note
+    return item.get("extraction_method") or "Text dokumentu sa nepodarilo získať."
+
 def extract_pdf_text(body):
     try:
         import fitz
@@ -366,7 +375,7 @@ def main():
                 "notes": old.get("notes") or [f"Odkaz objavený v sekcii {source['title']}."]
             }
             download_attempted = False
-            if decision == "extract" and (old.get("content_status") != "text_extracted" or not isinstance(old.get("text"), str) or not old.get("text", "").strip()) and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
+            if decision == "extract" and not has_extracted_text(old) and pdf_attempts < max_pdf and (path.endswith(".pdf") or is_download):
                 download_attempted = True
                 pdf_attempts += 1
                 pdf = fetch(url, timeout, max_bytes=max_pdf_bytes, referer=source["url"])
@@ -386,11 +395,22 @@ def main():
                         doc["extraction_method"] = "none"
                         doc["notes"].append("Extrakcia: " + method)
                 elif is_captcha(pdf):
-                    doc["content_status"] = "link_only"
-                    doc["notes"].append("Originál pri bežnom GET vrátil hCaptcha; nebola vykonaná žiadna interakcia.")
+                    doc["content_status"] = "extraction_failed"
+                    doc["text"] = None
+                    doc["text_sha256"] = None
+                    doc["extraction_method"] = "blocked_by_hcaptcha"
+                    doc["notes"].append("Extrakcia zlyhala: originál pri bežnom GET vrátil hCaptcha; nebola vykonaná žiadna interakcia.")
                 else:
-                    doc["content_status"] = "link_only"
+                    doc["content_status"] = "extraction_failed"
+                    doc["text"] = None
+                    doc["text_sha256"] = None
+                    doc["extraction_method"] = "download_failed"
                     doc["notes"].append(f"Text sa nezískal: {pdf.get('error') or pdf['status']}.")
+            elif decision == "extract" and not has_extracted_text(old) and (path.endswith(".pdf") or is_download):
+                doc["content_status"] = "extraction_failed"
+                doc["text"] = None
+                doc["text_sha256"] = None
+                doc["notes"].append(f"Extrakcia zatiaľ nevykonaná: dosiahnutý limit {max_pdf} PDF za jeden beh; skúsi sa pri ďalšej kontrole.")
             observed.setdefault(did, doc)
             candidate_links.append({
                 "item_id": did, "source_id": source["id"], "title": doc["title"],
