@@ -734,3 +734,13 @@ Tieto dva časovače riadia výhradne zber JSON údajov z oficiálneho webu obce
 - **Archív zasadnutí OZ 2026:** workflow `51074380716` skončil úspešne. Všetkých 25/25 dokumentov a 162/162 strán má úplný text (286 004 znakov). V tomto behu stačila natívna extrakcia na 160 stranách a RapidOCR na 2 stranách; Tesseract záloha bola pripravená, ale nebolo potrebné ju spustiť.
 - Dočasné diagnostické workflowy pre OCR runtime boli odstránené; zostali iba produkčné integračné zmeny.
 - Priame OCR obrázkov je dostupné cez spoločnú funkciu `extract_image_text`; v aktuálnych aktívnych monitorovacích dátach sa nenašla samostatná obrázková príloha, na ktorej by bolo potrebné vykonať produkčný test.
+
+
+## 26.2 Rozšírenie ŽSK RSS o PDF a OCR (22. 12. 2026)
+
+- ŽSK RSS monitoring teraz vyhľadáva PDF odkazy priamo v RSS popise/obsahu aj na stránke nového článku; podporuje aj položku, ktorej cieľový odkaz je priamo PDF.
+- Spracúvajú sa iba nové RSS položky. Na jeden článok sa spracuje najviac päť PDF, s limitom 25 MiB a 40 strán na dokument; pôvodné PDF sa neukladajú do repozitára.
+- Extrakcia používa PyMuPDF pre vložený text a spoločnú knižnicu `ocr_fallback.py` na Tesseract OCR strán, kde chýba použiteľná textová vrstva. Jazyk `slk+eng`; čiastočné/neúspešné výsledky majú samostatný stav.
+- Workflow `.github/workflows/zsk-rss-monitor.yml` pripravuje Tesseract v používateľskom priestore H96 bez sudo, inštaluje PyMuPDF a vykonáva syntax/PDF-link self-test. Časový limit jobu je 20 minút.
+- Extrahované texty, URL originálov, stav a metóda extrakcie sa ukladajú do `state/zsk_rss_documents.json` (max. 500 posledných dokumentov); denný report JSON/Markdown uvádza nájdené PDF a text. Nový text dokumentu sa zohľadňuje aj pri tematickej klasifikácii článku.
+- Zmeny v kóde: `zsk_rss_monitor.py`, workflow `.github/workflows/zsk-rss-monitor.yml`. Prvý produkčný beh po zmene je vo fronte GitHub Actions; až po jeho úspešnom dokončení bude možné potvrdiť živé overenie PDF toku. Bežný RSS zber a existujúci baseline zostávajú zachované.
