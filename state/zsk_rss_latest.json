@@ -1,116 +1,315 @@
 {
-  "generated_at": "2026-12-22T05:29:18.634825+00:00",
+  "generated_at": "2026-12-22T14:49:48.992578+00:00",
   "baseline_at": "2026-12-18T20:29:51Z",
   "baseline_initialization": false,
   "status": "ok",
   "feeds_succeeded": 10,
   "feeds_failed": 0,
   "feed_errors": [],
-  "unique_items_scanned": 64,
-  "new_items_count": 5,
+  "unique_items_scanned": 63,
+  "new_items_count": 3,
   "new_cement_plant_items_count": 0,
   "new_location_items_count": 0,
   "new_air_quality_items_count": 0,
   "new_relevant_items_count": 0,
+  "documents_discovered_count": 5,
+  "documents_extracted_count": 3,
+  "documents_partial_count": 0,
+  "document_errors": [],
+  "documents": [
+    {
+      "url": "https://krkszilina.sk/wp-content/uploads/2025/09/krks-dizajn-manual.pdf",
+      "title": "krks-dizajn-manual.pdf",
+      "download_status": "too_large",
+      "content_status": "not_extracted",
+      "extraction_method": null,
+      "text": null,
+      "pages": [],
+      "error": "PDF prekračuje limit 25 MiB."
+    },
+    {
+      "url": "https://krkszilina.sk/wp-content/uploads/2025/07/ffhp-festivalovy-poriadok.pdf",
+      "title": "ffhp-festivalovy-poriadok.pdf",
+      "download_status": "downloaded",
+      "content_status": "text_extracted",
+      "extraction_method": "pymupdf",
+      "text": "alkoholické nápoje (vrátane otvorených aj neotvorených fliaš)\ndrogy a omamné látky vrátane ich derivátov a náhrad\nlieky mimo originálneho obalu a bez lekárskeho predpisu\nbatohy nad 30 litrov, kufre, kočíky (bez povolenia), prepravky\nsklápacie stoličky, stoly, veľké slnečníky, stany, záhradný nábytok\nhudobné nástroje (okrem účinkujúcich)\nZbrane, nástroje a nebezpečné predmety\nstrelné, bodné a sečné zbrane (vrátane nožov, mačiet, dýk, replik zbraní)\nteleskopické obušky, kovové tyče, reťaze, nástroje typu skrutkovač, kladivo a pod.\nakékoľvek predmety, ktoré by mohli byť použité ako zbraň\ndáždniky, sklenené fľaše\nPyrotechnika, výbušniny a horľaviny\npetardy, svetlice, dymovnice, rakety a iné pyrotechnické výrobky\nbenzín, alkohol nad 70 %, horľavé kvapaliny a látky\nspreje s dráždivými látkami (napr. slzotvorné spreje)\nAlkohol a návykové látky\nRozmerná a neštandardná batožina\nZariadenia, elektronika a propagačné materiály\ndrony a lietajúce zariadenia (bez písomného súhlasu organizátora)\ngenerátory, reproduktory, vlastná technika (mixpulty a pod.)\nletáky, plagáty, nálepky a iné propagačné materiály (bez súhlasu organizátora)\nmegafóny, transparenty s hanlivým alebo urážlivým obsahom\nZÁKAZ VSTUPU S NASLEDOVNÝMI PREDMETMI:\nZvieratá\nvstup so zvieratami je zakázaný (výnimkou sú asistenční psi s preukazom)\n\nmalý ruksak do 30 l alebo taška cez rameno\nPOVOLENÉ PREDMETY PRE OSOBNÚ POTREBU:\npriehľadná plastová fľaša s nealko nápojom (max. 0,5 l)\nmobilný telefón, powerbanka, fotoaparát\nmalá deka alebo podsedák\npršiplášť\n\nKaždý návštevník podlieha bezpečnostnej kontrole\n– vrátane prehliadky tašiek, batožiny a vizuálnej\nkontroly.\nKONTROLA PRI VSTUPE:\nBezpečnostná služba má právo odobrať zakázané\npredmety alebo odmietnuť vstup osobe, ktorá\nodmietne kontrolu alebo poruší pravidlá.\nOdobraté \npredmety \nnebudú \nuchovávané \nani\nvracané – výnimkou sú predmety s vysokou\nhodnotou, ktoré budú zaevidované.\nTýmto potvrdzujem, že som sa oboznámil/a s pravidlami vstupu na podujatie\nFolklórny festival Horného Považia a uvedeným zoznamom zakázaných\npredmetov. \nZaväzujem \nsa \ndodržiavať \npokyny \norganizátorov,\nbezpečnostného personálu a pravidlá správania sa v areáli Budatínskeho\nparku.\nĎakujeme za pochopenie a spoluprácu. \nBezpečný festival je spoločnou zodpovednosťou.",
+      "pages": [
+        {
+          "page": 1,
+          "text": "alkoholické nápoje (vrátane otvorených aj neotvorených fliaš)\ndrogy a omamné látky vrátane ich derivátov a náhrad\nlieky mimo originálneho obalu a bez lekárskeho predpisu\nbatohy nad 30 litrov, kufre, kočíky (bez povolenia), prepravky\nsklápacie stoličky, stoly, veľké slnečníky, stany, záhradný nábytok\nhudobné nástroje (okrem účinkujúcich)\nZbrane, nástroje a nebezpečné predmety\nstrelné, bodné a sečné zbrane (vrátane nožov, mačiet, dýk, replik zbraní)\nteleskopické obušky, kovové tyče, reťaze, nástroje typu skrutkovač, kladivo a pod.\nakékoľvek predmety, ktoré by mohli byť použité ako zbraň\ndáždniky, sklenené fľaše\nPyrotechnika, výbušniny a horľaviny\npetardy, svetlice, dymovnice, rakety a iné pyrotechnické výrobky\nbenzín, alkohol nad 70 %, horľavé kvapaliny a látky\nspreje s dráždivými látkami (napr. slzotvorné spreje)\nAlkohol a návykové látky\nRozmerná a neštandardná batožina\nZariadenia, elektronika a propagačné materiály\ndrony a lietajúce zariadenia (bez písomného súhlasu organizátora)\ngenerátory, reproduktory, vlastná technika (mixpulty a pod.)\nletáky, plagáty, nálepky a iné propagačné materiály (bez súhlasu organizátora)\nmegafóny, transparenty s hanlivým alebo urážlivým obsahom\nZÁKAZ VSTUPU S NASLEDOVNÝMI PREDMETMI:\nZvieratá\nvstup so zvieratami je zakázaný (výnimkou sú asistenční psi s preukazom)",
+          "characters": 1313,
+          "method": "pymupdf",
+          "complete": true
+        },
+        {
+          "page": 2,
+          "text": "malý ruksak do 30 l alebo taška cez rameno\nPOVOLENÉ PREDMETY PRE OSOBNÚ POTREBU:\npriehľadná plastová fľaša s nealko nápojom (max. 0,5 l)\nmobilný telefón, powerbanka, fotoaparát\nmalá deka alebo podsedák\npršiplášť",
+          "characters": 211,
+          "method": "pymupdf",
+          "complete": true
+        },
+        {
+          "page": 3,
+          "text": "Každý návštevník podlieha bezpečnostnej kontrole\n– vrátane prehliadky tašiek, batožiny a vizuálnej\nkontroly.\nKONTROLA PRI VSTUPE:\nBezpečnostná služba má právo odobrať zakázané\npredmety alebo odmietnuť vstup osobe, ktorá\nodmietne kontrolu alebo poruší pravidlá.\nOdobraté \npredmety \nnebudú \nuchovávané \nani\nvracané – výnimkou sú predmety s vysokou\nhodnotou, ktoré budú zaevidované.\nTýmto potvrdzujem, že som sa oboznámil/a s pravidlami vstupu na podujatie\nFolklórny festival Horného Považia a uvedeným zoznamom zakázaných\npredmetov. \nZaväzujem \nsa \ndodržiavať \npokyny \norganizátorov,\nbezpečnostného personálu a pravidlá správania sa v areáli Budatínskeho\nparku.\nĎakujeme za pochopenie a spoluprácu. \nBezpečný festival je spoločnou zodpovednosťou.",
+          "characters": 744,
+          "method": "pymupdf",
+          "complete": true
+        }
+      ],
+      "page_count": 3,
+      "characters": 2272
+    },
+    {
+      "url": "https://krkszilina.sk/wp-content/uploads/2025/09/cicmany-festivalovy-poriadok.pdf",
+      "title": "cicmany-festivalovy-poriadok.pdf",
+      "download_status": "downloaded",
+      "content_status": "text_extracted",
+      "extraction_method": "tesseract",
+      "text": "CELOSLOVENSKÉ STRETNUTIE FUJARISTOV\n\nV. DEDIČSTVO OTCOV\n€ JACHOVAJ NÁM, PANE !\n\ne Vstup do areálu je povolený len počas oficiálneho trvania podujatia.\n\ne Sledujte pokyny organizátorov a dobrovoľníkov.\n\ne Vprípade akýchkoľvek problémov alebo potreby pomoci sa obráťte na personál Krajského\nkultúrneho strediska v Žiline, dobrovoľníkov alebo personálu Kaštieľa Čičmany.\n\ne Je zakázané vnášať do areálu sklenené fľaše, ostré predmety, pyrotechniku, zbrane a iné\nnebezpečné predmety.\n. Vareáli nie je povolené zakladať otvorený oheň ani používať vlastné grily či variče.\n\ne Deti do 15 rokov musia byť v sprievode dospelej osoby.\ne Odporúčame označiť deti kontaktnými údajmi rodiča alebo opatrovníka.\n\ne Vprípade nepriaznivého počasia (silný vietor, búrka) dodržiavajte pokyny organizátorov\na presuňte sa do bezpečných zón.\n\ne Vprípade úrazu alebo zdravotných komplikácií kontaktujte najbližšieho člena\norganizačného tímu alebo zdravotnícku službu.\n\ne Udržiavajte areál čistý — používajte odpadkové koše.\ne Zákaz pohadzovania odpadu mimo určených miest.\n\nĎakujeme, že prispievate k bezpečnému a príjemnému priebehu festivalu.\n\nUžite si celoslovenské stretnutie fujaristov v Čičmanoch!\n\n: .\n\n~\n\nCELOSLOVENSKE STRETNUTIE FUJARISTOV\n\nDEDICSTVO OTCOV\nZACHOVAJ NAM, PANE !\n\nZAKAZ VSTUPU S NASLEDOVNYMI PREDMETMI:\n\ne strelné, bodné a sečné zbrane (vrátane nožov, mačiet, dýk, replik zbraní)\n\ne teleskopické obušky, kovové tyče, reťaze, nástroje typu skrutkovač, kladivo a pod.\ne akékoľvek predmety, ktoré by mohli byť použité ako zbraň\n\ne dáždniky, sklenené fľaše\n\ne petardy, svetlice, dymovnice, rakety a iné pyrotechnické výrobky\ne benzín, alkohol nad 70 %, horľavé kvapaliny a látky\ne spreje s dráždivými látkami (napr. slzotvorné spreje)\n\ne alkoholické nápoje (vrátane otvorených aj neotvorených fliaš)\ne drogy aomamné látky vrátane ich derivátov a náhrad\ne lieky mimo originálneho obalu a bez lekárskeho predpisu\n\ne batohy nad 30 litrov, kufre, prepravky\ne stoly, veľké slnečníky, stany, záhradný nábytok\ne hudobné nástroje (okrem účinkujúcich)\n\ne drony a lietajúce zariadenia (bez písomného súhlasu organizátora)\n\ne generátory, reproduktory, vlastná technika (mixpulty a pod.)\n\ne letáky, plagáty, nálepky a iné propagačné materiály (bez súhlasu organizátora)\ne megafóny, transparenty s hanlivým alebo urážlivým obsahom\n\nmalý ruksak do 30 1 alebo taška cez rameno\n\npriehľadná plastová fľaša s nealko nápojom (max. 0,5 1)\n\nmobilný telefón, powerbanka, fotoaparát\n\nmalá deka alebo podsedák\n\npršiplášť\n\nB, DEDIČSTVO OTCOV\nA MÚK ZxCHOVAJ NÁM. PANE\n\nA Týmto potvrdzujem, že som sa oboznámil/a s pravidlami vstupu na podujatie\nA celoslovenského stretnutia fujaristov v Čičmanoch a uvedeným zoznamom\n—...“ zakázaných predmetov. Zaväzujem sa dodržiavať pokyny organizátorov a\n[V pravidlá správania sa v areáli Kaštieľa Čičmany.\n\nĎakujeme za pochopenie a spoluprácu.\nBezpečný festival je spoločnou zodpovednosťou.\n\nSRÍ 9 v O\nPN JoL",
+      "pages": [
+        {
+          "page": 1,
+          "text": "CELOSLOVENSKÉ STRETNUTIE FUJARISTOV\n\nV. DEDIČSTVO OTCOV\n€ JACHOVAJ NÁM, PANE !\n\ne Vstup do areálu je povolený len počas oficiálneho trvania podujatia.\n\ne Sledujte pokyny organizátorov a dobrovoľníkov.\n\ne Vprípade akýchkoľvek problémov alebo potreby pomoci sa obráťte na personál Krajského\nkultúrneho strediska v Žiline, dobrovoľníkov alebo personálu Kaštieľa Čičmany.\n\ne Je zakázané vnášať do areálu sklenené fľaše, ostré predmety, pyrotechniku, zbrane a iné\nnebezpečné predmety.\n. Vareáli nie je povolené zakladať otvorený oheň ani používať vlastné grily či variče.\n\ne Deti do 15 rokov musia byť v sprievode dospelej osoby.\ne Odporúčame označiť deti kontaktnými údajmi rodiča alebo opatrovníka.\n\ne Vprípade nepriaznivého počasia (silný vietor, búrka) dodržiavajte pokyny organizátorov\na presuňte sa do bezpečných zón.\n\ne Vprípade úrazu alebo zdravotných komplikácií kontaktujte najbližšieho člena\norganizačného tímu alebo zdravotnícku službu.\n\ne Udržiavajte areál čistý — používajte odpadkové koše.\ne Zákaz pohadzovania odpadu mimo určených miest.\n\nĎakujeme, že prispievate k bezpečnému a príjemnému priebehu festivalu.\n\nUžite si celoslovenské stretnutie fujaristov v Čičmanoch!",
+          "characters": 1179,
+          "method": "tesseract",
+          "complete": true
+        },
+        {
+          "page": 2,
+          "text": ": .\n\n~\n\nCELOSLOVENSKE STRETNUTIE FUJARISTOV\n\nDEDICSTVO OTCOV\nZACHOVAJ NAM, PANE !\n\nZAKAZ VSTUPU S NASLEDOVNYMI PREDMETMI:\n\ne strelné, bodné a sečné zbrane (vrátane nožov, mačiet, dýk, replik zbraní)\n\ne teleskopické obušky, kovové tyče, reťaze, nástroje typu skrutkovač, kladivo a pod.\ne akékoľvek predmety, ktoré by mohli byť použité ako zbraň\n\ne dáždniky, sklenené fľaše\n\ne petardy, svetlice, dymovnice, rakety a iné pyrotechnické výrobky\ne benzín, alkohol nad 70 %, horľavé kvapaliny a látky\ne spreje s dráždivými látkami (napr. slzotvorné spreje)\n\ne alkoholické nápoje (vrátane otvorených aj neotvorených fliaš)\ne drogy aomamné látky vrátane ich derivátov a náhrad\ne lieky mimo originálneho obalu a bez lekárskeho predpisu\n\ne batohy nad 30 litrov, kufre, prepravky\ne stoly, veľké slnečníky, stany, záhradný nábytok\ne hudobné nástroje (okrem účinkujúcich)\n\ne drony a lietajúce zariadenia (bez písomného súhlasu organizátora)\n\ne generátory, reproduktory, vlastná technika (mixpulty a pod.)\n\ne letáky, plagáty, nálepky a iné propagačné materiály (bez súhlasu organizátora)\ne megafóny, transparenty s hanlivým alebo urážlivým obsahom",
+          "characters": 1132,
+          "method": "tesseract",
+          "complete": true
+        },
+        {
+          "page": 3,
+          "text": "malý ruksak do 30 1 alebo taška cez rameno\n\npriehľadná plastová fľaša s nealko nápojom (max. 0,5 1)\n\nmobilný telefón, powerbanka, fotoaparát\n\nmalá deka alebo podsedák\n\npršiplášť",
+          "characters": 177,
+          "method": "tesseract",
+          "complete": true
+        },
+        {
+          "page": 4,
+          "text": "B, DEDIČSTVO OTCOV\nA MÚK ZxCHOVAJ NÁM. PANE\n\nA Týmto potvrdzujem, že som sa oboznámil/a s pravidlami vstupu na podujatie\nA celoslovenského stretnutia fujaristov v Čičmanoch a uvedeným zoznamom\n—...“ zakázaných predmetov. Zaväzujem sa dodržiavať pokyny organizátorov a\n[V pravidlá správania sa v areáli Kaštieľa Čičmany.\n\nĎakujeme za pochopenie a spoluprácu.\nBezpečný festival je spoločnou zodpovednosťou.\n\nSRÍ 9 v O\nPN JoL",
+          "characters": 422,
+          "method": "tesseract",
+          "complete": true
+        }
+      ],
+      "page_count": 4,
+      "characters": 2916
+    },
+    {
+      "url": "https://krkszilina.sk/wp-content/uploads/2025/07/GDPR_KrKSZilina.pdf",
+      "title": "GDPR_KrKSZilina.pdf",
+      "download_status": "downloaded",
+      "content_status": "text_extracted",
+      "extraction_method": "pymupdf",
+      "text": "Horný val 20, 010 01 Žilina \nT: +421 915 787 299 \nM: info@krkszilina.sk \nwww.krkszilina.sk/.sk  \nInformácia o spracúvaní osobných údajov – GDPR \nKrajské kultúrne stredisko v Žiline (ďalej len „KrKS v Žiline“) ako kultúrna príspevková \norganizácia zriadená Žilinským samosprávnym krajom, spracúva osobné údaje účastníkov \nsvojich podujatí a návštevníkov sídla organizácie v súlade s Nariadením Európskeho \nparlamentu a Rady (EÚ) 2016/679 (GDPR) a zákonom č. 18/2018 Z. z. o ochrane osobných \núdajov. \n1. Kategórie spracúvaných osobných údajov \nSpracúvané môžu byť nasledovné osobné údaje: meno, priezvisko, pracovisko, e-mailová \nadresa, telefónne číslo, obrazové a zvukové záznamy (fotografie a videá) zachytávajúce \nnávštevníkov a účastníkov podujatí. \n2. Účely spracúvania \n• registrácia na podujatia organizované KrKS v Žiline, \n• evidencia účastníkov aktivít a workshopov, \n• vytváranie a zverejňovanie obrazových a zvukových záznamov na propagačné účely, \nvrátane zverejnenia na webových stránkach, sociálnych sieťach, v tlačovinách a \nreportážach. \n3. Právny základ spracúvania \n• Čl. 6 ods. 1 písm. a) GDPR – súhlas dotknutej osoby, \n• Čl. 6 ods. 1 písm. f) GDPR – oprávnený záujem prevádzkovateľa na propagácii a \ndokumentácii kultúrnej činnosti. \n4. Doba uchovávania údajov \nOsobné údaje sú uchovávané počas doby nevyhnutnej na splnenie účelu ich spracúvania, \nalebo do odvolania súhlasu. \n5. Práva dotknutých osôb \nMáte právo na prístup k svojim údajom, právo na ich opravu, vymazanie, obmedzenie \nspracúvania, prenosnosť, ako aj právo namietať a odvolať súhlas. Tiež máte právo podať \nsťažnosť na Úrad na ochranu osobných údajov SR. \n6. Kontakt na zodpovednú osobu \nZodpovednú osobu pre oblasť ochrany osobných údajov je možné kontaktovať na e-\nmailovej adrese: evanochova@vuczilina.sk alebo poštou na adrese: KrKS v Žiline, Horný val \n20, 010 01 Žilina. \n \nĎakujeme za pochopenie a rešpektovanie zásad ochrany osobných údajov.",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Horný val 20, 010 01 Žilina \nT: +421 915 787 299 \nM: info@krkszilina.sk \nwww.krkszilina.sk/.sk  \nInformácia o spracúvaní osobných údajov – GDPR \nKrajské kultúrne stredisko v Žiline (ďalej len „KrKS v Žiline“) ako kultúrna príspevková \norganizácia zriadená Žilinským samosprávnym krajom, spracúva osobné údaje účastníkov \nsvojich podujatí a návštevníkov sídla organizácie v súlade s Nariadením Európskeho \nparlamentu a Rady (EÚ) 2016/679 (GDPR) a zákonom č. 18/2018 Z. z. o ochrane osobných \núdajov. \n1. Kategórie spracúvaných osobných údajov \nSpracúvané môžu byť nasledovné osobné údaje: meno, priezvisko, pracovisko, e-mailová \nadresa, telefónne číslo, obrazové a zvukové záznamy (fotografie a videá) zachytávajúce \nnávštevníkov a účastníkov podujatí. \n2. Účely spracúvania \n• registrácia na podujatia organizované KrKS v Žiline, \n• evidencia účastníkov aktivít a workshopov, \n• vytváranie a zverejňovanie obrazových a zvukových záznamov na propagačné účely, \nvrátane zverejnenia na webových stránkach, sociálnych sieťach, v tlačovinách a \nreportážach. \n3. Právny základ spracúvania \n• Čl. 6 ods. 1 písm. a) GDPR – súhlas dotknutej osoby, \n• Čl. 6 ods. 1 písm. f) GDPR – oprávnený záujem prevádzkovateľa na propagácii a \ndokumentácii kultúrnej činnosti. \n4. Doba uchovávania údajov \nOsobné údaje sú uchovávané počas doby nevyhnutnej na splnenie účelu ich spracúvania, \nalebo do odvolania súhlasu. \n5. Práva dotknutých osôb \nMáte právo na prístup k svojim údajom, právo na ich opravu, vymazanie, obmedzenie \nspracúvania, prenosnosť, ako aj právo namietať a odvolať súhlas. Tiež máte právo podať \nsťažnosť na Úrad na ochranu osobných údajov SR. \n6. Kontakt na zodpovednú osobu \nZodpovednú osobu pre oblasť ochrany osobných údajov je možné kontaktovať na e-\nmailovej adrese: evanochova@vuczilina.sk alebo poštou na adrese: KrKS v Žiline, Horný val \n20, 010 01 Žilina. \n \nĎakujeme za pochopenie a rešpektovanie zásad ochrany osobných údajov.",
+          "characters": 1938,
+          "method": "pymupdf",
+          "complete": true
+        }
+      ],
+      "page_count": 1,
+      "characters": 1938
+    },
+    {
+      "url": "https://apps.apple.com/sk/app/krks-ilina/id6751834490",
+      "title": "id6751834490",
+      "download_status": "failed",
+      "content_status": "extraction_failed",
+      "extraction_method": null,
+      "text": null,
+      "pages": [],
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://apps.apple.com/sk/app/krks-ilina/id6751834490"
+    }
+  ],
   "new_items": [
     {
-      "key": "https://www.zilinskazupa.sk/vianocne-citanie-s-princeznou-a-princom-na-budatinskom-hrade/",
-      "title": "Vianočné Čítanie s princeznou a princom na Budatínskom hrade",
-      "link": "https://www.zilinskazupa.sk/vianocne-citanie-s-princeznou-a-princom-na-budatinskom-hrade/",
-      "guid": "https://www.zilinskazupa.sk/?p=148245",
-      "pub_date": "Mon, 21 Dec 2026 15:00:59 +0000",
-      "published_at": "2026-12-21T15:00:59+00:00",
+      "key": "https://www.zilinskazupa.sk/oznam-136/",
+      "title": "Oznam",
+      "link": "https://www.zilinskazupa.sk/oznam-136/",
+      "guid": "https://www.zilinskazupa.sk/?p=148267",
+      "pub_date": "Tue, 22 Dec 2026 14:42:42 +0000",
+      "published_at": "2026-12-22T14:42:42+00:00",
+      "categories": [
+        "Zdravie"
+      ],
+      "description": "Žilinský samosprávny kraj, odbor zdravotníctva Vám oznamuje, že dňom 31.12.2026 bude všeobecná ambulancia pre deti a dorast, prevádzkovaná poskytovateľom VLDDZA1 s. r. o., s miestom výkonu ul. Vojtecha Spanyola 43, 010 01 Žilina, zrušená.",
+      "content": "Žilinský samosprávny kraj, odbor zdravotníctva Vám oznamuje, že dňom 31.12.2026 bude všeobecná ambulancia pre deti a dorast, prevádzkovaná poskytovateľom VLDDZA1 s. r. o., s miestom výkonu ul. Vojtecha Spanyola 43, 010 01 Žilina, zrušená.",
+      "attachment_links": [],
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main"
+      ],
+      "documents": []
+    },
+    {
+      "key": "https://www.zilinskazupa.sk/zilinsky-kraj-vita-dohodu-o-dofinancovani-socialnych-sluzieb-na-rok-2027-nerovnake-podmienky-financovania-vsak-pretrvavaju/",
+      "title": "Žilinský kraj víta dohodu o dofinancovaní sociálnych služieb na rok 2027. Nerovnaké podmienky financovania však pretrvávajú",
+      "link": "https://www.zilinskazupa.sk/zilinsky-kraj-vita-dohodu-o-dofinancovani-socialnych-sluzieb-na-rok-2027-nerovnake-podmienky-financovania-vsak-pretrvavaju/",
+      "guid": "https://www.zilinskazupa.sk/?p=148254",
+      "pub_date": "Tue, 22 Dec 2026 14:17:06 +0000",
+      "published_at": "2026-12-22T14:17:06+00:00",
+      "categories": [
+        "Aktuality",
+        "Tlačové správy 2026"
+      ],
+      "description": "Žilinský samosprávny kraj víta dohodu medzi ministerstvom práce, sociálnych vecí a rodiny a Združením samosprávnych krajov SK8 o zabezpečení dodatočných 20 miliónov eur na financovanie sociálnych služieb v roku 2027.",
+      "content": "Upozorňuje však, že dohoda rieši finančné krytie nových povinností krajov voči neverejným poskytovateľom, nie dlhodobo nerovnaké podmienky financovania krajských a neverejných zariadení sociálnych služieb, ktoré sa čoraz výraznejšie prejavujú v možnostiach odmeňovania ich zamestnancov. „Oceňujem, že ministerstvo práce uznalo prepočty samosprávnych krajov a že sa nám spoločným rokovaním podarilo zabezpečiť dodatočných 20 miliónov eur na financovanie nových povinností krajov v roku 2027. Je to dobrá správa a dôležitý výsledok rokovaní SK8. Musíme však rozlišovať medzi financovaním nových povinností krajov voči neverejným poskytovateľom a financovaním našich vlastných zariadení. Kým prvý problém sa nám na rok 2027 podarilo vyriešiť, druhý naďalej pretrváva,“ uviedla predsedníčka Žilinského samosprávneho kraja Erika Jurinová. Vláda rozhoduje o zvyšovaní výdavkov krajov, negarantuje im však zodpovedajúci rast príjmov Štát dlhodobo vytvára rozdielne podmienky financovania župných a neverejných zariadení sociálnych služieb. Nová reforma tento problém ešte prehlbuje. Jej dôsledky môžu pocítiť nielen zamestnanci zariadení, ale predovšetkým ľudia odkázaní na pomoc druhých. Od roku 2018 štát poskytuje vybraným zariadeniam obcí, miest a neverejných poskytovateľov finančný príspevok, ktorého výška závisí od počtu miest a stupňa odkázanosti klientov. Je určený na spolufinancovanie miezd a odvodov zamestnancov. Zariadenia zriadené samosprávnymi krajmi tento príspevok nedostávajú. Štát vychádza z toho, že kraje majú na financovanie svojich zariadení príjmy z podielových daní. Od júla 2026 štát zároveň výrazne rozšíril povinnosť samosprávnych krajov prispievať zo svojich rozpočtov na prevádzku zariadení neverejných poskytovateľov. Neverejní poskytovatelia pobytových sociálnych služieb tak pri splnení zákonných podmienok dostávajú finančné prostriedky z troch hlavných zdrojov – štátny príspevok na mzdy a odvody zamestnancov, príspevok samosprávneho kraja na prevádzku a úhrady od klientov. Kraje financujú svoje zariadenia predovšetkým z príjmov z podielových daní a úhrad klientov. Výšku štátneho príspevku a jeho valorizáciu každoročne určuje vláda. Po novom rozhoduje aj o výške a valorizácii povinného príspevku, ktorý musia neverejným poskytovateľom vyplácať samosprávne kraje zo svojich rozpočtov. Rozhoduje tak nielen o výške vlastných výdavkov, ale aj o výške povinných výdavkov krajov, ktorým však negarantuje zodpovedajúci rast príjmov. V období od roku 2018 do roku 2027 vzrastie štátny príspevok pri najvyššom stupni odkázanosti o viac ako 120 percent, zatiaľ čo daňové príjmy samosprávnych krajov podľa prognózy vzrastú približne o 69 percent. „Ak chceme vo svojich zariadeniach vytvárať porovnateľné podmienky na odmeňovanie zamestnancov ako neverejní poskytovatelia, musíme na sociálne služby vyčleňovať čoraz väčšiu časť svojich rozpočtov. Z podielových daní však financujeme aj stredné školy a školské zariadenia, cesty, verejnú dopravu, zdravotníctvo či kultúru. A po novom musíme z tých istých zdrojov vo väčšom rozsahu financovať aj neverejných poskytovateľov sociálnych služieb, s ktorými zároveň súťažíme o zamestnancov,“ vysvetlila Jurinová . Nerovnaké podmienky financovania ohrozujú dostupnosť sociálnych služieb Žilinský samosprávny kraj zabezpečuje vo vlastných zariadeniach sociálne služby približne pre 3 300 klientov a zamestnáva viac ako 2 300 pracovníkov. V roku 2026 vynakladá na sociálne služby približne 51,7 milióna eur, čo predstavuje 32 percent jeho príjmov z podielových daní. Na rok 2027 kraj plánoval zvýšenie bežných a kapitálových výdavkov na vlastné zariadenia sociálnych služieb približne o štyri percentá, zatiaľ čo výdavky na neverejných poskytovateľov mali vzrásť takmer o 19 percent. „Aj my chceme našim zamestnancom zvyšovať mzdy. Uvedomujeme si náročnosť a zodpovednosť ich práce a rozumieme aj požiadavkám krajských poslancov na ich lepšie odmeňovanie. Ak však štát nezmení systém financovania, kraj bude čoraz viac postavený pred rozhodnutie, či výrazne zvýšiť úhrady klientov, obmedziť kapacity vlastných zariadení alebo postupne prenechávať poskytovanie sociálnych služieb neverejným poskytovateľom. Ani jedno z týchto riešení nepovažujeme za dobrú perspektívu sociálnych služieb,“ zdôraznila predsedníčka ŽSK. Oslabovanie siete krajských zariadení by pritom mohlo ohroziť dostupnosť sociálnych služieb najmä pre ľudí s nízkymi príjmami. Kraj naďalej žiadajú systémové riešenie Podiel samosprávnych krajov na výnose dane z príjmov fyzických osôb sa v dôsledku konsolidačných opatrení postupne znížil z pôvodných 30 percent na 28,6 percenta v roku 2026. Pre rok 2027 sa zvyšuje na 29,3 percenta, pričom toto navýšenie má slúžiť na finančné krytie nových povinností krajov v oblasti sociálnych služieb. Podľa dnes oznámenej dohody bude dodatočných 20 miliónov eur na rok 2027 zabezpečených buď prostredníctvom obnovenia pôvodného 30-percentného podielu krajov na výnose dane z príjmov fyzických osôb, alebo z finančných prostriedkov ministerstva práce. Žilinský samosprávny kraj, rovnako ako združenie SK8, naďalej uprednostňuje systémové riešenie v podobe vrátenia pôvodného 30-percentného podielu na výnose dane z príjmov fyzických osôb. Kraje potrebujú stabilné a predvídateľné príjmy, ktoré im umožnia dlhodobo plánovať financovanie a rozvoj sociálnych služieb. „Dofinancovanie nových povinností na jeden rok ešte neznamená, že máme zabezpečené spravodlivé podmienky financovania našich vlastných zariadení. Vláda bude aj naďalej každoročne určovať výšku príspevkov pre neverejných poskytovateľov, vrátane tých, ktoré platíme z našich rozpočtov. Potrebujeme preto systém, ktorý nám umožní držať krok aj v odmeňovaní našich zamestnancov. Nežiadame menej peňazí pre neverejných poskytovateľov. Žiadame porovnateľné podmienky pre všetkých,“ uzavrela Erika Jurinová. Vývoj finančných zdrojov a priemernej mzdy od roku 2018 v % (2018 = 100) Zdroj: MPSVR SR, nariadenia vlády, MF SR – rozpočty verejnej správy, Sociálna poisťovňa. Rok 2026: odhad daňových príjmov a mzdy; rok 2027: prognóza. Štátne príspevky: schválené sadzby; v roku 2023 ročný priemer dvoch sadzieb. Daňové príjmy zahŕňajú aj podiel na dani právnických osôb v rokoch 2023 a 2024. Kontakt na hovorcu: Mgr. Eva Lacová oddelenie komunikácie ŽSK +421 41 5032 367, 0947 923 618 Eva.Lacova@zilinskazupa.sk",
+      "attachment_links": [],
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main",
+        "aktuality"
+      ],
+      "documents": []
+    },
+    {
+      "key": "https://www.zilinskazupa.sk/januarovy-program-krajskeho-kulturneho-strediska-v-ziline/",
+      "title": "Januárový program Krajského kultúrneho strediska v Žiline",
+      "link": "https://www.zilinskazupa.sk/januarovy-program-krajskeho-kulturneho-strediska-v-ziline/",
+      "guid": "https://www.zilinskazupa.sk/?p=148251",
+      "pub_date": "Tue, 22 Dec 2026 13:30:26 +0000",
+      "published_at": "2026-12-22T13:30:26+00:00",
       "categories": [
         "Náš kraj"
       ],
-      "description": "ŽILINA - Vianočné prázdniny na Budatínskom hrade budú patriť aj najmenším návštevníkom. Považské múzeum pripravilo na nedeľu 27. decembra 2027 o 10.00 a 15.00 ďalšie pokračovanie obľúbeného podujatia Čítanie s princeznou.",
-      "content": "Tentoraz sa deti stretnú nielen s princeznou, ale aj s princom a spoločne s nimi prežijú veselé chvíle vo vianočnej atmosfére. „Vianočný čas sa mnohým spája so sledovaním slovenských a českých rozprávok. Jednou z nich sme sa inšpirovali aj pri príprave nášho podujatia. Ak vám bude pripomínať klasickú vianočnú rozprávku Tri oriešky pre Popolušku, nie je to náhoda,“ hovorí kultúrna manažérka zážitkových prehliadok Mgr. Katarína Maršalová. Keďže sa stretnutie uskutoční v období medzi Vianocami a Novým rokom, jeho program sa ponesie v duchu príjemnej sviatočnej atmosféry. Vianoce sú obdobím, keď sa k rozprávkam radi vraciame nielen ako deti, ale aj ako dospelí. „Vybrali sme rozprávku O troch sestrách od Boženy Němcovej, v ktorej spoločne odhalíme tajomstvo troch čarovných orieškov. Tie ukrývajú tri úlohy, ktoré budú malí poslucháči plniť, a stanú sa tak priamou súčasťou príbehu,“ približuje múzejná pedagogička Mgr. art. Kristína Ligačová, ArtD. Okrem čítania čakajú na malých návštevníkov aj hry, hádanky a tvorivé aktivity s vianočnou tematikou. Keďže sa podujatie uskutoční len pár dní pred koncom roka, spoločne s princeznou a princom sa návštevníci symbolicky rozlúčia so starým rokom. Deti si budú môcť napísať alebo nakresliť svoje novoročné predsavzatia. Vstupné je 4 € na osobu, deti do 3 rokov majú vstup zadarmo. V prípade záujmu je vhodné rezervovať si miesto na telefónnom čísle 0907 108 659. Viac informácií nájdu záujemcovia na www.pmza.sk . Autor: Považské múzeum Mgr. Sabina Pavlíková marketingová pracovníčka pavlikova@pmza.sk",
+      "description": "Krajské kultúrne stredisko v Žiline pripravuje aj v roku 2027 pestrú ponuku postupových súťaží a prehliadok, ktoré vytvárajú priestor na prezentáciu talentu, umeleckej tvorby, vzájomnú inšpiráciu a rozvoj neprofesionálneho umenia.",
+      "content": "Krajské kultúrne stredisko v Žiline pripravuje aj v roku 2027 pestrú ponuku postupových súťaží a prehliadok, ktoré vytvárajú priestor na prezentáciu talentu, umeleckej tvorby, vzájomnú inšpiráciu a rozvoj neprofesionálneho umenia.",
+      "attachment_links": [],
       "is_cement_plant": false,
       "is_location_related": false,
       "is_air_quality_related": false,
       "matched_terms": [],
       "source_feeds": [
         "main"
-      ]
-    },
-    {
-      "key": "https://www.zilinskazupa.sk/pribehy-z-hrnca-vianocnych-priani/",
-      "title": "Príbehy z hrnca vianočných prianí",
-      "link": "https://www.zilinskazupa.sk/pribehy-z-hrnca-vianocnych-priani/",
-      "guid": "https://www.zilinskazupa.sk/?p=148240",
-      "pub_date": "Mon, 21 Dec 2026 14:56:42 +0000",
-      "published_at": "2026-12-21T14:56:42+00:00",
-      "categories": [
-        "Náš kraj"
       ],
-      "description": "ŽILINA - v predvianočnom období sme v Krajskom kultúrnom stredisku v Žiline prostredníctvom iniciatívy Hrniec vianočných prianí vytvorili priestor na zdieľanie ľudských túžob, snov a nádejí.",
-      "content": "ŽILINA - v predvianočnom období sme v Krajskom kultúrnom stredisku v Žiline prostredníctvom iniciatívy Hrniec vianočných prianí vytvorili priestor na zdieľanie ľudských túžob, snov a nádejí.",
-      "is_cement_plant": false,
-      "is_location_related": false,
-      "is_air_quality_related": false,
-      "matched_terms": [],
-      "source_feeds": [
-        "main"
-      ]
-    },
-    {
-      "key": "https://www.zilinskazupa.sk/program-povazskeho-muzea-januar-2027/",
-      "title": "Program Považského múzea – január 2027",
-      "link": "https://www.zilinskazupa.sk/program-povazskeho-muzea-januar-2027/",
-      "guid": "https://www.zilinskazupa.sk/?p=148237",
-      "pub_date": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "published_at": "2026-12-21T14:52:36+00:00",
-      "categories": [
-        "Náš kraj"
-      ],
-      "description": "ŽILINA - aj v januári pozývame na prehliadku našich expozícií a výstav. Na Budatínskom hrade môžete navštíviť výstavy Šťastné a drôtené, Štefan Mlich – Modernista či výstavu betlehemov.",
-      "content": "",
-      "is_cement_plant": false,
-      "is_location_related": false,
-      "is_air_quality_related": false,
-      "matched_terms": [],
-      "source_feeds": [
-        "main"
-      ]
-    },
-    {
-      "key": "https://www.zilinskazupa.sk/slovenske-talenty-opat-zaziarili-v-instanbule-tri-ziacky-a-tri-prve-miesta/",
-      "title": "Slovenské talenty opäť zažiarili v Instanbule – tri žiačky a tri prvé miesta",
-      "link": "https://www.zilinskazupa.sk/slovenske-talenty-opat-zaziarili-v-instanbule-tri-ziacky-a-tri-prve-miesta/",
-      "guid": "https://www.zilinskazupa.sk/?p=148224",
-      "pub_date": "Mon, 21 Dec 2026 14:00:17 +0000",
-      "published_at": "2026-12-21T14:00:17+00:00",
-      "categories": [
-        "Školstvo"
-      ],
-      "description": "MARTIN - Stredná odborná škola obchodu a služieb v Martine opäť zaznamenala mimoriadny úspech na medzinárodnej gastronomickej scéne.",
-      "content": "MARTIN - Stredná odborná škola obchodu a služieb v Martine opäť zaznamenala mimoriadny úspech na medzinárodnej gastronomickej scéne.",
-      "is_cement_plant": false,
-      "is_location_related": false,
-      "is_air_quality_related": false,
-      "matched_terms": [],
-      "source_feeds": [
-        "main"
-      ]
-    },
-    {
-      "key": "https://www.zilinskazupa.sk/pozvanka-na-novorocny-koncert-do-oravskej-galerie/",
-      "title": "Pozvánka na novoročný koncert do Oravskej galérie",
-      "link": "https://www.zilinskazupa.sk/pozvanka-na-novorocny-koncert-do-oravskej-galerie/",
-      "guid": "https://www.zilinskazupa.sk/?p=148219",
-      "pub_date": "Mon, 21 Dec 2026 13:39:25 +0000",
-      "published_at": "2026-12-21T13:39:25+00:00",
-      "categories": [
-        "Náš kraj"
-      ],
-      "description": "DOLNÝ KUBÍN - Novoročný koncert sa uskutoční 7. januára 2027 o 16:30 hod.",
-      "content": "DOLNÝ KUBÍN - Novoročný koncert sa uskutoční 7. januára 2027 o 16:30 hod.",
-      "is_cement_plant": false,
-      "is_location_related": false,
-      "is_air_quality_related": false,
-      "matched_terms": [],
-      "source_feeds": [
-        "main"
+      "documents": [
+        {
+          "url": "https://krkszilina.sk/wp-content/uploads/2025/09/krks-dizajn-manual.pdf",
+          "title": "krks-dizajn-manual.pdf",
+          "download_status": "too_large",
+          "content_status": "not_extracted",
+          "extraction_method": null,
+          "text": null,
+          "pages": [],
+          "error": "PDF prekračuje limit 25 MiB."
+        },
+        {
+          "url": "https://krkszilina.sk/wp-content/uploads/2025/07/ffhp-festivalovy-poriadok.pdf",
+          "title": "ffhp-festivalovy-poriadok.pdf",
+          "download_status": "downloaded",
+          "content_status": "text_extracted",
+          "extraction_method": "pymupdf",
+          "text": "alkoholické nápoje (vrátane otvorených aj neotvorených fliaš)\ndrogy a omamné látky vrátane ich derivátov a náhrad\nlieky mimo originálneho obalu a bez lekárskeho predpisu\nbatohy nad 30 litrov, kufre, kočíky (bez povolenia), prepravky\nsklápacie stoličky, stoly, veľké slnečníky, stany, záhradný nábytok\nhudobné nástroje (okrem účinkujúcich)\nZbrane, nástroje a nebezpečné predmety\nstrelné, bodné a sečné zbrane (vrátane nožov, mačiet, dýk, replik zbraní)\nteleskopické obušky, kovové tyče, reťaze, nástroje typu skrutkovač, kladivo a pod.\nakékoľvek predmety, ktoré by mohli byť použité ako zbraň\ndáždniky, sklenené fľaše\nPyrotechnika, výbušniny a horľaviny\npetardy, svetlice, dymovnice, rakety a iné pyrotechnické výrobky\nbenzín, alkohol nad 70 %, horľavé kvapaliny a látky\nspreje s dráždivými látkami (napr. slzotvorné spreje)\nAlkohol a návykové látky\nRozmerná a neštandardná batožina\nZariadenia, elektronika a propagačné materiály\ndrony a lietajúce zariadenia (bez písomného súhlasu organizátora)\ngenerátory, reproduktory, vlastná technika (mixpulty a pod.)\nletáky, plagáty, nálepky a iné propagačné materiály (bez súhlasu organizátora)\nmegafóny, transparenty s hanlivým alebo urážlivým obsahom\nZÁKAZ VSTUPU S NASLEDOVNÝMI PREDMETMI:\nZvieratá\nvstup so zvieratami je zakázaný (výnimkou sú asistenční psi s preukazom)\n\nmalý ruksak do 30 l alebo taška cez rameno\nPOVOLENÉ PREDMETY PRE OSOBNÚ POTREBU:\npriehľadná plastová fľaša s nealko nápojom (max. 0,5 l)\nmobilný telefón, powerbanka, fotoaparát\nmalá deka alebo podsedák\npršiplášť\n\nKaždý návštevník podlieha bezpečnostnej kontrole\n– vrátane prehliadky tašiek, batožiny a vizuálnej\nkontroly.\nKONTROLA PRI VSTUPE:\nBezpečnostná služba má právo odobrať zakázané\npredmety alebo odmietnuť vstup osobe, ktorá\nodmietne kontrolu alebo poruší pravidlá.\nOdobraté \npredmety \nnebudú \nuchovávané \nani\nvracané – výnimkou sú predmety s vysokou\nhodnotou, ktoré budú zaevidované.\nTýmto potvrdzujem, že som sa oboznámil/a s pravidlami vstupu na podujatie\nFolklórny festival Horného Považia a uvedeným zoznamom zakázaných\npredmetov. \nZaväzujem \nsa \ndodržiavať \npokyny \norganizátorov,\nbezpečnostného personálu a pravidlá správania sa v areáli Budatínskeho\nparku.\nĎakujeme za pochopenie a spoluprácu. \nBezpečný festival je spoločnou zodpovednosťou.",
+          "pages": [
+            {
+              "page": 1,
+              "text": "alkoholické nápoje (vrátane otvorených aj neotvorených fliaš)\ndrogy a omamné látky vrátane ich derivátov a náhrad\nlieky mimo originálneho obalu a bez lekárskeho predpisu\nbatohy nad 30 litrov, kufre, kočíky (bez povolenia), prepravky\nsklápacie stoličky, stoly, veľké slnečníky, stany, záhradný nábytok\nhudobné nástroje (okrem účinkujúcich)\nZbrane, nástroje a nebezpečné predmety\nstrelné, bodné a sečné zbrane (vrátane nožov, mačiet, dýk, replik zbraní)\nteleskopické obušky, kovové tyče, reťaze, nástroje typu skrutkovač, kladivo a pod.\nakékoľvek predmety, ktoré by mohli byť použité ako zbraň\ndáždniky, sklenené fľaše\nPyrotechnika, výbušniny a horľaviny\npetardy, svetlice, dymovnice, rakety a iné pyrotechnické výrobky\nbenzín, alkohol nad 70 %, horľavé kvapaliny a látky\nspreje s dráždivými látkami (napr. slzotvorné spreje)\nAlkohol a návykové látky\nRozmerná a neštandardná batožina\nZariadenia, elektronika a propagačné materiály\ndrony a lietajúce zariadenia (bez písomného súhlasu organizátora)\ngenerátory, reproduktory, vlastná technika (mixpulty a pod.)\nletáky, plagáty, nálepky a iné propagačné materiály (bez súhlasu organizátora)\nmegafóny, transparenty s hanlivým alebo urážlivým obsahom\nZÁKAZ VSTUPU S NASLEDOVNÝMI PREDMETMI:\nZvieratá\nvstup so zvieratami je zakázaný (výnimkou sú asistenční psi s preukazom)",
+              "characters": 1313,
+              "method": "pymupdf",
+              "complete": true
+            },
+            {
+              "page": 2,
+              "text": "malý ruksak do 30 l alebo taška cez rameno\nPOVOLENÉ PREDMETY PRE OSOBNÚ POTREBU:\npriehľadná plastová fľaša s nealko nápojom (max. 0,5 l)\nmobilný telefón, powerbanka, fotoaparát\nmalá deka alebo podsedák\npršiplášť",
+              "characters": 211,
+              "method": "pymupdf",
+              "complete": true
+            },
+            {
+              "page": 3,
+              "text": "Každý návštevník podlieha bezpečnostnej kontrole\n– vrátane prehliadky tašiek, batožiny a vizuálnej\nkontroly.\nKONTROLA PRI VSTUPE:\nBezpečnostná služba má právo odobrať zakázané\npredmety alebo odmietnuť vstup osobe, ktorá\nodmietne kontrolu alebo poruší pravidlá.\nOdobraté \npredmety \nnebudú \nuchovávané \nani\nvracané – výnimkou sú predmety s vysokou\nhodnotou, ktoré budú zaevidované.\nTýmto potvrdzujem, že som sa oboznámil/a s pravidlami vstupu na podujatie\nFolklórny festival Horného Považia a uvedeným zoznamom zakázaných\npredmetov. \nZaväzujem \nsa \ndodržiavať \npokyny \norganizátorov,\nbezpečnostného personálu a pravidlá správania sa v areáli Budatínskeho\nparku.\nĎakujeme za pochopenie a spoluprácu. \nBezpečný festival je spoločnou zodpovednosťou.",
+              "characters": 744,
+              "method": "pymupdf",
+              "complete": true
+            }
+          ],
+          "page_count": 3,
+          "characters": 2272
+        },
+        {
+          "url": "https://krkszilina.sk/wp-content/uploads/2025/09/cicmany-festivalovy-poriadok.pdf",
+          "title": "cicmany-festivalovy-poriadok.pdf",
+          "download_status": "downloaded",
+          "content_status": "text_extracted",
+          "extraction_method": "tesseract",
+          "text": "CELOSLOVENSKÉ STRETNUTIE FUJARISTOV\n\nV. DEDIČSTVO OTCOV\n€ JACHOVAJ NÁM, PANE !\n\ne Vstup do areálu je povolený len počas oficiálneho trvania podujatia.\n\ne Sledujte pokyny organizátorov a dobrovoľníkov.\n\ne Vprípade akýchkoľvek problémov alebo potreby pomoci sa obráťte na personál Krajského\nkultúrneho strediska v Žiline, dobrovoľníkov alebo personálu Kaštieľa Čičmany.\n\ne Je zakázané vnášať do areálu sklenené fľaše, ostré predmety, pyrotechniku, zbrane a iné\nnebezpečné predmety.\n. Vareáli nie je povolené zakladať otvorený oheň ani používať vlastné grily či variče.\n\ne Deti do 15 rokov musia byť v sprievode dospelej osoby.\ne Odporúčame označiť deti kontaktnými údajmi rodiča alebo opatrovníka.\n\ne Vprípade nepriaznivého počasia (silný vietor, búrka) dodržiavajte pokyny organizátorov\na presuňte sa do bezpečných zón.\n\ne Vprípade úrazu alebo zdravotných komplikácií kontaktujte najbližšieho člena\norganizačného tímu alebo zdravotnícku službu.\n\ne Udržiavajte areál čistý — používajte odpadkové koše.\ne Zákaz pohadzovania odpadu mimo určených miest.\n\nĎakujeme, že prispievate k bezpečnému a príjemnému priebehu festivalu.\n\nUžite si celoslovenské stretnutie fujaristov v Čičmanoch!\n\n: .\n\n~\n\nCELOSLOVENSKE STRETNUTIE FUJARISTOV\n\nDEDICSTVO OTCOV\nZACHOVAJ NAM, PANE !\n\nZAKAZ VSTUPU S NASLEDOVNYMI PREDMETMI:\n\ne strelné, bodné a sečné zbrane (vrátane nožov, mačiet, dýk, replik zbraní)\n\ne teleskopické obušky, kovové tyče, reťaze, nástroje typu skrutkovač, kladivo a pod.\ne akékoľvek predmety, ktoré by mohli byť použité ako zbraň\n\ne dáždniky, sklenené fľaše\n\ne petardy, svetlice, dymovnice, rakety a iné pyrotechnické výrobky\ne benzín, alkohol nad 70 %, horľavé kvapaliny a látky\ne spreje s dráždivými látkami (napr. slzotvorné spreje)\n\ne alkoholické nápoje (vrátane otvorených aj neotvorených fliaš)\ne drogy aomamné látky vrátane ich derivátov a náhrad\ne lieky mimo originálneho obalu a bez lekárskeho predpisu\n\ne batohy nad 30 litrov, kufre, prepravky\ne stoly, veľké slnečníky, stany, záhradný nábytok\ne hudobné nástroje (okrem účinkujúcich)\n\ne drony a lietajúce zariadenia (bez písomného súhlasu organizátora)\n\ne generátory, reproduktory, vlastná technika (mixpulty a pod.)\n\ne letáky, plagáty, nálepky a iné propagačné materiály (bez súhlasu organizátora)\ne megafóny, transparenty s hanlivým alebo urážlivým obsahom\n\nmalý ruksak do 30 1 alebo taška cez rameno\n\npriehľadná plastová fľaša s nealko nápojom (max. 0,5 1)\n\nmobilný telefón, powerbanka, fotoaparát\n\nmalá deka alebo podsedák\n\npršiplášť\n\nB, DEDIČSTVO OTCOV\nA MÚK ZxCHOVAJ NÁM. PANE\n\nA Týmto potvrdzujem, že som sa oboznámil/a s pravidlami vstupu na podujatie\nA celoslovenského stretnutia fujaristov v Čičmanoch a uvedeným zoznamom\n—...“ zakázaných predmetov. Zaväzujem sa dodržiavať pokyny organizátorov a\n[V pravidlá správania sa v areáli Kaštieľa Čičmany.\n\nĎakujeme za pochopenie a spoluprácu.\nBezpečný festival je spoločnou zodpovednosťou.\n\nSRÍ 9 v O\nPN JoL",
+          "pages": [
+            {
+              "page": 1,
+              "text": "CELOSLOVENSKÉ STRETNUTIE FUJARISTOV\n\nV. DEDIČSTVO OTCOV\n€ JACHOVAJ NÁM, PANE !\n\ne Vstup do areálu je povolený len počas oficiálneho trvania podujatia.\n\ne Sledujte pokyny organizátorov a dobrovoľníkov.\n\ne Vprípade akýchkoľvek problémov alebo potreby pomoci sa obráťte na personál Krajského\nkultúrneho strediska v Žiline, dobrovoľníkov alebo personálu Kaštieľa Čičmany.\n\ne Je zakázané vnášať do areálu sklenené fľaše, ostré predmety, pyrotechniku, zbrane a iné\nnebezpečné predmety.\n. Vareáli nie je povolené zakladať otvorený oheň ani používať vlastné grily či variče.\n\ne Deti do 15 rokov musia byť v sprievode dospelej osoby.\ne Odporúčame označiť deti kontaktnými údajmi rodiča alebo opatrovníka.\n\ne Vprípade nepriaznivého počasia (silný vietor, búrka) dodržiavajte pokyny organizátorov\na presuňte sa do bezpečných zón.\n\ne Vprípade úrazu alebo zdravotných komplikácií kontaktujte najbližšieho člena\norganizačného tímu alebo zdravotnícku službu.\n\ne Udržiavajte areál čistý — používajte odpadkové koše.\ne Zákaz pohadzovania odpadu mimo určených miest.\n\nĎakujeme, že prispievate k bezpečnému a príjemnému priebehu festivalu.\n\nUžite si celoslovenské stretnutie fujaristov v Čičmanoch!",
+              "characters": 1179,
+              "method": "tesseract",
+              "complete": true
+            },
+            {
+              "page": 2,
+              "text": ": .\n\n~\n\nCELOSLOVENSKE STRETNUTIE FUJARISTOV\n\nDEDICSTVO OTCOV\nZACHOVAJ NAM, PANE !\n\nZAKAZ VSTUPU S NASLEDOVNYMI PREDMETMI:\n\ne strelné, bodné a sečné zbrane (vrátane nožov, mačiet, dýk, replik zbraní)\n\ne teleskopické obušky, kovové tyče, reťaze, nástroje typu skrutkovač, kladivo a pod.\ne akékoľvek predmety, ktoré by mohli byť použité ako zbraň\n\ne dáždniky, sklenené fľaše\n\ne petardy, svetlice, dymovnice, rakety a iné pyrotechnické výrobky\ne benzín, alkohol nad 70 %, horľavé kvapaliny a látky\ne spreje s dráždivými látkami (napr. slzotvorné spreje)\n\ne alkoholické nápoje (vrátane otvorených aj neotvorených fliaš)\ne drogy aomamné látky vrátane ich derivátov a náhrad\ne lieky mimo originálneho obalu a bez lekárskeho predpisu\n\ne batohy nad 30 litrov, kufre, prepravky\ne stoly, veľké slnečníky, stany, záhradný nábytok\ne hudobné nástroje (okrem účinkujúcich)\n\ne drony a lietajúce zariadenia (bez písomného súhlasu organizátora)\n\ne generátory, reproduktory, vlastná technika (mixpulty a pod.)\n\ne letáky, plagáty, nálepky a iné propagačné materiály (bez súhlasu organizátora)\ne megafóny, transparenty s hanlivým alebo urážlivým obsahom",
+              "characters": 1132,
+              "method": "tesseract",
+              "complete": true
+            },
+            {
+              "page": 3,
+              "text": "malý ruksak do 30 1 alebo taška cez rameno\n\npriehľadná plastová fľaša s nealko nápojom (max. 0,5 1)\n\nmobilný telefón, powerbanka, fotoaparát\n\nmalá deka alebo podsedák\n\npršiplášť",
+              "characters": 177,
+              "method": "tesseract",
+              "complete": true
+            },
+            {
+              "page": 4,
+              "text": "B, DEDIČSTVO OTCOV\nA MÚK ZxCHOVAJ NÁM. PANE\n\nA Týmto potvrdzujem, že som sa oboznámil/a s pravidlami vstupu na podujatie\nA celoslovenského stretnutia fujaristov v Čičmanoch a uvedeným zoznamom\n—...“ zakázaných predmetov. Zaväzujem sa dodržiavať pokyny organizátorov a\n[V pravidlá správania sa v areáli Kaštieľa Čičmany.\n\nĎakujeme za pochopenie a spoluprácu.\nBezpečný festival je spoločnou zodpovednosťou.\n\nSRÍ 9 v O\nPN JoL",
+              "characters": 422,
+              "method": "tesseract",
+              "complete": true
+            }
+          ],
+          "page_count": 4,
+          "characters": 2916
+        },
+        {
+          "url": "https://krkszilina.sk/wp-content/uploads/2025/07/GDPR_KrKSZilina.pdf",
+          "title": "GDPR_KrKSZilina.pdf",
+          "download_status": "downloaded",
+          "content_status": "text_extracted",
+          "extraction_method": "pymupdf",
+          "text": "Horný val 20, 010 01 Žilina \nT: +421 915 787 299 \nM: info@krkszilina.sk \nwww.krkszilina.sk/.sk  \nInformácia o spracúvaní osobných údajov – GDPR \nKrajské kultúrne stredisko v Žiline (ďalej len „KrKS v Žiline“) ako kultúrna príspevková \norganizácia zriadená Žilinským samosprávnym krajom, spracúva osobné údaje účastníkov \nsvojich podujatí a návštevníkov sídla organizácie v súlade s Nariadením Európskeho \nparlamentu a Rady (EÚ) 2016/679 (GDPR) a zákonom č. 18/2018 Z. z. o ochrane osobných \núdajov. \n1. Kategórie spracúvaných osobných údajov \nSpracúvané môžu byť nasledovné osobné údaje: meno, priezvisko, pracovisko, e-mailová \nadresa, telefónne číslo, obrazové a zvukové záznamy (fotografie a videá) zachytávajúce \nnávštevníkov a účastníkov podujatí. \n2. Účely spracúvania \n• registrácia na podujatia organizované KrKS v Žiline, \n• evidencia účastníkov aktivít a workshopov, \n• vytváranie a zverejňovanie obrazových a zvukových záznamov na propagačné účely, \nvrátane zverejnenia na webových stránkach, sociálnych sieťach, v tlačovinách a \nreportážach. \n3. Právny základ spracúvania \n• Čl. 6 ods. 1 písm. a) GDPR – súhlas dotknutej osoby, \n• Čl. 6 ods. 1 písm. f) GDPR – oprávnený záujem prevádzkovateľa na propagácii a \ndokumentácii kultúrnej činnosti. \n4. Doba uchovávania údajov \nOsobné údaje sú uchovávané počas doby nevyhnutnej na splnenie účelu ich spracúvania, \nalebo do odvolania súhlasu. \n5. Práva dotknutých osôb \nMáte právo na prístup k svojim údajom, právo na ich opravu, vymazanie, obmedzenie \nspracúvania, prenosnosť, ako aj právo namietať a odvolať súhlas. Tiež máte právo podať \nsťažnosť na Úrad na ochranu osobných údajov SR. \n6. Kontakt na zodpovednú osobu \nZodpovednú osobu pre oblasť ochrany osobných údajov je možné kontaktovať na e-\nmailovej adrese: evanochova@vuczilina.sk alebo poštou na adrese: KrKS v Žiline, Horný val \n20, 010 01 Žilina. \n \nĎakujeme za pochopenie a rešpektovanie zásad ochrany osobných údajov.",
+          "pages": [
+            {
+              "page": 1,
+              "text": "Horný val 20, 010 01 Žilina \nT: +421 915 787 299 \nM: info@krkszilina.sk \nwww.krkszilina.sk/.sk  \nInformácia o spracúvaní osobných údajov – GDPR \nKrajské kultúrne stredisko v Žiline (ďalej len „KrKS v Žiline“) ako kultúrna príspevková \norganizácia zriadená Žilinským samosprávnym krajom, spracúva osobné údaje účastníkov \nsvojich podujatí a návštevníkov sídla organizácie v súlade s Nariadením Európskeho \nparlamentu a Rady (EÚ) 2016/679 (GDPR) a zákonom č. 18/2018 Z. z. o ochrane osobných \núdajov. \n1. Kategórie spracúvaných osobných údajov \nSpracúvané môžu byť nasledovné osobné údaje: meno, priezvisko, pracovisko, e-mailová \nadresa, telefónne číslo, obrazové a zvukové záznamy (fotografie a videá) zachytávajúce \nnávštevníkov a účastníkov podujatí. \n2. Účely spracúvania \n• registrácia na podujatia organizované KrKS v Žiline, \n• evidencia účastníkov aktivít a workshopov, \n• vytváranie a zverejňovanie obrazových a zvukových záznamov na propagačné účely, \nvrátane zverejnenia na webových stránkach, sociálnych sieťach, v tlačovinách a \nreportážach. \n3. Právny základ spracúvania \n• Čl. 6 ods. 1 písm. a) GDPR – súhlas dotknutej osoby, \n• Čl. 6 ods. 1 písm. f) GDPR – oprávnený záujem prevádzkovateľa na propagácii a \ndokumentácii kultúrnej činnosti. \n4. Doba uchovávania údajov \nOsobné údaje sú uchovávané počas doby nevyhnutnej na splnenie účelu ich spracúvania, \nalebo do odvolania súhlasu. \n5. Práva dotknutých osôb \nMáte právo na prístup k svojim údajom, právo na ich opravu, vymazanie, obmedzenie \nspracúvania, prenosnosť, ako aj právo namietať a odvolať súhlas. Tiež máte právo podať \nsťažnosť na Úrad na ochranu osobných údajov SR. \n6. Kontakt na zodpovednú osobu \nZodpovednú osobu pre oblasť ochrany osobných údajov je možné kontaktovať na e-\nmailovej adrese: evanochova@vuczilina.sk alebo poštou na adrese: KrKS v Žiline, Horný val \n20, 010 01 Žilina. \n \nĎakujeme za pochopenie a rešpektovanie zásad ochrany osobných údajov.",
+              "characters": 1938,
+              "method": "pymupdf",
+              "complete": true
+            }
+          ],
+          "page_count": 1,
+          "characters": 1938
+        },
+        {
+          "url": "https://apps.apple.com/sk/app/krks-ilina/id6751834490",
+          "title": "id6751834490",
+          "download_status": "failed",
+          "content_status": "extraction_failed",
+          "extraction_method": null,
+          "text": null,
+          "pages": [],
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://apps.apple.com/sk/app/krks-ilina/id6751834490"
+        }
       ]
     }
   ],
@@ -124,7 +323,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "status_code": 200,
-      "bytes": 699855,
+      "bytes": 699804,
       "item_count": 10
     },
     {
@@ -140,7 +339,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "status_code": 200,
-      "bytes": 482291,
+      "bytes": 482289,
       "item_count": 10
     },
     {
@@ -156,7 +355,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2",
       "status_code": 200,
-      "bytes": 70986,
+      "bytes": 71018,
       "item_count": 10
     },
     {
@@ -164,7 +363,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
       "status_code": 200,
-      "bytes": 87840,
+      "bytes": 87801,
       "item_count": 2
     },
     {
@@ -180,7 +379,7 @@
       "url": "https://zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12614,
+      "bytes": 12608,
       "item_count": 1
     },
     {
@@ -188,7 +387,7 @@
       "url": "https://zilinskazupa.sk/feed/",
       "final_url": "https://www.zilinskazupa.sk/feed/",
       "status_code": 200,
-      "bytes": 28801,
+      "bytes": 24404,
       "item_count": 10
     },
     {
@@ -196,7 +395,7 @@
       "url": "https://zilinskazupa.sk/category/aktuality/feed/",
       "final_url": "https://www.zilinskazupa.sk/category/aktuality/feed/",
       "status_code": 200,
-      "bytes": 31228,
+      "bytes": 37249,
       "item_count": 10
     }
   ]
