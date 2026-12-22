@@ -1,18 +1,119 @@
 {
-  "generated_at": "2026-12-21T06:33:37.708382+00:00",
+  "generated_at": "2026-12-22T05:29:18.634825+00:00",
   "baseline_at": "2026-12-18T20:29:51Z",
   "baseline_initialization": false,
   "status": "ok",
   "feeds_succeeded": 10,
   "feeds_failed": 0,
   "feed_errors": [],
-  "unique_items_scanned": 63,
-  "new_items_count": 0,
+  "unique_items_scanned": 64,
+  "new_items_count": 5,
   "new_cement_plant_items_count": 0,
   "new_location_items_count": 0,
   "new_air_quality_items_count": 0,
   "new_relevant_items_count": 0,
-  "new_items": [],
+  "new_items": [
+    {
+      "key": "https://www.zilinskazupa.sk/vianocne-citanie-s-princeznou-a-princom-na-budatinskom-hrade/",
+      "title": "Vianočné Čítanie s princeznou a princom na Budatínskom hrade",
+      "link": "https://www.zilinskazupa.sk/vianocne-citanie-s-princeznou-a-princom-na-budatinskom-hrade/",
+      "guid": "https://www.zilinskazupa.sk/?p=148245",
+      "pub_date": "Mon, 21 Dec 2026 15:00:59 +0000",
+      "published_at": "2026-12-21T15:00:59+00:00",
+      "categories": [
+        "Náš kraj"
+      ],
+      "description": "ŽILINA - Vianočné prázdniny na Budatínskom hrade budú patriť aj najmenším návštevníkom. Považské múzeum pripravilo na nedeľu 27. decembra 2027 o 10.00 a 15.00 ďalšie pokračovanie obľúbeného podujatia Čítanie s princeznou.",
+      "content": "Tentoraz sa deti stretnú nielen s princeznou, ale aj s princom a spoločne s nimi prežijú veselé chvíle vo vianočnej atmosfére. „Vianočný čas sa mnohým spája so sledovaním slovenských a českých rozprávok. Jednou z nich sme sa inšpirovali aj pri príprave nášho podujatia. Ak vám bude pripomínať klasickú vianočnú rozprávku Tri oriešky pre Popolušku, nie je to náhoda,“ hovorí kultúrna manažérka zážitkových prehliadok Mgr. Katarína Maršalová. Keďže sa stretnutie uskutoční v období medzi Vianocami a Novým rokom, jeho program sa ponesie v duchu príjemnej sviatočnej atmosféry. Vianoce sú obdobím, keď sa k rozprávkam radi vraciame nielen ako deti, ale aj ako dospelí. „Vybrali sme rozprávku O troch sestrách od Boženy Němcovej, v ktorej spoločne odhalíme tajomstvo troch čarovných orieškov. Tie ukrývajú tri úlohy, ktoré budú malí poslucháči plniť, a stanú sa tak priamou súčasťou príbehu,“ približuje múzejná pedagogička Mgr. art. Kristína Ligačová, ArtD. Okrem čítania čakajú na malých návštevníkov aj hry, hádanky a tvorivé aktivity s vianočnou tematikou. Keďže sa podujatie uskutoční len pár dní pred koncom roka, spoločne s princeznou a princom sa návštevníci symbolicky rozlúčia so starým rokom. Deti si budú môcť napísať alebo nakresliť svoje novoročné predsavzatia. Vstupné je 4 € na osobu, deti do 3 rokov majú vstup zadarmo. V prípade záujmu je vhodné rezervovať si miesto na telefónnom čísle 0907 108 659. Viac informácií nájdu záujemcovia na www.pmza.sk . Autor: Považské múzeum Mgr. Sabina Pavlíková marketingová pracovníčka pavlikova@pmza.sk",
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main"
+      ]
+    },
+    {
+      "key": "https://www.zilinskazupa.sk/pribehy-z-hrnca-vianocnych-priani/",
+      "title": "Príbehy z hrnca vianočných prianí",
+      "link": "https://www.zilinskazupa.sk/pribehy-z-hrnca-vianocnych-priani/",
+      "guid": "https://www.zilinskazupa.sk/?p=148240",
+      "pub_date": "Mon, 21 Dec 2026 14:56:42 +0000",
+      "published_at": "2026-12-21T14:56:42+00:00",
+      "categories": [
+        "Náš kraj"
+      ],
+      "description": "ŽILINA - v predvianočnom období sme v Krajskom kultúrnom stredisku v Žiline prostredníctvom iniciatívy Hrniec vianočných prianí vytvorili priestor na zdieľanie ľudských túžob, snov a nádejí.",
+      "content": "ŽILINA - v predvianočnom období sme v Krajskom kultúrnom stredisku v Žiline prostredníctvom iniciatívy Hrniec vianočných prianí vytvorili priestor na zdieľanie ľudských túžob, snov a nádejí.",
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main"
+      ]
+    },
+    {
+      "key": "https://www.zilinskazupa.sk/program-povazskeho-muzea-januar-2027/",
+      "title": "Program Považského múzea – január 2027",
+      "link": "https://www.zilinskazupa.sk/program-povazskeho-muzea-januar-2027/",
+      "guid": "https://www.zilinskazupa.sk/?p=148237",
+      "pub_date": "Mon, 21 Dec 2026 14:52:36 +0000",
+      "published_at": "2026-12-21T14:52:36+00:00",
+      "categories": [
+        "Náš kraj"
+      ],
+      "description": "ŽILINA - aj v januári pozývame na prehliadku našich expozícií a výstav. Na Budatínskom hrade môžete navštíviť výstavy Šťastné a drôtené, Štefan Mlich – Modernista či výstavu betlehemov.",
+      "content": "",
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main"
+      ]
+    },
+    {
+      "key": "https://www.zilinskazupa.sk/slovenske-talenty-opat-zaziarili-v-instanbule-tri-ziacky-a-tri-prve-miesta/",
+      "title": "Slovenské talenty opäť zažiarili v Instanbule – tri žiačky a tri prvé miesta",
+      "link": "https://www.zilinskazupa.sk/slovenske-talenty-opat-zaziarili-v-instanbule-tri-ziacky-a-tri-prve-miesta/",
+      "guid": "https://www.zilinskazupa.sk/?p=148224",
+      "pub_date": "Mon, 21 Dec 2026 14:00:17 +0000",
+      "published_at": "2026-12-21T14:00:17+00:00",
+      "categories": [
+        "Školstvo"
+      ],
+      "description": "MARTIN - Stredná odborná škola obchodu a služieb v Martine opäť zaznamenala mimoriadny úspech na medzinárodnej gastronomickej scéne.",
+      "content": "MARTIN - Stredná odborná škola obchodu a služieb v Martine opäť zaznamenala mimoriadny úspech na medzinárodnej gastronomickej scéne.",
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main"
+      ]
+    },
+    {
+      "key": "https://www.zilinskazupa.sk/pozvanka-na-novorocny-koncert-do-oravskej-galerie/",
+      "title": "Pozvánka na novoročný koncert do Oravskej galérie",
+      "link": "https://www.zilinskazupa.sk/pozvanka-na-novorocny-koncert-do-oravskej-galerie/",
+      "guid": "https://www.zilinskazupa.sk/?p=148219",
+      "pub_date": "Mon, 21 Dec 2026 13:39:25 +0000",
+      "published_at": "2026-12-21T13:39:25+00:00",
+      "categories": [
+        "Náš kraj"
+      ],
+      "description": "DOLNÝ KUBÍN - Novoročný koncert sa uskutoční 7. januára 2027 o 16:30 hod.",
+      "content": "DOLNÝ KUBÍN - Novoročný koncert sa uskutoční 7. januára 2027 o 16:30 hod.",
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main"
+      ]
+    }
+  ],
   "new_cement_plant_items": [],
   "new_location_items": [],
   "new_air_quality_items": [],
@@ -23,7 +124,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "status_code": 200,
-      "bytes": 699889,
+      "bytes": 699855,
       "item_count": 10
     },
     {
@@ -39,7 +140,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "status_code": 200,
-      "bytes": 482293,
+      "bytes": 482291,
       "item_count": 10
     },
     {
@@ -55,7 +156,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2",
       "status_code": 200,
-      "bytes": 71026,
+      "bytes": 70986,
       "item_count": 10
     },
     {
@@ -63,7 +164,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
       "status_code": 200,
-      "bytes": 87830,
+      "bytes": 87840,
       "item_count": 2
     },
     {
@@ -71,7 +172,7 @@
       "url": "https://zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12576,
+      "bytes": 12587,
       "item_count": 1
     },
     {
@@ -79,7 +180,7 @@
       "url": "https://zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12605,
+      "bytes": 12614,
       "item_count": 1
     },
     {
@@ -87,7 +188,7 @@
       "url": "https://zilinskazupa.sk/feed/",
       "final_url": "https://www.zilinskazupa.sk/feed/",
       "status_code": 200,
-      "bytes": 46905,
+      "bytes": 28801,
       "item_count": 10
     },
     {
@@ -95,7 +196,7 @@
       "url": "https://zilinskazupa.sk/category/aktuality/feed/",
       "final_url": "https://www.zilinskazupa.sk/category/aktuality/feed/",
       "status_code": 200,
-      "bytes": 31251,
+      "bytes": 31228,
       "item_count": 10
     }
   ]
