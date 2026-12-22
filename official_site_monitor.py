@@ -204,9 +204,17 @@ def has_extracted_text(item):
 
 def extraction_failure_reason(item):
     for note in reversed(item.get("notes") or []):
-        if isinstance(note, str) and (note.startswith("Extrakcia:") or note.startswith("Extrakcia zlyhala:") or note.startswith("Text sa nezískal:")):
+        if isinstance(note, str) and note.startswith(("Extrakcia:", "Extrakcia zlyhala:", "Extrakcia zatiaľ nevykonaná:", "Text sa nezískal:")):
             return note
     return item.get("extraction_method") or "Text dokumentu sa nepodarilo získať."
+
+def clear_extraction_failure_notes(notes):
+    if isinstance(notes, str):
+        notes = [notes]
+    if not isinstance(notes, list):
+        return []
+    prefixes = ("Extrakcia:", "Extrakcia zlyhala:", "Extrakcia zatiaľ nevykonaná:", "Text sa nezískal:")
+    return [note for note in notes if not (isinstance(note, str) and note.startswith(prefixes))]
 
 def extract_pdf_text(body):
     try:
@@ -294,6 +302,8 @@ def main():
         assert not has_extracted_text({"content_status":"text_extracted","text":""})
         assert not has_extracted_text({"content_status":"text_extracted","text":"   "})
         assert not has_extracted_text({"content_status":"link_only","text":"Obsah dokumentu"})
+        assert extraction_failure_reason({"notes":["Extrakcia zatiaľ nevykonaná: limit 20"]}) == "Extrakcia zatiaľ nevykonaná: limit 20"
+        assert clear_extraction_failure_notes(["Odkaz objavený v sekcii.", "Text sa nezískal: 200."]) == ["Odkaz objavený v sekcii."]
         for ext, member, xml in (
             (".docx", "word/document.xml", b'<w:document xmlns:w="urn:w"><w:body><w:p><w:r><w:t>Test DOCX text</w:t></w:r></w:p></w:body></w:document>'),
             (".odt", "content.xml", b'<office:document-content xmlns:office="urn:o" xmlns:text="urn:t"><text:p>Test ODT text</text:p></office:document-content>')
@@ -433,6 +443,7 @@ def main():
                     doc["content_type"] = download["content_type"] or doc.get("content_type")
                     doc["source_sha256"] = hashlib.sha256(download["body"]).hexdigest()
                     if text:
+                        doc["notes"] = clear_extraction_failure_notes(doc.get("notes"))
                         doc["text"] = text
                         doc["text_sha256"] = sha(norm(text))
                         doc["content_status"] = "text_extracted"
