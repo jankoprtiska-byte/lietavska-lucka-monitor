@@ -3,9 +3,9 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1456350",
   "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2021",
   "first_seen_at": "2026-12-22T10:55:12.587915+00:00",
-  "last_seen_at": "2026-12-22T13:20:35.811693+00:00",
-  "text_sha256": null,
-  "content_status": "extraction_failed",
+  "last_seen_at": "2026-12-22T13:22:31.309349+00:00",
+  "text_sha256": "af0ef574ae024f17d91a3e9fd263c7297f9a0ad277e54c821b11a00da8b3ec9e",
+  "content_status": "text_extracted",
   "record_type": "other",
   "category": "kontrola_hospodarenia",
   "source_status": "available",
@@ -14,11 +14,11 @@
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1456350",
   "discovered_on": "https://www.lietavskalucka.sk/hlavna-kontrolorka.html",
   "published_at": null,
-  "content_type": null,
-  "source_sha256": null,
-  "text": null,
-  "extraction_method": null,
-  "extracted_at": null,
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "56ef0dd51c92b37cb6909ceab991430caca05918e9a501a5cb9e03c9f244a6f6",
+  "text": "Plán kontrolnej činnosti hlavného kontrolóra Obce Lietavská Lúčka  \nna 1. polrok 2021 \n \n \n \n \nI. Výkon kontrol        \n \n1.Kontrola dodržania účelu dotácií poskytnutých obcou vybraným občianskym združeniam  \na iným subjektom v roku 2020. \n \n2. Kontrola a vyhodnotenie príjmov pri výbere správnych poplatkov za úkony a konania orgánu \nobce podľa zákona č. 145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov za \nobdobie za II. polrok 2020. \n \n \nII. Stanoviská a iná činnosť hlavného kontrolóra \n \n1. Príprava a vypracovanie odborného stanoviska hlavného kontrolóra Obce Lietavská Lúčka \nk záverečnému účtu obce za rok 2020. \n \n2.Aktívna účasť na zasadnutiach obecného zastupiteľstva. \n \n3.Vzdelávanie na odborných seminároch. \n \n4. Vypracovanie návrhu plánu kontrolnej činnosti hlavného kontrolóra na 2. polrok 2021. \n \n5. Metodická pomoc pri prevodoch majetku obce podľa zákona č. 138/1991 Zb. o majetku obcí \nv znení neskorších predpisov. \n \n6. Plnenie úloh vyplývajúcich zo zákona č. 307/2014 Z. z. o niektorých opatreniach súvisiacich \ns oznamovaním protispoločenskej činnosti a o zmene a doplnení niektorých zákonov. \n \n7.Pravidelné predkladanie správy o výsledkoch kontrol obecnému zastupiteľstvu. \n \nLietavská Lúčka dňa 30.11.2020 \n \n \n \n \n \n \n                                                                                            JUDr. Erika Sandanusová \n hlavný kontrolór Obce Lietavská Lúčka",
+  "extraction_method": "pdftotext",
+  "extracted_at": "2026-12-22T13:22:31.309349+00:00",
   "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Hlavná kontrolórka.",
@@ -27,6 +27,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T13:20:35.811693+00:00"
+    "detected_at": "2026-12-22T13:22:31.309349+00:00"
   }
 }

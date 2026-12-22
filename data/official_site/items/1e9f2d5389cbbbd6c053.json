@@ -3,9 +3,9 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=581422",
   "title": "Žiadosť o súhlas na vydanie povolenia stavby stacionárneho zdroja (DOCX 16.8 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T13:20:35.811693+00:00",
-  "text_sha256": null,
-  "content_status": "extraction_failed",
+  "last_seen_at": "2026-12-22T13:22:31.309349+00:00",
+  "text_sha256": "802ffbc193d3577138ad56b2f8899a430bfb0c30032e270c106314937c9fb6f3",
+  "content_status": "text_extracted",
   "record_type": "other",
   "category": "zivotne_prostredie",
   "source_status": "available",
@@ -14,11 +14,11 @@
   "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=581422",
   "discovered_on": "https://www.lietavskalucka.sk/ochrana-ovzdusia.html",
   "published_at": "2024-01-01T00:00:00Z",
-  "content_type": null,
-  "source_sha256": null,
-  "text": null,
-  "extraction_method": "download_failed",
-  "extracted_at": null,
+  "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document;charset=utf-8",
+  "source_sha256": "75802af51db76d608aec41299a2fd9a33ebe2a1a5aea50f484e1d9e4a45665a3",
+  "text": "(Meno, priezvisko, adresa /názov a sídlo organizácie, tel. a email kontakt žiadateľa)\nObec Lietavská Lúčka\nCementárenská 3\n013 11  Lietavská Lúčka\nV,dňa\nŽiadosť o súhlas na vydanie povolenia stavby stacionárneho zdroja podľa § 26 ods. 1 písm. a) zákona č. 146/2023 Z. z. o ochrane ovzdušia a o zmene a doplnení niektorých zákonov\nMeno a priezvisko (názov) a adresa (sídlo) stavebníka: \nMiesto stavby (adresa), druh (stavby), pri novostavbách parcelné číslo pozemku a katastrálne územie: \nŠpecifikácia zdroja (ov), (kotlov, krbov), ich počet,  množstvo a tepelný príkon v kW: \nŠpecifikovať používané palivo (á), (zemný plyn, drevo, biomasa, štiepka, peletky): \nUviesť projektovanú výšku komína alebo výšku výduchu a ich umiestnenie: \nPrílohy k žiadosti:\nvýkres situácie\nprojektová dokumentácia „Vykurovanie“ s uvedením špecifikácie malého spaľovacieho zariadenia (typ plynového kotla, krbu, agregátu, max. tep. príkon a druh paliva)\nz projektovej dokumentácie „ Architektúra“:\ntechnický výkres: umiestnenie ústia komína podľa platnej STN EN 15287-1 resp. 15287-2, pôdorys podlažia so zakresleným malým spaľovacím zaradením (plynový kotol, krb a pod.)\ntechnický výkres: priečny rez, resp. pohľad s uvedením výšky komínov / dymovodov od úrovne terénu a prevýšením nad úroveň strechy objektu.\nsplnomocnenie na zastupovanie (v prípade ak stavebník je zastúpený žiadateľom) a súhlas s poskytnutím osobných údajov stavebníka na spracovanie\nv prípade technologických celkov, spadajúcich do kategórie stacionárnych zdrojov, členených ako malý zdroj: popis technológie, projektovaná spotreba surovín používaných v technologickom procese, typ odlučovacích zariadení, miesto a spôsob vypúšťania znečisťujúcich látok do ovzdušia \nna vyzvanie obce Lietavská Lúčka ako orgánu ochrany ovzdušia je žiadateľ podľa § 26 ods. 3 zákona č.146/2023 Z. z. o ochrane ovzdušia a o zmene a doplnení niektorých zákonov povinný priložiť k žiadosti o vydanie súhlasu stacionárneho zdroja odborný posudok\nŽiadateľ ako dotknutá osoba berie na vedomie, že Obec Lietavská Lúčka, ako prevádzkovateľ spracúva osobné údaje na základe zákona č. 146/2023 Z. z. o ochrane ovzdušia a o zmene a doplnení niektorých zákonov, zák. č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku v znení neskorších predpisov, zák. č. 71/1976 Zb. o správnom konaní v znení neskorších predpisov za účelom vydávania záväzných stanovísk k stacionárnym zdrojom. Spracúvanie sa vykonáva v súlade s nariadením č. 679/2016 o ochrane fyzických osôb pri spracúvaní osobných údajov a o voľnom pohybe takýchto údajov a zákonom č. 18/2018 Z. z. o ochrane osobných údajov a o zmene a doplnení niektorých zákonov. Osobné údaje sa poskytujú len v prípade plnenia povinností v zákonom stanovených prípadoch orgánom verejnej moci, prípadne iným orgánom podľa osobitných zákonov. Osobné údaje sa uchovávajú po dobu stanovenú v registratúrnom pláne prevádzkovateľa vedeného podľa osobitného zákona. Dotknutá osoba si môže uplatniť právo na prístup k osobným údajom, právo na opravu a vymazanie osobných údajov, právo na obmedzenie spracúvania, právo na prenosnosť, právo podať sťažnosť úradu na ochranu osobných údajov. Bližšie informácie týkajúce sa spracúvania a ochrany osobných údajov sú uvedené na stránke obce Lietavská Lúčka https://www.lietavskalucka.sk/ochrana-osobnych-udajov.html alebo osobne na Obecnom úrade v Lietavskej Lúčke.\nPoskytnutie osobných údajov je zákonnou povinnosťou. Neposkytnutie osobných údajov má za následok nemožnosť plnenia zákonnej povinnosti.\npodpis žiadateľa, splnomocneného\nzástupcu, pečiatka",
+  "extraction_method": "docx_xml",
+  "extracted_at": "2026-12-22T13:22:31.309349+00:00",
   "importance": "high",
   "notes": [
     "Odkaz objavený v sekcii Ochrana ovzdušia.",
@@ -37,6 +37,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T13:20:35.811693+00:00"
+    "detected_at": "2026-12-22T13:22:31.309349+00:00"
   }
 }
