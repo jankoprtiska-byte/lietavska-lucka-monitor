@@ -53,7 +53,9 @@ Samostatné JSON súbory na položku znižujú konflikty a umožňujú meniť je
 - Prvé úplné úspešné načítanie vytvorí tichý baseline: existujúce položky sa označia ako `baseline`, nie ako nové udalosti. Až ďalšie behy hlásia nové alebo zmenené položky.
 - Diagnostický beh s `--max-sources` je vždy neúplný a nikdy nesmie aktualizovať baseline.
 - Hash obsahu sa počíta z normalizovaného textu; hash originálnych bajtov sa eviduje iba vtedy, keď sa súbor aj tak stiahol na extrakciu.
-- OCR sa nepúšťa plošne. Použije sa len pre dôležité skenované dokumenty, pri ktorých extrakcia textu zlyhala.
+- OCR sa nepúšťa plošne. Pri dôležitých dokumentoch a vybraných obrázkových prílohách sa najprv použije natívna textová extrakcia; Tesseract so slovenskými dátami slk+eng sa spustí až pri chýbajúcom alebo zjavne nekvalitnom texte. OCR sa vykonáva po stranách PDF, aby sa zachovali aj strany s natívnym textom.
+- Spoločná implementácia je v ocr_fallback.py. Obecný monitor a eSMAO používajú Tesseract po neúspechu/nízkej kvalite PyMuPDF; archív zasadnutí OZ ponecháva RapidOCR ako prvú OCR voľbu a Tesseract ako nezávislý druhý stupeň.
+- Na H96 sa Tesseract pripravuje do používateľského adresára bez zásahu do systémového Debianu cez scripts/bootstrap_tesseract.sh; cloudové workflowy inštalujú balíky tesseract-ocr a tesseract-ocr-slk.
 
 ## Výnimky – originálne súbory
 
@@ -101,3 +103,14 @@ PyMuPDF 1.26.7 sa úspešne nainštaloval a importoval v izolovanom `.venv` pros
 - katalóg obsahuje iba identifikátor, názov, URL, dátum, zdrojové feedy a dôvod klasifikácie; neukladá celé RSS texty.
 
 Tým sa zachová ochrana pred opakovaným hlásením historických článkov bez toho, aby sa vytváral veľký archív nesúvisiacich správ.
+
+
+## Záložná OCR vrstva (22. 12. 2026)
+
+- Spoločná knižnica ocr_fallback.py poskytuje kontrolu kvality textu, Tesseract OCR pre obrázky a OCR po jednotlivých stranách PDF cez PyMuPDF renderovanie. Natívny text sa zachováva; OCR sa spúšťa iba na stranách s chýbajúcim alebo nekvalitným textom.
+- Jazykový model: slk+eng. Metadáta rozlišujú natívnu extrakciu, Tesseract a čiastočný/neúspešný výsledok. Neúplný text sa nesmie označiť ako plne extrahovaný.
+- official_site_monitor.py: záložný OCR pre prioritné PDF a vybrané obrázkové prílohy. H96 runner si Tesseract 5.5.0 a slovenské dáta rozbalí do používateľského adresára; systémový Debian sa nemení a nie je potrebné sudo.
+- enrich_esmao_documents.py: rovnaká záložná vrstva pre nové PDF prílohy eSMAO na cloudovom runneri.
+- council_2026_archive.py: RapidOCR zostáva prvou OCR metódou; Tesseract je nezávislá záloha pri chybe alebo nízkej kvalite RapidOCR.
+- ŽSK RSS tok pracuje s HTML/RSS textom a v aktuálnom rozsahu nemá PDF ani obrázkovú OCR vetvu.
+- Samostatný Google Apps Script a samostatný účet/repozitár prachvlucke nie sú súčasťou dostupného GitHub pripojenia; ich zdrojový kód nebol týmto nasadením zmenený.
