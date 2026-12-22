@@ -17,7 +17,7 @@ jobs:
           set -eux
           mkdir -p .tools/tesseract/debs .tools/tesseract/root
           cd .tools/tesseract/debs
-          apt-get download tesseract-ocr tesseract-ocr-slk libtesseract5 liblept5
+          apt-get download tesseract-ocr tesseract-ocr-slk libtesseract5 libleptonica6
           for package in ./*.deb; do dpkg-deb -x "$package" ../root; done
           BIN="$(find ../root -type f -path '*/bin/tesseract' | head -1)"
           test -n "$BIN"
