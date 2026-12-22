@@ -56,6 +56,7 @@ class LinkExtractor(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links = []
+        self.current_index = None
 
     def handle_starttag(self, tag, attrs):
         if tag.lower() != "a":
@@ -64,11 +65,16 @@ class LinkExtractor(HTMLParser):
         href = (attrs.get("href") or "").strip()
         if href:
             self.links.append((href, ""))
+            self.current_index = len(self.links) - 1
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a":
+            self.current_index = None
 
     def handle_data(self, data):
-        if data and data.strip() and self.links:
-            href, label = self.links[-1]
-            self.links[-1] = (href, (label + " " + data.strip()).strip())
+        if data and data.strip() and self.current_index is not None:
+            href, label = self.links[self.current_index]
+            self.links[self.current_index] = (href, (label + " " + data.strip()).strip())
 
 
 def extract_pdf_links(markup, base_url):
