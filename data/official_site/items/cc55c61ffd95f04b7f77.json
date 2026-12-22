@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2482633",
   "title": "zverejnenie_zameru_nebusova.pdf (PDF 202.5 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T13:51:47.394630+00:00",
+  "last_seen_at": "2026-12-22T13:55:28.977094+00:00",
   "text_sha256": "c4cbaee12964fc7f4c052ef93cc0b15663ec398acee0c59c0b23a1de8db23cd4",
   "content_status": "text_extracted",
   "record_type": "official_notice",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T13:51:47.394630+00:00"
+    "detected_at": "2026-12-22T13:55:28.977094+00:00"
   }
 }

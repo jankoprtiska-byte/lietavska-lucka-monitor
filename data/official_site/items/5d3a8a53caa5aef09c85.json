@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=563777",
   "title": "ziadost_uzivanie_stavby_MZZ.pdf (PDF 204 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T13:51:47.394630+00:00",
+  "last_seen_at": "2026-12-22T13:55:28.977094+00:00",
   "text_sha256": "35fae8e05a0cc8b4f9a93f6d81fa3d600d45bc38705f8a6651f06c02b0a3cc5c",
   "content_status": "text_extracted",
   "record_type": "other",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T13:51:47.394630+00:00"
+    "detected_at": "2026-12-22T13:55:28.977094+00:00"
   }
 }
