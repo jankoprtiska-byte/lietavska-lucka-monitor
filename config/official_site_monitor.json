@@ -4,7 +4,7 @@
   "policy": {
     "mode": "pilot",
     "download_originals": false,
-    "max_pdf_downloads_per_run": 5,
+    "max_pdf_downloads_per_run": 12,
     "max_pdf_bytes": 15000000,
     "request_delay_seconds": 3,
     "timeout_seconds": 35,
