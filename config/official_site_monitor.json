@@ -4,13 +4,13 @@
   "policy": {
     "mode": "pilot",
     "download_originals": false,
-    "max_pdf_downloads_per_run": 12,
     "max_pdf_bytes": 15000000,
     "request_delay_seconds": 3,
     "timeout_seconds": 35,
     "store_full_page_text": true,
     "ocr_enabled": false,
-    "only_extract_attachments_when_title_relevant": true
+    "only_extract_attachments_when_title_relevant": true,
+    "max_document_downloads_per_run": 20
   },
   "sources": [
     {
