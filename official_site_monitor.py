@@ -188,7 +188,7 @@ def classify_attachment(label, source):
         return "skip"
 
     # This scanned, locally relevant cement-plant response is a priority OCR document.
-    if "list otazok" in text and "lietavska lucka" in text:
+    if "list otaz" in text and "lietavska lucka" in text:
         return "extract"
 
     # Budget-page attachment labels are often only filenames (e.g. 2027_priloha_navrh.pdf).
