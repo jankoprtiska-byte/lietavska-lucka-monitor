@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399173",
   "title": "Prasnost-CLL.pdf (PDF 107.9 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-22T02:34:08.206130+00:00",
+  "last_seen_at": "2026-12-22T05:27:26.137056+00:00",
   "text_sha256": "e749a27a6eb1acb1c40bd37cd31e0d042a5ebf6f941a4ced4ccb40ae262a4e9c",
   "content_status": "text_extracted",
   "record_type": "notice",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-22T02:34:08.206130+00:00"
+    "detected_at": "2026-12-22T05:27:26.137056+00:00"
   }
 }
