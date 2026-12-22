@@ -7,36 +7,67 @@ on:
 permissions:
   contents: read
 jobs:
-  test:
+  download-pdf:
     runs-on: [self-hosted, linux, ARM64, h96-home]
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
-      - name: Check OCR tools on H96
+      - name: Download the problematic PDF from the home network
         run: |
-          id
-          command -v tesseract || true
-          command -v pdftoppm || true
-          if command -v tesseract >/dev/null 2>&1; then tesseract --version; tesseract --list-langs; fi
-      - name: Download and inspect the problematic PDF
-        run: |
-          mkdir -p work/pages
+          mkdir -p work
           curl -fL --retry 3 --retry-delay 2 -A "Mozilla/5.0" \
             "https://www.lietavskalucka.sk/download_file_f.php?id=2399172" \
             -o work/problem.pdf
-          file work/problem.pdf
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("work/problem.pdf")
+          data = p.read_bytes()
+          print("Downloaded bytes:", len(data))
+          print("PDF signature:", data[:8])
+          if not data.startswith(b"%PDF-"):
+              raise SystemExit("Downloaded response is not a PDF")
+          if len(data) < 1000:
+              raise SystemExit("Downloaded PDF is unexpectedly small")
+          PY
+      - name: Upload source PDF for OCR
+        uses: actions/upload-artifact@v4
+        with:
+          name: problematic-municipal-pdf
+          path: work/problem.pdf
+          if-no-files-found: error
+          retention-days: 1
+
+  run-ocr:
+    needs: download-pdf
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download source PDF
+        uses: actions/download-artifact@v4
+        with:
+          name: problematic-municipal-pdf
+          path: work
+      - name: Install Tesseract and Slovak language data
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-slk poppler-utils
+          tesseract --version
+          tesseract --list-langs
+      - name: Render PDF and recognize Slovak text
+        run: |
+          mkdir -p work/pages
           pdfinfo work/problem.pdf | head -20
           pdftotext work/problem.pdf work/native.txt || true
           echo "Native PDF text characters: $(wc -m < work/native.txt)"
-      - name: Render pages and run Slovak OCR
-        run: |
           pdftoppm -r 300 -png work/problem.pdf work/pages/page
+          : > work/ocr-output.txt
           for page in work/pages/page-*.png; do
-            echo "=== OCR: $page ==="
-            tesseract "$page" stdout -l slk+eng --oem 1 --psm 3
-          done | tee work/ocr-output.txt
+            echo "=== OCR: $page ===" | tee -a work/ocr-output.txt
+            tesseract "$page" stdout -l slk+eng --oem 1 --psm 3 >> work/ocr-output.txt
+            printf '\n' >> work/ocr-output.txt
+          done
           echo "OCR characters: $(wc -m < work/ocr-output.txt)"
           echo "=== OCR PREVIEW ==="
-          sed -n '1,180p' work/ocr-output.txt
+          sed -n '1,200p' work/ocr-output.txt
       - name: Upload OCR text result
         uses: actions/upload-artifact@v4
         with:
