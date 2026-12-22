@@ -2,9 +2,9 @@
 
 > **Účel dokumentu:** Toto je hlavný priebežne aktualizovaný prehľad projektu. Má umožniť pokračovať v práci aj po strate pôvodnej konverzácie a slúžiť ako vstupný dokument pre nových spolupracovníkov.
 >
-> **Posledná aktualizácia:** 21. 12. 2026 (presun denného spúšťania obce a ŽSK na H96)  
+> **Posledná aktualizácia:** 22. 12. 2026 (nasadenie a overenie spoločnej záložnej OCR vrstvy Tesseract)  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
-> **Stav:** ŽSK RSS monitor má potvrdený úspešný beh. JSON-first monitor obecného webu má aktívny 55-položkový baseline a posledný overený beh skončil úspešne. eSMAO denný monitor je naplánovaný, ale posledný beh zlyhal pri validácii duplicitného gzip+Base64 baseline; kód bol upravený tak, aby používal kanonický čitateľný JSON baseline, a čaká sa na potvrdenie ďalším behom. Archív zasadnutí OZ za rok 2026 je kompletný: 25/25 PDF a 162 strán textu. H96 používa self-hosted runner s labelmi `self-hosted, linux, ARM64, h96-home`; presný operačný systém sa tu nepredpokladá.
+> **Stav:** ŽSK RSS monitor má potvrdený úspešný beh. JSON-first monitor obecného webu má aktívny 55-položkový baseline a posledný overený beh skončil úspešne. eSMAO denný monitor po oprave synchronizácie výsledkov skončil úspešne (run `51075128966`). Archív zasadnutí OZ za rok 2026 je kompletný: 25/25 PDF a 162 strán textu. Spoločná záložná OCR vrstva Tesseract so slovenčinou je nasadená v obecnom a eSMAO monitoringu; archív OZ používa RapidOCR s Tesseract zálohou. Problematický skenovaný obecný PDF bol úspešne spracovaný priamo na H96. H96 používa self-hosted runner s labelmi `self-hosted, linux, ARM64, h96-home`.
 
 ---
 
