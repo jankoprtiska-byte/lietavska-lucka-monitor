@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T11:41:15.949717+00:00",
+  "checked_at_utc": "2026-12-22T11:43:08.327989+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
@@ -567,6 +567,155 @@
       "decision": "extract",
       "content_status": "extraction_failed",
       "download_attempted": false
+    }
+  ],
+  "extraction_failures": [
+    {
+      "item_id": "f17e5b9be376a2b4f948",
+      "title": "List-otazky-Lietavska-Lucka.pdf (PDF 1.3 MB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2399172",
+      "status": "extraction_failed",
+      "reason": "Extrakcia: scanned_pdf_ocr_not_enabled"
+    },
+    {
+      "item_id": "1e9f2d5389cbbbd6c053",
+      "title": "Žiadosť o súhlas na vydanie povolenia stavby stacionárneho zdroja (DOCX 16.8 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=581422",
+      "status": "extraction_failed",
+      "reason": "Text sa nezískal: 200."
+    },
+    {
+      "item_id": "221888c6b41ecf7d1da2",
+      "title": "ziadost_povolenie_stavby_MZZ.odt (ODT 9.8 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161421",
+      "status": "extraction_failed",
+      "reason": "Text sa nezískal: 200."
+    },
+    {
+      "item_id": "f25fb2197fe4a0031910",
+      "title": "Žiadosť o súhlas na trvalé užívanie stacionárneho zdroja (DOCX 16.7 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=563778",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "179b71230cbcb941d018",
+      "title": "ziadost_uzivanie_stavby_MZZ.odt (ODT 10.2 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161422",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "5d3a8a53caa5aef09c85",
+      "title": "ziadost_uzivanie_stavby_MZZ.pdf (PDF 204 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=563777",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "64333a2b5b9c66b3d28e",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2024",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2050193",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "26daca1b7223a3cff1a5",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2024",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1962344",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "5a45259d211af3f7629b",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1868128",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "e2b4354ccba4f724c69b",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1779778",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "17cc32fcc652e5a66324",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2022",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1724794",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "d0518741cbc68c3841d2",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2022",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1660230",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "dee1988c59dd294a2726",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2021",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1527042",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "0e17921023ff114def7b",
+      "title": "Stanovisko hlavného kontrolóra k návrhu rozpočtu na roky 2021, 2022, 2023",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571488",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "3f3ac905ea581cba8806",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2021",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1456350",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "7fe13b9509108c882af5",
+      "title": "Stanovisko hlavnej kontrolórky k dodržaniu podmienok na prijatie návratných zdrojov financovania rok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571487",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "9e19755927dba04dbdc0",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1358240",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "0cbd4c8dd89b4d74e366",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 1. polrok 2020",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1277689",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "8d864c12f8cf3caaf765",
+      "title": "Stanovisko hlavnej kontrolórky k dodržaniu podmienok na prijatie návratných zdrojov financovania rok 2019",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1571486",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "98a271f1c961dbe04269",
+      "title": "Stanovisko k záverečnému účtu obce za rok 2018",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1141998",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
+    },
+    {
+      "item_id": "f6f7e4d15acac02f6b1e",
+      "title": "Plán kontrolnej činnosti hlavného kontrolóra na 2. polrok 2019",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=1140941",
+      "status": "extraction_failed",
+      "reason": "Text dokumentu sa nepodarilo získať."
     }
   ],
   "items_observed": 73,
