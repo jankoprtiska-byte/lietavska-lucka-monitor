@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:39:46.620987+00:00",
+  "generated_at": "2026-12-23T03:34:23.129759+00:00",
   "baseline_at": "2026-12-18T20:29:51Z",
   "baseline_initialization": false,
   "status": "ok",
@@ -28,7 +28,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "status_code": 200,
-      "bytes": 699747,
+      "bytes": 699828,
       "item_count": 10
     },
     {
@@ -44,7 +44,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "status_code": 200,
-      "bytes": 482292,
+      "bytes": 482307,
       "item_count": 10
     },
     {
@@ -60,7 +60,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2",
       "status_code": 200,
-      "bytes": 71073,
+      "bytes": 70927,
       "item_count": 10
     },
     {
@@ -68,7 +68,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
       "status_code": 200,
-      "bytes": 87826,
+      "bytes": 87811,
       "item_count": 2
     },
     {
@@ -76,7 +76,7 @@
       "url": "https://zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12584,
+      "bytes": 12592,
       "item_count": 1
     },
     {
@@ -84,7 +84,7 @@
       "url": "https://zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12613,
+      "bytes": 12618,
       "item_count": 1
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://zilinskazupa.sk/feed/",
       "final_url": "https://www.zilinskazupa.sk/feed/",
       "status_code": 200,
-      "bytes": 24421,
+      "bytes": 24444,
       "item_count": 10
     },
     {
@@ -100,7 +100,7 @@
       "url": "https://zilinskazupa.sk/category/aktuality/feed/",
       "final_url": "https://www.zilinskazupa.sk/category/aktuality/feed/",
       "status_code": 200,
-      "bytes": 37250,
+      "bytes": 37309,
       "item_count": 10
     }
   ]
