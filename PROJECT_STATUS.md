@@ -781,3 +781,16 @@ Oddeliť objektívne technické zistenie rozdielu od jeho významovej interpret�
 ### Overenie
 - Kód a workflow zmeny boli uložené do vetvy `main`.
 - Automatické produkčné behy po týchto úpravách ešte treba skontrolovať v GitHub Actions. Až ich úspešný výsledok potvrdí živé porovnávanie a zápis fronty.
+
+## 2026-12-24 – oddelené fronty obsahových zmien
+
+- Odstránené priame zápisy troch monitorov do spoločného `state/change_analysis_pending.json`.
+- Obecný monitor zapisuje výhradne do `state/pending/official_site.json`.
+- ŽSK RSS monitor zapisuje výhradne do `state/pending/zsk_rss.json`.
+- eSMAO monitor zapisuje výhradne do `state/pending/esmao.json`.
+- Všetky tri JSON súbory sú inicializované a verzované v repozitári; každý proces tak má vlastný súbor a nevzniká kolízia pri súbežnom zápise do spoločného frontového JSON.
+- Workflowy pridávajú do commitu iba vlastnú frontu a vlastné výstupné adresáre; odstránený bol neúčinný `sleep 90`. Checkout má explicitné `clean: true`, aby sa odstránili zvyšky necommitnutých súborov v trvalom H96 workspace.
+- Spoločná concurrency skupina `lietavska-lucka-data-collection` zostáva zachovaná, aby sa zápisy do jedného repozitára radili za sebou.
+- Ranná automatizácia „Ranný prehľad Lietavská Lúčka“ bola aktualizovaná: načítava tri samostatné fronty a spracováva ich oddelene podľa zdroja. Starý spoločný súbor je ponechaný iba ako prechodný zdroj pre už existujúce čakajúce záznamy; jeho neexistencia už nie je chyba.
+- Základné výstupy zostávajú samostatné: `state/official_site_latest.json`, `state/zsk_rss_latest.json`, `data/monitor/latest.json`.
+- Overenie: všetky tri monitorovacie skripty a workflowy obsahujú nové cesty; inicializačné JSON súbory sú dostupné. Automatické behy po zmenách boli spustené cez GitHub push; ich finálne výsledky treba overiť po dokončení fronty.
