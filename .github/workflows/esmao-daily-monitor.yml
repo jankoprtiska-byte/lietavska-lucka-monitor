@@ -30,10 +30,9 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - name: Časový odstup po predchádzajúcom dátovom zbere
-        run: sleep 90
-
       - uses: actions/checkout@v5
+        with:
+          clean: true
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -63,7 +62,7 @@ jobs:
           [ -d data/monitor ] || exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/monitor state/change_analysis_pending.json
+          git add -A -- data/monitor state/pending/esmao.json
           git diff --cached --quiet && exit 0
           git commit -m "eSMAO monitor: update results"
           for attempt in 1 2 3; do
