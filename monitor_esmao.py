@@ -5,6 +5,8 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
+from change_diff import analysis_record
+
 DATA = Path("data")
 OUT = DATA / "monitor"
 BASELINES = [
@@ -94,7 +96,9 @@ def main():
     from playwright.sync_api import sync_playwright
 
     now = datetime.now(timezone.utc).isoformat()
-    new_items, errors, counts = [], [], {}
+    new_items, changed_items, errors, counts = [], [], [], {}
+    snapshot_path = OUT / "item_snapshots.json"
+    snapshots = load(snapshot_path, default={})
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -106,13 +110,28 @@ def main():
             if not found:
                 errors.append({"section": name, "error": "Zoznam je prázdny (možné blokovanie alebo zmena stránky)."})
             for item in found:
-                if key(item["url"]) in known:
-                    continue
+                item_key = key(item["url"])
                 d = crawl_detail(browser, item)
                 if not d["success"]:
                     errors.append({"section": name, "url": item["url"], "error": "; ".join(d["errors"]) or "Prázdny detail"})
                     continue
-                new_items.append({k: d[k] for k in ("section", "url", "title", "published_date", "updated_date", "attachments")})
+                current_text = d.get("body_text") or ""
+                previous = snapshots.get(item_key, {})
+                if item_key in known:
+                    old_text = previous.get("text", "")
+                    if old_text and old_text != current_text:
+                        changed_items.append(analysis_record(
+                            source="esmao", item_id=item_key, title=d.get("title") or item.get("list_title"),
+                            url=d.get("url"), category=name, before=old_text,
+                            after=current_text, changed_at=now
+                        ))
+                else:
+                    new_items.append({k: d[k] for k in ("section", "url", "title", "published_date", "updated_date", "attachments")})
+                snapshots[item_key] = {
+                    "title": d.get("title"), "text": current_text,
+                    "published_date": d.get("published_date"),
+                    "updated_date": d.get("updated_date"), "checked_at_utc": now
+                }
         browser.close()
 
     complete = not errors
@@ -121,12 +140,34 @@ def main():
         "complete": complete,
         "listed_counts": counts,
         "new_count": len(new_items),
+        "changed_count": len(changed_items),
+        "changed_items": changed_items,
         "new_items": new_items,
         "errors": errors,
     })
 
+    # Fronta obsahuje len nové alebo obsahovo zmenené položky; samotnú interpretáciu vykoná ChatGPT.
+    if complete and not baseline_mode:
+        queue = []
+        for item in new_items:
+            queue.append(analysis_record(
+                source="esmao", item_id=key(item["url"]), title=item.get("title"),
+                url=item.get("url"), category=item.get("section"),
+                before="", after=snapshots.get(key(item["url"]), {}).get("text", ""),
+                changed_at=now
+            ))
+        queue.extend(changed_items)
+        if queue:
+            pending_path = Path("state/change_analysis_pending.json")
+            pending_path.parent.mkdir(parents=True, exist_ok=True)
+            pending = load(pending_path, {"schema_version":"1.0","records":[]})
+            pending["records"] = (pending.get("records", []) + queue)[-200:]
+            pending["generated_at"] = now
+            save(pending_path, pending)
+
     # Pri neúplnom behu sa register známych položiek neposúva.
     if complete:
+        save(snapshot_path, snapshots)
         known.update(key(i["url"]) for i in new_items)
         save(OUT / "known.json", sorted(known))
         history = load(OUT / "history.json", default=[])
