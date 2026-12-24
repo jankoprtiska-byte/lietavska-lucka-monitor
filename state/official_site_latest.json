@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-24T08:05:52.613818+00:00",
+  "checked_at_utc": "2026-12-24T08:56:28.245394+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
@@ -556,23 +556,8 @@
   ],
   "extraction_failures": [],
   "items_observed": 71,
-  "changes_detected": [
-    {
-      "item_id": "0fa192de9e5daae7b20d",
-      "title": "VZN | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/vzn-0.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    },
-    {
-      "item_id": "8355d9de0a18a1b83ac9",
-      "title": "Rozpočet obce | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
-      "record_type": "web_page",
-      "kind": "content_changed"
-    }
-  ],
-  "text_diffs_created": 2,
+  "changes_detected": [],
+  "text_diffs_created": 0,
   "items_removed": 0,
   "baseline_active": true,
   "baseline_item_count": 71,
