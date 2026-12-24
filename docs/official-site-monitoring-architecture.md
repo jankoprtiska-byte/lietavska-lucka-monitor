@@ -67,6 +67,13 @@ Originál sa môže uchovať len ak:
 
 Každá výnimka musí mať dôvod v metadátach. Automatická hromadná archivácia príloh je zakázaná.
 
+## Porovnanie znení a interpretácia
+
+- `change_diff.py` vytvára presné rozdiely medzi normalizovaným predchádzajúcim a aktuálnym textom. Záznam obsahuje pridané a odstránené riadky, unified diff, počty znakov a oba úplné texty.
+- Pri webových stránkach sa predchádzajúci text číta zo samostatného JSON záznamu položky; kompaktný register hashov sám osebe na interpretáciu nestačí.
+- Výstupy sa zhromažďujú v `state/change_analysis_pending.json`. Python neurčuje význam zmeny ani jej dopad na obyvateľov. Tieto úlohy patria ChatGPT, ktorý musí dostať celý kontext pred/po a odkaz na originál.
+- Automatické API volanie ChatGPT zatiaľ nie je súčasťou workflowov; fronta je pripravený dátový vstup pre rannú úlohu.
+
 ## Prevádzkové metriky
 
 Každý beh uvedie: počet kontrolovaných stránok, nových/zmenených položiek, extrahovaných textov, iba odkazov, duplicít, položiek na kontrolu, chýb a stav úplnosti. Počet odkazov na prílohy sa nesmie zamieňať s počtom stiahnutých alebo spracovaných dokumentov.
