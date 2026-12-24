@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - "official_site_monitor.py"
+      - "change_diff.py"
       - "ocr_fallback.py"
       - "scripts/bootstrap_tesseract.sh"
       - "config/official_site_monitor.json"
@@ -44,7 +45,10 @@ jobs:
           tesseract --list-langs | grep -Fx slk
           .venv/bin/python ocr_fallback.py
       - name: Run offline parser and filter tests
-        run: .venv/bin/python official_site_monitor.py --self-test
+        run: |
+          .venv/bin/python -m py_compile official_site_monitor.py change_diff.py
+          .venv/bin/python -c "from change_diff import compare_texts; r=compare_texts('Pôvodný text\\nTermín 1.1.','Pôvodný text\\nTermín 2.1.'); assert r['changed'] and r['added'] and r['removed']; print('TEXT DIFF OK')"
+          .venv/bin/python official_site_monitor.py --self-test
       - name: Run full municipal monitoring and persist successful results
         run: .venv/bin/python official_site_monitor.py --apply
       - name: Upload pilot report
@@ -60,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/official_site_seen.json state/official_site_latest.json state/official_site_history.jsonl data/official_site/items/
+          git add state/official_site_seen.json state/official_site_latest.json state/official_site_history.jsonl state/change_analysis_pending.json data/official_site/items/
           if git diff --cached --quiet; then
             echo "No baseline changes to commit."
           else
