@@ -88,6 +88,7 @@ def main():
 
     OUT.mkdir(parents=True, exist_ok=True)
     known = set(load(OUT / "known.json", default=[]))
+    baseline_mode = not bool(known)
     if not known:
         for _, data in baselines:
             known.update(key(i["url"]) for i in data["items"])
