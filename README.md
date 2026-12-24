@@ -6,7 +6,8 @@ Repozitár na prírastkové sledovanie obecných oznamov, úradných dokumentov 
 
 - **eSMAO:** denný monitor je naplánovaný na 03:30 UTC na cloudovom GitHub Actions runneri.
 - **ŽSK RSS:** denný beh spúšťa lokálny systemd timer na H96 o 04:30 (Europe/Bratislava); výsledok sa kontroluje a pri chybe sa opakuje.
-- **Oficiálny web obce:** JSON-first monitor má aktívny baseline; lokálny systemd timer na H96 ho spúšťa o 03:30 (Europe/Bratislava). Tesseract OCR so slovenčinou je nasadený ako záloha a úspešne prečítal aj skenovaný PDF dokument.
+- **Oficiálny web obce:** JSON-first monitor má aktívny baseline; lokálny systemd timer na H96 ho spúšťa o 03:30 (Europe/Bratislava). Pri zmenách textu stránok vytvára presné rozdiely pred/po.
+- **Analýza zmien:** obec, ŽSK RSS a eSMAO používajú spoločný `change_diff.py`. Nové a zmenené texty sa ukladajú do `state/change_analysis_pending.json` ako podklady na interpretáciu ChatGPT. Samotné automatické volanie ChatGPT/API zatiaľ nie je nakonfigurované.
 - **H96:** pripravený je zberač metrík každých 5 minút, hodinový export histórie, statický dashboard a cloudový watchdog s GitHub Issue upozornením. Read-only probe už úspešne overil CPU/DDR teploty, Ethernet, RAM, disk a stav runnera. Trvalý zberač ešte treba nainštalovať cez root SSH. GitHub Pages zatiaľ nie je aktivované; po nastavení Settings → Pages → Source: GitHub Actions sa dashboard automaticky publikuje.
 
 Podrobný stav, známe obmedzenia a história zmien sú v [PROJECT_STATUS.md](PROJECT_STATUS.md). Praktické informácie o spúšťaní a súboroch sú v [prevádzkovej dokumentácii](docs/repository-operations.md).
@@ -35,6 +36,8 @@ Architektúra a inštalačné pokyny sú v [dokumentácii monitorovania H96](doc
 - eSMAO: data/monitor/
 - ŽSK RSS + PDF/OCR: state/zsk_rss_*.json/md (vrátane state/zsk_rss_documents.json – texty a metadáta PDF)
 - Oficiálny web obce: state/official_site_* a data/official_site/items/
+- Fronta podkladov na interpretáciu zmien: state/change_analysis_pending.json
+- Porovnávanie textov: change_diff.py
 - Archív zasadnutí OZ 2026: data/council_2026_pdfs_2026.zip, data/council_2026_text.json, data/council_2026_seed.json
 
 ## Technické prostredie
