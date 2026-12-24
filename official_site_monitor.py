@@ -596,7 +596,7 @@ def main():
             (ITEM_DIR / f"{iid}.json").write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         STATE.write_text(json.dumps({"schema_version":"1.1","updated_at":now,"items":registry},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         if not first_run and analysis_records:
-            pending_path = Path("state/change_analysis_pending.json")
+            pending_path = Path("state/pending/official_site.json")
             pending_path.parent.mkdir(parents=True, exist_ok=True)
             existing = load_json(pending_path, {"schema_version":"1.0","records":[]})
             existing_records = existing.get("records", [])
