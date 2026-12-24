@@ -22,6 +22,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 from ocr_fallback import extract_pdf_text_with_fallback, extract_image_text, is_usable_text
+from change_diff import analysis_record
 
 CONFIG = Path("config/official_site_monitor.json")
 STATE = Path("state/official_site_seen.json")
@@ -332,6 +333,7 @@ def main():
     old_state = load_json(STATE, {"schema_version": "1.0", "items": {}})
     old_items = old_state.get("items", {})
     observed = {}
+    analysis_records = []
     page_results = []
     candidate_links = []
     documents_downloaded = 0
@@ -375,6 +377,9 @@ def main():
         page_text = norm(" ".join(parser_html.text_parts))
         pid = item_id(source["id"], source["url"])
         prev = old_items.get(pid, {})
+        previous_path = ITEM_DIR / f"{pid}.json"
+        previous_record = load_json(previous_path, {}) if previous_path.exists() else {}
+        previous_text = previous_record.get("text") or ""
         page_item = {
             "schema_version": "1.0", "item_id": pid, "source": "official_site",
             "record_type": "web_page", "category": source["category"],
@@ -392,6 +397,12 @@ def main():
         elif prev.get("text_sha256") != page_item["text_sha256"]:
             page_item["change"]["kind"] = "content_changed"
             page_item["change"]["previous_text_sha256"] = prev.get("text_sha256")
+            if previous_text and page_text:
+                analysis_records.append(analysis_record(
+                    source="official_site", item_id=pid, title=page_item["title"],
+                    url=source["url"], category=source["category"],
+                    before=previous_text, after=page_text, changed_at=now
+                ))
         observed[pid] = page_item
 
         for link in parser_html.links:
@@ -542,6 +553,7 @@ def main():
         "attachment_candidates": candidate_links,
         "extraction_failures": [{"item_id": x["item_id"], "title": x["title"], "url": x["url"], "status": x["content_status"], "reason": extraction_failure_reason(observed.get(x["item_id"], {}))} for x in candidate_links if x["decision"] == "extract" and not has_extracted_text(observed.get(x["item_id"], {}))],
         "items_observed": len(observed), "changes_detected": changes,
+        "text_diffs_created": len(analysis_records),
         "items_removed": len(removed),
         "baseline_active": STATE.exists(),
         "baseline_item_count": sum(1 for x in old_items.values() if x.get("source_status") != "removed"),
@@ -583,6 +595,17 @@ def main():
             registry[iid].pop("removed_at", None)
             (ITEM_DIR / f"{iid}.json").write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         STATE.write_text(json.dumps({"schema_version":"1.1","updated_at":now,"items":registry},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        if not first_run and analysis_records:
+            pending_path = Path("state/change_analysis_pending.json")
+            pending_path.parent.mkdir(parents=True, exist_ok=True)
+            existing = load_json(pending_path, {"schema_version":"1.0","records":[]})
+            existing_records = existing.get("records", [])
+            existing_keys = {(x.get("item_id"), x.get("changed_at")) for x in existing_records}
+            existing_records.extend(x for x in analysis_records if (x.get("item_id"), x.get("changed_at")) not in existing_keys)
+            existing["records"] = existing_records[-200:]
+            existing["generated_at"] = now
+            pending_path.write_text(json.dumps(existing, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+        report["text_diffs_created"] = len(analysis_records)
         report["baseline_active"] = True
         report["baseline_item_count"] = sum(1 for x in registry.values() if x.get("source_status") != "removed")
         report["baseline_removed_count"] = sum(1 for x in registry.values() if x.get("source_status") == "removed")
