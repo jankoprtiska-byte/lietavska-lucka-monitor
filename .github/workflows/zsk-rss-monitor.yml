@@ -24,13 +24,11 @@ jobs:
     runs-on: [self-hosted, linux, ARM64, h96-home]
     timeout-minutes: 20
     steps:
-      - name: Časový odstup po predchádzajúcom dátovom zbere
-        run: sleep 90
-
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          clean: true
 
       - name: Create Python virtual environment and install dependencies
         run: |
@@ -66,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/zsk_rss_seen.json state/zsk_rss_latest.json state/zsk_rss_latest.md state/zsk_rss_catalog.json state/zsk_rss_documents.json state/change_analysis_pending.json
+          git add state/zsk_rss_seen.json state/zsk_rss_latest.json state/zsk_rss_latest.md state/zsk_rss_catalog.json state/zsk_rss_documents.json state/pending/zsk_rss.json
           if git diff --cached --quiet; then
             echo "No state changes to commit."
           else
