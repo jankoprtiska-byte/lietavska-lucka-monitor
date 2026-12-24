@@ -13,6 +13,7 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 from ocr_fallback import extract_pdf_text_with_fallback
+from change_diff import analysis_record
 
 BASE = "https://zilinskazupa.sk"
 FEEDS = {
@@ -293,8 +294,20 @@ def main():
     except Exception:
         baseline_dt = datetime(2026, 12, 18, 20, 29, 51, tzinfo=timezone.utc)
     new_items = []
+    changed_items = []
+    snapshots = state.get("item_snapshots", {}) if isinstance(state.get("item_snapshots", {}), dict) else {}
     for key, item in merged.items():
         if key in seen:
+            previous = snapshots.get(key, {})
+            old_text = previous.get("text", "")
+            current_text = "\n".join(x for x in (item.get("title", ""), item.get("description", ""), item.get("content", "")) if x)
+            if old_text and norm(old_text) != norm(current_text):
+                changed_items.append(analysis_record(
+                    source="zsk_rss", item_id=key, title=item.get("title") or key,
+                    url=item.get("link") or key, category="rss_article",
+                    before=old_text, after=current_text,
+                    changed_at=datetime.now(timezone.utc).isoformat()
+                ))
             continue
         published = item.get("published_at")
         if baseline_mode and published:
@@ -407,6 +420,8 @@ def main():
         "feed_errors": errors,
         "unique_items_scanned": len(merged),
         "new_items_count": len(new_items),
+        "changed_items_count": len(changed_items),
+        "changed_items": changed_items,
         "new_cement_plant_items_count": len(new_cement),
         "new_location_items_count": len(new_location),
         "new_air_quality_items_count": len(new_air),
@@ -425,6 +440,24 @@ def main():
     }
     REPORT_JSON.parent.mkdir(parents=True, exist_ok=True)
     REPORT_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    analysis_queue = []
+    for item in new_items:
+        body = "\n".join(x for x in (item.get("title", ""), item.get("description", ""), item.get("content", ""),
+                                      " ".join(d.get("text") or "" for d in item.get("documents", []))) if x)
+        analysis_queue.append(analysis_record(
+            source="zsk_rss", item_id=item.get("key"), title=item.get("title") or item.get("key"),
+            url=item.get("link") or item.get("key"), category="new_rss_article",
+            before="", after=body, changed_at=report["generated_at"]
+        ))
+    analysis_queue.extend(changed_items)
+    if analysis_queue and not errors and not baseline_mode:
+        pending_path = Path("state/change_analysis_pending.json")
+        pending_path.parent.mkdir(parents=True, exist_ok=True)
+        existing = json.loads(pending_path.read_text(encoding="utf-8")) if pending_path.exists() else {"schema_version":"1.0","records":[]}
+        existing["records"] = (existing.get("records", []) + analysis_queue)[-200:]
+        existing["generated_at"] = report["generated_at"]
+        pending_path.write_text(json.dumps(existing, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
 
     lines = [
         "# Denný monitoring ŽSK – Lietavská Lúčka / cementáreň",
@@ -490,6 +523,11 @@ def main():
     state["baseline_at"] = baseline_at
     state["updated_at"] = report["generated_at"]
     state["seen_ids"] = sorted(all_seen)[-2000:]
+    state["item_snapshots"] = {
+        key: {"title": item.get("title"), "text": "\n".join(x for x in (item.get("title", ""), item.get("description", ""), item.get("content", "")) if x),
+              "updated_at": report["generated_at"]}
+        for key, item in merged.items()
+    }
     STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
     STATE_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
