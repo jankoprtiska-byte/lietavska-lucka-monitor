@@ -2,7 +2,7 @@
 
 > **Účel dokumentu:** Toto je hlavný priebežne aktualizovaný prehľad projektu. Má umožniť pokračovať v práci aj po strate pôvodnej konverzácie a slúžiť ako vstupný dokument pre nových spolupracovníkov.
 >
-> **Posledná aktualizácia:** 22. 12. 2026 (nasadenie a overenie spoločnej záložnej OCR vrstvy Tesseract)  
+ > **Posledná aktualizácia:** 24. 12. 2026 (spoločné porovnávanie textov pred/po pre obec, ŽSK a eSMAO)  
 > **Repozitár:** `jankoprtiska-byte/lietavska-lucka-monitor`  
 > **Stav:** ŽSK RSS monitor má potvrdený úspešný beh. JSON-first monitor obecného webu má aktívny 55-položkový baseline a posledný overený beh skončil úspešne. eSMAO denný monitor po oprave synchronizácie výsledkov a doplnení podpory obrázkových príloh skončil úspešne (run `51076589056`). Archív zasadnutí OZ za rok 2026 je kompletný: 25/25 PDF a 162 strán textu. Spoločná záložná OCR vrstva Tesseract so slovenčinou je nasadená v obecnom a eSMAO monitoringu; archív OZ používa RapidOCR s Tesseract zálohou. Problematický skenovaný obecný PDF bol úspešne spracovaný priamo na H96. H96 používa self-hosted runner s labelmi `self-hosted, linux, ARM64, h96-home`.
 
@@ -754,3 +754,29 @@ Tieto dva časovače riadia výhradne zber JSON údajov z oficiálneho webu obce
 - Archív zasadnutí OZ drží zámok počas oboch nadväzujúcich jobov (stiahnutie PDF aj extrakcia/OCR), aby sa do toho nevložil iný zapisujúci proces.
 - Diagnostické access-probe workflowy a H96 Pages deploy nemenia monitorovacie dáta, preto nie sú súčasťou tejto fronty.
 - Overenie konfigurácie: všetkých päť YAML súborov bolo aktualizovaných v jednom commite `efd96f2`. Ďalšie spustené behy treba skontrolovať v Actions, aby sa potvrdilo správanie fronty aj časového odstupu naživo.
+
+
+## 28. Porovnávanie textových zmien na relevantných weboch (24. 12. 2026)
+
+### Cieľ
+Oddeliť objektívne technické zistenie rozdielu od jeho významovej interpretácie. Python určuje, čo sa v texte zmenilo; ChatGPT vysvetľuje, čo zmena znamená a či je dôležitá pre obyvateľov.
+
+### Implementované v repozitári
+- Pridaná spoločná knižnica `change_diff.py`: normalizácia textu, presné pridané/odstránené riadky a unified diff.
+- **Oficiálny web obce:** `official_site_monitor.py` pri zmene hash-u stránky načíta predchádzajúci úplný text zo `data/official_site/items/<item_id>.json` a vytvorí záznam s textom pred/po. Platí pre stránky, ktorých text je uložený a ktoré sa úspešne načítajú.
+- **ŽSK:** `zsk_rss_monitor.py` uchováva textové snapshoty RSS položiek a pri zmene titulku/popisu/obsahu vytvorí diff; nové články sa tiež pripravia ako vstup na interpretáciu.
+- **eSMAO:** `monitor_esmao.py` porovnáva detaily existujúcich záznamov s uloženými snapshotmi v `data/monitor/item_snapshots.json`; nové a zmenené položky sa pridávajú do fronty.
+- Všetky tri zdroje zapisujú do `state/change_analysis_pending.json`, ktorý obsahuje zdroj, ID, názov, URL, kategóriu, celý predchádzajúci a aktuálny text, presný diff a stav `pending_chatgpt`.
+- Workflowy boli doplnené o kontrolu syntaxe a jednoduchý self-test diff modulu; zapisujú spoločnú frontu do repozitára.
+- Aktualizované README, prevádzková dokumentácia a architektúra monitoringu.
+
+### Dôležité hranice
+- Táto zmena zabezpečuje **technické porovnanie a prípravu podkladov**. Automatické volanie modelu ChatGPT z GitHub Actions nie je nakonfigurované a žiadny API kľúč sa do repozitára nepridáva.
+- ChatGPT musí načítať `state/change_analysis_pending.json` (alebo jeho obsah cez rannú úlohu), vyhodnotiť kontext a vytvoriť zrozumiteľný opis dopadu.
+- Pri eSMAO sa teraz porovnávajú texty detailových stránok sledovaných sekcií Aktuality a Úradná tabuľa. Samostatné opakované sťahovanie už spracovaných PDF sa nepridáva; tým zostáva zachované pravidlo nesťahovať bezdôvodne rovnaké prílohy.
+- ŽSK sleduje zmeny dostupné v RSS titulku/popise/obsahu a textoch nových PDF. RSS nepokrýva všetky webové stránky a dokumenty ŽSK.
+- Pri prvom vytvorení snapshotu sa existujúce záznamy nastavia ako východiskový stav; staré zmeny sa spätne nehlásia. Pri neúplnom behu sa snapshot/baseline neposúva.
+
+### Overenie
+- Kód a workflow zmeny boli uložené do vetvy `main`.
+- Automatické produkčné behy po týchto úpravách ešte treba skontrolovať v GitHub Actions. Až ich úspešný výsledok potvrdí živé porovnávanie a zápis fronty.
