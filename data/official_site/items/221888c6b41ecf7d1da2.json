@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=1161421",
   "title": "ziadost_povolenie_stavby_MZZ.odt (ODT 9.8 kB)",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-23T02:32:22.310061+00:00",
+  "last_seen_at": "2026-12-24T02:32:37.699467+00:00",
   "text_sha256": "a13511441632d4eadd749f4e2df184e44495ceb13f5dca71642af78fe7a91448",
   "content_status": "text_extracted",
   "record_type": "other",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-23T02:32:22.310061+00:00"
+    "detected_at": "2026-12-24T02:32:37.699467+00:00"
   }
 }
