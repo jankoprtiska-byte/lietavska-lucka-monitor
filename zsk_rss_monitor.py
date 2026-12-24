@@ -452,7 +452,7 @@ def main():
         ))
     analysis_queue.extend(changed_items)
     if analysis_queue and not errors and not baseline_mode:
-        pending_path = Path("state/change_analysis_pending.json")
+        pending_path = Path("state/pending/zsk_rss.json")
         pending_path.parent.mkdir(parents=True, exist_ok=True)
         existing = json.loads(pending_path.read_text(encoding="utf-8")) if pending_path.exists() else {"schema_version":"1.0","records":[]}
         existing["records"] = (existing.get("records", []) + analysis_queue)[-200:]
