@@ -3,7 +3,7 @@
   "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2251781",
   "title": "Rozpočtový harmonogram na rok 2025",
   "first_seen_at": "2026-12-19T09:13:27.110779+00:00",
-  "last_seen_at": "2026-12-24T08:56:28.245394+00:00",
+  "last_seen_at": "2026-12-24T09:27:28.410691+00:00",
   "text_sha256": "bc615d6851307021aa63742740bfd9bea1a7a14e6b4ddc35081670ef2b234550",
   "content_status": "text_extracted",
   "record_type": "budget",
@@ -25,6 +25,6 @@
   ],
   "change": {
     "kind": "unchanged",
-    "detected_at": "2026-12-24T08:56:28.245394+00:00"
+    "detected_at": "2026-12-24T09:27:28.410691+00:00"
   }
 }
