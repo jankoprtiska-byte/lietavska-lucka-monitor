@@ -772,7 +772,8 @@ Oddeliť objektívne technické zistenie rozdielu od jeho významovej interpret�
 
 ### Dôležité hranice
 - Táto zmena zabezpečuje **technické porovnanie a prípravu podkladov**. Automatické volanie modelu ChatGPT z GitHub Actions nie je nakonfigurované a žiadny API kľúč sa do repozitára nepridáva.
-- ChatGPT musí načítať `state/change_analysis_pending.json` (alebo jeho obsah cez rannú úlohu), vyhodnotiť kontext a vytvoriť zrozumiteľný opis dopadu.
+- Automatizácia ChatGPT **Ranný prehľad Lietavská Lúčka** bola 24. 12. 2026 aktualizovaná: pri každom rannom behu má načítať `state/change_analysis_pending.json`, interpretovať úplné texty pred/po a v reporte uviesť iba vecné zmeny.
+- Po úspešnom spracovaní má ranná úloha označiť záznamy ako `interpreted` cez GitHub connector, bez mazania textov a histórie. Ak aktualizácia fronty zlyhá, má to uviesť v diagnostike.
 - Pri eSMAO sa teraz porovnávajú texty detailových stránok sledovaných sekcií Aktuality a Úradná tabuľa. Samostatné opakované sťahovanie už spracovaných PDF sa nepridáva; tým zostáva zachované pravidlo nesťahovať bezdôvodne rovnaké prílohy.
 - ŽSK sleduje zmeny dostupné v RSS titulku/popise/obsahu a textoch nových PDF. RSS nepokrýva všetky webové stránky a dokumenty ŽSK.
 - Pri prvom vytvorení snapshotu sa existujúce záznamy nastavia ako východiskový stav; staré zmeny sa spätne nehlásia. Pri neúplnom behu sa snapshot/baseline neposúva.
