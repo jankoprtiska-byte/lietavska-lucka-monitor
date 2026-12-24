@@ -159,7 +159,7 @@ def main():
             ))
         queue.extend(changed_items)
         if queue:
-            pending_path = Path("state/change_analysis_pending.json")
+            pending_path = Path("state/pending/esmao.json")
             pending_path.parent.mkdir(parents=True, exist_ok=True)
             pending = load(pending_path, {"schema_version":"1.0","records":[]})
             pending["records"] = (pending.get("records", []) + queue)[-200:]
