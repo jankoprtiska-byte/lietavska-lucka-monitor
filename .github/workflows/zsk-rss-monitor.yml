@@ -64,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/zsk_rss_seen.json state/zsk_rss_latest.json state/zsk_rss_latest.md state/zsk_rss_catalog.json state/zsk_rss_documents.json state/pending/zsk_rss.json
+          git add state/zsk_rss_seen.json state/zsk_rss_latest.json state/zsk_rss_latest.md state/zsk_rss_catalog.json state/zsk_rss_documents.json state/pending/
           if git diff --cached --quiet; then
             echo "No state changes to commit."
           else
