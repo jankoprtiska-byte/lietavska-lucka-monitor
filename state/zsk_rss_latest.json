@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:32:35.725368+00:00",
+  "generated_at": "2026-12-28T03:32:20.604142+00:00",
   "baseline_at": "2026-12-18T20:29:51Z",
   "baseline_initialization": false,
   "status": "ok",
@@ -30,7 +30,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "status_code": 200,
-      "bytes": 699889,
+      "bytes": 699872,
       "item_count": 10
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "status_code": 200,
-      "bytes": 482290,
+      "bytes": 482294,
       "item_count": 10
     },
     {
@@ -62,7 +62,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2",
       "status_code": 200,
-      "bytes": 71029,
+      "bytes": 71035,
       "item_count": 10
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12581,
+      "bytes": 12577,
       "item_count": 1
     },
     {
@@ -86,7 +86,7 @@
       "url": "https://zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12620,
+      "bytes": 12609,
       "item_count": 1
     },
     {
@@ -94,7 +94,7 @@
       "url": "https://zilinskazupa.sk/feed/",
       "final_url": "https://www.zilinskazupa.sk/feed/",
       "status_code": 200,
-      "bytes": 24429,
+      "bytes": 24415,
       "item_count": 10
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://zilinskazupa.sk/category/aktuality/feed/",
       "final_url": "https://www.zilinskazupa.sk/category/aktuality/feed/",
       "status_code": 200,
-      "bytes": 37296,
+      "bytes": 37265,
       "item_count": 10
     }
   ]
