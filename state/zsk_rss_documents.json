@@ -1,8 +1,32 @@
 {
   "schema_version": "1.0",
   "source": "zsk_rss_pdf_archive",
-  "generated_at": "2026-12-30T03:32:13.092690+00:00",
+  "generated_at": "2026-12-31T03:33:17.693723+00:00",
   "documents": [
+    {
+      "url": "https://www.mojastredna.sk/wp-content/uploads/2026/12/All-Inclusive-konferencia-2026-Program-Slovensko.pdf",
+      "title": "All-Inclusive-konferencia-2026-Program-Slovensko.pdf",
+      "download_status": "downloaded",
+      "content_status": "text_extracted",
+      "extraction_method": "pymupdf",
+      "text": "ALL\nINCLUSIVE\nSpoločne za kvalitou vzdelávania v ŽSK\nProjekt: Podpora zavedenia a implementácie manažérstva kvality v SOŠ a posilnenie riadenia kvality OVP na úrovni ŽSK  ·  Kód projektu: 401403H616\nPozývame vás na V. ročník konferencie\nhttps://forms.cloud.microsoft/e/MC3CGsYjEh?origin=lprLink\nKONTAKT: PaedDr. PhDr. Mgr. Oľga Okálová, PhD.\nkoordinátorka kvality OVP, Žilinský samosprávny kraj, OŠaŠ, +421 915 930 835\nREGISTRÁCIA do 22.12.2026 na linku:\nProgram\n8:30 - 9:00\n9:00 - 9:15\n9:15 - 11:15\n16:40 - 17:00\n12:15 - 16:30\nparalelne \nv 3 miestnostiach\n11:15 - 12:15\nRegistrácia\npríchod, káva, prevzatie materiálov\nOtvorenie\nprivítanie, ciele konferencie\nPlenárna časť\npríspevky hlavných rečníkov\nWorkshopová sekcia 1\ntéma sekcie: Oblasť EQAVET č. 2 – dobrá prax, 5 workshopov\nWorkshopová sekcia 2\ntéma sekcie: Oblasť EQAVET č. 4 – dobrá prax, 5 workshopov\nWorkshopová sekcia 3\ntéma sekcie: Oblasť EQAVET č. 8 – dobrá prax, 5 workshopov\nZáver\nzhrnutie, diskusia, ukončenie konferencie\nObed\nFoyer\nKongresová sála\nKongresová sála\nKongresová sála\núčastníci individuálne\nKongresová sála\nKlubovňa\nFoyer\nštvrtok 14. januára 2027, 8:30 – 17:00\nÚrad Žilinského samosprávneho kraja",
+      "pages": [
+        {
+          "page": 1,
+          "text": "ALL\nINCLUSIVE\nSpoločne za kvalitou vzdelávania v ŽSK\nProjekt: Podpora zavedenia a implementácie manažérstva kvality v SOŠ a posilnenie riadenia kvality OVP na úrovni ŽSK  ·  Kód projektu: 401403H616\nPozývame vás na V. ročník konferencie\nhttps://forms.cloud.microsoft/e/MC3CGsYjEh?origin=lprLink\nKONTAKT: PaedDr. PhDr. Mgr. Oľga Okálová, PhD.\nkoordinátorka kvality OVP, Žilinský samosprávny kraj, OŠaŠ, +421 915 930 835\nREGISTRÁCIA do 22.12.2026 na linku:\nProgram\n8:30 - 9:00\n9:00 - 9:15\n9:15 - 11:15\n16:40 - 17:00\n12:15 - 16:30\nparalelne \nv 3 miestnostiach\n11:15 - 12:15\nRegistrácia\npríchod, káva, prevzatie materiálov\nOtvorenie\nprivítanie, ciele konferencie\nPlenárna časť\npríspevky hlavných rečníkov\nWorkshopová sekcia 1\ntéma sekcie: Oblasť EQAVET č. 2 – dobrá prax, 5 workshopov\nWorkshopová sekcia 2\ntéma sekcie: Oblasť EQAVET č. 4 – dobrá prax, 5 workshopov\nWorkshopová sekcia 3\ntéma sekcie: Oblasť EQAVET č. 8 – dobrá prax, 5 workshopov\nZáver\nzhrnutie, diskusia, ukončenie konferencie\nObed\nFoyer\nKongresová sála\nKongresová sála\nKongresová sála\núčastníci individuálne\nKongresová sála\nKlubovňa\nFoyer\nštvrtok 14. januára 2027, 8:30 – 17:00\nÚrad Žilinského samosprávneho kraja",
+          "characters": 1176,
+          "method": "pymupdf",
+          "complete": true
+        }
+      ],
+      "page_count": 1,
+      "characters": 1176,
+      "parent_item_id": "https://www.zilinskazupa.sk/spolocne-za-kvalitou-vzdelavania-konferencia-all-inclusive-prinesie-15-workshopov-zo-skol-zsk/",
+      "parent_title": "Spoločne za kvalitou vzdelávania: konferencia ALL INCLUSIVE prinesie 15 workshopov zo škôl ŽSK",
+      "parent_url": "https://www.zilinskazupa.sk/spolocne-za-kvalitou-vzdelavania-konferencia-all-inclusive-prinesie-15-workshopov-zo-skol-zsk/",
+      "first_seen_at": "2026-12-31T03:33:17.693723+00:00",
+      "last_checked_at": "2026-12-31T03:33:17.693723+00:00"
+    },
     {
       "url": "https://krkszilina.sk/wp-content/uploads/2025/09/krks-dizajn-manual.pdf",
       "title": "krks-dizajn-manual.pdf",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:32:13.096342+00:00",
+  "generated_at": "2026-12-31T03:33:17.724433+00:00",
   "baseline_at": "2026-12-18T20:29:51Z",
   "baseline_initialization": false,
   "status": "ok",
@@ -7,19 +7,104 @@
   "feeds_failed": 0,
   "feed_errors": [],
   "unique_items_scanned": 63,
-  "new_items_count": 0,
+  "new_items_count": 2,
   "changed_items_count": 0,
   "changed_items": [],
   "new_cement_plant_items_count": 0,
   "new_location_items_count": 0,
   "new_air_quality_items_count": 0,
   "new_relevant_items_count": 0,
-  "documents_discovered_count": 0,
-  "documents_extracted_count": 0,
+  "documents_discovered_count": 1,
+  "documents_extracted_count": 1,
   "documents_partial_count": 0,
   "document_errors": [],
-  "documents": [],
-  "new_items": [],
+  "documents": [
+    {
+      "url": "https://www.mojastredna.sk/wp-content/uploads/2026/12/All-Inclusive-konferencia-2026-Program-Slovensko.pdf",
+      "title": "All-Inclusive-konferencia-2026-Program-Slovensko.pdf",
+      "download_status": "downloaded",
+      "content_status": "text_extracted",
+      "extraction_method": "pymupdf",
+      "text": "ALL\nINCLUSIVE\nSpoločne za kvalitou vzdelávania v ŽSK\nProjekt: Podpora zavedenia a implementácie manažérstva kvality v SOŠ a posilnenie riadenia kvality OVP na úrovni ŽSK  ·  Kód projektu: 401403H616\nPozývame vás na V. ročník konferencie\nhttps://forms.cloud.microsoft/e/MC3CGsYjEh?origin=lprLink\nKONTAKT: PaedDr. PhDr. Mgr. Oľga Okálová, PhD.\nkoordinátorka kvality OVP, Žilinský samosprávny kraj, OŠaŠ, +421 915 930 835\nREGISTRÁCIA do 22.12.2026 na linku:\nProgram\n8:30 - 9:00\n9:00 - 9:15\n9:15 - 11:15\n16:40 - 17:00\n12:15 - 16:30\nparalelne \nv 3 miestnostiach\n11:15 - 12:15\nRegistrácia\npríchod, káva, prevzatie materiálov\nOtvorenie\nprivítanie, ciele konferencie\nPlenárna časť\npríspevky hlavných rečníkov\nWorkshopová sekcia 1\ntéma sekcie: Oblasť EQAVET č. 2 – dobrá prax, 5 workshopov\nWorkshopová sekcia 2\ntéma sekcie: Oblasť EQAVET č. 4 – dobrá prax, 5 workshopov\nWorkshopová sekcia 3\ntéma sekcie: Oblasť EQAVET č. 8 – dobrá prax, 5 workshopov\nZáver\nzhrnutie, diskusia, ukončenie konferencie\nObed\nFoyer\nKongresová sála\nKongresová sála\nKongresová sála\núčastníci individuálne\nKongresová sála\nKlubovňa\nFoyer\nštvrtok 14. januára 2027, 8:30 – 17:00\nÚrad Žilinského samosprávneho kraja",
+      "pages": [
+        {
+          "page": 1,
+          "text": "ALL\nINCLUSIVE\nSpoločne za kvalitou vzdelávania v ŽSK\nProjekt: Podpora zavedenia a implementácie manažérstva kvality v SOŠ a posilnenie riadenia kvality OVP na úrovni ŽSK  ·  Kód projektu: 401403H616\nPozývame vás na V. ročník konferencie\nhttps://forms.cloud.microsoft/e/MC3CGsYjEh?origin=lprLink\nKONTAKT: PaedDr. PhDr. Mgr. Oľga Okálová, PhD.\nkoordinátorka kvality OVP, Žilinský samosprávny kraj, OŠaŠ, +421 915 930 835\nREGISTRÁCIA do 22.12.2026 na linku:\nProgram\n8:30 - 9:00\n9:00 - 9:15\n9:15 - 11:15\n16:40 - 17:00\n12:15 - 16:30\nparalelne \nv 3 miestnostiach\n11:15 - 12:15\nRegistrácia\npríchod, káva, prevzatie materiálov\nOtvorenie\nprivítanie, ciele konferencie\nPlenárna časť\npríspevky hlavných rečníkov\nWorkshopová sekcia 1\ntéma sekcie: Oblasť EQAVET č. 2 – dobrá prax, 5 workshopov\nWorkshopová sekcia 2\ntéma sekcie: Oblasť EQAVET č. 4 – dobrá prax, 5 workshopov\nWorkshopová sekcia 3\ntéma sekcie: Oblasť EQAVET č. 8 – dobrá prax, 5 workshopov\nZáver\nzhrnutie, diskusia, ukončenie konferencie\nObed\nFoyer\nKongresová sála\nKongresová sála\nKongresová sála\núčastníci individuálne\nKongresová sála\nKlubovňa\nFoyer\nštvrtok 14. januára 2027, 8:30 – 17:00\nÚrad Žilinského samosprávneho kraja",
+          "characters": 1176,
+          "method": "pymupdf",
+          "complete": true
+        }
+      ],
+      "page_count": 1,
+      "characters": 1176
+    }
+  ],
+  "new_items": [
+    {
+      "key": "https://www.zilinskazupa.sk/spolocne-za-kvalitou-vzdelavania-konferencia-all-inclusive-prinesie-15-workshopov-zo-skol-zsk/",
+      "title": "Spoločne za kvalitou vzdelávania: konferencia ALL INCLUSIVE prinesie 15 workshopov zo škôl ŽSK",
+      "link": "https://www.zilinskazupa.sk/spolocne-za-kvalitou-vzdelavania-konferencia-all-inclusive-prinesie-15-workshopov-zo-skol-zsk/",
+      "guid": "https://www.zilinskazupa.sk/?p=148308",
+      "pub_date": "Wed, 30 Dec 2026 13:08:19 +0000",
+      "published_at": "2026-12-30T13:08:19+00:00",
+      "categories": [
+        "Školstvo"
+      ],
+      "description": "ŽILINA - Vo štvrtok 14. januára 2027 sa na Úrade Žilinského samosprávneho kraja uskutoční V. ročník konferencie ALL INCLUSIVE. Tohtoročná téma znie Spoločne za kvalitou vzdelávania v ŽSK. Konferencia je určená riaditeľom, koordinátorom kvality a učiteľom stredných odborných škôl v zriaďovateľskej pôsobnosti ŽSK.",
+      "content": "ŽILINA - Vo štvrtok 14. januára 2027 sa na Úrade Žilinského samosprávneho kraja uskutoční V. ročník konferencie ALL INCLUSIVE. Tohtoročná téma znie Spoločne za kvalitou vzdelávania v ŽSK. Konferencia je určená riaditeľom, koordinátorom kvality a učiteľom stredných odborných škôl v zriaďovateľskej pôsobnosti ŽSK.",
+      "attachment_links": [],
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main"
+      ],
+      "documents": [
+        {
+          "url": "https://www.mojastredna.sk/wp-content/uploads/2026/12/All-Inclusive-konferencia-2026-Program-Slovensko.pdf",
+          "title": "All-Inclusive-konferencia-2026-Program-Slovensko.pdf",
+          "download_status": "downloaded",
+          "content_status": "text_extracted",
+          "extraction_method": "pymupdf",
+          "text": "ALL\nINCLUSIVE\nSpoločne za kvalitou vzdelávania v ŽSK\nProjekt: Podpora zavedenia a implementácie manažérstva kvality v SOŠ a posilnenie riadenia kvality OVP na úrovni ŽSK  ·  Kód projektu: 401403H616\nPozývame vás na V. ročník konferencie\nhttps://forms.cloud.microsoft/e/MC3CGsYjEh?origin=lprLink\nKONTAKT: PaedDr. PhDr. Mgr. Oľga Okálová, PhD.\nkoordinátorka kvality OVP, Žilinský samosprávny kraj, OŠaŠ, +421 915 930 835\nREGISTRÁCIA do 22.12.2026 na linku:\nProgram\n8:30 - 9:00\n9:00 - 9:15\n9:15 - 11:15\n16:40 - 17:00\n12:15 - 16:30\nparalelne \nv 3 miestnostiach\n11:15 - 12:15\nRegistrácia\npríchod, káva, prevzatie materiálov\nOtvorenie\nprivítanie, ciele konferencie\nPlenárna časť\npríspevky hlavných rečníkov\nWorkshopová sekcia 1\ntéma sekcie: Oblasť EQAVET č. 2 – dobrá prax, 5 workshopov\nWorkshopová sekcia 2\ntéma sekcie: Oblasť EQAVET č. 4 – dobrá prax, 5 workshopov\nWorkshopová sekcia 3\ntéma sekcie: Oblasť EQAVET č. 8 – dobrá prax, 5 workshopov\nZáver\nzhrnutie, diskusia, ukončenie konferencie\nObed\nFoyer\nKongresová sála\nKongresová sála\nKongresová sála\núčastníci individuálne\nKongresová sála\nKlubovňa\nFoyer\nštvrtok 14. januára 2027, 8:30 – 17:00\nÚrad Žilinského samosprávneho kraja",
+          "pages": [
+            {
+              "page": 1,
+              "text": "ALL\nINCLUSIVE\nSpoločne za kvalitou vzdelávania v ŽSK\nProjekt: Podpora zavedenia a implementácie manažérstva kvality v SOŠ a posilnenie riadenia kvality OVP na úrovni ŽSK  ·  Kód projektu: 401403H616\nPozývame vás na V. ročník konferencie\nhttps://forms.cloud.microsoft/e/MC3CGsYjEh?origin=lprLink\nKONTAKT: PaedDr. PhDr. Mgr. Oľga Okálová, PhD.\nkoordinátorka kvality OVP, Žilinský samosprávny kraj, OŠaŠ, +421 915 930 835\nREGISTRÁCIA do 22.12.2026 na linku:\nProgram\n8:30 - 9:00\n9:00 - 9:15\n9:15 - 11:15\n16:40 - 17:00\n12:15 - 16:30\nparalelne \nv 3 miestnostiach\n11:15 - 12:15\nRegistrácia\npríchod, káva, prevzatie materiálov\nOtvorenie\nprivítanie, ciele konferencie\nPlenárna časť\npríspevky hlavných rečníkov\nWorkshopová sekcia 1\ntéma sekcie: Oblasť EQAVET č. 2 – dobrá prax, 5 workshopov\nWorkshopová sekcia 2\ntéma sekcie: Oblasť EQAVET č. 4 – dobrá prax, 5 workshopov\nWorkshopová sekcia 3\ntéma sekcie: Oblasť EQAVET č. 8 – dobrá prax, 5 workshopov\nZáver\nzhrnutie, diskusia, ukončenie konferencie\nObed\nFoyer\nKongresová sála\nKongresová sála\nKongresová sála\núčastníci individuálne\nKongresová sála\nKlubovňa\nFoyer\nštvrtok 14. januára 2027, 8:30 – 17:00\nÚrad Žilinského samosprávneho kraja",
+              "characters": 1176,
+              "method": "pymupdf",
+              "complete": true
+            }
+          ],
+          "page_count": 1,
+          "characters": 1176
+        }
+      ]
+    },
+    {
+      "key": "https://www.zilinskazupa.sk/zilinsky-kraj-sa-pripravuje-na-extremy-pocasia-intenzita-privalovych-dazdov-moze-vzrast-takmer-o-50/",
+      "title": "Žilinský kraj sa pripravuje na extrémy počasia. Intenzita prívalových dažďov môže vzrásť takmer o 50 %",
+      "link": "https://www.zilinskazupa.sk/zilinsky-kraj-sa-pripravuje-na-extremy-pocasia-intenzita-privalovych-dazdov-moze-vzrast-takmer-o-50/",
+      "guid": "https://www.zilinskazupa.sk/?p=148295",
+      "pub_date": "Wed, 30 Dec 2026 09:33:24 +0000",
+      "published_at": "2026-12-30T09:33:24+00:00",
+      "categories": [
+        "Regionálny rozvoj"
+      ],
+      "description": "ŽILINA - Intenzívnejšie dažde, častejšie horúčavy aj rastúce riziko sucha. Žilinský samosprávny kraj ukončil projekt MAXICONZA, v rámci európskeho projektu CLIMAAX. Priniesol podrobné hodnotenie klimatických rizík a konkrétne nástroje na prípravu regiónu na klimatickú zmenu. Výsledky ukazujú, že Žilinský kraj čakajú výrazné zmeny, na ktoré je potrebné pripravovať sa už dnes.",
+      "content": "Jedným z najzásadnejších zistení projektu je predpokladaný nárast intenzity extrémnych zrážok takmer o 50 %, čo predstavuje najvýraznejšie zvýšenie spomedzi slovenských regiónov. Najohrozenejším okresom je Čadca, nasledovaná okresmi Žilina a Ružomberok. Analýzy zároveň ukázali, že v niektorých lokalitách spôsobovali značné škody už dažde s relatívne nízkou intenzitou. Pri ďalšom náraste extrémnych zrážok preto hrozí výrazné zvýšenie škôd, najmä v oblastiach náchylných na bleskové povodne. Vlny horúčav môžu byť v budúcnosti až trojnásobne častejšie. Výsledky hodnotenia boli poskytnuté mestám, aby ich mohli zohľadniť pri plánovaní výstavby, verejných priestorov a adaptačných opatrení. Projekt sa venoval aj poľnohospodárskemu suchu a budúcim stratám na výnosoch z úrody jednotlivých plodín. Osobitná pozornosť patrila lesom. V spolupráci s Národným lesníckym centrom a rakúskymi odborníkmi, ktorí poskytli údaje z ich aplikácie Seed4forest vznikli mapové podklady hodnotiace vhodnosť našich významných lesných drevín v budúcich klimatických podmienkach, ktoré môžu pomôcť pri plánovaní obnovy našich lesov. Dôležitou súčasťou projektu bolo päť regionálnych workshopov, ktoré sa uskutočnili na Hornom Považí, v Turci, na Orave, Liptove a Kysuciach. Zapojilo sa do nich viac ako 150 účastníkov zo samospráv, štátnej správy, lesného a vodného hospodárstva, ochrany prírody, vzdelávacích inštitúcií, mimovládnych organizácií, podnikateľského sektora aj aktívnych občanov. Spoločne diskutovali o klimatických rizikách a navrhovali adaptačné ciele do roku 2050 a konkrétne opatrenia na zvýšenie odolnosti regiónu. Odborné analýzy nám poskytujú síce dôležité poznanie o klimatických rizikách v regióne, no aby sme mali obraz čo najkomplexnejší, rovnako potrebujeme poznať aj skúsenosti ľudí, ktorí tu žijú a pôsobia. Vďaka aktívnemu zapojeniu širokého spektra aktérov do workshopov sme získali širší pohľad na možnosti adaptácie regiónu, vieme lepšie zohľadniť potreby rôznych častí kraja a hlavne nám pomohli identifikovať bariéry, ktoré komplikujú zavádzanie opatrení. Získané poznatky preto premietneme do adaptačnej stratégie, aby navrhované opatrenia čo najlepšie zodpovedali potrebám regiónu a vytvárali predpoklady na ich účinnú realizáciu.“ povedala Dana Gavalierová z odboru regionálneho rozvoja ŽSK. Praktickým výstupom projektu je webová aplikácia VESMA (Voda + energia – sprievodca mapovaním areálov), ktorú vyvinulo inovačné centrum INOVIA v spolupráci so Žilinským samosprávnym krajom. Aplikácia umožňuje vyhodnotiť potrebu adaptačných opatrení v konkrétnych areáloch, porovnávať ich a odporúčať vhodné riešenia, napríklad výsadbu zelene či zadržiavanie dažďovej vody. Nástroj môžu využívať aj ďalšie samosprávy, podnikatelia či vlastníci nehnuteľností. Verejnosti je dostupný na stránke vesma.inovia.sk . Žilinský samosprávny kraj využije získané dáta pri plánovaní rozvoja, príprave investičného plánu vrátane rekonštrukcií ciest či budov, ako aj pri formulovaní priorít nového programového obdobia. „ Nechceme, aby výsledky odborných analýz zostali len na papieri. Údaje o klimatických rizikách už dnes využívame pri plánovaní rekonštrukcií aj pri príprave budúcich investícií. Naším cieľom je, aby verejné zdroje smerovali tam, kde môžu najviac pomôcť obyvateľom a zvýšiť bezpečnosť nášho kraja,“ zdôraznila Erika Jurinová, predsedníčka Žilinského samosprávneho kraja. Výsledky hodnotenia klimatických rizík a skúsenosti z regionálnych workshopov sa stávajú základom pre prípravu regionálnej adaptačnej stratégie . Žilinský samosprávny kraj ju pripravuje v rámci projektu Pathways2Resilience prostredníctvom podprojektu DROPZILENCE.",
+      "attachment_links": [],
+      "is_cement_plant": false,
+      "is_location_related": false,
+      "is_air_quality_related": false,
+      "matched_terms": [],
+      "source_feeds": [
+        "main"
+      ],
+      "documents": []
+    }
+  ],
   "new_cement_plant_items": [],
   "new_location_items": [],
   "new_air_quality_items": [],
@@ -30,7 +115,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2",
       "status_code": 200,
-      "bytes": 699864,
+      "bytes": 699837,
       "item_count": 10
     },
     {
@@ -46,7 +131,7 @@
       "url": "https://zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "final_url": "https://www.zilinskazupa.sk/?s=Lietavska+Lucka&feed=rss2&paged=3",
       "status_code": 200,
-      "bytes": 482292,
+      "bytes": 482317,
       "item_count": 10
     },
     {
@@ -62,7 +147,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2",
       "status_code": 200,
-      "bytes": 71035,
+      "bytes": 71018,
       "item_count": 10
     },
     {
@@ -70,7 +155,7 @@
       "url": "https://zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement&feed=rss2&paged=2",
       "status_code": 200,
-      "bytes": 87760,
+      "bytes": 87826,
       "item_count": 2
     },
     {
@@ -78,7 +163,7 @@
       "url": "https://zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12587,
+      "bytes": 12579,
       "item_count": 1
     },
     {
@@ -86,7 +171,7 @@
       "url": "https://zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "final_url": "https://www.zilinskazupa.sk/?s=prev%C3%A1dzkou+cement%C3%A1rne&feed=rss2",
       "status_code": 200,
-      "bytes": 12607,
+      "bytes": 12636,
       "item_count": 1
     },
     {
@@ -94,7 +179,7 @@
       "url": "https://zilinskazupa.sk/feed/",
       "final_url": "https://www.zilinskazupa.sk/feed/",
       "status_code": 200,
-      "bytes": 24378,
+      "bytes": 26427,
       "item_count": 10
     },
     {
@@ -102,7 +187,7 @@
       "url": "https://zilinskazupa.sk/category/aktuality/feed/",
       "final_url": "https://www.zilinskazupa.sk/category/aktuality/feed/",
       "status_code": 200,
-      "bytes": 37271,
+      "bytes": 37310,
       "item_count": 10
     }
   ]
