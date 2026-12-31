@@ -21,5 +21,19 @@
     "published_date": "21.12.2026",
     "updated_date": "21.12.2026",
     "attachments": []
+  },
+  {
+    "found_at_utc": "2026-12-31T11:22:28.511592+00:00",
+    "section": "aktuality",
+    "url": "https://lietavskalucka.esmao.sk/cms/news/37331?slug=oznamenie-o-preruseni-dodavky-elektrickej-energie-28012027",
+    "title": "Oznámenie o prerušení dodávky elektrickej energie 28.01.2027",
+    "published_date": "31.12.2026",
+    "updated_date": "31.12.2026",
+    "attachments": [
+      {
+        "text": "prerusena_el_energia_28_01_2027.pdf (524,78 kB)",
+        "url": "https://lietavskalucka.esmao.sk/Upload/CMS/Article/37331/prerusena_el_energia_28_01_2027.pdf"
+      }
+    ]
   }
 ]

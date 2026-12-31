@@ -1,13 +1,21 @@
 {
-  "checked_at_utc": "2026-12-30T11:10:57.737718+00:00",
-  "attachments_seen": 1,
+  "checked_at_utc": "2026-12-31T11:30:21.618960+00:00",
+  "attachments_seen": 2,
   "results": [
     {
       "id": "ef1832f5ccb1abd7012a",
       "status": "already_extracted"
+    },
+    {
+      "id": "942e6613b9ad6f3a9531",
+      "title": "prerusena_el_energia_28_01_2027.pdf (524,78 kB)",
+      "status": "text_partial",
+      "pages": 3,
+      "text_chars": 4356,
+      "url": "https://lietavskalucka.esmao.sk/Upload/CMS/Article/37331/prerusena_el_energia_28_01_2027.pdf"
     }
   ],
-  "failed_or_unreadable": 0,
+  "failed_or_unreadable": 1,
   "ocr_engine": "tesseract",
   "ocr_language": "slk+eng",
   "ocr_policy": "native_text_first_then_tesseract_fallback_for_pdf_and_images"
