@@ -21,7 +21,8 @@
       "diff_truncated": false,
       "before_chars": 0,
       "after_chars": 2261,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "esmao",
@@ -44,7 +45,8 @@
       "diff_truncated": false,
       "before_chars": 1810,
       "after_chars": 1834,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "esmao",
@@ -67,7 +69,8 @@
       "diff_truncated": false,
       "before_chars": 1927,
       "after_chars": 1951,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "esmao",
@@ -90,7 +93,8 @@
       "diff_truncated": false,
       "before_chars": 2438,
       "after_chars": 2462,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "esmao",
@@ -113,7 +117,8 @@
       "diff_truncated": false,
       "before_chars": 2340,
       "after_chars": 2364,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "esmao",
@@ -136,7 +141,8 @@
       "diff_truncated": false,
       "before_chars": 2240,
       "after_chars": 2264,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "esmao",
@@ -159,7 +165,8 @@
       "diff_truncated": false,
       "before_chars": 2092,
       "after_chars": 2092,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "esmao",
@@ -182,7 +189,8 @@
       "diff_truncated": false,
       "before_chars": 3814,
       "after_chars": 3814,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     }
   ],
   "generated_at": "2026-12-31T11:22:28.511592+00:00"
