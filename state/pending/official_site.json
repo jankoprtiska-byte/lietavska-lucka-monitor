@@ -287,7 +287,8 @@
       "diff_truncated": true,
       "before_chars": 8683,
       "after_chars": 9177,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "official_site",
@@ -310,7 +311,8 @@
       "diff_truncated": false,
       "before_chars": 4589,
       "after_chars": 4420,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "official_site",
@@ -333,7 +335,8 @@
       "diff_truncated": false,
       "before_chars": 1377,
       "after_chars": 1152,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     },
     {
       "source": "official_site",
@@ -356,7 +359,8 @@
       "diff_truncated": false,
       "before_chars": 4264,
       "after_chars": 4257,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-01T06:10:00+01:00"
     }
   ],
   "generated_at": "2027-01-01T02:31:23.495860+00:00"
