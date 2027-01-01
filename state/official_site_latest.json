@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-31T02:31:23.427435+00:00",
+  "checked_at_utc": "2027-01-01T02:31:23.495860+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
     "original_files_persisted": false,
     "max_document_downloads": 20,
-    "document_download_attempts": 0,
-    "document_downloads_succeeded": 0,
+    "document_download_attempts": 1,
+    "document_downloads_succeeded": 1,
     "ocr_enabled": true,
     "ocr_engine": "tesseract",
     "ocr_language": "slk+eng",
@@ -22,6 +22,15 @@
   "pages_with_text": 12,
   "candidate_attachments": 59,
   "attachment_candidates": [
+    {
+      "item_id": "4a8a54bd3840a7d50a6f",
+      "source_id": "oznamy",
+      "title": "prerusena_el_energia_28_01_2027.pdf (PDF 524.8 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525831",
+      "decision": "extract",
+      "content_status": "text_partial",
+      "download_attempted": true
+    },
     {
       "item_id": "ef64cb13a4416795af06",
       "source_id": "oznamy",
@@ -171,15 +180,6 @@
       "source_id": "uradna_tabula",
       "title": "Lietavska-Lucka-Oznamenie-o-zacati-stavby-Vyhlaska.pdf (PDF 126.6 kB)",
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2358209",
-      "decision": "extract",
-      "content_status": "text_extracted",
-      "download_attempted": false
-    },
-    {
-      "item_id": "e41f43482b7fe03102a1",
-      "source_id": "uradna_tabula",
-      "title": "stat_zistovanie_RU_25.pdf (PDF 939.8 kB)",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329664",
       "decision": "extract",
       "content_status": "text_extracted",
       "download_attempted": false
@@ -554,11 +554,62 @@
       "download_attempted": false
     }
   ],
-  "extraction_failures": [],
+  "extraction_failures": [
+    {
+      "item_id": "4a8a54bd3840a7d50a6f",
+      "title": "prerusena_el_energia_28_01_2027.pdf (PDF 524.8 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525831",
+      "status": "text_partial",
+      "reason": "Extrakcia: OCR alebo natívna extrakcia poskytla iba čiastočný text; dokument sa skúsi spracovať znova."
+    }
+  ],
   "items_observed": 71,
-  "changes_detected": [],
-  "text_diffs_created": 0,
-  "items_removed": 0,
+  "changes_detected": [
+    {
+      "item_id": "21f5d7f8aad6833132cf",
+      "title": "Oznamy | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/oznamy-0.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    },
+    {
+      "item_id": "4a8a54bd3840a7d50a6f",
+      "title": "prerusena_el_energia_28_01_2027.pdf (PDF 524.8 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525831",
+      "record_type": "notice",
+      "kind": "new"
+    },
+    {
+      "item_id": "eb9477e1dc6b49ea443d",
+      "title": "Úradná tabuľa | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    },
+    {
+      "item_id": "4e59b7df673e1f161221",
+      "title": "Zasadnutie | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/zasadnutie.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    },
+    {
+      "item_id": "8355d9de0a18a1b83ac9",
+      "title": "Rozpočet obce | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
+      "record_type": "web_page",
+      "kind": "content_changed"
+    },
+    {
+      "item_id": "e41f43482b7fe03102a1",
+      "title": "stat_zistovanie_RU_25.pdf (PDF 939.8 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329664",
+      "record_type": "official_notice",
+      "kind": "removed"
+    }
+  ],
+  "text_diffs_created": 4,
+  "items_removed": 1,
   "baseline_active": true,
   "baseline_item_count": 71,
   "complete": true,
@@ -673,5 +724,5 @@
     }
   ],
   "baseline_initialized": false,
-  "baseline_removed_count": 8
+  "baseline_removed_count": 9
 }
