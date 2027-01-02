@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2027-01-01T11:43:38.618685+00:00",
-  "attachments_seen": 2,
+  "checked_at_utc": "2027-01-02T10:48:41.999519+00:00",
+  "attachments_seen": 4,
   "results": [
     {
       "id": "ef1832f5ccb1abd7012a",
@@ -13,9 +13,25 @@
       "pages": 3,
       "text_chars": 4356,
       "url": "https://lietavskalucka.esmao.sk/Upload/CMS/Article/37331/prerusena_el_energia_28_01_2027.pdf"
+    },
+    {
+      "id": "616d1e716b57241fd645",
+      "title": "oznamenie-o-strategickom-dokumente-ek-zilina-pdf.pdf (410,09 kB)",
+      "status": "text_extracted",
+      "pages": 18,
+      "text_chars": 31177,
+      "url": "https://lietavskalucka.esmao.sk/download.dat?id=1BCFFB0C7E1B486ABA4551F67496DECD-07B55821C95A3424D2C20872B29493ED"
+    },
+    {
+      "id": "ebfe30963270e5f7e618",
+      "title": "aktualizacia-koncepcie-rozvoja-mesta-zilina-v-oblasti-tepelnej-energetiky_2025-pdf.pdf (8,58 MB)",
+      "status": "extraction_failed",
+      "pages": null,
+      "text_chars": 0,
+      "url": "https://lietavskalucka.esmao.sk/download.dat?id=D74DA109911B44C3B6B7E7D300198E35-DA7B1311291C1B18E5E60E3A839F17D0"
     }
   ],
-  "failed_or_unreadable": 1,
+  "failed_or_unreadable": 2,
   "ocr_engine": "tesseract",
   "ocr_language": "slk+eng",
   "ocr_policy": "native_text_first_then_tesseract_fallback_for_pdf_and_images"
