@@ -22,7 +22,8 @@
       "diff_truncated": false,
       "before_chars": 7073,
       "after_chars": 7072,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-02T06:05:42+01:00"
     },
     {
       "source": "official_site",
@@ -45,7 +46,8 @@
       "diff_truncated": false,
       "before_chars": 4265,
       "after_chars": 4264,
-      "interpretation_status": "pending_chatgpt"
+      "interpretation_status": "interpreted",
+      "interpreted_at": "2027-01-02T06:05:42+01:00"
     }
   ],
   "generated_at": "2026-12-24T08:05:52.613818+00:00"
