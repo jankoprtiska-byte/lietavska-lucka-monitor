@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "item_id": "ddde2bc505fba1fd0565",
+  "source": "official_site",
+  "record_type": "official_notice",
+  "category": "uradna_tabula",
+  "title": "aktualizacia-koncepcie-rozvoja-mesta-zilina-v-oblasti-tepelnej-energetiky_2025-pdf.pdf (PDF 8.6 MB)",
+  "source_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525970",
+  "canonical_url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525970",
+  "discovered_on": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
+  "published_at": null,
+  "first_seen_at": "2027-01-02T02:31:38.745345+00:00",
+  "last_seen_at": "2027-01-02T02:31:38.745345+00:00",
+  "source_status": "available",
+  "content_status": "extraction_failed",
+  "content_type": "application/pdf;charset=utf-8",
+  "source_sha256": "2205f738f97bff09d56cc97b660e0ba21a8e37426b48f26c32345cab37ffdcae",
+  "text_sha256": null,
+  "text": null,
+  "extraction_method": "pdf_extraction_error:PDF má 200 strán; limit je 100.",
+  "extracted_at": null,
+  "importance": "high",
+  "notes": [
+    "Odkaz objavený v sekcii Úradná tabuľa.",
+    "Extrakcia: pdf_extraction_error:PDF má 200 strán; limit je 100."
+  ],
+  "change": {
+    "kind": "new",
+    "detected_at": "2027-01-02T02:31:38.745345+00:00"
+  }
+}

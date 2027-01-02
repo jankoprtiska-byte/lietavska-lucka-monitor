@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2027-01-01T02:31:23.495860+00:00",
+  "checked_at_utc": "2027-01-02T02:31:38.745345+00:00",
   "runner_expected": "H96 Max X3 home runner",
   "mode": "apply",
   "policy": {
     "original_files_persisted": false,
     "max_document_downloads": 20,
-    "document_download_attempts": 1,
-    "document_downloads_succeeded": 1,
+    "document_download_attempts": 3,
+    "document_downloads_succeeded": 3,
     "ocr_enabled": true,
     "ocr_engine": "tesseract",
     "ocr_language": "slk+eng",
@@ -20,7 +20,7 @@
   "sources_ok": 12,
   "sources_failed": [],
   "pages_with_text": 12,
-  "candidate_attachments": 59,
+  "candidate_attachments": 61,
   "attachment_candidates": [
     {
       "item_id": "4a8a54bd3840a7d50a6f",
@@ -129,6 +129,24 @@
       "decision": "link",
       "content_status": "link_only",
       "download_attempted": false
+    },
+    {
+      "item_id": "90ae5777db43e039e310",
+      "source_id": "uradna_tabula",
+      "title": "oznamenie-o-strategickom-dokumente-ek-zilina-pdf.pdf (PDF 410.1 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525971",
+      "decision": "extract",
+      "content_status": "text_extracted",
+      "download_attempted": true
+    },
+    {
+      "item_id": "ddde2bc505fba1fd0565",
+      "source_id": "uradna_tabula",
+      "title": "aktualizacia-koncepcie-rozvoja-mesta-zilina-v-oblasti-tepelnej-energetiky_2025-pdf.pdf (PDF 8.6 MB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525970",
+      "decision": "extract",
+      "content_status": "extraction_failed",
+      "download_attempted": true
     },
     {
       "item_id": "aa50696c49b7c1e30c3d",
@@ -561,9 +579,16 @@
       "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525831",
       "status": "text_partial",
       "reason": "Extrakcia: OCR alebo natívna extrakcia poskytla iba čiastočný text; dokument sa skúsi spracovať znova."
+    },
+    {
+      "item_id": "ddde2bc505fba1fd0565",
+      "title": "aktualizacia-koncepcie-rozvoja-mesta-zilina-v-oblasti-tepelnej-energetiky_2025-pdf.pdf (PDF 8.6 MB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525970",
+      "status": "extraction_failed",
+      "reason": "Extrakcia: pdf_extraction_error:PDF má 200 strán; limit je 100."
     }
   ],
-  "items_observed": 71,
+  "items_observed": 73,
   "changes_detected": [
     {
       "item_id": "21f5d7f8aad6833132cf",
@@ -573,13 +598,6 @@
       "kind": "content_changed"
     },
     {
-      "item_id": "4a8a54bd3840a7d50a6f",
-      "title": "prerusena_el_energia_28_01_2027.pdf (PDF 524.8 kB)",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525831",
-      "record_type": "notice",
-      "kind": "new"
-    },
-    {
       "item_id": "eb9477e1dc6b49ea443d",
       "title": "Úradná tabuľa | Lietavská Lúčka",
       "url": "https://www.lietavskalucka.sk/uradna-tabula-0.html",
@@ -587,9 +605,23 @@
       "kind": "content_changed"
     },
     {
-      "item_id": "4e59b7df673e1f161221",
-      "title": "Zasadnutie | Lietavská Lúčka",
-      "url": "https://www.lietavskalucka.sk/zasadnutie.html",
+      "item_id": "90ae5777db43e039e310",
+      "title": "oznamenie-o-strategickom-dokumente-ek-zilina-pdf.pdf (PDF 410.1 kB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525971",
+      "record_type": "official_notice",
+      "kind": "new"
+    },
+    {
+      "item_id": "ddde2bc505fba1fd0565",
+      "title": "aktualizacia-koncepcie-rozvoja-mesta-zilina-v-oblasti-tepelnej-energetiky_2025-pdf.pdf (PDF 8.6 MB)",
+      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2525970",
+      "record_type": "official_notice",
+      "kind": "new"
+    },
+    {
+      "item_id": "0fa192de9e5daae7b20d",
+      "title": "VZN | Lietavská Lúčka",
+      "url": "https://www.lietavskalucka.sk/vzn-0.html",
       "record_type": "web_page",
       "kind": "content_changed"
     },
@@ -599,19 +631,12 @@
       "url": "https://www.lietavskalucka.sk/rozpocet-obce.html",
       "record_type": "web_page",
       "kind": "content_changed"
-    },
-    {
-      "item_id": "e41f43482b7fe03102a1",
-      "title": "stat_zistovanie_RU_25.pdf (PDF 939.8 kB)",
-      "url": "https://www.lietavskalucka.sk/download_file_f.php?id=2329664",
-      "record_type": "official_notice",
-      "kind": "removed"
     }
   ],
   "text_diffs_created": 4,
-  "items_removed": 1,
+  "items_removed": 0,
   "baseline_active": true,
-  "baseline_item_count": 71,
+  "baseline_item_count": 73,
   "complete": true,
   "pages": [
     {
